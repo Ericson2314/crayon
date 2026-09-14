@@ -19,7 +19,17 @@ alignments = {
         # ties: where our tracks join existing OSM tracks exactly (way id and node);
         # fit.py makes the tangent collinear with the way and end on the node,
         # test_alignment.py checks it
-        "ties": {"start": {"tracks": {
+        # At Sunnyside Junction the existing six tracks are not a parallel band but the
+        # fan of the junction's switches, so only the reference track is exact; the
+        # others are reported (the throat is rebuilt to receive a parallel band).
+        "ties": {"end": {"tracks": {
+            4: {"way": 339978548, "node": [-73.912399, 40.7506776]},   # the reference: the southern Main Line track into Harold
+            3: {"way": 46746231, "report_only": True},
+            2: {"way": 46746212, "report_only": True},
+            1: {"way": 339978547, "report_only": True},
+            5: {"way": 46746193, "report_only": True},                  # the Port Washington pair, north of the four
+            6: {"way": 247955476, "report_only": True},
+        }}, "start": {"tracks": {
             1: {"way": 247950577, "node": [-73.8788293, 40.7320964]},   # the reference: ends on this node
             2: {"way": 247950574},                                       # the others: on their way, same slope
             3: {"way": 247950569},
@@ -28,14 +38,17 @@ alignments = {
         "elements": [
             {"tangent": 170.377},
             {"curve": {"radius": -1500, "spiral": 200, "arc": 814.885}},   # onto the IBX/CSX corridor (fit.py: four tracks centred over the CSX track, parallel)
-            {"tangent": 278.930},                                          # over the IBX, through the Port Washington divergence (fit.py)
-            {"curve": {"radius": 2500, "spiral": 100, "arc": 133.264}},    # the gentle bend west onto the BQE once the six tracks are together (fit.py: arc = skew)
+            {"tangent": 278.953},                                          # over the IBX, through the Port Washington divergence (fit.py)
+            {"curve": {"radius": 2500, "spiral": 100, "arc": 133.266}},    # the gentle bend west onto the BQE once the six tracks are together (fit.py: arc = skew)
             {"tangent": 280.000},                                          # through the station (fit.py: band centred over BQE+IBX, straight past the platform)
-            {"curve": {"radius": 597.410, "spiral": 100, "arc": 219.016}},     # up to Broadway, onto its bearing (fit.py: radius and arc)
-            {"tangent": 400},                                            # along Broadway, above the IND subway
-            # TODO Harold: from here the six tracks have to be woven into Harold
-            # interlocking with the Northeast Corridor and the existing Main Line /
-            # Port Washington tracks; that tie-in is not designed yet.
+            # From the station tangent one left-hand curve into Sunnyside Junction: off the
+            # corridor, over Broadway above the IND subway, and down the wedge between the
+            # NEC's Hell Gate approach and the existing LIRR tracks, onto those six tracks
+            # (four Main Line, two Port Washington) where they enter Harold, so Harold
+            # interlocking itself stays as it is. fit.py solves the radius (the arc follows
+            # from the bearings) so the line lands on the tie, and the final tangent's length.
+            {"curve": {"radius": 580.522, "spiral": 150, "arc": 438.191}},     # into the junction (fit.py: radius and arc)
+            {"tangent": 827.575},                                          # onto the existing tracks (fit.py: length to the tie)
         ],
     },
     # Port Washington connection: two tracks of its own (5 and 6, east of the
@@ -47,7 +60,7 @@ alignments = {
         "diverges_from": {
             "alignment": "lirr-main",
             "near": [-73.8935751, 40.7447774],         # where the connection leaves the main alignment
-            "at": 1664.947,   # exact divergence chainage, metres (fit.py)
+            "at": 1664.924,   # exact divergence chainage, metres (fit.py)
             "tracks": 2,                          # its own tracks, numbered after the main line's
             "side": "east",                       # beside the main line's easternmost track
             "reverse": True,

@@ -231,19 +231,8 @@ def fit_station():
       print(f"bend: R {c2['radius']} m, arc {arc2:.3f} m starting at chainage {s_curve1_end + t2:.0f} m; station at {s_st:.0f} m, bearing {brg:.3f}° (skew {((brg - cb + 180) % 360 - 180):+.2f}°); "
             f"combined-corridor centre is {off:+.2f} m left of the six-track centre")
       E[0]["tangent"], c1["arc"], E[2]["tangent"], c2["arc"], E[4]["tangent"] = t1, arc1, t2, arc2, t4
-      # --- 4) the Broadway curve: radius and arc so the Broadway tangent lies on the IND line
-      ind = [seg for wid, el in osmdata.ways.items() if el.get("tags", {}).get("railway") == "subway" and "Queens Boulevard" in el["tags"].get("name", "") for seg in way_segments(wid)]
-      def err5(v):
-          pts = trace_with(**{"5_radius": 1000.0 / v[0], "5_arc": v[1]})[: int((sum_len := 0) or 0) or None]
-          els = copy.deepcopy(E); els[5]["curve"]["radius"] = 1000.0 / v[0]; els[5]["curve"]["arc"] = v[1]
-          pts = G.trace(to_xy(*a["start"]), a["bearing"], els[:7]); x, y, brg, _ = pts[-1]
-          q, wb = nearest_on(ind, x, y)
-          if abs((wb - brg + 180) % 360 - 180) > 90: wb = (wb + 180) % 360
-          return (brg - wb + 180) % 360 - 180, lateral(x, y, brg, q)
-      k5, arc5 = newton2(err5, [1000.0 / E[5]["curve"]["radius"], E[5]["curve"]["arc"]], [0.05, 10.0], [(0.3, 5.0), (20, 3000)],
-                         "Broadway curve (1/km, arc) so the Broadway tangent lies on the IND line")
-      E[5]["curve"]["radius"], E[5]["curve"]["arc"] = 1000.0 / k5, arc5
-      print(f"Broadway curve radius {1000.0/k5:.0f} m")
+      # --- 4) the curve after the station: its radius is a design value in alignment.py; its arc is
+      #        set by fit_through_end_ties so that the line lands on the junction tie
       # --- write the numbers back, element by element (each has its own comment marker)
       def setnum(pattern, value):
           global src
@@ -254,11 +243,59 @@ def fit_station():
       setnum(r'(\{"tangent": )[\d.]+(\},\s*# over the IBX)', t2)
       setnum(r'("arc": )[\d.]+(\}\},\s*# the gentle bend)', arc2)
       setnum(r'(\{"tangent": )[\d.]+(\},\s*# through the station)', t4)
-      setnum(r'("radius": )[-\d.]+(, "spiral": 100, "arc": [\d.]+\}\},\s*# up to Broadway)', 1000.0 / k5)
-      setnum(r'("spiral": 100, "arc": )[\d.]+(\}\},\s*# up to Broadway)', arc5)
 
+
+def fit_through_end_ties():
+    """end tie of a through alignment: solve the tangent before the last curve and the last
+    curve's arc so the reference track is collinear with the way, then the final tangent to the node"""
+    global src
+    for name, a in alignments.items():
+        tie = a.get("ties", {}).get("end")
+        if not tie or "diverges_from" in a: continue
+        ref = reference(tie); E = a["elements"]; d = track_offset(name, ref["track"])
+        nx, ny = to_xy(*ref["node"])
+        # The curve's angle is fixed by the bearings before and after it, so its arc follows
+        # from its radius; the sideways sweep grows with the radius: bisect the radius for lateral = 0.
+        cj = E[-2]["curve"]; ls = cj["spiral"]
+        pre = G.trace(to_xy(*a["start"]), a["bearing"], E[:-2]); brg_in = pre[-1][2]
+        wb = way_direction_at(ref["way"], ref["node"], (brg_in - 45) % 360, "end")
+        turn = (brg_in - wb + 180) % 360 - 180            # bearing decreasing = turning left = positive
+        def trace_for(R):
+            els = copy.deepcopy(E); els[-2]["curve"]["radius"] = R if turn > 0 else -R
+            els[-2]["curve"]["arc"] = math.radians(abs(turn)) * R - ls
+            return G.trace(to_xy(*a["start"]), a["bearing"], els)
+        def lat_err(R):
+            pts = trace_for(R); x, y, brg, _ = pts[-1]
+            theta = math.radians(90 - brg); tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)
+            ux, uy = math.cos(theta), math.sin(theta)
+            return -(nx - tx) * uy + (ny - ty) * ux
+        lo, hi = ls / math.radians(abs(turn)) + 1.0, 5000.0   # the arc must stay positive
+        flo, fhi = lat_err(lo), lat_err(hi)
+        assert flo * fhi < 0, f"{name}: no radius between {lo:.0f} and {hi:.0f} m lands on the tie (lateral {flo:.1f} .. {fhi:.1f} m)"
+        for _ in range(60):
+            mid = (lo + hi) / 2; fm = lat_err(mid)
+            if flo * fm <= 0: hi, fhi = mid, fm
+            else: lo, flo = mid, fm
+        R = (lo + hi) / 2; arc = math.radians(abs(turn)) * R - ls
+        E[-2]["curve"]["radius"], E[-2]["curve"]["arc"] = (R if turn > 0 else -R), arc
+        def trace_final(): return G.trace(to_xy(*a["start"]), a["bearing"], E)
+        vals = [1000.0 / R, arc]
+        vals = [1000.0 / R, arc]
+        vals = [1000.0 / R, arc]
+        pts = trace_final(); x, y, brg, _ = pts[-1]
+        theta = math.radians(90 - brg); ux, uy = math.cos(theta), math.sin(theta)
+        tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)
+        E[-1]["tangent"] += (nx - tx) * ux + (ny - ty) * uy
+        def setnum(pattern, value):
+            global src
+            src, n = re.subn(pattern, lambda m: m.group(1) + f"{value:.3f}" + m.group(2), src, count=1); assert n == 1, pattern
+        setnum(r'("radius": )[-\d.]+(, "spiral": 150, "arc": [\d.]+\}\},\s*# into the junction)', E[-2]["curve"]["radius"])
+        setnum(r'("spiral": 150, "arc": )[\d.]+(\}\},\s*# into the junction)', arc)
+        setnum(r'(\{"tangent": )[\d.]+(\},\s*# onto the existing tracks)', E[-1]["tangent"])
+        print(f"{name} end: turns {turn:+.1f}° from {brg_in:.1f}° to {wb:.1f}° at R {R:.0f} m (arc {arc:.1f} m); final tangent {E[-1]['tangent']:.1f} m; residual lateral {lat_err(R):.2e} m")
 
 fit_end_ties()        # the branch, against the current main line
 fit_station()         # the corridor, bend, station and Broadway, given where the branch diverges
+fit_through_end_ties()  # the main line into Sunnyside Junction
 fit_end_ties()        # the branch again, against the final main line
 open("alignment.py", "w").write(src)

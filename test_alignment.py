@@ -23,14 +23,17 @@ def nearest_on_way(way_id, p):
     return best
 
 g = json.load(open("lirr_reroute.geojson"))
-tracks = {(f["properties"]["alignment"], f["properties"]["track"]): f["geometry"]["coordinates"]
-          for f in g["features"] if f["properties"].get("crayon") == "track"}
+# tracks are numbered across alignments (a connection's tracks run beside its parent's), so index by number
+tracks = {f["properties"]["track"]: f["geometry"]["coordinates"] for f in g["features"] if f["properties"].get("crayon") == "track"}
+owner = {f["properties"]["track"]: f["properties"]["alignment"] for f in g["features"] if f["properties"].get("crayon") == "track"}
 failures = 0
 for name, a in alignments.items():
     for which, tie in a.get("ties", {}).items():
         for n, t in tie["tracks"].items():
-            coords = tracks[(name, n)]
-            p_end, p_in = (coords[0], coords[BASELINE]) if which == "start" else (coords[-1], coords[-1 - BASELINE])
+            coords = tracks[n]
+            # a connection's track starts where its parent ends (it runs beside the parent from there)
+            at_start = (which == "start") if owner[n] == name else (which == "end")
+            p_end, p_in = (coords[0], coords[BASELINE]) if at_start else (coords[-1], coords[-1 - BASELINE])
             end = to_xy(*p_end)
             ours = osmdata.segment_bearing(to_xy, p_in, p_end)
             def slope_diff(b): return abs((ours - b + 90) % 180 - 90)      # way direction is arbitrary
@@ -45,7 +48,8 @@ for name, a in alignments.items():
                 dist, way_bearing = nearest_on_way(t["way"], end)
                 dbrg = slope_diff(way_bearing)
             ok = dist <= (TOL_M if "node" in t else TOL_M_OTHER) and dbrg <= (TOL_DEG if "node" in t else TOL_DEG_OTHER)
-            failures += not ok
+            if t.get("report_only"): status = "note" if not ok else "ok  "
+            else: status = "ok  " if ok else "FAIL"; failures += not ok
             what = "on node" if "node" in t else "on way"
-            print(f"{'ok  ' if ok else 'FAIL'} {name} {which} track {n} {what} {t['way']}: off by {dist:.4f} m, slope off by {dbrg:.4f}°")
+            print(f"{status} {name} {which} track {n} {what} {t['way']}: off by {dist:.4f} m, slope off by {dbrg:.4f}°")
 sys.exit(1 if failures else 0)
