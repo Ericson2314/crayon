@@ -96,7 +96,7 @@ for name in order:
 
 # --- tails: at a through alignment's end tie, tracks with their own node leave the band on a
 #     curve + tangent onto their own way (the ladder into the existing tracks)
-def tail(points, node, way, spiral=40.0):
+def tail(points, node, way, spiral=40.0, n_back=None):
     """replace the last straight of `points` (a track polyline in xy) from the band's final tangent
     start with a curve (radius solved) and tangent that end exactly on `node` along `way`"""
     import osmdata
@@ -105,8 +105,9 @@ def tail(points, node, way, spiral=40.0):
     seg = (wpts[k - 1], wpts[k]) if k > 0 else (wpts[k], wpts[k + 1])
     wb = math.degrees(math.atan2(seg[1][0] - seg[0][0], seg[1][1] - seg[0][1])) % 360
     # the band's final tangent starts `t_final` metres before the end; back up to there
-    t_final = alignments[station["on"]]["elements"][-1]["tangent"]
-    n_back = int(t_final / G.STEP)
+    if n_back is None:
+        t_final = alignments[station["on"]]["elements"][-1]["tangent"]
+        n_back = int(t_final / G.STEP)
     base = points[:-n_back] if n_back < len(points) else points[:1]
     x0, y0 = base[-1]; x1, y1 = points[-n_back - 1] if n_back + 1 < len(points) else points[0], None
     bx, by = base[-1]; ax, ay = base[-2]
@@ -115,35 +116,38 @@ def tail(points, node, way, spiral=40.0):
     turn = (brg - wb + 180) % 360 - 180     # total change of bearing needed (left positive)
     # a reverse curve: turn by theta one way, then by (turn - theta) the other, both at radius R;
     # theta (bisected) sets the sideways shift, the second curve brings the bearing to the way's
-    R = 1500.0
-    def curve(angle):
+    def curve(angle, R):
         if abs(angle) < 1e-9: return []
         Rr = R if angle > 0 else -R
         arc = math.radians(abs(angle)) * R - spiral
         if arc <= 0:   # too small for spirals of this length: shorten them
             sp = math.radians(abs(angle)) * R; return [{"curve": {"radius": Rr, "spiral": sp, "arc": 0.0}}]   # two spirals of length sp turn sp/R together
         return [{"curve": {"radius": Rr, "spiral": spiral, "arc": arc}}]
-    def trace_tail(theta):
-        return G.trace((bx, by), brg, curve(theta) + curve(turn - theta))
-    def lat_err(theta):
-        pts = trace_tail(theta); x, y, b, _ = pts[-1]; th = math.radians(90 - b)
+    def trace_tail(theta, R):
+        return G.trace((bx, by), brg, curve(theta, R) + curve(turn - theta, R))
+    def lat_err(theta, R):
+        pts = trace_tail(theta, R); x, y, b, _ = pts[-1]; th = math.radians(90 - b)
         return -(nx - x) * math.sin(th) + (ny - y) * math.cos(th)
-    lo, hi = -60.0, 60.0
-    flo, fhi = lat_err(lo), lat_err(hi)
-    if flo * fhi > 0:
-        print(f"  tail to way {way}: no reverse curve at R {R:.0f} m lands on the node (lateral {flo:.1f} .. {fhi:.1f} m); straight extension instead")
-        theta = None
-    else:
+    # the gentlest radius whose reverse curve still finishes before the node
+    for R in (1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0):
+        lo, hi = -60.0, 60.0
+        flo, fhi = lat_err(lo, R), lat_err(hi, R)
+        if flo * fhi > 0: theta = None; continue
         for _ in range(60):
-            mid = (lo + hi) / 2; fm = lat_err(mid)
+            mid = (lo + hi) / 2; fm = lat_err(mid, R)
             if flo * fm <= 0: hi, fhi = mid, fm
             else: lo, flo = mid, fm
         theta = (lo + hi) / 2
-    pts = trace_tail(theta) if theta is not None else [(bx, by, brg, 0)]
+        pts = trace_tail(theta, R); x, y, b, _ = pts[-1]; th = math.radians(90 - b)
+        along = (nx - x) * math.cos(th) + (ny - y) * math.sin(th)
+        if along >= 0: break
+    if theta is None:
+        print(f"  tail to way {way}: no reverse curve lands on the node; straight extension instead")
+    pts = trace_tail(theta, R) if theta is not None else [(bx, by, brg, 0)]
     x, y, b, _ = pts[-1]; theta = math.radians(90 - b); ux, uy = math.cos(theta), math.sin(theta)
     along = (nx - x) * ux + (ny - y) * uy
     tangent = [(x + ux * s_, y + uy * s_) for s_ in [j * G.STEP for j in range(1, int(along / G.STEP))]] + [(nx, ny)]
-    if theta is not None: print(f"  tail to way {way}: turns {theta:+.1f}° then {turn - theta:+.1f}° at R {R:.0f} m, then {along:.0f} m straight to the node")
+    if theta is not None: print(f"  tail to way {way}: reverse curve at R {R:.0f} m, then {along:.0f} m straight to the node")
     return base + [(px, py) for px, py, _, _ in pts[1:]] + tangent
 
 main_name = station["on"]
@@ -168,7 +172,14 @@ for name, lines in tracks.items():
 # loose fix-up pieces in the existing throat
 import osmdata as _osm
 for k, ex in enumerate(extras, 1):
-    coords = [list(q) for q in _osm.way_nodes(ex["along_way"])] if "along_way" in ex else ex["points"]
+    if "join" in ex:
+        j = ex["join"]; wpts = _osm.way_nodes(j["from_way"]); i0 = _osm.node_index(j["from_way"], j["from_node"])
+        # the existing track up to the leaving point, then the tail onto the target node
+        base = [to_xy(*q) for q in wpts[max(i0 - 1, 0): i0 + 1]]
+        line = tail(base + [base[-1]], j["to_node"], j["to_way"], n_back=1)
+        coords = [to_lonlat(x, y) for x, y in line]
+    else:
+        coords = [list(q) for q in _osm.way_nodes(ex["along_way"])] if "along_way" in ex else ex["points"]
     features.append({"type": "Feature",
         "properties": {"crayon": "track", "track": f"extra-{k}", "name": ex["name"], "railway": "proposed", "proposed:railway": "rail"},
         "geometry": {"type": "LineString", "coordinates": coords}})

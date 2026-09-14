@@ -123,7 +123,10 @@ station = {
 # way's nodes (an upgraded alignment) or as a short polyline of lon/lat points.
 extras = [
     {"name": "MOW alignment becomes Grand Central Branch track D's through track", "along_way": 1024878681},
-    {"name": "terminal track 8 joins D at the bridge", "points": [[-73.9158102, 40.7502706], [-73.9155326, 40.7503555]]},
+    # terminal track 8 merges into D further railroad-west (from near 30th Avenue, easing
+    # over onto D where the MOW spur begins), so the D/MOW line carries both to the bridge
+    {"name": "terminal track 8 merges into D", "join": {"from_way": 565313987, "from_node": [-73.9200507, 40.7494873],
+                                                        "to_way": 247955456, "to_node": [-73.9171903, 40.7500749]}},
 ]
 
 track_spacing = 3.95  # metres between track centres, as measured between the Main Line tracks (13 ft)
