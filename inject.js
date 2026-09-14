@@ -1,0 +1,45 @@
+// Added to the OpenRailwayMap UI page by serve_overlay.py, after ui.js: draws
+// lirr_reroute.geojson on the UI's own map (so search, hover, click and style
+// switching keep working) and hides the existing tracks listed in replaced.json.
+(() => {
+  let replaced = [];
+  fetch('/crayon/replaced.json').then(r => r.json()).then(j => { replaced = j.ways; whenReady(); });
+
+  const STATION_LAYERS = ['railway_grouped_stations', 'railway_grouped_stations_outline', 'railway_text_stations'];
+
+  const addCrayon = () => {
+    if (map.getSource('crayon')) return;
+    map.addSource('crayon', {type: 'geojson', data: '/crayon/lirr_reroute.geojson'});
+    map.addLayer({id: 'crayon-halo', type: 'line', source: 'crayon', filter: ['==', ['get', 'crayon'], 'track'],
+      paint: {'line-color': '#0a0e16', 'line-width': 7, 'line-opacity': 0.5}});
+    map.addLayer({id: 'crayon-track', type: 'line', source: 'crayon', filter: ['==', ['get', 'crayon'], 'track'],
+      paint: {'line-color': '#c5ff00', 'line-width': 3}});
+    // the station drawn by copies of the style's own station layers, so it looks like a (proposed) station
+    for (const id of STATION_LAYERS) {
+      const layer = map.getStyle().layers.find(l => l.id === id);
+      if (!layer) continue;
+      const copy = JSON.parse(JSON.stringify(layer));
+      copy.id = 'crayon-' + id; copy.source = 'crayon'; delete copy['source-layer'];
+      copy.filter = ['all', ['==', ['get', 'crayon'], 'station'], ...(copy.filter ? [copy.filter] : [])];
+      map.addLayer(copy);
+    }
+  };
+
+  // hide the replaced tracks: extra condition on every layer drawing railway lines
+  const hideReplaced = () => {
+    if (!replaced.length) return;
+    for (const layer of map.getStyle().layers) {
+      if (layer['source-layer'] !== 'railway_line_high' || layer.metadata?.crayonHidden) continue;
+      const cond = ['!', ['in', ['get', 'id'], ['literal', replaced]]];
+      map.setFilter(layer.id, layer.filter ? ['all', layer.filter, cond] : cond);
+      layer.metadata = {...(layer.metadata || {}), crayonHidden: true};
+    }
+  };
+
+  // map.isStyleLoaded() also waits for every remote source, so just try on each style event
+  // (adding layers before the style has loaded throws, which is fine to ignore)
+  const whenReady = () => { try { addCrayon(); hideReplaced(); } catch (e) { /* style not loaded yet */ } };
+  map.on('style.load', whenReady);
+  map.on('styledata', whenReady);
+  whenReady();
+})();

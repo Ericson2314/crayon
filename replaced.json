@@ -1,0 +1,4 @@
+{
+  "_comment": "OSM way ids of existing tracks the proposal replaces; inject.js hides them from the map's railway line layers. Find ids in JOSM or by clicking a line on openrailwaymap.app.",
+  "ways": []
+}

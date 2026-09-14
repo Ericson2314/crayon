@@ -47,11 +47,16 @@ for sid, d in SPINES.items():
     for n, line in enumerate(offset_lines(pts, TRACKS[sid], TRACK_SPACING), 1):
         features.append({
             "type": "Feature",
-            "properties": {"spine": sid, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
+            "properties": {"crayon": "track", "spine": sid, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
             "geometry": {"type": "LineString", "coordinates": [merc_to_lonlat(*p) for p in line]},
         })
+# The station, in the form the OpenRailwayMap style draws stations: an area (the
+# blob) and a point (icon + label), with the properties its layers read.
+STATION_PROPS = {"feature": "station", "station": "rail", "state": "proposed", "name": "Jackson Heights",
+                 "label": "Jackson Heights", "localized_name": "Jackson Heights", "station_size": "normal", "crayon": "station"}
 ring = [merc_to_lonlat(*merc_px(x, y)) for x, y in station_box()]
-features.append({"type": "Feature", "properties": {"name": "Jackson Heights", "railway": "proposed", "proposed:railway": "station"},
-                 "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
+cx, cy = (sum(x for x, _ in station_box()) / 4, sum(y for _, y in station_box()) / 4)
+features.append({"type": "Feature", "properties": STATION_PROPS, "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
+features.append({"type": "Feature", "properties": STATION_PROPS, "geometry": {"type": "Point", "coordinates": merc_to_lonlat(*merc_px(cx, cy))}})
 json.dump({"type": "FeatureCollection", "features": features}, open("lirr_reroute.geojson", "w"), indent=1)
-print(len(features), "features:", {sid: TRACKS[sid] for sid in SPINES}, "tracks + station")
+print(len(features), "features:", {sid: TRACKS[sid] for sid in SPINES}, "tracks + station area and point")

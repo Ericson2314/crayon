@@ -4,6 +4,7 @@
   {
    "type": "Feature",
    "properties": {
+    "crayon": "track",
     "spine": "lirr-main",
     "track": 1,
     "railway": "proposed",
@@ -1148,6 +1149,7 @@
   {
    "type": "Feature",
    "properties": {
+    "crayon": "track",
     "spine": "lirr-main",
     "track": 2,
     "railway": "proposed",
@@ -2292,6 +2294,7 @@
   {
    "type": "Feature",
    "properties": {
+    "crayon": "track",
     "spine": "lirr-main",
     "track": 3,
     "railway": "proposed",
@@ -3436,6 +3439,7 @@
   {
    "type": "Feature",
    "properties": {
+    "crayon": "track",
     "spine": "lirr-main",
     "track": 4,
     "railway": "proposed",
@@ -4580,6 +4584,7 @@
   {
    "type": "Feature",
    "properties": {
+    "crayon": "track",
     "spine": "lirr-pw",
     "track": 1,
     "railway": "proposed",
@@ -5004,6 +5009,7 @@
   {
    "type": "Feature",
    "properties": {
+    "crayon": "track",
     "spine": "lirr-pw",
     "track": 2,
     "railway": "proposed",
@@ -5428,9 +5434,14 @@
   {
    "type": "Feature",
    "properties": {
+    "feature": "station",
+    "station": "rail",
+    "state": "proposed",
     "name": "Jackson Heights",
-    "railway": "proposed",
-    "proposed:railway": "station"
+    "label": "Jackson Heights",
+    "localized_name": "Jackson Heights",
+    "station_size": "normal",
+    "crayon": "station"
    },
    "geometry": {
     "type": "Polygon",
@@ -5457,6 +5468,26 @@
        40.747097
       ]
      ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "feature": "station",
+    "station": "rail",
+    "state": "proposed",
+    "name": "Jackson Heights",
+    "label": "Jackson Heights",
+    "localized_name": "Jackson Heights",
+    "station_size": "normal",
+    "crayon": "station"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.894356,
+     40.746075
     ]
    }
   }
