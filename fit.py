@@ -19,6 +19,12 @@ def way_direction_at(way_id, node, travel_bearing):
     brg = osmdata.segment_bearing(to_xy, a, b)
     return brg if abs((brg - travel_bearing + 180) % 360 - 180) <= 90 else (brg + 180) % 360
 
+def reference(tie):
+    """the tie's track that carries a node: {track, way, node}"""
+    for n, t in tie["tracks"].items():
+        if "node" in t: return {"track": n, **t}
+    raise ValueError("a tie needs one track with a node")
+
 def track_offset(alignment, track):
     a = alignments[alignment]
     if "diverges_from" not in a: return offsets(a["tracks"])[track - 1]
@@ -34,6 +40,7 @@ src = open("alignment.py").read()
 for name, a in alignments.items():
     tie = a.get("ties", {}).get("start")
     if not tie: continue
+    tie = reference(tie)
     brg = way_direction_at(tie["way"], tie["node"], a["bearing"])
     d = track_offset(name, tie["track"])          # track = centreline offset by d to the left
     theta = math.radians(90 - brg)
@@ -49,6 +56,7 @@ for name, a in alignments.items():
 for name, a in alignments.items():
     tie = a.get("ties", {}).get("end")
     if not tie or "diverges_from" not in a: continue
+    tie = reference(tie)
     div = a["diverges_from"]; parent = alignments[div["alignment"]]
     ppts = G.trace(to_xy(*parent["start"]), parent["bearing"], parent["elements"])
     d = track_offset(name, tie["track"])

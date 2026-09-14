@@ -55,7 +55,7 @@ for name, lines in tracks.items():
     for n, line in lines:
         features.append({"type": "Feature",
             "properties": {"crayon": "track", "alignment": name, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
-            "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in line[::2]]}})
+            "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in (line[::2] if len(line) % 2 else line[::2] + line[-1:])]}})
 
 # station: a box along the alignment, and its centre point, with the properties the ORM style reads
 ppts = traced[station["on"]]
