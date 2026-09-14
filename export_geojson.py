@@ -96,9 +96,10 @@ for name in order:
 
 # --- tails: at a through alignment's end tie, tracks with their own node leave the band on a
 #     curve + tangent onto their own way (the ladder into the existing tracks)
-def tail(points, node, way, spiral=40.0, n_back=None):
+def tail(points, node, way, spiral=40.0, n_back=None, leave=0.0):
     """replace the end of `points` (a track polyline in xy) with a reverse curve and a tangent
-    that end exactly on `node` along `way`. The tail starts as late as possible: the track stays
+    that end exactly on `node` along `way`. The tail starts as late as possible (but at least
+    `leave` metres before the end of `points`): the track stays
     parallel to its neighbours in the band until it has to leave, and leaves on the gentlest
     radius (1500 m) that still works; only if no start point works does the radius tighten."""
     import osmdata
@@ -144,7 +145,7 @@ def tail(points, node, way, spiral=40.0, n_back=None):
             if best: break
     else:
         for R in (1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0):
-            for nb in range(5, max_back + 1, 5):        # the latest start first, in 10 m steps
+            for nb in range(max(5, int(leave / G.STEP)), max_back + 1, 5):        # the latest start first, in 10 m steps
                 best = attempt(nb, R)
                 if best: break
             if best: break
@@ -167,8 +168,8 @@ for which, tie in alignments[main_name].get("ties", {}).items():
         lines = tracks[owner]
         for idx, (num, line) in enumerate(lines):
             if num != n: continue
-            if owner == main_name: lines[idx] = (num, tail(line, t["node"], t["way"]))
-            else: lines[idx] = (num, tail(line[::-1], t["node"], t["way"])[::-1])   # a connection's track runs the other way
+            if owner == main_name: lines[idx] = (num, tail(line, t["node"], t["way"], leave=t.get("leave", 0)))
+            else: lines[idx] = (num, tail(line[::-1], t["node"], t["way"], leave=t.get("leave", 0))[::-1])   # a connection's track runs the other way
 
 features = []
 for name, lines in tracks.items():
