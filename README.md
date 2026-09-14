@@ -20,10 +20,10 @@ connection to the Port Washington Branch. Drawn on top of OpenRailwayMap data.
   six-track station, merging north of it), the station and platforms, each naming the tile
   layer whose style draws it, plus `hides`, the existing tracks the proposal replaces
   (`replaced.py` derives those from the ties). Prints the minimum curve radius of each line.
-- `serve_overlay.py` – shows the result inside the OpenRailwayMap UI: it proxies an instance
-  with overlay support (the NixOS container from the OpenRailwayMap-vector `nix+overlay`
-  branch) and serves this folder under `/crayon/`, so `#overlay=` can point at the GeoJSON.
-  `python3 serve_overlay.py http://10.233.2.2:8000`, then open the URL it prints.
+- `overlay_link.py` – writes `lirr_reroute.link`, a link to an OpenRailwayMap instance with
+  overlay support (the NixOS container from the OpenRailwayMap-vector `nix+overlay` branch)
+  that carries the gzipped GeoJSON in the URL; the GeoJSON can also be pasted into the map's
+  overlay field. Nothing is hosted.
 - `osm_rail.json` – railway ways and stations from OpenStreetMap (Overpass export, ODbL),
   used to fit the alignment against the real tracks.
 
