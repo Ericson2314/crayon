@@ -44,25 +44,22 @@ buf=io.BytesIO(); Image.fromarray(base).crop((0,Y0,1080,Y1)).save(buf,'PNG'); b6
 W,H=1080,Y1-Y0
 svg=f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
   <defs>
-    <path id="lirr-main" d="{north_d}"/>
-    <path id="lirr-pw" d="{pw_d}"/>
     <filter id="halo" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="2.5"/></filter>
   </defs>
-  <style>
-    .halo  {{ fill:none; stroke:#0a0e16; stroke-width:16; stroke-opacity:0.6; stroke-linecap:round; stroke-linejoin:round; }}
-    .ticks {{ fill:none; stroke:#3ddc84; stroke-width:20; stroke-dasharray:3 21; }}
-    .rail  {{ fill:none; stroke:#3ddc84; stroke-width:7; stroke-linecap:round; stroke-linejoin:round; }}
-  </style>
   <image id="base-map" width="{W}" height="{H}" xlink:href="data:image/png;base64,{b64}"/>
   <g id="new-lirr">
     <g id="halo-layer" filter="url(#halo)">
-      <use xlink:href="#lirr-main" class="halo"/><use xlink:href="#lirr-pw" class="halo"/>
+      <use xlink:href="#lirr-main" fill="none" stroke="#0a0e16" stroke-width="16" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <use xlink:href="#lirr-pw" fill="none" stroke="#0a0e16" stroke-width="16" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <g id="main-line-elevated">
-      <use xlink:href="#lirr-main" class="ticks"/><use xlink:href="#lirr-main" class="rail"/>
+    <g id="ticks">
+      <use xlink:href="#lirr-main" fill="none" stroke="#3ddc84" stroke-width="20" stroke-dasharray="3 21"/>
+      <use xlink:href="#lirr-pw" fill="none" stroke="#3ddc84" stroke-width="20" stroke-dasharray="3 21"/>
     </g>
-    <g id="port-washington-connection">
-      <use xlink:href="#lirr-pw" class="ticks"/><use xlink:href="#lirr-pw" class="rail"/>
+    <!-- The original paths live here, styled via the group so clones don't inherit it. Edit these in Inkscape. -->
+    <g id="rails" fill="none" stroke="#3ddc84" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path id="lirr-main" d="{north_d}"/>
+      <path id="lirr-pw" d="{pw_d}"/>
     </g>
     <rect id="jackson-heights-station" x="{st[0]-15:.1f}" y="{st[1]-Y0-45:.1f}" width="30" height="90" rx="3" fill="#ffffff" stroke="#3ddc84" stroke-width="2"
           transform="rotate({ang-90:.1f} {st[0]:.1f} {st[1]-Y0:.1f})"/>
