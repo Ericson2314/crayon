@@ -183,7 +183,7 @@
    "properties": {
     "layer": "railway_line_high",
     "feature": "rail",
-    "state": "proposed",
+    "state": "present",
     "usage": "main",
     "highspeed": false,
     "crayon": "track",
@@ -4405,7 +4405,7 @@
    "properties": {
     "layer": "railway_line_high",
     "feature": "rail",
-    "state": "proposed",
+    "state": "present",
     "usage": "main",
     "highspeed": false,
     "crayon": "track",
@@ -8627,7 +8627,7 @@
    "properties": {
     "layer": "railway_line_high",
     "feature": "rail",
-    "state": "proposed",
+    "state": "present",
     "usage": "main",
     "highspeed": false,
     "crayon": "track",
@@ -12789,7 +12789,7 @@
    "properties": {
     "layer": "railway_line_high",
     "feature": "rail",
-    "state": "proposed",
+    "state": "present",
     "usage": "main",
     "highspeed": false,
     "crayon": "track",
@@ -16955,7 +16955,7 @@
    "properties": {
     "layer": "railway_line_high",
     "feature": "rail",
-    "state": "proposed",
+    "state": "present",
     "usage": "main",
     "highspeed": false,
     "crayon": "track",
@@ -20317,7 +20317,7 @@
    "properties": {
     "layer": "railway_line_high",
     "feature": "rail",
-    "state": "proposed",
+    "state": "present",
     "usage": "main",
     "highspeed": false,
     "crayon": "track",
@@ -23831,7 +23831,7 @@
    "properties": {
     "layer": "railway_line_high",
     "feature": "rail",
-    "state": "proposed",
+    "state": "present",
     "usage": "main",
     "highspeed": false,
     "crayon": "track",
@@ -24665,7 +24665,7 @@
    "properties": {
     "layer": "railway_line_high",
     "feature": "rail",
-    "state": "proposed",
+    "state": "present",
     "usage": "main",
     "highspeed": false,
     "crayon": "track",
@@ -25615,7 +25615,7 @@
    "properties": {
     "layer": "standard_railway_platforms",
     "feature": "platform",
-    "state": "proposed",
+    "state": "present",
     "crayon": "platform",
     "ref": "A",
     "name": "Platform A"
@@ -26877,7 +26877,7 @@
    "properties": {
     "layer": "standard_railway_platforms",
     "feature": "platform",
-    "state": "proposed",
+    "state": "present",
     "crayon": "platform",
     "ref": "B",
     "name": "Platform B"
@@ -28139,7 +28139,7 @@
    "properties": {
     "layer": "standard_railway_platforms",
     "feature": "platform",
-    "state": "proposed",
+    "state": "present",
     "crayon": "platform",
     "ref": "C",
     "name": "Platform C"
@@ -29401,7 +29401,7 @@
    "properties": {
     "feature": "station",
     "station": "rail",
-    "state": "proposed",
+    "state": "present",
     "name": "Jackson Heights",
     "label": "Jackson Heights",
     "localized_name": "Jackson Heights",
@@ -30666,7 +30666,7 @@
    "properties": {
     "feature": "station",
     "station": "rail",
-    "state": "proposed",
+    "state": "present",
     "name": "Jackson Heights",
     "label": "Jackson Heights",
     "localized_name": "Jackson Heights",

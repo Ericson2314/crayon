@@ -281,7 +281,7 @@ for which, tie in alignments[main_name].get("ties", {}).items():
 
 # OpenRailwayMap overlay format: `layer` names the tile layer whose style draws the feature,
 # the rest are the properties that style keys on (see the OpenRailwayMap-vector README)
-PROPOSED_TRACK = {"layer": "railway_line_high", "feature": "rail", "state": "proposed", "usage": "main", "highspeed": False, "crayon": "track"}
+PROPOSED_TRACK = {"layer": "railway_line_high", "feature": "rail", "state": "present", "usage": "main", "highspeed": False, "crayon": "track"}   # drawn as built: the style's "proposed" is a dotted line
 
 features = []
 for name, lines in tracks.items():
@@ -367,11 +367,11 @@ for pf in station.get("platforms", []):
         lo, hi = sorted((o + outward * gap, o + outward * (gap + pf["width"])))
     edges += [lo, hi]
     ring = [to_lonlat(x, y) for x, y in G.offset(seg, hi)] + [to_lonlat(x, y) for x, y in reversed(G.offset(seg, lo))]
-    features.append({"type": "Feature", "properties": {"layer": "standard_railway_platforms", "feature": "platform", "state": "proposed", "crayon": "platform", "ref": pf["ref"], "name": f"Platform {pf['ref']}"},
+    features.append({"type": "Feature", "properties": {"layer": "standard_railway_platforms", "feature": "platform", "state": "present", "crayon": "platform", "ref": pf["ref"], "name": f"Platform {pf['ref']}"},
                      "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
 w_lo, w_hi = (min(edges) - 3, max(edges) + 3) if edges else (-station["width"] / 2, station["width"] / 2)
 ring = [to_lonlat(x, y) for x, y in G.offset(seg, w_hi)] + [to_lonlat(x, y) for x, y in reversed(G.offset(seg, w_lo))]
-props = {"feature": "station", "station": "rail", "state": "proposed", "name": station["name"], "label": station["name"],
+props = {"feature": "station", "station": "rail", "state": "present", "name": station["name"], "label": station["name"],
          "localized_name": station["name"], "station_size": "normal", "crayon": "station"}
 features.append({"type": "Feature", "properties": {**props, "layer": "standard_railway_grouped_stations"}, "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
 features.append({"type": "Feature", "properties": {**props, "layer": "standard_railway_text_stations"}, "geometry": {"type": "Point", "coordinates": to_lonlat(ppts[i][0], ppts[i][1])}})
