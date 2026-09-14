@@ -122,18 +122,15 @@ station = {
 # existing throat. Each is drawn as proposed track, either along an existing OSM
 # way's nodes (an upgraded alignment) or as a short polyline of lon/lat points.
 extras = [
-    # New ML 4 follows the old MOW spur from the tie to the old Y at switch 6198. The Y turns
-    # round: facing west, the line splits there into D and terminal track 8, and the old D
-    # and 8 east of the Y (to the bridge) go.
-    {"name": "ML 4 follows the old MOW spur to the old Y",
-     "along_ways": [339978529, 1024878681]},
-    # D west of the Y is unchanged; it is drawn because its OSM way also carries the
-    # deleted part east of the Y and can only be hidden whole
-    {"name": "Grand Central Branch track D west of the Y",
-     "along_ways": [247955456], "between": [[-73.9171903, 40.7500749], [-73.9194381, 40.7497021]]},
-    # from the Y a gentle curve down onto 8 near 30th Avenue
+    # New ML 4 follows the old MOW spur and then D: the through line. The old Y at switch
+    # 6198 turns round and moves a little east: facing west, the line splits at the spur's
+    # node east of the old Y into D and terminal track 8. The old D and 8 east of there go.
+    {"name": "ML 4 follows the old MOW spur onto Grand Central Branch track D",
+     "along_ways": [339978529, 1024878681, 247955456],
+     "between": [[-73.9151686, 40.7504217], [-73.9194381, 40.7497021]]},
+    # from the new Y a gentle curve down onto 8 near 30th Avenue
     {"name": "the Y's other leg: onto terminal track 8",
-     "join": {"from_way": 1024878681, "from_node": [-73.9171903, 40.7500749], "reverse": True, "at_node": True,
+     "join": {"from_way": 1024878681, "from_node": [-73.9166556, 40.750161], "reverse": True, "at_node": True,
               "to_way": 565313987, "to_node": [-73.9200507, 40.7494873]}},
 ]
 
