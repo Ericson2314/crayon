@@ -211,7 +211,7 @@ def beside(points, node, way, guide_ways, spiral=40.0, leave=0.0):
         arc = math.radians(abs(angle)) * R - spiral
         if arc <= 0: return [{"curve": {"radius": Rr, "spiral": math.radians(abs(angle)) * R, "arc": 0.0}}]
         return [{"curve": {"radius": Rr, "spiral": spiral, "arc": arc}}]
-    max_back = int(alignments[station["on"]]["elements"][-1]["tangent"] / G.STEP)
+    max_back = int((alignments[station["on"]]["elements"][-1]["tangent"] + 300) / G.STEP)   # may start within the end of the curve before the final tangent
     def attempt(nb, R):
         """leave the band nb points before its end: a reverse curve at radius R that lands
         tangentially on the line at some point, staying on the band's side of it throughout"""
@@ -285,6 +285,28 @@ for name, lines in tracks.items():
         features.append({"type": "Feature",
             "properties": {"crayon": "track", "alignment": name, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
             "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in (line[::2] if len(line) % 2 else line[::2] + line[-1:])]}})
+
+# the eastern tie ways are hidden whole (they run on into the replaced stretch), so their
+# kept parts are redrawn: from each track's start point along the way away from the alignment
+import osmdata as _osm
+kept = []
+for name, a in alignments.items():
+    side = "start" if name == station["on"] else "end"
+    for n, t in a.get("ties", {}).get(side, {}).get("tracks", {}).items():
+        line = next(l for num, l in tracks[name] if num == n)
+        p0 = line[0] if side == "start" else line[-1]                      # the track's end on the tie
+        p1 = line[1] if side == "start" else line[-2]
+        wpts = [to_xy(*q) for q in _osm.way_nodes(t["way"])]
+        ux, uy = p0[0] - p1[0], p0[1] - p1[1]                              # direction away from the alignment
+        ahead = [j for j, (x, y) in enumerate(wpts) if (x - p0[0]) * ux + (y - p0[1]) * uy > 0.5]
+        if not ahead: continue
+        seq = wpts[min(ahead):] if ahead[0] > 0 and min(ahead) == ahead[0] and wpts.index(wpts[ahead[0]]) >= len(wpts) / 2 else wpts[:max(ahead) + 1][::-1]
+        kept.append((f"{name} track {n}: the existing track east of the tie", [p0] + seq))
+for k, (label, line) in enumerate(kept, 1):
+    features.append({"type": "Feature",
+        "properties": {"crayon": "kept", "track": f"kept-{k}", "name": label, "railway": "rail",
+                       "feature": "rail", "state": "present", "usage": "main", "highspeed": False},   # what the style's line layers key on
+        "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in line]}})
 
 # loose fix-up pieces in the existing throat
 import osmdata as _osm

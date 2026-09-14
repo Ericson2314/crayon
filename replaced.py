@@ -39,6 +39,11 @@ for w in d:
     if x and min(x) >= west - 1 and max(x) <= east + 1 and w["id"] not in tie_ways:
         replaced.add(w["id"])
 
+# the eastern tie ways (the Main Line's start, the Port Washington end) run on west of
+# their tie nodes into the replaced stretch, so they go too; export_geojson.py redraws
+# their kept parts east of the ties
+replaced |= {t["way"] for t in ties(main, "start")} | {t["way"] for t in ties(pw, "end")}
+
 # Harold: the tails of tracks 1 and 2 land at the west ends of their tie ways, so those
 # ways and the ML 1 / ML 2 pieces between them and the bridge are east of the new tracks;
 # the MOW spur is redrawn as ML 4 (green over it); ML 4 from 8's old merge to the MOW goes;

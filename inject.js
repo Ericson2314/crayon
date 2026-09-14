@@ -9,6 +9,8 @@
 
   const STATION_LAYERS = ['railway_grouped_stations', 'railway_grouped_stations_outline', 'railway_text_stations'];
   const PLATFORM_LAYERS = ['railway_platforms_polygon', 'railway_platforms_polygon_outline', 'railway_platforms_polygon_text'];
+  // the kept parts of hidden tie ways are existing track, drawn with the style's own line layers
+  const KEPT_LAYERS = ['railway_line_high_casing', 'railway_line_high_fill'];
 
   const addCrayon = () => {
     if (map.getSource('crayon')) return;
@@ -17,7 +19,16 @@
       paint: {'line-color': '#0a0e16', 'line-width': 7, 'line-opacity': 0.5}});
     map.addLayer({id: 'crayon-track', type: 'line', source: 'crayon', filter: ['==', ['get', 'crayon'], 'track'],
       paint: {'line-color': '#c5ff00', 'line-width': 3}});
-    // the station and its platforms drawn by copies of the style's own layers, so they look native
+    // kept existing track, the station and its platforms drawn by copies of the style's own
+    // layers, so they look native
+    for (const id of KEPT_LAYERS) {
+      const layer = map.getStyle().layers.find(l => l.id === id);
+      if (!layer) continue;
+      const copy = JSON.parse(JSON.stringify(layer));
+      copy.id = 'crayon-' + id; copy.source = 'crayon'; delete copy['source-layer'];
+      copy.filter = ['all', ['==', ['get', 'crayon'], 'kept'], ...(copy.filter ? [copy.filter] : [])];
+      map.addLayer(copy, 'crayon-halo');
+    }
     for (const id of PLATFORM_LAYERS) {
       const layer = map.getStyle().layers.find(l => l.id === id);
       if (!layer) continue;

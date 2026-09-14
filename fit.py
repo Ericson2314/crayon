@@ -103,48 +103,60 @@ def fit_end_ties():
       ppts = G.trace(to_xy(*parent["start"]), parent["bearing"], parent["elements"])
       d = track_offset(name, tie["track"])
       nx, ny = to_xy(*tie["node"])
-      def trace_for(s, arc):
+      # unknowns: divergence chainage, arc length and radius; the curve must end collinear
+      # with the way (bearing, lateral) and a fixed short tangent before the node, so no new
+      # straight duplicates the existing track
+      TANGENT = 30.0
+      def trace_for(s, arc, R):
           x, y, b = G.point_at(ppts, s)
           if div.get("reverse"): b = (b + 180) % 360
           els = copy.deepcopy(a["elements"]); els[0]["curve"]["arc"] = arc
-          return G.trace((x, y), b, els)
-      def error(s, arc):
-          pts = trace_for(s, arc); x, y, brg, _ = pts[-1]
+          els[0]["curve"]["radius"] = math.copysign(R, els[0]["curve"]["radius"])
+          return G.trace((x, y), b, els[:-1])          # up to the end of the curve
+      def error(s, arc, R):
+          pts = trace_for(s, arc, R); x, y, brg, _ = pts[-1]
           wb = way_direction_at(tie["way"], tie["node"], brg, "end")
           theta = math.radians(90 - brg)
           tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)     # reference track end
           ux, uy = math.cos(theta), math.sin(theta)                     # travel direction
           lateral = -(nx - tx) * uy + (ny - ty) * ux                    # node's offset left of the track line
-          return (brg - wb + 180) % 360 - 180, lateral
+          along = (nx - tx) * ux + (ny - ty) * uy                       # node's distance ahead
+          return [(brg - wb + 180) % 360 - 180, lateral, along - TANGENT]
       s0 = div["at"] if "at" in div else G.chainage_of(ppts, to_xy(*div["near"]))[0]
-      vals = [s0, a["elements"][0]["curve"]["arc"]]
-      for it in range(30):
-          e0 = error(*vals); J = []
-          for k in range(2):
-              v2 = list(vals); v2[k] += 10.0; e = error(*v2); J.append([(e[0] - e0[0]) / 10, (e[1] - e0[1]) / 10])
-          det = J[0][0] * J[1][1] - J[0][1] * J[1][0]
-          d0 = (-e0[0] * J[1][1] + e0[1] * J[1][0]) / det; d1 = (-J[0][0] * e0[1] + J[0][1] * e0[0]) / det
-          damp = max(1.0, abs(d0) / 100, abs(d1) / 100); vals = [vals[0] + d0 / damp, vals[1] + d1 / damp]
-          if abs(e0[0]) < 1e-6 and abs(e0[1]) < 1e-4: break
+      vals = [s0, a["elements"][0]["curve"]["arc"], abs(a["elements"][0]["curve"]["radius"])]
+      def solve(J, r):
+          M = [row[:] + [-v] for row, v in zip(J, r)]
+          for i in range(3):
+              piv = max(range(i, 3), key=lambda k: abs(M[k][i])); M[i], M[piv] = M[piv], M[i]
+              for k in range(3):
+                  if k != i:
+                      f = M[k][i] / M[i][i]; M[k] = [mk - f * mi for mk, mi in zip(M[k], M[i])]
+          return [M[i][3] / M[i][i] for i in range(3)]
+      for it in range(40):
+          e0 = error(*vals)
+          if max(abs(e0[0]) * 100, abs(e0[1]), abs(e0[2])) < 1e-4: break
+          J = [[0.0] * 3 for _ in range(3)]
+          for k in range(3):
+              v2 = list(vals); h = 1.0; v2[k] += h; e = error(*v2)
+              for i in range(3): J[i][k] = (e[i] - e0[i]) / h
+          step = solve(J, e0)
+          damp = max(1.0, abs(step[0]) / 100, abs(step[1]) / 100, abs(step[2]) / 100)
+          vals = [v + st / damp for v, st in zip(vals, step)]
       e = error(*vals)
       div["at"] = vals[0]; a["elements"][0]["curve"]["arc"] = vals[1]   # keep the in-memory model current too
-      # tangent length: from the end of the curve, along the (now collinear) way, to the node
-      els = copy.deepcopy(a["elements"]); els[0]["curve"]["arc"] = vals[1]
-      pts = trace_for(vals[0], vals[1]); x, y, brg, _ = pts[-1]
-      theta = math.radians(90 - brg); ux, uy = math.cos(theta), math.sin(theta)
-      tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)
-      along = (nx - tx) * ux + (ny - ty) * uy
-      tangent = a["elements"][-1]["tangent"] + along
+      a["elements"][0]["curve"]["radius"] = math.copysign(vals[2], a["elements"][0]["curve"]["radius"])
+      a["elements"][-1]["tangent"] = tangent = TANGENT
       block_start = src.index(f'"{name}": {{')
       block = src[block_start:]
       if '"at":' in block[:block.index('"elements"')]:
           block = re.sub(r'("at": )[\d.]+', rf'\g<1>{vals[0]:.3f}', block, count=1)
       else:
           block = re.sub(r'(\n(\s*)"near": \[[^\]]*\],[^\n]*)', rf'\1\n\2"at": {vals[0]:.3f},   # exact divergence chainage, metres (fit.py)', block, count=1)
+      block = re.sub(r'("radius": -?)[\d.]+', rf'\g<1>{vals[2]:.3f}', block, count=1)
       block = re.sub(r'("arc": )[\d.]+', rf'\g<1>{vals[1]:.3f}', block, count=1)
-      block = re.sub(r'("tangent": )[\d.]+', rf'\g<1>{tangent:.3f}', block, count=1)
+      block = re.sub(r'("tangent": )-?[\d.]+', rf'\g<1>{tangent:.3f}', block, count=1)
       src = src[:block_start] + block
-      print(f"{name} end: diverge at {vals[0]:.1f} m, arc {vals[1]:.3f} m, tangent {tangent:.3f} m -> residual bearing {e[0]:.2e}°, lateral {e[1]:.2e} m")
+      print(f"{name} end: diverge at {vals[0]:.1f} m, R {vals[2]:.1f} m, arc {vals[1]:.3f} m, tangent {tangent:.0f} m -> residual bearing {e[0]:.2e}°, lateral {e[1]:.2e} m, along {e[2]:.2e} m")
 
 from alignment import station
 def fit_station():

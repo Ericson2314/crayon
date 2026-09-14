@@ -51,9 +51,9 @@ alignments = {
         "elements": [
             {"tangent": 170.377},
             {"curve": {"radius": -1500, "spiral": 200, "arc": 814.885}},   # onto the IBX/CSX corridor (fit.py: four tracks centred over the CSX track, parallel)
-            {"tangent": 278.966},                                          # over the IBX, through the Port Washington divergence (fit.py)
-            {"curve": {"radius": 2500, "spiral": 100, "arc": 133.268}},    # the gentle bend west onto the BQE once the six tracks are together (fit.py: arc = skew)
-            {"tangent": 339.306},                                          # through the station (fit.py: band centred over BQE+IBX, straight past the platform)
+            {"tangent": 245.081},                                          # over the IBX, through the Port Washington divergence (fit.py)
+            {"curve": {"radius": 2500, "spiral": 100, "arc": 95.404}},    # the gentle bend west onto the BQE once the six tracks are together (fit.py: arc = skew)
+            {"tangent": 398.544},                                          # through the station (fit.py: band centred over BQE+IBX, straight past the platform)
             # From the station tangent: a curve up onto Broadway's line (above the IND
             # subway), a straight along it, then a curve down the wedge between the NEC's
             # Hell Gate approach and the existing LIRR tracks into Sunnyside Junction, onto
@@ -61,10 +61,10 @@ alignments = {
             # interlocking itself stays as it is. fit.py lengthens the station tangent so
             # the first curve lands on the IND line, solves the Broadway straight so the
             # second curve lands on the junction tie, and the final tangent to the node.
-            {"curve": {"radius": 347.680, "spiral": 100, "arc": 82.907}},     # up to Broadway (fit.py: arc from the bearings)
-            {"tangent": 327.619},                                          # along Broadway, above the IND subway (fit.py)
+            {"curve": {"radius": 347.680, "spiral": 100, "arc": 88.172}},     # up to Broadway (fit.py: arc from the bearings)
+            {"tangent": 335.874},                                          # along Broadway, above the IND subway (fit.py)
             {"curve": {"radius": 600.000, "spiral": 100, "arc": 336.245}},     # down into the junction (fit.py: arc from the bearings)
-            {"tangent": 648.112},                                          # onto the existing tracks (fit.py: length to the tie)
+            {"tangent": 648.113},                                          # onto the existing tracks (fit.py: length to the tie)
         ],
     },
     # Port Washington connection: two tracks of its own (5 and 6, east of the
@@ -76,18 +76,21 @@ alignments = {
         "diverges_from": {
             "alignment": "lirr-main",
             "near": [-73.8935751, 40.7447774],         # where the connection leaves the main alignment
-            "at": 1664.910,   # exact divergence chainage, metres (fit.py)
+            "at": 1629.930,   # exact divergence chainage, metres (fit.py)
             "tracks": 2,                          # its own tracks, numbered after the main line's
             "side": "east",                       # beside the main line's easternmost track
             "reverse": True,
         },
         "ties": {"end": {"tracks": {
-            5: {"way": 319903757, "node": [-73.8780863, 40.7417601]},   # the southern Port Washington track
-            6: {"way": 827506838},                                       # the northern one
+            # onto the existing Port Washington straight where the curve ends, so no new
+            # tangent duplicates it; the tie ways run on west of these nodes and are hidden,
+            # their kept parts redrawn (see `kept` in export_geojson.py)
+            5: {"way": 319903753, "node": [-73.8836556, 40.7400978]},   # the southern Port Washington track
+            6: {"way": 49175604},                                        # the northern one: on its way, same slope
         }}},
         "elements": [
-            {"curve": {"radius": 500, "spiral": 100, "arc": 652.523}},
-            {"tangent": 501.894},   # length set by fit.py so track 5 ends on the tie node
+            {"curve": {"radius": 463.551, "spiral": 100, "arc": 598.669}},
+            {"tangent": 30.000},   # a short tangent onto the existing straight; fit.py sets the radius so track 5 ends on the tie node
         ],
     },
 }
