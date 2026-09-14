@@ -196,6 +196,11 @@ def beside(points, node, way, guide_ways, spiral=40.0, leave=0.0):
     line = []
     for j, (x, y) in enumerate(guide):        # the guide shifted sideways by the node's offset
         th = math.radians(90 - bearing_at(guide, j)); line.append((x - off * math.sin(th), y + off * math.cos(th)))
+    # only the stretch of the guide that runs roughly the band's way counts: where it bends
+    # off (the NEC turning for Hell Gate) it is no target
+    ax_, ay_ = points[-2]; bx_, by_ = points[-1]; band_brg = math.degrees(math.atan2(bx_ - ax_, by_ - ay_)) % 360
+    first = next(j for j in range(len(line)) if abs((bearing_at(line, j) - band_brg + 180) % 360 - 180) <= 6.0)
+    line = line[first:]
     def nearest(x, y): return min(range(len(line)), key=lambda j: math.dist(line[j], (x, y)))
     def curve(angle, R):
         if abs(angle) < 1e-9: return []
@@ -205,25 +210,46 @@ def beside(points, node, way, guide_ways, spiral=40.0, leave=0.0):
         return [{"curve": {"radius": Rr, "spiral": spiral, "arc": arc}}]
     max_back = int(alignments[station["on"]]["elements"][-1]["tangent"] / G.STEP)
     def attempt(nb, R):
+        """leave the band nb points before its end: a reverse curve at radius R that lands
+        tangentially on the line at some point, staying on the band's side of it throughout"""
         base = points[:-nb]
         if len(base) < 2: return None
         bx, by = base[-1]; ax, ay = base[-2]
         brg = math.degrees(math.atan2(bx - ax, by - ay)) % 360
-        j = nearest(bx, by)
-        for _ in range(3):        # the landing point's bearing depends on where the curve lands
+        side = 1 if lateral(line, nearest(bx, by), bx, by) > 0 else -1     # which side of the line the band is on
+        def curve_to(j):
+            """the curve landing parallel to the line's tangent at point j: (its points, the
+            signed distance along that tangent from line[j] to where the curve ends)"""
             wb = bearing_at(line, j); turn = (brg - wb + 180) % 360 - 180
+            th = math.radians(90 - wb); gx, gy = line[j]
             def trace_tail(theta): return G.trace((bx, by), brg, curve(theta, R) + curve(turn - theta, R))
-            def err(theta):
-                pts = trace_tail(theta); x, y, _, _ = pts[-1]; return lateral(line, nearest(x, y), x, y)
-            lo, hi = -60.0, 60.0; flo, fhi = err(lo), err(hi)
-            if flo * fhi > 0: return None
-            for _ in range(50):
-                mid = (lo + hi) / 2; fm = err(mid)
-                if flo * fm <= 0: hi, fhi = mid, fm
-                else: lo, flo = mid, fm
-            pts = trace_tail((lo + hi) / 2); x, y, _, _ = pts[-1]; j = nearest(x, y)
-        if j >= len(line) - 15: return None        # must land with some guide left to follow
-        return base, pts, j, R, nb
+            def lat(theta):
+                x, y, _, _ = trace_tail(theta)[-1]; return -(x - gx) * math.sin(th) + (y - gy) * math.cos(th)
+            grid = [-60.0 + 0.5 * i for i in range(241)]; vals = [lat(t_) for t_ in grid]
+            for a_, b_, fa, fb in zip(grid, grid[1:], vals, vals[1:]):
+                if fa * fb > 0: continue
+                lo, hi, flo = a_, b_, fa
+                for _ in range(40):
+                    mid = (lo + hi) / 2; fm = lat(mid)
+                    if flo * fm <= 0: hi = mid
+                    else: lo, flo = mid, fm
+                cand = trace_tail((lo + hi) / 2)
+                if min(side * lateral(line, nearest(x, y), x, y) for x, y, _, _ in cand[::5]) < -0.3: continue   # crosses the line
+                x, y, _, _ = cand[-1]
+                return cand, (x - gx) * math.cos(th) + (y - gy) * math.sin(th)
+            return None
+        # the landing point: where the curve built for line[j]'s tangent ends at line[j] itself
+        prev = None
+        for j in range(0, len(line) - 15, 5):
+            r = curve_to(j)
+            if r is None: prev = None; continue
+            cand, along = r
+            if prev is not None and prev[1] * along <= 0:
+                cand = cand if abs(along) <= abs(prev[1]) else prev[0]
+                x, y, _, _ = cand[-1]; jj = nearest(x, y)
+                if abs(lateral(line, jj, x, y)) <= 0.3 and jj < len(line) - 15: return base, cand, jj, R, nb
+            prev = (cand, along)
+        return None
     best = None
     for R in (1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0):
         for nb in range(max(5, int(leave / G.STEP)), max_back + 1, 5):
