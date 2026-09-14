@@ -23,11 +23,18 @@ map.on('load', () => {
     attribution: '&copy; OpenStreetMap contributors'});
   map.addLayer({id: 'osm', type: 'raster', source: 'osm', paint: {'raster-opacity': 0.5}}, map.getStyle().layers[0].id);
   map.addSource('crayon', {type: 'geojson', data: '/crayon/lirr_reroute.geojson'});
-  map.addLayer({id: 'crayon-halo', type: 'line', source: 'crayon', filter: ['==', '$type', 'LineString'],
+  map.addLayer({id: 'crayon-halo', type: 'line', source: 'crayon', filter: ['==', ['get', 'crayon'], 'track'],
     paint: {'line-color': '#0a0e16', 'line-width': 7, 'line-opacity': 0.5}});
-  map.addLayer({id: 'crayon-track', type: 'line', source: 'crayon', filter: ['==', '$type', 'LineString'],
+  map.addLayer({id: 'crayon-track', type: 'line', source: 'crayon', filter: ['==', ['get', 'crayon'], 'track'],
     paint: {'line-color': '#c5ff00', 'line-width': 3}});
-  map.addLayer({id: 'crayon-station', type: 'fill', source: 'crayon', filter: ['==', '$type', 'Polygon'],
-    paint: {'fill-color': '#ffffff', 'fill-outline-color': '#c5ff00', 'fill-opacity': 0.9}});
+  // the station through copies of the style's own station layers, as inject.js does
+  for (const id of ['railway_grouped_stations', 'railway_grouped_stations_outline', 'railway_text_stations']) {
+    const layer = map.getStyle().layers.find(l => l.id === id);
+    if (!layer) continue;
+    const copy = JSON.parse(JSON.stringify(layer));
+    copy.id = 'crayon-' + id; copy.source = 'crayon'; delete copy['source-layer'];
+    copy.filter = ['all', ['==', ['get', 'crayon'], 'station'], ...(copy.filter ? [copy.filter] : [])];
+    map.addLayer(copy);
+  }
 });
 </script>
