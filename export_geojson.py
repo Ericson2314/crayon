@@ -182,11 +182,16 @@ import osmdata as _osm
 for k, ex in enumerate(extras, 1):
     if "join" in ex:
         j = ex["join"]; wpts = _osm.way_nodes(j["from_way"]); i0 = _osm.node_index(j["from_way"], j["from_node"])
-        # the existing track up to the leaving point, then the tail onto the target node
-        # (`reverse`: the existing track is walked against its way direction)
-        base = [to_xy(*q) for q in (wpts[i0 + 1: max(i0 - 1, -1) if i0 > 0 else None: -1] if j.get("reverse") else wpts[max(i0 - 1, 0): i0 + 1])]
-        if len(base) < 2: raise SystemExit(f"join from way {j['from_way']}: need a neighbour node to take a bearing from")
-        line = tail(base + [base[-1]], j["to_node"], j["to_way"], n_back=1)
+        # the existing track from the leaving point on, walked in 2 m steps so the tail can
+        # start as late as it likes; with `reverse` the line starts at the node itself, heading
+        # against the way's direction, and only the next node is used for the bearing
+        run = [to_xy(*q) for q in (wpts[i0 + 1: i0 - 1 if i0 else None: -1] if j.get("reverse") else wpts[i0:])]
+        if len(run) < 2: raise SystemExit(f"join from way {j['from_way']}: need a neighbour node to take a bearing from")
+        base = [run[0]]
+        for (ax, ay), (bx, by) in zip(run, run[1:]):
+            n = max(int(math.dist((ax, ay), (bx, by)) / G.STEP), 1)
+            base += [(ax + (bx - ax) * t / n, ay + (by - ay) * t / n) for t in range(1, n + 1)]
+        line = tail(base, j["to_node"], j["to_way"])
         coords = [to_lonlat(x, y) for x, y in line]
     else:
         coords = [list(q) for q in _osm.way_nodes(ex["along_way"])] if "along_way" in ex else ex["points"]

@@ -124,10 +124,10 @@ station = {
 extras = [
     # The MOW alignment becomes Grand Central Branch track D's through track. The old
     # MOW spur bent towards D at the old Y; the new line carries straight on along the
-    # MOW bearing (which is also D's bearing west of the Y) and meets D at the Y itself.
+    # MOW bearing, passing through the Y, and is on D where D's way begins west of it.
     {"name": "MOW alignment becomes Grand Central Branch track D's through track",
      "join": {"from_way": 339978534, "from_node": [-73.9151686, 40.7504217], "reverse": True,
-              "to_way": 247955456, "to_node": [-73.9171903, 40.7500749]}},
+              "to_way": 247955456, "to_node": [-73.9194381, 40.7497021]}},
     # terminal track 8 crosses over onto D at the old Y (leaving 8 near 30th Avenue), so
     # the D line carries both to the bridge
     {"name": "terminal track 8 crosses over onto D at the old Y",
