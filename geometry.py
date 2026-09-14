@@ -13,7 +13,7 @@ def curvature_profile(elements):
         else:
             c = el["curve"]; k = 1.0 / c["radius"]; ls = c.get("spiral", 0)
             if ls: pieces.append((ls, 0.0, k))
-            pieces.append((c["arc"], k, k))
+            if c["arc"] > 0: pieces.append((c["arc"], k, k))
             if ls: pieces.append((ls, k, 0.0))
     return pieces
 

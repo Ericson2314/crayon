@@ -14,6 +14,48 @@ to_lonlat = lambda x, y: [round(LON0 + x / M_LON, 8), round(LAT0 + y / M_LAT, 8)
 def offsets(count):
     return [(i - (count - 1) / 2) * track_spacing for i in range(count)]
 
+# --- station: platforms in Woodside's pattern, and the track spacing that makes room for them ---
+def track_offset_base(n, main):
+    o = offsets(main["tracks"])
+    if n <= main["tracks"]: return o[n - 1]
+    branch = next(b for b in alignments.values() if b.get("diverges_from", {}).get("alignment") == station["on"])
+    div = branch["diverges_from"]; side = -1 if div["side"] == "east" else 1
+    return side * ((main["tracks"] - 1) / 2 * track_spacing + (n - main["tracks"]) * track_spacing)
+
+def station_shifts():
+    """extra lateral offset per track through the station (metres, left positive), for island platforms"""
+    main = alignments[station["on"]]; shifts = {}
+    for pf in station.get("platforms", []):
+        if "between" not in pf: continue
+        a, b = pf["between"]; need = pf["width"] + 2 * station["edge_gap"]
+        oa, ob = track_offset_base(a, main), track_offset_base(b, main)
+        gap = abs(oa - ob)
+        if gap < need:   # move track b (and everything beyond it on that side) outwards
+            direction = 1 if ob > oa else -1
+            for n in range(1, main["tracks"] + 3):
+                on = track_offset_base(n, main)
+                if (on - oa) * direction >= (ob - oa) * direction - 1e-9 and n != a:
+                    shifts[n] = shifts.get(n, 0) + direction * (need - gap)
+    return shifts
+_shifts = station_shifts()
+def station_shift(n): return _shifts.get(n, 0.0)
+
+_station_s = None
+def station_taper(s):
+    """0 outside the station, 1 on the platforms, cosine ramps over `taper` before and after"""
+    if _station_s is None: return 0.0
+    half = station["length"] / 2; tp = station["taper"]; ds = abs(s - _station_s)
+    if ds <= half: return 1.0
+    if ds >= half + tp: return 0.0
+    return 0.5 * (1 + math.cos(math.pi * (ds - half) / tp))
+
+def offset_profile(points, d_of_s):
+    res = []
+    for k, (x, y, bearing, _) in enumerate(points):
+        d = d_of_s(k * G.STEP); theta = math.radians(90 - bearing)
+        res.append((x - d * math.sin(theta), y + d * math.cos(theta)))
+    return res
+
 traced, tracks = {}, {}
 # through alignments first, then the ones diverging from them
 order = [a for a in alignments if "diverges_from" not in alignments[a]] + [a for a in alignments if "diverges_from" in alignments[a]]
@@ -22,7 +64,8 @@ for name in order:
     if "diverges_from" not in a:
         pts = G.trace(to_xy(*a["start"]), a["bearing"], a["elements"])
         traced[name] = pts
-        tracks[name] = [(n + 1, G.offset(pts, d)) for n, d in enumerate(offsets(a["tracks"]))]
+        if name == station["on"]: _station_s = G.chainage_of(pts, to_xy(*station["near"]))[0]
+        tracks[name] = [(n + 1, offset_profile(pts, lambda s, d=d, n=n: d + station_shift(n + 1) * station_taper(s))) for n, d in enumerate(offsets(a["tracks"]))]
     else:
         div = a["diverges_from"]; parent = alignments[div["alignment"]]; ppts = traced[div["alignment"]]
         # divergence chainage: exact ("at", written by fit.py) or the nearest point to "near"
@@ -44,11 +87,74 @@ for name in order:
         tracks[name] = []
         for k in range(div["tracks"]):
             d = side * (outer + (k + 1) * track_spacing)
-            parallel = G.offset(ppts[i:], d)            # from the divergence to the parent's end
+            # through the station the pair moves outwards to make room for the island platform
+            parallel = offset_profile(ppts[i:], lambda s, d=d: d + station_shift(parent["tracks"] + k + 1) * station_taper(s + i * G.STEP))
             own = G.offset(pts, sign * d)
             tracks[name].append((parent["tracks"] + k + 1, parallel[::-1] + own[1:]))
         print(f"{name}: diverges from {div['alignment']} at chainage {s:.0f} m, bearing {bearing:.1f}°")
     print(f"{name}: length {len(pts) * G.STEP:.0f} m, end bearing {pts[-1][2]:.1f}°, minimum radius {G.min_radius(a['elements']):.0f} m, end at {to_lonlat(pts[-1][0], pts[-1][1])}")
+
+# --- tails: at a through alignment's end tie, tracks with their own node leave the band on a
+#     curve + tangent onto their own way (the ladder into the existing tracks)
+def tail(points, node, way, spiral=40.0):
+    """replace the last straight of `points` (a track polyline in xy) from the band's final tangent
+    start with a curve (radius solved) and tangent that end exactly on `node` along `way`"""
+    import osmdata
+    nx, ny = to_xy(*node)
+    wpts = [to_xy(*q) for q in osmdata.way_nodes(way)]; k = min(range(len(wpts)), key=lambda j: math.dist(wpts[j], (nx, ny)))
+    seg = (wpts[k - 1], wpts[k]) if k > 0 else (wpts[k], wpts[k + 1])
+    wb = math.degrees(math.atan2(seg[1][0] - seg[0][0], seg[1][1] - seg[0][1])) % 360
+    # the band's final tangent starts `t_final` metres before the end; back up to there
+    t_final = alignments[station["on"]]["elements"][-1]["tangent"]
+    n_back = int(t_final / G.STEP)
+    base = points[:-n_back] if n_back < len(points) else points[:1]
+    x0, y0 = base[-1]; x1, y1 = points[-n_back - 1] if n_back + 1 < len(points) else points[0], None
+    bx, by = base[-1]; ax, ay = base[-2]
+    brg = math.degrees(math.atan2(bx - ax, by - ay)) % 360
+    if abs((wb - brg + 180) % 360 - 180) > 90: wb = (wb + 180) % 360
+    turn = (brg - wb + 180) % 360 - 180     # total change of bearing needed (left positive)
+    # a reverse curve: turn by theta one way, then by (turn - theta) the other, both at radius R;
+    # theta (bisected) sets the sideways shift, the second curve brings the bearing to the way's
+    R = 1500.0
+    def curve(angle):
+        if abs(angle) < 1e-9: return []
+        Rr = R if angle > 0 else -R
+        arc = math.radians(abs(angle)) * R - spiral
+        if arc <= 0:   # too small for spirals of this length: shorten them
+            sp = math.radians(abs(angle)) * R; return [{"curve": {"radius": Rr, "spiral": sp, "arc": 0.0}}]   # two spirals of length sp turn sp/R together
+        return [{"curve": {"radius": Rr, "spiral": spiral, "arc": arc}}]
+    def trace_tail(theta):
+        return G.trace((bx, by), brg, curve(theta) + curve(turn - theta))
+    def lat_err(theta):
+        pts = trace_tail(theta); x, y, b, _ = pts[-1]; th = math.radians(90 - b)
+        return -(nx - x) * math.sin(th) + (ny - y) * math.cos(th)
+    lo, hi = -60.0, 60.0
+    flo, fhi = lat_err(lo), lat_err(hi)
+    if flo * fhi > 0:
+        print(f"  tail to way {way}: no reverse curve at R {R:.0f} m lands on the node (lateral {flo:.1f} .. {fhi:.1f} m); straight extension instead")
+        theta = None
+    else:
+        for _ in range(60):
+            mid = (lo + hi) / 2; fm = lat_err(mid)
+            if flo * fm <= 0: hi, fhi = mid, fm
+            else: lo, flo = mid, fm
+        theta = (lo + hi) / 2
+    pts = trace_tail(theta) if theta is not None else [(bx, by, brg, 0)]
+    x, y, b, _ = pts[-1]; theta = math.radians(90 - b); ux, uy = math.cos(theta), math.sin(theta)
+    along = (nx - x) * ux + (ny - y) * uy
+    tangent = [(x + ux * s_, y + uy * s_) for s_ in [j * G.STEP for j in range(1, int(along / G.STEP))]] + [(nx, ny)]
+    if theta is not None: print(f"  tail to way {way}: turns {theta:+.1f}° then {turn - theta:+.1f}° at R {R:.0f} m, then {along:.0f} m straight to the node")
+    return base + [(px, py) for px, py, _, _ in pts[1:]] + tangent
+
+main_name = station["on"]
+for which, tie in alignments[main_name].get("ties", {}).items():
+    if which != "end": continue
+    for n, t in tie["tracks"].items():
+        if not t.get("tail"): continue
+        owner = main_name if n <= alignments[main_name]["tracks"] else next(b for b in alignments if b != main_name)
+        lines = tracks[owner]
+        for idx, (num, line) in enumerate(lines):
+            if num == n: lines[idx] = (num, tail(line, t["node"], t["way"]))
 
 features = []
 for name, lines in tracks.items():
@@ -57,18 +163,35 @@ for name, lines in tracks.items():
             "properties": {"crayon": "track", "alignment": name, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
             "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in (line[::2] if len(line) % 2 else line[::2] + line[-1:])]}})
 
-# station: a box along the alignment, and its centre point, with the properties the ORM style reads
-ppts = traced[station["on"]]
+# station: platforms, and the station area (the ORM-style blob) covering tracks and platforms
+ppts = traced[station["on"]]; main = alignments[station["on"]]
 s, i = G.chainage_of(ppts, to_xy(*station["near"]))
 half = int(station["length"] / 2 / G.STEP)
 seg = ppts[max(i - half, 0): i + half + 1]
-w = station["width"] / 2
-ring = [to_lonlat(x, y) for x, y in G.offset(seg, w)] + [to_lonlat(x, y) for x, y in reversed(G.offset(seg, -w))]
+def station_offset(n): return track_offset_base(n, main) + station_shift(n)
+edges = []
+for pf in station.get("platforms", []):
+    gap = station["edge_gap"]
+    if "between" in pf:
+        a_, b_ = sorted(station_offset(n) for n in pf["between"])
+        lo, hi = a_ + gap, b_ - gap
+    else:
+        o = station_offset(pf["outside"])
+        # the side away from the other tracks
+        others = [station_offset(n) for n in range(1, main["tracks"] + 3) if n != pf["outside"]]
+        outward = 1 if o >= max(others) else -1
+        lo, hi = sorted((o + outward * gap, o + outward * (gap + pf["width"])))
+    edges += [lo, hi]
+    ring = [to_lonlat(x, y) for x, y in G.offset(seg, hi)] + [to_lonlat(x, y) for x, y in reversed(G.offset(seg, lo))]
+    features.append({"type": "Feature", "properties": {"crayon": "platform", "railway": "platform", "public_transport": "platform", "ref": pf["ref"], "name": f"Platform {pf['ref']}"},
+                     "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
+w_lo, w_hi = (min(edges) - 3, max(edges) + 3) if edges else (-station["width"] / 2, station["width"] / 2)
+ring = [to_lonlat(x, y) for x, y in G.offset(seg, w_hi)] + [to_lonlat(x, y) for x, y in reversed(G.offset(seg, w_lo))]
 props = {"feature": "station", "station": "rail", "state": "proposed", "name": station["name"], "label": station["name"],
          "localized_name": station["name"], "station_size": "normal", "crayon": "station"}
 features.append({"type": "Feature", "properties": props, "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
 features.append({"type": "Feature", "properties": props, "geometry": {"type": "Point", "coordinates": to_lonlat(ppts[i][0], ppts[i][1])}})
-print(f"station at chainage {s:.0f} m of {station['on']}")
+print(f"station at chainage {s:.0f} m of {station['on']}; track shifts through it: {_shifts}; {len(station.get('platforms', []))} platforms")
 
 json.dump({"type": "FeatureCollection", "features": features}, open("lirr_reroute.geojson", "w"), indent=1)
 print(len(features), "features written")

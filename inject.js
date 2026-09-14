@@ -6,6 +6,7 @@
   fetch('/crayon/replaced.json').then(r => r.json()).then(j => { replaced = j.ways; whenReady(); });
 
   const STATION_LAYERS = ['railway_grouped_stations', 'railway_grouped_stations_outline', 'railway_text_stations'];
+  const PLATFORM_LAYERS = ['railway_platforms_polygon', 'railway_platforms_polygon_outline', 'railway_platforms_polygon_text'];
 
   const addCrayon = () => {
     if (map.getSource('crayon')) return;
@@ -14,7 +15,15 @@
       paint: {'line-color': '#0a0e16', 'line-width': 7, 'line-opacity': 0.5}});
     map.addLayer({id: 'crayon-track', type: 'line', source: 'crayon', filter: ['==', ['get', 'crayon'], 'track'],
       paint: {'line-color': '#c5ff00', 'line-width': 3}});
-    // the station drawn by copies of the style's own station layers, so it looks like a (proposed) station
+    // the station and its platforms drawn by copies of the style's own layers, so they look native
+    for (const id of PLATFORM_LAYERS) {
+      const layer = map.getStyle().layers.find(l => l.id === id);
+      if (!layer) continue;
+      const copy = JSON.parse(JSON.stringify(layer));
+      copy.id = 'crayon-' + id; copy.source = 'crayon'; delete copy['source-layer'];
+      copy.filter = ['all', ['==', ['get', 'crayon'], 'platform'], ...(copy.filter ? [copy.filter] : [])];
+      map.addLayer(copy);
+    }
     for (const id of STATION_LAYERS) {
       const layer = map.getStyle().layers.find(l => l.id === id);
       if (!layer) continue;

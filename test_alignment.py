@@ -48,6 +48,7 @@ for name, a in alignments.items():
                 dist, way_bearing = nearest_on_way(t["way"], end)
                 dbrg = slope_diff(way_bearing)
             ok = dist <= (TOL_M if "node" in t else TOL_M_OTHER) and dbrg <= (TOL_DEG if "node" in t else TOL_DEG_OTHER)
+            if t.get("tail"): ok = dist <= TOL_M and dbrg <= TOL_DEG      # a tail ends exactly on its node
             if t.get("report_only"): status = "note" if not ok else "ok  "
             else: status = "ok  " if ok else "FAIL"; failures += not ok
             what = "on node" if "node" in t else "on way"

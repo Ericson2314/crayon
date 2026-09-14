@@ -22,12 +22,16 @@ alignments = {
         # At Sunnyside Junction the existing six tracks are not a parallel band but the
         # fan of the junction's switches, so only the reference track is exact; the
         # others are reported (the throat is rebuilt to receive a parallel band).
+        # Each track has its own tie: the band's final straight ends where the reference
+        # track (4) meets the existing southern Main Line track at the 48th Street bridge;
+        # the other tracks leave the band there on tails (a curve and a tangent, solved by
+        # export_geojson.py) onto their own tracks, the north pair further railroad-west
+        # where the existing tracks have straightened. That set of tails is the ladder.
         "ties": {"end": {"tracks": {
-            # where the existing tracks cross onto the Harold bridges at 48th Street
             4: {"way": 339978548, "node": [-73.9151695, 40.7503815]},  # the reference: the southern Main Line track
-            3: {"way": 1024878686, "report_only": True},
-            2: {"way": 46746230, "report_only": True},
-            1: {"way": 339978555, "report_only": True},
+            3: {"way": 1024878686, "node": [-73.9151521, 40.7505198], "tail": True},
+            2: {"way": 1024878683, "node": [-73.9158936, 40.7506006], "tail": True},
+            1: {"way": 1024878682, "node": [-73.9159036, 40.7506387], "tail": True},
             5: {"way": 46746194, "report_only": True},                  # the Port Washington pair is interleaved here
             6: {"way": 46746199, "report_only": True},
         }}, "start": {"tracks": {
@@ -81,8 +85,20 @@ station = {
     "name": "Jackson Heights",
     "on": "lirr-main",
     "near": [-73.8927, 40.7466],   # centre: where the alignment crosses the 7 train at Roosevelt Avenue
-    "length": 240,                 # platform length, metres
-    "width": 40,                   # six tracks and platforms
+    "length": 310,                 # platform length, metres (Woodside's: 12 cars)
+    # Platforms in Woodside's pattern: a side platform outside the outermost Main
+    # Line track, an island between the innermost Main Line track and the inner
+    # Port Washington track (the Port Washington pair moves over to make room,
+    # with tapers before and after), a side platform outside the outer Port
+    # Washington track; the middle two Main Line tracks are express, no platform.
+    # Widths as measured at Woodside; "outside"/"between" name our track numbers.
+    "platforms": [
+        {"ref": "A", "outside": 4, "width": 3.7},
+        {"ref": "B", "between": [1, 5], "width": 5.0},
+        {"ref": "C", "outside": 6, "width": 6.0},
+    ],
+    "edge_gap": 1.6,               # platform edge to track centreline, metres
+    "taper": 250,                  # metres over which tracks move to their station spacing (all the run from the divergence)
     # The station sits on straight track, elevated over the existing right of way:
     # the CSX Fremont Secondary (future IBX) and the BQE beside it (to be demolished).
     # South of the Port Washington divergence the four tracks run centred over the
