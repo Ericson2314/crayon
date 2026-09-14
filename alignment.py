@@ -39,7 +39,9 @@ alignments = {
             # northernmost one (the node's own spacing from it) into the throat
             6: {"way": 46746199, "node": [-73.9151079, 40.7508255], "tail": True, "leave": 640,
                 "beside": [127843346, 220546623, 46746219, 1024906295, 46746216]},
-            5: {"way": 46746194, "node": [-73.9151446, 40.7505862], "tail": True},
+            # likewise the southern one beside the southern NEC track, crossing nothing
+            5: {"way": 46746194, "node": [-73.9151446, 40.7505862], "tail": True, "leave": 640,
+                "beside": [110299707, 220546624, 46746215, 1024878684, 46746214]},
         }}, "start": {"tracks": {
             1: {"way": 247950577, "node": [-73.8788293, 40.7320964]},   # the reference: ends on this node
             2: {"way": 247950574},                                       # the others: on their way, same slope
