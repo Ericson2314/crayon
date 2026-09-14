@@ -191,7 +191,10 @@ for k, ex in enumerate(extras, 1):
         for (ax, ay), (bx, by) in zip(run, run[1:]):
             n = max(int(math.dist((ax, ay), (bx, by)) / G.STEP), 1)
             base += [(ax + (bx - ax) * t / n, ay + (by - ay) * t / n) for t in range(1, n + 1)]
-        line = tail(base, j["to_node"], j["to_way"], n_back=1 if j.get("at_node") else None)   # at_node: the curve begins at the node itself
+        if "after" in j:   # the curve begins `after` metres of straight past the node
+            (ax, ay), (bx, by) = base[-2], base[-1]; d = math.dist((ax, ay), (bx, by))
+            base = base + [(bx + (bx - ax) / d * s_, by + (by - ay) / d * s_) for s_ in [k * G.STEP for k in range(1, int(j["after"] / G.STEP) + 1)]]
+        line = tail(base, j["to_node"], j["to_way"], n_back=1 if j.get("at_node") or "after" in j else None)   # at_node: the curve begins at the node itself
         coords = [to_lonlat(x, y) for x, y in line]
     else:
         # existing ways chained end to end (each flipped as needed to meet the previous one),
