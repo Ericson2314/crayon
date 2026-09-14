@@ -45,7 +45,7 @@ alignments = {
         "diverges_from": {
             "alignment": "lirr-main",
             "near": [-73.8935751, 40.7447774],         # where the connection leaves the main alignment
-            "at": 1948.022,   # exact divergence chainage, metres (fit.py)
+            "at": 1950.344,   # exact divergence chainage, metres (fit.py)
             "tracks": 2,                          # its own tracks, numbered after the main line's
             "side": "east",                       # beside the main line's easternmost track
             "reverse": True,
@@ -55,8 +55,8 @@ alignments = {
             6: {"way": 827506838},                                       # the northern one
         }}},
         "elements": [
-            {"curve": {"radius": 800, "spiral": 100, "arc": 1109.474}},
-            {"tangent": 234.093},   # length set by fit.py so track 5 ends on the tie node
+            {"curve": {"radius": 800, "spiral": 100, "arc": 1103.032}},
+            {"tangent": 240.606},   # length set by fit.py so track 5 ends on the tie node
         ],
     },
 }

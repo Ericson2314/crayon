@@ -12,10 +12,20 @@ import osmdata
 from alignment import alignments, track_spacing
 from export_geojson import to_xy, to_lonlat, offsets   # noqa: E402  (importing runs the export once)
 
-def way_direction_at(way_id, node, travel_bearing):
-    """bearing of the way through `node`, oriented within 90° of travel_bearing"""
+def way_direction_at(way_id, node, travel_bearing, which):
+    """bearing of the way segment our tangent overlaps at `node`: for a start tie the
+    segment we leave along, for an end tie the segment we arrive along (the way may
+    kink at the node); oriented within 90° of travel_bearing"""
     pts = osmdata.way_nodes(way_id); i = osmdata.node_index(way_id, node)
-    a, b = (pts[i], pts[i + 1]) if i + 1 < len(pts) else (pts[i - 1], pts[i])
+    brg = osmdata.segment_bearing(to_xy, pts[i], pts[i + 1]) if i + 1 < len(pts) else osmdata.segment_bearing(to_xy, pts[i - 1], pts[i])
+    forward = abs((brg - travel_bearing + 180) % 360 - 180) <= 90   # does the way run our way?
+    # our tangent overlaps the segment behind the node (end tie) or ahead of it (start tie),
+    # "behind/ahead" in our travel direction
+    want_ahead = (which == "start")
+    use_next = (want_ahead == forward)
+    if use_next and i + 1 < len(pts): a, b = pts[i], pts[i + 1]
+    elif not use_next and i > 0: a, b = pts[i - 1], pts[i]
+    else: a, b = (pts[i], pts[i + 1]) if i + 1 < len(pts) else (pts[i - 1], pts[i])
     brg = osmdata.segment_bearing(to_xy, a, b)
     return brg if abs((brg - travel_bearing + 180) % 360 - 180) <= 90 else (brg + 180) % 360
 
@@ -41,7 +51,7 @@ for name, a in alignments.items():
     tie = a.get("ties", {}).get("start")
     if not tie: continue
     tie = reference(tie)
-    brg = way_direction_at(tie["way"], tie["node"], a["bearing"])
+    brg = way_direction_at(tie["way"], tie["node"], a["bearing"], "start")
     d = track_offset(name, tie["track"])          # track = centreline offset by d to the left
     theta = math.radians(90 - brg)
     nx, ny = to_xy(*tie["node"])
@@ -68,7 +78,7 @@ for name, a in alignments.items():
         return G.trace((x, y), b, els)
     def error(s, arc):
         pts = trace_for(s, arc); x, y, brg, _ = pts[-1]
-        wb = way_direction_at(tie["way"], tie["node"], brg)
+        wb = way_direction_at(tie["way"], tie["node"], brg, "end")
         theta = math.radians(90 - brg)
         tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)     # reference track end
         ux, uy = math.cos(theta), math.sin(theta)                     # travel direction
