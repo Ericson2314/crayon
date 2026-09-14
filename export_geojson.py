@@ -1,62 +1,80 @@
-"""The hand-drawn alignment as GeoJSON (WGS84), for use as a map overlay or in
-OSM tools (JOSM, uMap, geojson.io). Coordinates come from inverting the frame
-georeference in spines.py, so they are only as accurate as the anchor fit.
-
-Each spine is a centerline; like OSM, the output has one way per track,
-offset from the centerline at TRACK_SPACING. Set the track counts in TRACKS."""
+"""Render alignment.py as GeoJSON (WGS84): one way per track, the station, and
+a report of the curve radii. Output: lirr_reroute.geojson."""
 import json, math
-from spines import *
+import geometry as G
+from alignment import alignments, station, track_spacing
 
-TRACKS = {"lirr-main": 4, "lirr-pw": 2}   # tracks per spine, edit to taste
-TRACK_SPACING = 4.5                          # metres between track centres
-STEP = 4.0                                   # px between sampled points along a spine
+# local metres around the first alignment's start (fine at this scale)
+LON0, LAT0 = alignments["lirr-main"]["start"]
+M_LAT = 111320.0
+M_LON = 111320.0 * math.cos(math.radians(LAT0))
+to_xy = lambda lon, lat: ((lon - LON0) * M_LON, (lat - LAT0) * M_LAT)
+to_lonlat = lambda x, y: [round(LON0 + x / M_LON, 6), round(LAT0 + y / M_LAT, 6)]
 
-def merc_px(x, y):
-    """SVG-frame px -> Web Mercator px at zoom 16 (the frame the georeference is fitted in)"""
-    zx = (x - VIEW_TX) / VIEW_SX
-    zy = (y - VIEW_TY) / VIEW_SY + Y0
-    m = (complex(zx, zy) - FRAME_B) / FRAME_A
-    return m.real, m.imag
+def offsets(count):
+    return [(i - (count - 1) / 2) * track_spacing for i in range(count)]
 
-def merc_to_lonlat(mx, my):
-    n = 256 * 2**16
-    lon = mx / n * 360 - 180
-    lat = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * my / n))))
-    return round(lon, 6), round(lat, 6)
-
-def offset_lines(pts, count, spacing):
-    """`count` polylines parallel to `pts` (Mercator px), spaced `spacing` metres apart."""
-    lat0 = merc_to_lonlat(*pts[len(pts) // 2])[1]
-    metres_per_px = 156543.03 * math.cos(math.radians(lat0)) / 2**16
-    step = spacing / metres_per_px
-    offsets = [(i - (count - 1) / 2) * step for i in range(count)]
-    out = []
-    for d in offsets:
-        line = []
-        for i, (x, y) in enumerate(pts):
-            (x0, y0), (x1, y1) = pts[max(i - 1, 0)], pts[min(i + 1, len(pts) - 1)]
-            tx, ty = x1 - x0, y1 - y0
-            norm = math.hypot(tx, ty) or 1.0
-            line.append((x - ty / norm * d, y + tx / norm * d))
-        out.append(line)
-    return out
+traced, tracks = {}, {}
+# through alignments first, then the ones diverging from them
+order = [a for a in alignments if "diverges_from" not in alignments[a]] + [a for a in alignments if "diverges_from" in alignments[a]]
+for name in order:
+    a = alignments[name]
+    if "diverges_from" not in a:
+        pts = G.trace(to_xy(*a["start"]), a["bearing"], a["elements"])
+        traced[name] = pts
+        tracks[name] = [(n + 1, G.offset(pts, d)) for n, d in enumerate(offsets(a["tracks"]))]
+    else:
+        div = a["diverges_from"]; parent = alignments[div["alignment"]]; ppts = traced[div["alignment"]]
+        s, i = G.chainage_of(ppts, to_xy(*div["near"]))
+        x, y, bearing, _ = ppts[i]
+        if div.get("reverse"): bearing = (bearing + 180) % 360
+        pts = G.trace((x, y), bearing, a["elements"])
+        traced[name] = pts
+        # the branch's own tracks: numbered beyond the parent's, so they lie outside its
+        # outermost track; from the merge point to the divergence they run parallel to
+        # the parent alignment, tapering into the parent's outer track at the merge end
+        all_offsets = offsets(max(div["tracks"]))
+        sign = -1 if div.get("reverse") else 1
+        s_merge, i_merge = G.chainage_of(ppts, to_xy(*div["merge_near"]))
+        lo, hi = sorted((i, i_merge))
+        TAPER = 80  # metres
+        tracks[name] = []
+        for n in div["tracks"]:
+            d = all_offsets[n - 1]
+            parallel = G.offset(ppts[lo:hi + 1], d)
+            outer = G.offset(ppts[lo:hi + 1], all_offsets[parent["tracks"] - 1])
+            # taper: blend from own offset to the parent's outer track over the last TAPER metres before the merge
+            k = int(TAPER / G.STEP)
+            merged = []
+            for j, (pp, oo) in enumerate(zip(parallel, outer)):
+                dist_to_merge = (len(parallel) - 1 - j) * G.STEP if i_merge > i else j * G.STEP
+                f = min(1.0, dist_to_merge / TAPER)   # 1 = own offset, 0 = on the outer track
+                merged.append((oo[0] + f * (pp[0] - oo[0]), oo[1] + f * (pp[1] - oo[1])))
+            own = G.offset(pts, sign * d)
+            line = (merged[::-1] if i_merge > i else merged) + own[1:]
+            tracks[name].append((n, line))
+        print(f"{name}: diverges from {div['alignment']} at chainage {s:.0f} m, bearing {bearing:.1f}°")
+    print(f"{name}: length {len(pts) * G.STEP:.0f} m, end bearing {pts[-1][2]:.1f}°, minimum radius {G.min_radius(a['elements']):.0f} m, end at {to_lonlat(pts[-1][0], pts[-1][1])}")
 
 features = []
-for sid, d in SPINES.items():
-    pts = [merc_px(x, y) for x, y in flatten(d, step=STEP)]
-    for n, line in enumerate(offset_lines(pts, TRACKS[sid], TRACK_SPACING), 1):
-        features.append({
-            "type": "Feature",
-            "properties": {"crayon": "track", "spine": sid, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
-            "geometry": {"type": "LineString", "coordinates": [merc_to_lonlat(*p) for p in line]},
-        })
-# The station, in the form the OpenRailwayMap style draws stations: an area (the
-# blob) and a point (icon + label), with the properties its layers read.
-STATION_PROPS = {"feature": "station", "station": "rail", "state": "proposed", "name": "Jackson Heights",
-                 "label": "Jackson Heights", "localized_name": "Jackson Heights", "station_size": "normal", "crayon": "station"}
-ring = [merc_to_lonlat(*merc_px(x, y)) for x, y in station_box()]
-cx, cy = (sum(x for x, _ in station_box()) / 4, sum(y for _, y in station_box()) / 4)
-features.append({"type": "Feature", "properties": STATION_PROPS, "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
-features.append({"type": "Feature", "properties": STATION_PROPS, "geometry": {"type": "Point", "coordinates": merc_to_lonlat(*merc_px(cx, cy))}})
+for name, lines in tracks.items():
+    for n, line in lines:
+        features.append({"type": "Feature",
+            "properties": {"crayon": "track", "alignment": name, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
+            "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in line[::2]]}})
+
+# station: a box along the alignment, and its centre point, with the properties the ORM style reads
+ppts = traced[station["on"]]
+s, i = G.chainage_of(ppts, to_xy(*station["near"]))
+half = int(station["length"] / 2 / G.STEP)
+seg = ppts[max(i - half, 0): i + half + 1]
+w = station["width"] / 2
+ring = [to_lonlat(x, y) for x, y in G.offset(seg, w)] + [to_lonlat(x, y) for x, y in reversed(G.offset(seg, -w))]
+props = {"feature": "station", "station": "rail", "state": "proposed", "name": station["name"], "label": station["name"],
+         "localized_name": station["name"], "station_size": "normal", "crayon": "station"}
+features.append({"type": "Feature", "properties": props, "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
+features.append({"type": "Feature", "properties": props, "geometry": {"type": "Point", "coordinates": to_lonlat(ppts[i][0], ppts[i][1])}})
+print(f"station at chainage {s:.0f} m of {station['on']}")
+
 json.dump({"type": "FeatureCollection", "features": features}, open("lirr_reroute.geojson", "w"), indent=1)
-print(len(features), "features:", {sid: TRACKS[sid] for sid in SPINES}, "tracks + station area and point")
+print(len(features), "features written")

@@ -16,8 +16,16 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw): super().__init__(*a, directory=HERE, **kw)
 
+    crayon = False
+
+    def end_headers(self):
+        # the crayon files change while iterating; never let the browser cache them
+        if self.crayon: self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
     def do_GET(self):
         if self.path.startswith("/crayon/"):
+            self.crayon = True
             self.path = self.path[len("/crayon"):]
             return super().do_GET()
         req = urllib.request.Request(ORM + self.path, headers={"Referer": ORM + "/", "Accept-Encoding": "identity"})
