@@ -13,7 +13,7 @@ alignments = {
     # the CSX Fremont Secondary, then west into Harold interlocking.
     "lirr-main": {
         # start point and bearing: set by fit.py from the tie below
-        "start": [-73.8788644, 40.7320419],
+        "start": [-73.8788602, 40.7320485],
         "bearing": 296.0383,
         "tracks": 4,
         # ties: where our tracks join existing OSM tracks exactly (way id and node);
@@ -40,7 +40,7 @@ alignments = {
         "diverges_from": {
             "alignment": "lirr-main",
             "near": [-73.8935751, 40.7447774],         # where the connection leaves the main alignment
-            "at": 1953.516,   # exact divergence chainage, metres (fit.py)
+            "at": 1954.322,   # exact divergence chainage, metres (fit.py)
             "tracks": 2,                          # its own tracks, numbered after the main line's
             "side": "east",                       # beside the main line's easternmost track
             "reverse": True,
@@ -48,7 +48,7 @@ alignments = {
         "ties": {"end": {"track": 5, "way": 827506838, "node": [-73.878121, 40.7417884]}},
         "elements": [
             {"curve": {"radius": 800, "spiral": 100, "arc": 1103.097}},
-            {"tangent": 239.789},   # length set by fit.py so track 5 ends on the tie node
+            {"tangent": 239.245},   # length set by fit.py so track 5 ends on the tie node
         ],
     },
 }
@@ -61,4 +61,4 @@ station = {
     "width": 40,                   # six tracks and platforms
 }
 
-track_spacing = 4.5   # metres between track centres
+track_spacing = 3.96  # metres between track centres (13 ft, as on the LIRR Main Line)

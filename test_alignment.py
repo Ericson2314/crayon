@@ -16,7 +16,9 @@ failures = 0
 for name, a in alignments.items():
     for which, tie in a.get("ties", {}).items():
         coords = tracks[(name, tie["track"])]
-        p_end, p_prev = (coords[0], coords[1]) if which == "start" else (coords[-1], coords[-2])
+        # slope over ~20 m of the final tangent, so millimetre rounding cannot fake a degree
+        k = 5
+        p_end, p_prev = (coords[0], coords[k]) if which == "start" else (coords[-1], coords[-1 - k])
         # exact node match
         dist = math.dist(to_xy(*p_end), to_xy(*tie["node"]))
         # slope: our last segment vs the way's segment through the node
