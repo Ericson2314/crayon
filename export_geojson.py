@@ -159,6 +159,84 @@ def tail(points, node, way, spiral=40.0, n_back=None, leave=0.0):
     print(f"  tail to way {way}: leaves the band {nb * G.STEP:.0f} m before its end, reverse curve at R {R:.0f} m, then {along:.0f} m straight to the node")
     return base + [(px, py) for px, py, _, _ in pts[1:]] + tangent
 
+def chain_ways(way_ids):
+    """the nodes of existing ways joined end to end, each flipped as needed to meet the previous"""
+    import osmdata
+    chain = []
+    for wid in way_ids:
+        w = list(osmdata.way_nodes(wid))
+        if chain and math.dist(to_xy(*chain[-1]), to_xy(*w[0])) > math.dist(to_xy(*chain[-1]), to_xy(*w[-1])): w.reverse()
+        chain += w[1:] if chain else w
+    return chain
+
+def densify(pts, step=None):
+    """the polyline with points every `step` metres"""
+    step = step or G.STEP; out = [pts[0]]
+    for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+        n = max(int(math.dist((ax, ay), (bx, by)) / step), 1)
+        out += [(ax + (bx - ax) * t / n, ay + (by - ay) * t / n) for t in range(1, n + 1)]
+    return out
+
+def beside(points, node, way, guide_ways, spiral=40.0, leave=0.0):
+    """like tail(), but the track first swings onto a line parallel to `guide_ways` (existing
+    tracks), at the offset the node has from them, and follows that line in; tail() then makes
+    the last metres land exactly on the node. Leaves the band at least `leave` m before its end."""
+    nx, ny = to_xy(*node)
+    guide = densify([to_xy(*q) for q in chain_ways(guide_ways)])
+    k = min(range(len(guide)), key=lambda j: math.dist(guide[j], (nx, ny)))
+    if k < len(guide) / 2: guide = guide[::-1]; k = len(guide) - 1 - k      # run it towards the node
+    guide = guide[:k + 1]
+    def bearing_at(g, j):
+        (ax, ay), (bx, by) = g[max(j - 1, 0)], g[min(j + 1, len(g) - 1)]
+        return math.degrees(math.atan2(bx - ax, by - ay)) % 360
+    def lateral(g, j, x, y):    # signed offset of (x, y) from g's local line at point j (left positive)
+        th = math.radians(90 - bearing_at(g, j)); gx, gy = g[j]
+        return -(x - gx) * math.sin(th) + (y - gy) * math.cos(th)
+    off = lateral(guide, len(guide) - 1, nx, ny)
+    line = []
+    for j, (x, y) in enumerate(guide):        # the guide shifted sideways by the node's offset
+        th = math.radians(90 - bearing_at(guide, j)); line.append((x - off * math.sin(th), y + off * math.cos(th)))
+    def nearest(x, y): return min(range(len(line)), key=lambda j: math.dist(line[j], (x, y)))
+    def curve(angle, R):
+        if abs(angle) < 1e-9: return []
+        Rr = R if angle > 0 else -R
+        arc = math.radians(abs(angle)) * R - spiral
+        if arc <= 0: return [{"curve": {"radius": Rr, "spiral": math.radians(abs(angle)) * R, "arc": 0.0}}]
+        return [{"curve": {"radius": Rr, "spiral": spiral, "arc": arc}}]
+    max_back = int(alignments[station["on"]]["elements"][-1]["tangent"] / G.STEP)
+    def attempt(nb, R):
+        base = points[:-nb]
+        if len(base) < 2: return None
+        bx, by = base[-1]; ax, ay = base[-2]
+        brg = math.degrees(math.atan2(bx - ax, by - ay)) % 360
+        j = nearest(bx, by)
+        for _ in range(3):        # the landing point's bearing depends on where the curve lands
+            wb = bearing_at(line, j); turn = (brg - wb + 180) % 360 - 180
+            def trace_tail(theta): return G.trace((bx, by), brg, curve(theta, R) + curve(turn - theta, R))
+            def err(theta):
+                pts = trace_tail(theta); x, y, _, _ = pts[-1]; return lateral(line, nearest(x, y), x, y)
+            lo, hi = -60.0, 60.0; flo, fhi = err(lo), err(hi)
+            if flo * fhi > 0: return None
+            for _ in range(50):
+                mid = (lo + hi) / 2; fm = err(mid)
+                if flo * fm <= 0: hi, fhi = mid, fm
+                else: lo, flo = mid, fm
+            pts = trace_tail((lo + hi) / 2); x, y, _, _ = pts[-1]; j = nearest(x, y)
+        if j >= len(line) - 15: return None        # must land with some guide left to follow
+        return base, pts, j, R, nb
+    best = None
+    for R in (1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0):
+        for nb in range(max(5, int(leave / G.STEP)), max_back + 1, 5):
+            best = attempt(nb, R)
+            if best: break
+        if best: break
+    if not best:
+        print(f"  beside {guide_ways}: no reverse curve reaches the guide; plain tail instead")
+        return tail(points, node, way, spiral, leave=leave)
+    base, pts, j, R, nb = best
+    print(f"  tail to way {way}: leaves the band {nb * G.STEP:.0f} m before its end, reverse curve at R {R:.0f} m onto a line {off:+.1f} m beside {guide_ways}, then follows it {(len(line) - 1 - j) * G.STEP:.0f} m")
+    return tail(base + [(px, py) for px, py, _, _ in pts[1:]] + line[j + 1:], node, way, spiral)
+
 main_name = station["on"]
 for which, tie in alignments[main_name].get("ties", {}).items():
     if which != "end": continue
@@ -168,8 +246,9 @@ for which, tie in alignments[main_name].get("ties", {}).items():
         lines = tracks[owner]
         for idx, (num, line) in enumerate(lines):
             if num != n: continue
-            if owner == main_name: lines[idx] = (num, tail(line, t["node"], t["way"], leave=t.get("leave", 0)))
-            else: lines[idx] = (num, tail(line[::-1], t["node"], t["way"], leave=t.get("leave", 0))[::-1])   # a connection's track runs the other way
+            fit = (lambda l: beside(l, t["node"], t["way"], t["beside"], leave=t.get("leave", 0))) if "beside" in t else (lambda l: tail(l, t["node"], t["way"], leave=t.get("leave", 0)))
+            if owner == main_name: lines[idx] = (num, fit(line))
+            else: lines[idx] = (num, fit(line[::-1])[::-1])   # a connection's track runs the other way
 
 features = []
 for name, lines in tracks.items():

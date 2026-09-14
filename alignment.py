@@ -35,7 +35,10 @@ alignments = {
             # the Port Washington pair onto the existing Port Washington routes across the
             # bridges: track "2" north of everything, track "6" between the Main Line tracks,
             # which track 5 reaches by crossing them at grade as the throat does today
-            6: {"way": 46746199, "node": [-73.9151079, 40.7508255], "tail": True, "leave": 640},   # leaves the band early, to run beside the NEC's northernmost track
+            # leaves the band early, crosses the southern NEC track and runs beside the
+            # northernmost one (the node's own spacing from it) into the throat
+            6: {"way": 46746199, "node": [-73.9151079, 40.7508255], "tail": True, "leave": 640,
+                "beside": [127843346, 220546623, 46746219, 1024906295, 46746216]},
             5: {"way": 46746194, "node": [-73.9151446, 40.7505862], "tail": True},
         }}, "start": {"tracks": {
             1: {"way": 247950577, "node": [-73.8788293, 40.7320964]},   # the reference: ends on this node
