@@ -15,16 +15,15 @@ connection to the Port Washington Branch. Drawn on top of OpenRailwayMap data.
 - `test_alignment.py` – the smoke test: at every tie, end point on the OSM node (1 cm) and
   final slope equal to the way's (0.01°). Run `fit.py`, `export_geojson.py`, then this.
 - `osmdata.py` – access to `osm_rail.json` for the above.
-- `export_geojson.py` – renders `lirr_reroute.geojson` (WGS84): one way per track
-  (four on the main line, the connection's two through the six-track station, merging
-  north of it), the station in the form the OpenRailwayMap style draws stations, and
-  prints the minimum curve radius of each line.
-- `serve_overlay.py` + `inject.js` – shows the result inside the OpenRailwayMap UI: the
-  server proxies an instance (e.g. the NixOS container from the OpenRailwayMap-vector
-  `nix` branch) and adds `inject.js` to its page, which draws the GeoJSON on the UI's
-  map and hides the existing tracks listed in `replaced.json` (OSM way ids).
-  `python3 serve_overlay.py http://10.233.2.2:8000`, then open http://localhost:8765/.
-  `overlay.html` (at `/crayon/overlay.html`) is a bare-MapLibre view without the UI.
+- `export_geojson.py` – renders `lirr_reroute.geojson` (WGS84) in OpenRailwayMap's overlay
+  format: one way per track (four on the main line, the connection's two through the
+  six-track station, merging north of it), the station and platforms, each naming the tile
+  layer whose style draws it, plus `hides`, the existing tracks the proposal replaces
+  (`replaced.py` derives those from the ties). Prints the minimum curve radius of each line.
+- `serve_overlay.py` – shows the result inside the OpenRailwayMap UI: it proxies an instance
+  with overlay support (the NixOS container from the OpenRailwayMap-vector `nix+overlay`
+  branch) and serves this folder under `/crayon/`, so `#overlay=` can point at the GeoJSON.
+  `python3 serve_overlay.py http://10.233.2.2:8000`, then open the URL it prints.
 - `osm_rail.json` – railway ways and stations from OpenStreetMap (Overpass export, ODbL),
   used to fit the alignment against the real tracks.
 

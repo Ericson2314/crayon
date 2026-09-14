@@ -279,11 +279,15 @@ for which, tie in alignments[main_name].get("ties", {}).items():
             if owner == main_name: lines[idx] = (num, fit(line))
             else: lines[idx] = (num, fit(line[::-1])[::-1])   # a connection's track runs the other way
 
+# OpenRailwayMap overlay format: `layer` names the tile layer whose style draws the feature,
+# the rest are the properties that style keys on (see the OpenRailwayMap-vector README)
+PROPOSED_TRACK = {"layer": "railway_line_high", "feature": "rail", "state": "proposed", "usage": "main", "highspeed": False, "crayon": "track"}
+
 features = []
 for name, lines in tracks.items():
     for n, line in lines:
         features.append({"type": "Feature",
-            "properties": {"crayon": "track", "alignment": name, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
+            "properties": {**PROPOSED_TRACK, "alignment": name, "track": n},
             "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in (line[::2] if len(line) % 2 else line[::2] + line[-1:])]}})
 
 # the eastern tie ways are hidden whole (they run on into the replaced stretch), so their
@@ -304,8 +308,8 @@ for name, a in alignments.items():
         kept.append((f"{name} track {n}: the existing track east of the tie", [p0] + seq))
 for k, (label, line) in enumerate(kept, 1):
     features.append({"type": "Feature",
-        "properties": {"crayon": "kept", "track": f"kept-{k}", "name": label, "railway": "rail",
-                       "feature": "rail", "state": "present", "usage": "main", "highspeed": False},   # what the style's line layers key on
+        "properties": {"layer": "railway_line_high", "feature": "rail", "state": "present", "usage": "main", "highspeed": False,
+                       "crayon": "kept", "track": f"kept-{k}", "name": label},
         "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in line]}})
 
 # loose fix-up pieces in the existing throat
@@ -340,7 +344,7 @@ for k, ex in enumerate(extras, 1):
             chain = chain[i:j + 1] if i <= j else chain[j:i + 1][::-1]
         coords = [list(q) for q in chain]
     features.append({"type": "Feature",
-        "properties": {"crayon": "track", "track": f"extra-{k}", "name": ex["name"], "railway": "proposed", "proposed:railway": "rail"},
+        "properties": {**PROPOSED_TRACK, "track": f"extra-{k}", "name": ex["name"]},
         "geometry": {"type": "LineString", "coordinates": coords}})
 
 # station: platforms, and the station area (the ORM-style blob) covering tracks and platforms
@@ -363,15 +367,18 @@ for pf in station.get("platforms", []):
         lo, hi = sorted((o + outward * gap, o + outward * (gap + pf["width"])))
     edges += [lo, hi]
     ring = [to_lonlat(x, y) for x, y in G.offset(seg, hi)] + [to_lonlat(x, y) for x, y in reversed(G.offset(seg, lo))]
-    features.append({"type": "Feature", "properties": {"crayon": "platform", "railway": "platform", "public_transport": "platform", "ref": pf["ref"], "name": f"Platform {pf['ref']}"},
+    features.append({"type": "Feature", "properties": {"layer": "standard_railway_platforms", "feature": "platform", "state": "proposed", "crayon": "platform", "ref": pf["ref"], "name": f"Platform {pf['ref']}"},
                      "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
 w_lo, w_hi = (min(edges) - 3, max(edges) + 3) if edges else (-station["width"] / 2, station["width"] / 2)
 ring = [to_lonlat(x, y) for x, y in G.offset(seg, w_hi)] + [to_lonlat(x, y) for x, y in reversed(G.offset(seg, w_lo))]
 props = {"feature": "station", "station": "rail", "state": "proposed", "name": station["name"], "label": station["name"],
          "localized_name": station["name"], "station_size": "normal", "crayon": "station"}
-features.append({"type": "Feature", "properties": props, "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
-features.append({"type": "Feature", "properties": props, "geometry": {"type": "Point", "coordinates": to_lonlat(ppts[i][0], ppts[i][1])}})
+features.append({"type": "Feature", "properties": {**props, "layer": "standard_railway_grouped_stations"}, "geometry": {"type": "Polygon", "coordinates": [ring + [ring[0]]]}})
+features.append({"type": "Feature", "properties": {**props, "layer": "standard_railway_text_stations"}, "geometry": {"type": "Point", "coordinates": to_lonlat(ppts[i][0], ppts[i][1])}})
 print(f"station at chainage {s:.0f} m of {station['on']}; track shifts through it: {_shifts}; {len(station.get('platforms', []))} platforms")
 
-json.dump({"type": "FeatureCollection", "features": features}, open("lirr_reroute.geojson", "w"), indent=1)
-print(len(features), "features written")
+# the existing tracks the proposal replaces, hidden under the overlay
+from replaced import replaced_ways
+hides = replaced_ways(to_xy)
+json.dump({"type": "FeatureCollection", "hides": hides, "features": features}, open("lirr_reroute.geojson", "w"), indent=1)
+print(len(features), "features written,", len(hides), "existing ways hidden")

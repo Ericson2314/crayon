@@ -1,11 +1,10 @@
 """Dev server that shows the crayon on top of an OpenRailwayMap instance.
 
-Serves this folder under /crayon/ and proxies everything else to the instance,
-patching its front page so that inject.js runs after the UI and adds the
-GeoJSON to the UI's own map (all of the UI's interaction keeps working).
-overlay.html is a bare-MapLibre alternative without the UI.
+Serves this folder under /crayon/ and proxies everything else to the instance, so the
+GeoJSON and the map share an origin; the map's own overlay support (`#overlay=<url>`)
+draws it, hides the replaced tracks and gives it hover and popups.
 
-    python3 serve_overlay.py http://10.233.2.2:8000   # then open http://localhost:8765/
+    python3 serve_overlay.py http://10.233.2.2:8000   # then open the URL it prints
 """
 import http.server, sys, urllib.request, urllib.error, os
 
@@ -34,8 +33,6 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 body = r.read(); status, headers = r.status, r.headers
         except urllib.error.HTTPError as e:
             body = e.read(); status, headers = e.code, e.headers
-        if self.path.split("?")[0].split("#")[0] in ("/", "/index.html") and status == 200:
-            body = body.replace(b"</body>", b'<script src="/crayon/inject.js" defer></script>\n</body>')
         self.send_response(status)
         for k, v in headers.items():
             if k.lower() in ("content-type", "cache-control", "content-encoding"): self.send_header(k, v)
@@ -43,5 +40,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     def log_message(self, *a): pass
 
-print(f"OpenRailwayMap with the crayon at http://localhost:{PORT}/ (map from {ORM}; bare overlay at /crayon/overlay.html)")
+import urllib.parse
+overlay = urllib.parse.quote(f"http://localhost:{PORT}/crayon/lirr_reroute.geojson", safe="")
+print(f"OpenRailwayMap (from {ORM}) with the crayon: http://localhost:{PORT}/#view=13/40.745/-73.9&overlay={overlay}")
 http.server.ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
