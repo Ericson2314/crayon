@@ -1,14 +1,22 @@
 # LIRR reroute sketch (Queens)
 
-Pipeline (run in order, all from this folder):
+Run from this folder (stdlib Python only):
 
-1. `python3 osm.py`        – traces the existing rail lines (CSXT, MLN, PWS, Harold, NYS) from 9099.png -> osm_tracks.npz
-2. `python3 bway.py`      – traces the Broadway subway line NW of the station -> bway_nw.npy  (edit seed coords if needed)
-3. `python3 osm_design2.py` – renders the alignment + station from spines.py over the map (UI patched from 9103.png) -> lirr_reroute_osm.png
-4. `python3 export_svg.py`  – same geometry as an editable SVG (embedded base PNG + vector paths) -> lirr_reroute.svg
+```
+python3 export_svg.py   # -> lirr_reroute.svg
+```
 
-The alignment itself is hand-drawn: `spines.py` holds the SVG path data for the two lines and the station rect,
-plus the shared styling. Edit `lirr_reroute.svg` in Inkscape, then paste the new `d` strings back into `spines.py`.
-Steps 1-2 (track tracing) are no longer needed for the outputs; they were used to draft the original alignment.
+- `spines.py` – the hand-drawn alignment (SVG path data for the two lines, the station rect,
+  styling) plus the map frame: two pixel/lat-lon anchors that fix rotation, scale and offset,
+  and a final view transform. Edit `lirr_reroute.svg` in Inkscape, then paste new `d` strings
+  or transforms back in here.
+- `osm_rail.json` – railway ways and stations from OpenStreetMap (Overpass export, ODbL).
+- `osm_svg.py` – renders that data as SVG following the OpenRailwayMap CartoCSS style
+  (colour/width by usage and service, white casings, black bridge casings, screened tunnels).
+  Each way is one editable path; casing/screen layers are locked `<use>` clones of it.
+- `export_svg.py` – assembles the basemap and the spines into `lirr_reroute.svg`.
 
-Deps: pillow numpy opencv-python scikit-image scipy (cairosvg optional, to rasterize the SVG).
+Legacy (the original draft, traced off a Railmap app screenshot): `9099.png`, `9103.png`,
+`osm.py`, `bway.py`, `osm_design2.py`, `osm_tracks.npz`, `bway_nw.npy`,
+`jackson-heights-lirr-crayon.svg`. These need numpy/opencv/scikit-image and are no longer
+part of the pipeline.

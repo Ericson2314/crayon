@@ -12,16 +12,12 @@ import math, re
 Y0, Y1 = 340, 2095          # crop of 9099.png that the SVG frame covers
 W, H = 1080, Y1 - Y0
 
-MAIN_D = ("m 863.25082,1421.3495 -44.41013,-34.5981 c -73.64847,-57.3764 -141.1839,-169.226 "
-          "-172.58343,-317.727 L 616.58371,928.68617 C 606.65188,881.71453 586.00396,841.48073 "
-          "541.52833,800.42925 L 503.25322,765.10092 C 454.11701,719.74766 383.04538,697.47246 "
-          "296.68749,697.13353 l -111.79708,-0.43878")
-PW_D = ("m 916.93771,1145.4747 -51.54015,7.4813 C 742.98828,1170.7242 657.56373,1076.4249 "
-        "631.54814,984.15599")
+MAIN_D = ("m 908.24753,1501.54391 -45.78258,-34.72991 c -75.92452,-57.59499 -145.54709,-169.87071 -177.91699,-318.93747 L 653.95736,1007.00365 C 643.71859,959.85306 622.43256,919.46598 576.58244,878.25811 L 537.12448,842.79518 C 486.46975,797.26914 413.20171,774.90907 324.17499,774.56886 l -115.25209,-0.44045")
+PW_D = ("m 963.59357,1224.61809 -53.13296,7.50980 C 784.26836,1249.96379 696.20383,1155.30523 669.38425,1062.68479")
 SPINES = {"lirr-main": MAIN_D, "lirr-pw": PW_D}
 
 # station box: (x, y, w, h) in the rect's own frame, then rotated about the origin
-STATION = dict(x=292.51187, y=1031.2037, w=30, h=90, angle=-17.473264)
+STATION = dict(x=304.17192, y=1116.97676, w=30.926, h=90.343, angle=-17.473264)
 
 # styling (shared by raster and SVG)
 RAIL_COLOR = "#c5ff00"; RAIL_WIDTH = 20
@@ -76,3 +72,36 @@ if __name__ == "__main__":
     for k, d in SPINES.items():
         p = flatten(d); print(k, len(p), "pts", "from", tuple(round(v) for v in p[0]), "to", tuple(round(v) for v in p[-1]))
     print("station corners", [tuple(round(v) for v in c) for c in station_box()])
+# Georeference of this frame, hand-fitted from two anchors: a pixel in the ORIGINAL 9099.png
+# screenshot (full 1080x2410 frame, before the Y0 crop) paired with the lat/lon of the thing it
+# shows. The map is a rotated Google Maps view, so the transform is rotation + scale + offset.
+# Adjust these two pairs to refine the fit.
+ANCHORS = [
+    ((478, 1256), (40.7456359, -73.9030518)),   # 61st Street-Woodside (7 train), where MLN crosses Roosevelt Ave
+    ((278, 400),  (40.7704417, -73.9176868)),   # Astoria Boulevard (N/W), 31st St at Astoria Blvd
+]
+
+def merc(lat, lon):
+    """lat/lon -> Web Mercator pixel coordinates at zoom 16"""
+    n = 256 * 2**16
+    x = (lon + 180) / 360 * n
+    y = (1 - math.log(math.tan(math.radians(lat)) + 1 / math.cos(math.radians(lat))) / math.pi) / 2 * n
+    return x, y
+
+def _frame():
+    (p0, g0), (p1, g1) = ANCHORS
+    m0, m1 = complex(*merc(*g0)), complex(*merc(*g1))
+    q0, q1 = complex(*p0), complex(*p1)
+    a = (q1 - q0) / (m1 - m0)          # rotation+scale as one complex factor
+    return a, q0 - a * m0
+FRAME_A, FRAME_B = _frame()
+FRAME_ZOOM = 16 + math.log2(abs(FRAME_A)); FRAME_ROT = math.degrees(math.atan2(FRAME_A.imag, FRAME_A.real))
+
+# Final view adjustment applied to everything (map and spines alike), in SVG-frame px:
+# x' = VIEW_SX*x + VIEW_TX, y' = VIEW_SY*y + VIEW_TY.  Hand-tuned in Inkscape by dragging the
+# whole drawing, then made uniform so the map keeps its true aspect ratio.
+VIEW_SX, VIEW_SY, VIEW_TX, VIEW_TY = 0.9790981, 0.9790981, -21.682839, 89.792042
+
+def geo_to_svg(lat, lon):
+    z = FRAME_A * complex(*merc(lat, lon)) + FRAME_B
+    return VIEW_SX * z.real + VIEW_TX, VIEW_SY * (z.imag - Y0) + VIEW_TY
