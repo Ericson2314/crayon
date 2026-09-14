@@ -191,10 +191,20 @@ for k, ex in enumerate(extras, 1):
         for (ax, ay), (bx, by) in zip(run, run[1:]):
             n = max(int(math.dist((ax, ay), (bx, by)) / G.STEP), 1)
             base += [(ax + (bx - ax) * t / n, ay + (by - ay) * t / n) for t in range(1, n + 1)]
-        line = tail(base, j["to_node"], j["to_way"])
+        line = tail(base, j["to_node"], j["to_way"], n_back=1 if j.get("at_node") else None)   # at_node: the curve begins at the node itself
         coords = [to_lonlat(x, y) for x, y in line]
     else:
-        coords = [list(q) for q in _osm.way_nodes(ex["along_way"])] if "along_way" in ex else ex["points"]
+        # existing ways chained end to end (each flipped as needed to meet the previous one),
+        # optionally only the part `between` two nodes
+        chain = []
+        for wid in ex["along_ways"]:
+            w = list(_osm.way_nodes(wid))
+            if chain and math.dist(to_xy(*chain[-1]), to_xy(*w[0])) > math.dist(to_xy(*chain[-1]), to_xy(*w[-1])): w.reverse()
+            chain += w[1:] if chain else w
+        if "between" in ex:
+            i, j = (min(range(len(chain)), key=lambda k: math.dist(to_xy(*chain[k]), to_xy(*n))) for n in ex["between"])
+            chain = chain[i:j + 1] if i <= j else chain[j:i + 1][::-1]
+        coords = [list(q) for q in chain]
     features.append({"type": "Feature",
         "properties": {"crayon": "track", "track": f"extra-{k}", "name": ex["name"], "railway": "proposed", "proposed:railway": "rail"},
         "geometry": {"type": "LineString", "coordinates": coords}})

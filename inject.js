@@ -2,8 +2,10 @@
 // lirr_reroute.geojson on the UI's own map (so search, hover, click and style
 // switching keep working) and hides the existing tracks listed in replaced.json.
 (() => {
+  // tile features are the ways cut into 10 km segments, with ids "<way id>-<segment>"
   let replaced = [];
-  fetch('/crayon/replaced.json').then(r => r.json()).then(j => { replaced = j.ways; whenReady(); });
+  fetch('/crayon/replaced.json').then(r => r.json()).then(j => {
+    replaced = j.ways.flatMap(w => [0, 1, 2, 3].map(k => `${w}-${k}`)); whenReady(); });
 
   const STATION_LAYERS = ['railway_grouped_stations', 'railway_grouped_stations_outline', 'railway_text_stations'];
   const PLATFORM_LAYERS = ['railway_platforms_polygon', 'railway_platforms_polygon_outline', 'railway_platforms_polygon_text'];
@@ -34,14 +36,18 @@
     }
   };
 
-  // hide the replaced tracks: extra condition on every layer drawing railway lines
+  // hide the replaced tracks: extra condition on every layer drawing railway lines. Which
+  // layers are done is remembered here (getStyle() returns copies), and setFilter itself
+  // fires styledata, so forgetting would loop forever.
+  const hidden = new Set();
+  map.on('style.load', () => hidden.clear());
   const hideReplaced = () => {
     if (!replaced.length) return;
     for (const layer of map.getStyle().layers) {
-      if (layer['source-layer'] !== 'railway_line_high' || layer.metadata?.crayonHidden) continue;
+      if (layer['source-layer'] !== 'railway_line_high' || hidden.has(layer.id)) continue;
       const cond = ['!', ['in', ['get', 'id'], ['literal', replaced]]];
       map.setFilter(layer.id, layer.filter ? ['all', layer.filter, cond] : cond);
-      layer.metadata = {...(layer.metadata || {}), crayonHidden: true};
+      hidden.add(layer.id);
     }
   };
 
