@@ -96,6 +96,9 @@ for name in order:
 
 # --- tails: at a through alignment's end tie, tracks with their own node leave the band on a
 #     curve + tangent onto their own way (the ladder into the existing tracks)
+# radii a tail tries, gentlest first; a gentler curve wins over a later start
+RADII = (3000.0, 2000.0, 1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0)
+
 def tail(points, node, way, spiral=40.0, n_back=None, leave=0.0):
     """replace the end of `points` (a track polyline in xy) with a reverse curve and a tangent
     that end exactly on `node` along `way`. The tail starts as late as possible (but at least
@@ -140,11 +143,11 @@ def tail(points, node, way, spiral=40.0, n_back=None, leave=0.0):
         return base, pts, along, R, nb
     best = None
     if n_back is not None:
-        for R in (1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0):
+        for R in RADII:
             best = attempt(n_back, R)
             if best: break
     else:
-        for R in (1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0):
+        for R in RADII:
             for nb in range(max(5, int(leave / G.STEP)), max_back + 1, 5):        # the latest start first, in 10 m steps
                 best = attempt(nb, R)
                 if best: break
@@ -251,7 +254,7 @@ def beside(points, node, way, guide_ways, spiral=40.0, leave=0.0):
             prev = (cand, along)
         return None
     best = None
-    for R in (1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0):
+    for R in RADII:
         for nb in range(max(5, int(leave / G.STEP)), max_back + 1, 5):
             best = attempt(nb, R)
             if best: break
