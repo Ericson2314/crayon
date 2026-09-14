@@ -28,12 +28,15 @@ alignments = {
         # export_geojson.py) onto their own tracks, the north pair further railroad-west
         # where the existing tracks have straightened. That set of tails is the ladder.
         "ties": {"end": {"tracks": {
-            4: {"way": 339978548, "node": [-73.9151695, 40.7503815]},  # the reference: the southern Main Line track
+            4: {"way": 339978534, "node": [-73.9151686, 40.7504217]},  # the reference: onto the MOW track at the bridge, which continues west as Grand Central Branch track D (terminal track 8 joins it; the bridge's bit of ML 4 goes)
             3: {"way": 1024878686, "node": [-73.9151521, 40.7505198], "tail": True},
             2: {"way": 1024878683, "node": [-73.9158936, 40.7506006], "tail": True},
             1: {"way": 1024878682, "node": [-73.9159036, 40.7506387], "tail": True},
-            5: {"way": 46746194, "report_only": True},                  # the Port Washington pair is interleaved here
-            6: {"way": 46746199, "report_only": True},
+            # the Port Washington pair onto the existing Port Washington routes across the
+            # bridges: track "2" north of everything, track "6" between the Main Line tracks,
+            # which track 5 reaches by crossing them at grade as the throat does today
+            6: {"way": 46746199, "node": [-73.9151079, 40.7508255], "tail": True},
+            5: {"way": 46746194, "node": [-73.9151446, 40.7505862], "tail": True},
         }}, "start": {"tracks": {
             1: {"way": 247950577, "node": [-73.8788293, 40.7320964]},   # the reference: ends on this node
             2: {"way": 247950574},                                       # the others: on their way, same slope
@@ -43,17 +46,20 @@ alignments = {
         "elements": [
             {"tangent": 170.377},
             {"curve": {"radius": -1500, "spiral": 200, "arc": 814.885}},   # onto the IBX/CSX corridor (fit.py: four tracks centred over the CSX track, parallel)
-            {"tangent": 278.960},                                          # over the IBX, through the Port Washington divergence (fit.py)
-            {"curve": {"radius": 2500, "spiral": 100, "arc": 133.267}},    # the gentle bend west onto the BQE once the six tracks are together (fit.py: arc = skew)
-            {"tangent": 280.000},                                          # through the station (fit.py: band centred over BQE+IBX, straight past the platform)
-            # From the station tangent one left-hand curve into Sunnyside Junction: off the
-            # corridor, over Broadway above the IND subway, and down the wedge between the
-            # NEC's Hell Gate approach and the existing LIRR tracks, onto those six tracks
-            # (four Main Line, two Port Washington) where they enter Harold, so Harold
-            # interlocking itself stays as it is. fit.py solves the radius (the arc follows
-            # from the bearings) so the line lands on the tie, and the final tangent's length.
-            {"curve": {"radius": 895.351, "spiral": 150, "arc": 972.549}},     # into the junction (fit.py: radius and arc)
-            {"tangent": 601.025},                                          # onto the existing tracks (fit.py: length to the tie)
+            {"tangent": 278.966},                                          # over the IBX, through the Port Washington divergence (fit.py)
+            {"curve": {"radius": 2500, "spiral": 100, "arc": 133.268}},    # the gentle bend west onto the BQE once the six tracks are together (fit.py: arc = skew)
+            {"tangent": 339.306},                                          # through the station (fit.py: band centred over BQE+IBX, straight past the platform)
+            # From the station tangent: a curve up onto Broadway's line (above the IND
+            # subway), a straight along it, then a curve down the wedge between the NEC's
+            # Hell Gate approach and the existing LIRR tracks into Sunnyside Junction, onto
+            # the existing six tracks where they cross onto the Harold bridges, so Harold
+            # interlocking itself stays as it is. fit.py lengthens the station tangent so
+            # the first curve lands on the IND line, solves the Broadway straight so the
+            # second curve lands on the junction tie, and the final tangent to the node.
+            {"curve": {"radius": 347.680, "spiral": 100, "arc": 82.907}},     # up to Broadway (fit.py: arc from the bearings)
+            {"tangent": 327.619},                                          # along Broadway, above the IND subway (fit.py)
+            {"curve": {"radius": 600.000, "spiral": 100, "arc": 336.245}},     # down into the junction (fit.py: arc from the bearings)
+            {"tangent": 648.112},                                          # onto the existing tracks (fit.py: length to the tie)
         ],
     },
     # Port Washington connection: two tracks of its own (5 and 6, east of the
@@ -65,7 +71,7 @@ alignments = {
         "diverges_from": {
             "alignment": "lirr-main",
             "near": [-73.8935751, 40.7447774],         # where the connection leaves the main alignment
-            "at": 1664.917,   # exact divergence chainage, metres (fit.py)
+            "at": 1664.910,   # exact divergence chainage, metres (fit.py)
             "tracks": 2,                          # its own tracks, numbered after the main line's
             "side": "east",                       # beside the main line's easternmost track
             "reverse": True,
@@ -111,5 +117,13 @@ station = {
     # the bend's angle (the station's skew) is whatever centres the band: fit.py reports it
     "tangent_margin": 20,
 }
+
+# Loose pieces of new track that are not part of an alignment: fix-ups in the
+# existing throat. Each is drawn as proposed track, either along an existing OSM
+# way's nodes (an upgraded alignment) or as a short polyline of lon/lat points.
+extras = [
+    {"name": "MOW alignment becomes Grand Central Branch track D's through track", "along_way": 1024878681},
+    {"name": "terminal track 8 joins D at the bridge", "points": [[-73.9158102, 40.7502706], [-73.9155326, 40.7503555]]},
+]
 
 track_spacing = 3.95  # metres between track centres, as measured between the Main Line tracks (13 ft)

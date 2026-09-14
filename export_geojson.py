@@ -2,7 +2,7 @@
 a report of the curve radii. Output: lirr_reroute.geojson."""
 import json, math
 import geometry as G
-from alignment import alignments, station, track_spacing
+from alignment import alignments, station, track_spacing, extras
 
 # local metres around the first alignment's start (fine at this scale)
 LON0, LAT0 = alignments["lirr-main"]["start"]
@@ -154,7 +154,9 @@ for which, tie in alignments[main_name].get("ties", {}).items():
         owner = main_name if n <= alignments[main_name]["tracks"] else next(b for b in alignments if b != main_name)
         lines = tracks[owner]
         for idx, (num, line) in enumerate(lines):
-            if num == n: lines[idx] = (num, tail(line, t["node"], t["way"]))
+            if num != n: continue
+            if owner == main_name: lines[idx] = (num, tail(line, t["node"], t["way"]))
+            else: lines[idx] = (num, tail(line[::-1], t["node"], t["way"])[::-1])   # a connection's track runs the other way
 
 features = []
 for name, lines in tracks.items():
@@ -162,6 +164,14 @@ for name, lines in tracks.items():
         features.append({"type": "Feature",
             "properties": {"crayon": "track", "alignment": name, "track": n, "railway": "proposed", "proposed:railway": "rail", "gauge": "1435", "electrified": "rail"},
             "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in (line[::2] if len(line) % 2 else line[::2] + line[-1:])]}})
+
+# loose fix-up pieces in the existing throat
+import osmdata as _osm
+for k, ex in enumerate(extras, 1):
+    coords = [list(q) for q in _osm.way_nodes(ex["along_way"])] if "along_way" in ex else ex["points"]
+    features.append({"type": "Feature",
+        "properties": {"crayon": "track", "track": f"extra-{k}", "name": ex["name"], "railway": "proposed", "proposed:railway": "rail"},
+        "geometry": {"type": "LineString", "coordinates": coords}})
 
 # station: platforms, and the station area (the ORM-style blob) covering tracks and platforms
 ppts = traced[station["on"]]; main = alignments[station["on"]]

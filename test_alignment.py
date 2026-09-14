@@ -24,8 +24,8 @@ def nearest_on_way(way_id, p):
 
 g = json.load(open("lirr_reroute.geojson"))
 # tracks are numbered across alignments (a connection's tracks run beside its parent's), so index by number
-tracks = {f["properties"]["track"]: f["geometry"]["coordinates"] for f in g["features"] if f["properties"].get("crayon") == "track"}
-owner = {f["properties"]["track"]: f["properties"]["alignment"] for f in g["features"] if f["properties"].get("crayon") == "track"}
+tracks = {f["properties"]["track"]: f["geometry"]["coordinates"] for f in g["features"] if f["properties"].get("crayon") == "track" and "alignment" in f["properties"]}
+owner = {f["properties"]["track"]: f["properties"]["alignment"] for f in g["features"] if f["properties"].get("crayon") == "track" and "alignment" in f["properties"]}
 failures = 0
 for name, a in alignments.items():
     for which, tie in a.get("ties", {}).items():
