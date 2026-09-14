@@ -12,9 +12,14 @@ alignments = {
     # LIRR Main Line reroute: from the Main Line east of Woodside, north along
     # the CSX Fremont Secondary, then west into Harold interlocking.
     "lirr-main": {
-        "start": [-73.878712, 40.731969],   # lon, lat on the Main Line
-        "bearing": 296.3,
+        # start point and bearing: set by fit.py from the tie below
+        "start": [-73.8788644, 40.7320419],
+        "bearing": 296.0383,
         "tracks": 4,
+        # ties: where our tracks join existing OSM tracks exactly (way id and node);
+        # fit.py makes the tangent collinear with the way and end on the node,
+        # test_alignment.py checks it
+        "ties": {"start": {"track": 1, "way": 247950577, "node": [-73.8788293, 40.7320964]}},
         "elements": [
             {"tangent": 200},
             {"curve": {"radius": -1500, "spiral": 200, "arc": 813}},   # onto the CSX corridor
@@ -34,14 +39,16 @@ alignments = {
     "lirr-pw": {
         "diverges_from": {
             "alignment": "lirr-main",
-            "near": [-73.893466, 40.74495],         # where the connection leaves the main alignment
+            "near": [-73.8935751, 40.7447774],         # where the connection leaves the main alignment
+            "at": 1953.516,   # exact divergence chainage, metres (fit.py)
             "tracks": 2,                          # its own tracks, numbered after the main line's
             "side": "east",                       # beside the main line's easternmost track
             "reverse": True,
         },
+        "ties": {"end": {"track": 5, "way": 827506838, "node": [-73.878121, 40.7417884]}},
         "elements": [
-            {"curve": {"radius": 800, "spiral": 100, "arc": 1095}},
-            {"tangent": 200},
+            {"curve": {"radius": 800, "spiral": 100, "arc": 1103.097}},
+            {"tangent": 239.789},   # length set by fit.py so track 5 ends on the tie node
         ],
     },
 }

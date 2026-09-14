@@ -9,7 +9,7 @@ LON0, LAT0 = alignments["lirr-main"]["start"]
 M_LAT = 111320.0
 M_LON = 111320.0 * math.cos(math.radians(LAT0))
 to_xy = lambda lon, lat: ((lon - LON0) * M_LON, (lat - LAT0) * M_LAT)
-to_lonlat = lambda x, y: [round(LON0 + x / M_LON, 6), round(LAT0 + y / M_LAT, 6)]
+to_lonlat = lambda x, y: [round(LON0 + x / M_LON, 8), round(LAT0 + y / M_LAT, 8)]   # 8 decimals: ~1 mm
 
 def offsets(count):
     return [(i - (count - 1) / 2) * track_spacing for i in range(count)]
@@ -25,8 +25,10 @@ for name in order:
         tracks[name] = [(n + 1, G.offset(pts, d)) for n, d in enumerate(offsets(a["tracks"]))]
     else:
         div = a["diverges_from"]; parent = alignments[div["alignment"]]; ppts = traced[div["alignment"]]
-        s, i = G.chainage_of(ppts, to_xy(*div["near"]))
-        x, y, bearing, _ = ppts[i]
+        # divergence chainage: exact ("at", written by fit.py) or the nearest point to "near"
+        s = div["at"] if "at" in div else G.chainage_of(ppts, to_xy(*div["near"]))[0]
+        i = int(round(s / G.STEP))
+        x, y, bearing = G.point_at(ppts, s)
         if div.get("reverse"): bearing = (bearing + 180) % 360
         pts = G.trace((x, y), bearing, a["elements"])
         traced[name] = pts

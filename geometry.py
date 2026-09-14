@@ -51,3 +51,11 @@ def chainage_of(points, xy):
 
 def min_radius(elements):
     return min((abs(el["curve"]["radius"]) for el in elements if "curve" in el), default=float("inf"))
+
+def point_at(points, s):
+    """(x, y, bearing) at exact chainage s, interpolated between traced points"""
+    s = max(0.0, min(s, (len(points) - 1) * STEP))
+    i = min(int(s / STEP), len(points) - 2); f = s / STEP - i
+    (x0, y0, b0, _), (x1, y1, b1, _) = points[i], points[i + 1]
+    db = (b1 - b0 + 180) % 360 - 180
+    return x0 + f * (x1 - x0), y0 + f * (y1 - y0), (b0 + f * db) % 360

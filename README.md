@@ -8,6 +8,13 @@ connection to the Port Washington Branch. Drawn on top of OpenRailwayMap data.
   and bearing, then tangents and spiral–arc–spiral curves with radii and lengths),
   the branch as a divergence from the main alignment, and the station.
 - `geometry.py` – integrates that into polylines (Euler spirals by curvature).
+- `fit.py` – makes the alignment's *ties* hold: each tie names an OSM way and node that one
+  of our tracks must join exactly (Main Line at the start, Port Washington Branch at the
+  branch end); the fitter sets the start point/bearing and solves the branch's divergence
+  chainage, arc and final tangent so the track is collinear with the way and ends on the node.
+- `test_alignment.py` – the smoke test: at every tie, end point on the OSM node (1 cm) and
+  final slope equal to the way's (0.01°). Run `fit.py`, `export_geojson.py`, then this.
+- `osmdata.py` – access to `osm_rail.json` for the above.
 - `export_geojson.py` – renders `lirr_reroute.geojson` (WGS84): one way per track
   (four on the main line, the connection's two through the six-track station, merging
   north of it), the station in the form the OpenRailwayMap style draws stations, and
