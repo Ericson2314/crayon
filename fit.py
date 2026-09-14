@@ -6,7 +6,7 @@ reference track runs along the named OSM way and ends exactly on its node.
   arc so the final tangent is collinear with the way, then sets the tangent
   length to land on the node.
 Rewrites alignment.py in place. Run, then export_geojson.py, then test_alignment.py."""
-import math, re, copy
+import json, math, re, copy
 import geometry as G
 import osmdata
 from alignment import alignments, track_spacing
@@ -62,55 +62,203 @@ for name, a in alignments.items():
     a["start"] = [lon, lat]; a["bearing"] = brg
     print(f"{name} start: track {tie['track']} on way {tie['way']} node, bearing {brg:.4f}°")
 
-# --- end ties on diverging alignments: solve (divergence chainage, arc), then the tangent length
-for name, a in alignments.items():
-    tie = a.get("ties", {}).get("end")
-    if not tie or "diverges_from" not in a: continue
-    tie = reference(tie)
-    div = a["diverges_from"]; parent = alignments[div["alignment"]]
-    ppts = G.trace(to_xy(*parent["start"]), parent["bearing"], parent["elements"])
-    d = track_offset(name, tie["track"])
-    nx, ny = to_xy(*tie["node"])
-    def trace_for(s, arc):
-        x, y, b = G.point_at(ppts, s)
-        if div.get("reverse"): b = (b + 180) % 360
-        els = copy.deepcopy(a["elements"]); els[0]["curve"]["arc"] = arc
-        return G.trace((x, y), b, els)
-    def error(s, arc):
-        pts = trace_for(s, arc); x, y, brg, _ = pts[-1]
-        wb = way_direction_at(tie["way"], tie["node"], brg, "end")
-        theta = math.radians(90 - brg)
-        tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)     # reference track end
-        ux, uy = math.cos(theta), math.sin(theta)                     # travel direction
-        lateral = -(nx - tx) * uy + (ny - ty) * ux                    # node's offset left of the track line
-        return (brg - wb + 180) % 360 - 180, lateral
-    s0 = div["at"] if "at" in div else G.chainage_of(ppts, to_xy(*div["near"]))[0]
-    vals = [s0, a["elements"][0]["curve"]["arc"]]
-    for it in range(30):
-        e0 = error(*vals); J = []
+# --- the station: the band centred over the combined corridor, on straight track ------------
+def newton2(err, vals, steps, bounds, label):
+    for it in range(40):
+        e0 = err(vals); J = []
         for k in range(2):
-            v2 = list(vals); v2[k] += 10.0; e = error(*v2); J.append([(e[0] - e0[0]) / 10, (e[1] - e0[1]) / 10])
-        det = J[0][0] * J[1][1] - J[0][1] * J[1][0]
-        d0 = (-e0[0] * J[1][1] + e0[1] * J[1][0]) / det; d1 = (-J[0][0] * e0[1] + J[0][1] * e0[0]) / det
-        damp = max(1.0, abs(d0) / 100, abs(d1) / 100); vals = [vals[0] + d0 / damp, vals[1] + d1 / damp]
-        if abs(e0[0]) < 1e-6 and abs(e0[1]) < 1e-4: break
-    e = error(*vals)
-    # tangent length: from the end of the curve, along the (now collinear) way, to the node
-    els = copy.deepcopy(a["elements"]); els[0]["curve"]["arc"] = vals[1]
-    pts = trace_for(vals[0], vals[1]); x, y, brg, _ = pts[-1]
-    theta = math.radians(90 - brg); ux, uy = math.cos(theta), math.sin(theta)
-    tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)
-    along = (nx - tx) * ux + (ny - ty) * uy
-    tangent = a["elements"][-1]["tangent"] + along
-    block_start = src.index(f'"{name}": {{')
-    block = src[block_start:]
-    if '"at":' in block[:block.index('"elements"')]:
-        block = re.sub(r'("at": )[\d.]+', rf'\g<1>{vals[0]:.3f}', block, count=1)
-    else:
-        block = re.sub(r'(\n(\s*)"near": \[[^\]]*\],[^\n]*)', rf'\1\n\2"at": {vals[0]:.3f},   # exact divergence chainage, metres (fit.py)', block, count=1)
-    block = re.sub(r'("arc": )[\d.]+', rf'\g<1>{vals[1]:.3f}', block, count=1)
-    block = re.sub(r'("tangent": )[\d.]+', rf'\g<1>{tangent:.3f}', block, count=1)
-    src = src[:block_start] + block
-    print(f"{name} end: diverge at {vals[0]:.1f} m, arc {vals[1]:.3f} m, tangent {tangent:.3f} m -> residual bearing {e[0]:.2e}°, lateral {e[1]:.2e} m")
+            v2 = list(vals); v2[k] += steps[k]; e = err(v2); J.append([(e[0]-e0[0])/steps[k], (e[1]-e0[1])/steps[k]])
+        det = J[0][0]*J[1][1] - J[0][1]*J[1][0]
+        if abs(det) < 1e-14: break
+        d0 = (-e0[0]*J[1][1] + e0[1]*J[1][0]) / det; d1 = (-J[0][0]*e0[1] + J[0][1]*e0[0]) / det
+        damp = max(1.0, abs(d0) / (20*steps[0]), abs(d1) / (20*steps[1]))
+        vals = [max(bounds[k][0], min(bounds[k][1], vals[k] + [d0, d1][k] / damp)) for k in range(2)]
+        if abs(e0[0]) < 1e-7 and abs(e0[1]) < 1e-5: break
+    e = err(vals); print(f"{label}: {[round(v, 3) for v in vals]} -> residual {e[0]:.2e}, {e[1]:.2e}"); return vals
 
+def way_segments(way_id):
+    pts = [to_xy(*p) for p in osmdata.way_nodes(way_id)]; return list(zip(pts, pts[1:]))
+
+def nearest_on(segs, x, y):
+    """(point, bearing) of the nearest point on the segments"""
+    best = (1e18, None, None)
+    for a, b in segs:
+        dx, dy = b[0]-a[0], b[1]-a[1]; L = math.hypot(dx, dy)
+        t = max(0, min(1, ((x-a[0])*dx + (y-a[1])*dy) / (L*L))); q = (a[0]+t*dx, a[1]+t*dy); d = math.dist((x, y), q)
+        if d < best[0]: best = (d, q, math.degrees(math.atan2(dx, dy)) % 360)
+    return best[1], best[2]
+
+def lateral(x, y, brg, q):
+    theta = math.radians(90 - brg); ux, uy = math.cos(theta), math.sin(theta)
+    return -(q[0]-x)*uy + (q[1]-y)*ux      # > 0: q is to our left
+
+# --- end ties on diverging alignments: solve (divergence chainage, arc), then the tangent length
+def fit_end_ties():
+  global src
+  for name, a in alignments.items():
+      tie = a.get("ties", {}).get("end")
+      if not tie or "diverges_from" not in a: continue
+      tie = reference(tie)
+      div = a["diverges_from"]; parent = alignments[div["alignment"]]
+      ppts = G.trace(to_xy(*parent["start"]), parent["bearing"], parent["elements"])
+      d = track_offset(name, tie["track"])
+      nx, ny = to_xy(*tie["node"])
+      def trace_for(s, arc):
+          x, y, b = G.point_at(ppts, s)
+          if div.get("reverse"): b = (b + 180) % 360
+          els = copy.deepcopy(a["elements"]); els[0]["curve"]["arc"] = arc
+          return G.trace((x, y), b, els)
+      def error(s, arc):
+          pts = trace_for(s, arc); x, y, brg, _ = pts[-1]
+          wb = way_direction_at(tie["way"], tie["node"], brg, "end")
+          theta = math.radians(90 - brg)
+          tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)     # reference track end
+          ux, uy = math.cos(theta), math.sin(theta)                     # travel direction
+          lateral = -(nx - tx) * uy + (ny - ty) * ux                    # node's offset left of the track line
+          return (brg - wb + 180) % 360 - 180, lateral
+      s0 = div["at"] if "at" in div else G.chainage_of(ppts, to_xy(*div["near"]))[0]
+      vals = [s0, a["elements"][0]["curve"]["arc"]]
+      for it in range(30):
+          e0 = error(*vals); J = []
+          for k in range(2):
+              v2 = list(vals); v2[k] += 10.0; e = error(*v2); J.append([(e[0] - e0[0]) / 10, (e[1] - e0[1]) / 10])
+          det = J[0][0] * J[1][1] - J[0][1] * J[1][0]
+          d0 = (-e0[0] * J[1][1] + e0[1] * J[1][0]) / det; d1 = (-J[0][0] * e0[1] + J[0][1] * e0[0]) / det
+          damp = max(1.0, abs(d0) / 100, abs(d1) / 100); vals = [vals[0] + d0 / damp, vals[1] + d1 / damp]
+          if abs(e0[0]) < 1e-6 and abs(e0[1]) < 1e-4: break
+      e = error(*vals)
+      div["at"] = vals[0]; a["elements"][0]["curve"]["arc"] = vals[1]   # keep the in-memory model current too
+      # tangent length: from the end of the curve, along the (now collinear) way, to the node
+      els = copy.deepcopy(a["elements"]); els[0]["curve"]["arc"] = vals[1]
+      pts = trace_for(vals[0], vals[1]); x, y, brg, _ = pts[-1]
+      theta = math.radians(90 - brg); ux, uy = math.cos(theta), math.sin(theta)
+      tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)
+      along = (nx - tx) * ux + (ny - ty) * uy
+      tangent = a["elements"][-1]["tangent"] + along
+      block_start = src.index(f'"{name}": {{')
+      block = src[block_start:]
+      if '"at":' in block[:block.index('"elements"')]:
+          block = re.sub(r'("at": )[\d.]+', rf'\g<1>{vals[0]:.3f}', block, count=1)
+      else:
+          block = re.sub(r'(\n(\s*)"near": \[[^\]]*\],[^\n]*)', rf'\1\n\2"at": {vals[0]:.3f},   # exact divergence chainage, metres (fit.py)', block, count=1)
+      block = re.sub(r'("arc": )[\d.]+', rf'\g<1>{vals[1]:.3f}', block, count=1)
+      block = re.sub(r'("tangent": )[\d.]+', rf'\g<1>{tangent:.3f}', block, count=1)
+      src = src[:block_start] + block
+      print(f"{name} end: diverge at {vals[0]:.1f} m, arc {vals[1]:.3f} m, tangent {tangent:.3f} m -> residual bearing {e[0]:.2e}°, lateral {e[1]:.2e} m")
+
+from alignment import station
+def fit_station():
+  global src
+  if "over" in station:
+      a = alignments[station["on"]]; E = a["elements"]
+      csx = way_segments(station["over"]["way"])
+      roads = json.load(open("osm_roads.json"))["elements"]
+      bqe = [seg for el in roads if el["type"] == "way" and el["tags"].get("name") == station["over"]["road"]
+             for seg in zip([to_xy(p["lon"], p["lat"]) for p in el["geometry"]], [to_xy(p["lon"], p["lat"]) for p in el["geometry"]][1:])]
+      extra = station["over"]["tracks"] - a["tracks"]
+      band_offset = -extra / 2 * track_spacing        # the six-track centre is right (east) of the main line's centre
+      branch = next(b for b in alignments.values() if b.get("diverges_from", {}).get("alignment") == station["on"])
+      div = branch["diverges_from"]
+      def corridor_at(x, y, brg):
+          """centre of the combined corridor (CSX track and BQE median) and the CSX bearing"""
+          qc, bc = nearest_on(csx, x, y)
+          near2 = sorted(((math.dist((x, y), q), q) for q, _ in (nearest_on([sg], x, y) for sg in bqe)))[:2]
+          qb = ((near2[0][1][0] + near2[1][1][0]) / 2, (near2[0][1][1] + near2[1][1][1]) / 2)
+          if abs((bc - brg + 180) % 360 - 180) > 90: bc = (bc + 180) % 360
+          return ((qc[0] + qb[0]) / 2, (qc[1] + qb[1]) / 2), qc, bc
+      def bisect(f, lo, hi):
+          flo, fhi = f(lo), f(hi)
+          if flo * fhi > 0: return None
+          for _ in range(60):
+              mid = (lo + hi) / 2; fm = f(mid)
+              if flo * fm <= 0: hi, fhi = mid, fm
+              else: lo, flo = mid, fm
+          return (lo + hi) / 2
+      def trace_with(**over):
+          els = copy.deepcopy(E)
+          for k, v in over.items():
+              i, key = k.split("_", 1)
+              if key == "arc" or key == "radius": els[int(i)]["curve"][key] = v
+              else: els[int(i)][key] = v
+          return G.trace(to_xy(*a["start"]), a["bearing"], els)
+      c1 = E[1]["curve"]; ls1 = c1["spiral"]; R1 = c1["radius"]
+      # --- 1) the first curve: four tracks centred over the CSX track and parallel to it at the divergence
+      def arc1_for(target): return math.radians(abs((a["bearing"] - target + 180) % 360 - 180)) * abs(R1) - ls1
+      t1, arc1 = E[0]["tangent"], c1["arc"]
+      for it in range(6):
+          pts = trace_with(**{"0_tangent": t1, "1_arc": arc1, "2_tangent": 3000.0})
+          s_div = div["at"] if "at" in div else G.chainage_of(pts, to_xy(*div["near"]))[0]; x, y, brg = G.point_at(pts, s_div)
+          _, qc, cb = corridor_at(x, y, brg)
+          arc1 = arc1_for(cb)
+          def lat1(t):
+              pts = trace_with(**{"0_tangent": t, "1_arc": arc1, "2_tangent": 3000.0})
+              x, y, brg = G.point_at(pts, s_div)
+              return lateral(x, y, brg, corridor_at(x, y, brg)[1])
+          t1 = bisect(lat1, 20.0, 2000.0)
+          assert t1 is not None, "no first tangent length puts the four tracks over the CSX track"
+      pts = trace_with(**{"0_tangent": t1, "1_arc": arc1, "2_tangent": 3000.0})
+      x, y, brg = G.point_at(pts, s_div)
+      print(f"first curve: tangent {t1:.3f} m, arc {arc1:.3f} m -> over the CSX at the divergence (chainage {s_div:.0f} m), bearing {brg:.3f}° = CSX {cb:.3f}°")
+      # --- 2) the bend: starts `bend_after_divergence` past the divergence, turns by the skew
+      s_curve1_end = t1 + 2 * ls1 + arc1
+      t2 = s_div + station["bend_after_divergence"] - s_curve1_end
+      assert t2 > 0, "the bend would start before the first curve ends"
+      c2 = E[3]["curve"]
+      # --- 3) the station tangent: its length so that the platform is straight, and the band is
+      #        centred over the combined corridor at the station centre, which depends on the
+      #        chainage where the station centre falls: so choose the bend radius? No: the bend
+      #        angle is fixed by the skew and its position by t2, so the band's lateral position at
+      #        the station is what it is; report it, and let bend_after_divergence tune it.
+      def station_state(arc2, t4=3000.0):
+          pts = trace_with(**{"0_tangent": t1, "1_arc": arc1, "2_tangent": t2, "3_arc": arc2, "4_tangent": t4})
+          s_st, _ = G.chainage_of(pts, to_xy(*station["near"])); return pts, s_st, G.point_at(pts, s_st)
+      # the bend's arc (its angle) so that the six-track centre is over the combined corridor at the station centre
+      def lat_station(arc2):
+          pts, s_st, (x, y, brg) = station_state(arc2)
+          centre, _, _ = corridor_at(x, y, brg)
+          return lateral(x, y, brg, centre) - band_offset
+      arc2 = bisect(lat_station, 1.0, 1500.0)
+      assert arc2 is not None, "no bend angle up to (1500 m + spirals)/R centres the band at the station"
+      pts, s_st, (x, y, brg) = station_state(arc2)
+      centre, qc, cb = corridor_at(x, y, brg)
+      off = lateral(x, y, brg, centre) - band_offset
+      s_tan4 = s_curve1_end + t2 + 2 * c2["spiral"] + arc2
+      t4 = (s_st + station["length"] / 2 + station["tangent_margin"]) - s_tan4
+      if t4 < station["length"] + 2 * station["tangent_margin"]:
+          shortfall = station["length"] + 2 * station["tangent_margin"] - t4
+          print(f"NOTE: the platform does not fit between the bend and the station centre: it needs the station centre {shortfall:.0f} m further north (bend ends at chainage {s_tan4:.0f} m)")
+          t4 = station["length"] + 2 * station["tangent_margin"]
+      print(f"bend: R {c2['radius']} m, arc {arc2:.3f} m starting at chainage {s_curve1_end + t2:.0f} m; station at {s_st:.0f} m, bearing {brg:.3f}° (skew {((brg - cb + 180) % 360 - 180):+.2f}°); "
+            f"combined-corridor centre is {off:+.2f} m left of the six-track centre")
+      E[0]["tangent"], c1["arc"], E[2]["tangent"], c2["arc"], E[4]["tangent"] = t1, arc1, t2, arc2, t4
+      # --- 4) the Broadway curve: radius and arc so the Broadway tangent lies on the IND line
+      ind = [seg for wid, el in osmdata.ways.items() if el.get("tags", {}).get("railway") == "subway" and "Queens Boulevard" in el["tags"].get("name", "") for seg in way_segments(wid)]
+      def err5(v):
+          pts = trace_with(**{"5_radius": 1000.0 / v[0], "5_arc": v[1]})[: int((sum_len := 0) or 0) or None]
+          els = copy.deepcopy(E); els[5]["curve"]["radius"] = 1000.0 / v[0]; els[5]["curve"]["arc"] = v[1]
+          pts = G.trace(to_xy(*a["start"]), a["bearing"], els[:7]); x, y, brg, _ = pts[-1]
+          q, wb = nearest_on(ind, x, y)
+          if abs((wb - brg + 180) % 360 - 180) > 90: wb = (wb + 180) % 360
+          return (brg - wb + 180) % 360 - 180, lateral(x, y, brg, q)
+      k5, arc5 = newton2(err5, [1000.0 / E[5]["curve"]["radius"], E[5]["curve"]["arc"]], [0.05, 10.0], [(0.3, 5.0), (20, 3000)],
+                         "Broadway curve (1/km, arc) so the Broadway tangent lies on the IND line")
+      E[5]["curve"]["radius"], E[5]["curve"]["arc"] = 1000.0 / k5, arc5
+      print(f"Broadway curve radius {1000.0/k5:.0f} m")
+      # --- write the numbers back, element by element (each has its own comment marker)
+      def setnum(pattern, value):
+          global src
+          src, n = re.subn(pattern, lambda m: m.group(1) + f"{value:.3f}" + m.group(2), src, count=1)
+          assert n == 1, pattern
+      setnum(r'(\{"tangent": )[\d.]+(\},\s*\n\s*\{"curve": \{"radius": [-\d.]+, "spiral": 200)', t1)
+      setnum(r'("spiral": 200, "arc": )[\d.]+(\}\},\s*# onto the IBX)', arc1)
+      setnum(r'(\{"tangent": )[\d.]+(\},\s*# over the IBX)', t2)
+      setnum(r'("arc": )[\d.]+(\}\},\s*# the gentle bend)', arc2)
+      setnum(r'(\{"tangent": )[\d.]+(\},\s*# through the station)', t4)
+      setnum(r'("radius": )[-\d.]+(, "spiral": 100, "arc": [\d.]+\}\},\s*# up to Broadway)', 1000.0 / k5)
+      setnum(r'("spiral": 100, "arc": )[\d.]+(\}\},\s*# up to Broadway)', arc5)
+
+
+fit_end_ties()        # the branch, against the current main line
+fit_station()         # the corridor, bend, station and Broadway, given where the branch diverges
+fit_end_ties()        # the branch again, against the final main line
 open("alignment.py", "w").write(src)

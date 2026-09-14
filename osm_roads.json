@@ -1,0 +1,2550 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-14T06:31:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 25355690,
+  "bounds": {
+    "minlat": 40.7363810,
+    "minlon": -73.9088674,
+    "maxlat": 40.7380941,
+    "maxlon": -73.9038125
+  },
+  "geometry": [
+    { "lat": 40.7363810, "lon": -73.9088674 },
+    { "lat": 40.7364311, "lon": -73.9084676 },
+    { "lat": 40.7364518, "lon": -73.9083170 },
+    { "lat": 40.7364778, "lon": -73.9081641 },
+    { "lat": 40.7365050, "lon": -73.9080084 },
+    { "lat": 40.7365283, "lon": -73.9078931 },
+    { "lat": 40.7365565, "lon": -73.9077540 },
+    { "lat": 40.7365869, "lon": -73.9076230 },
+    { "lat": 40.7366202, "lon": -73.9074853 },
+    { "lat": 40.7366534, "lon": -73.9073535 },
+    { "lat": 40.7366912, "lon": -73.9072181 },
+    { "lat": 40.7367295, "lon": -73.9070875 },
+    { "lat": 40.7367724, "lon": -73.9069521 },
+    { "lat": 40.7368153, "lon": -73.9068206 },
+    { "lat": 40.7368570, "lon": -73.9066979 },
+    { "lat": 40.7369062, "lon": -73.9065665 },
+    { "lat": 40.7369553, "lon": -73.9064419 },
+    { "lat": 40.7370055, "lon": -73.9063192 },
+    { "lat": 40.7370596, "lon": -73.9061919 },
+    { "lat": 40.7376642, "lon": -73.9048341 },
+    { "lat": 40.7377688, "lon": -73.9046008 },
+    { "lat": 40.7378804, "lon": -73.9043451 },
+    { "lat": 40.7379863, "lon": -73.9040892 },
+    { "lat": 40.7380777, "lon": -73.9038573 },
+    { "lat": 40.7380941, "lon": -73.9038125 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 40097832,
+  "bounds": {
+    "minlat": 40.7549887,
+    "minlon": -73.8996637,
+    "maxlat": 40.7569199,
+    "maxlon": -73.8989653
+  },
+  "geometry": [
+    { "lat": 40.7549887, "lon": -73.8989653 },
+    { "lat": 40.7550538, "lon": -73.8989965 },
+    { "lat": 40.7552937, "lon": -73.8991080 },
+    { "lat": 40.7553531, "lon": -73.8991349 },
+    { "lat": 40.7554596, "lon": -73.8991829 },
+    { "lat": 40.7555595, "lon": -73.8992254 },
+    { "lat": 40.7556644, "lon": -73.8992681 },
+    { "lat": 40.7557683, "lon": -73.8993087 },
+    { "lat": 40.7558749, "lon": -73.8993505 },
+    { "lat": 40.7559737, "lon": -73.8993864 },
+    { "lat": 40.7560808, "lon": -73.8994254 },
+    { "lat": 40.7561930, "lon": -73.8994625 },
+    { "lat": 40.7563002, "lon": -73.8994970 },
+    { "lat": 40.7564076, "lon": -73.8995290 },
+    { "lat": 40.7565615, "lon": -73.8995722 },
+    { "lat": 40.7567693, "lon": -73.8996275 },
+    { "lat": 40.7569199, "lon": -73.8996637 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "destination": "La Guardia Airport",
+    "destination:street": "Grand Central Parkway East",
+    "hgv": "designated",
+    "highway": "motorway",
+    "junction:ref": "42",
+    "lanes": "2",
+    "layer": "2",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 40098045,
+  "bounds": {
+    "minlat": 40.7490611,
+    "minlon": -73.8970600,
+    "maxlat": 40.7502939,
+    "maxlon": -73.8963857
+  },
+  "geometry": [
+    { "lat": 40.7490611, "lon": -73.8963857 },
+    { "lat": 40.7496773, "lon": -73.8967619 },
+    { "lat": 40.7497779, "lon": -73.8968244 },
+    { "lat": 40.7498905, "lon": -73.8968853 },
+    { "lat": 40.7499897, "lon": -73.8969355 },
+    { "lat": 40.7500903, "lon": -73.8969841 },
+    { "lat": 40.7502048, "lon": -73.8970302 },
+    { "lat": 40.7502939, "lon": -73.8970600 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 40388644,
+  "bounds": {
+    "minlat": 40.7483941,
+    "minlon": -73.8964985,
+    "maxlat": 40.7490129,
+    "maxlon": -73.8961233
+  },
+  "geometry": [
+    { "lat": 40.7490129, "lon": -73.8964985 },
+    { "lat": 40.7485656, "lon": -73.8962231 },
+    { "lat": 40.7483941, "lon": -73.8961233 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 46723463,
+  "bounds": {
+    "minlat": 40.7347557,
+    "minlon": -73.9211886,
+    "maxlat": 40.7351145,
+    "maxlon": -73.9195122
+  },
+  "geometry": [
+    { "lat": 40.7347557, "lon": -73.9211886 },
+    { "lat": 40.7348049, "lon": -73.9210082 },
+    { "lat": 40.7348444, "lon": -73.9208555 },
+    { "lat": 40.7348814, "lon": -73.9207138 },
+    { "lat": 40.7349153, "lon": -73.9205738 },
+    { "lat": 40.7349464, "lon": -73.9204410 },
+    { "lat": 40.7349725, "lon": -73.9203179 },
+    { "lat": 40.7350012, "lon": -73.9201761 },
+    { "lat": 40.7350288, "lon": -73.9200410 },
+    { "lat": 40.7350561, "lon": -73.9198875 },
+    { "lat": 40.7350820, "lon": -73.9197341 },
+    { "lat": 40.7351145, "lon": -73.9195122 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46723482,
+  "bounds": {
+    "minlat": 40.7351145,
+    "minlon": -73.9195122,
+    "maxlat": 40.7363810,
+    "maxlon": -73.9088674
+  },
+  "geometry": [
+    { "lat": 40.7351145, "lon": -73.9195122 },
+    { "lat": 40.7351443, "lon": -73.9192128 },
+    { "lat": 40.7351795, "lon": -73.9189230 },
+    { "lat": 40.7352083, "lon": -73.9186382 },
+    { "lat": 40.7352316, "lon": -73.9183573 },
+    { "lat": 40.7352525, "lon": -73.9180635 },
+    { "lat": 40.7353008, "lon": -73.9173371 },
+    { "lat": 40.7353151, "lon": -73.9170638 },
+    { "lat": 40.7353417, "lon": -73.9167700 },
+    { "lat": 40.7353737, "lon": -73.9164932 },
+    { "lat": 40.7363810, "lon": -73.9088674 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46723487,
+  "bounds": {
+    "minlat": 40.7348534,
+    "minlon": -73.9213267,
+    "maxlat": 40.7352134,
+    "maxlon": -73.9195366
+  },
+  "geometry": [
+    { "lat": 40.7352134, "lon": -73.9195366 },
+    { "lat": 40.7351901, "lon": -73.9197073 },
+    { "lat": 40.7351679, "lon": -73.9198720 },
+    { "lat": 40.7351444, "lon": -73.9200318 },
+    { "lat": 40.7351164, "lon": -73.9202088 },
+    { "lat": 40.7350869, "lon": -73.9203768 },
+    { "lat": 40.7350531, "lon": -73.9205334 },
+    { "lat": 40.7350193, "lon": -73.9206778 },
+    { "lat": 40.7349882, "lon": -73.9208068 },
+    { "lat": 40.7349501, "lon": -73.9209610 },
+    { "lat": 40.7349048, "lon": -73.9211459 },
+    { "lat": 40.7348534, "lon": -73.9213267 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46724225,
+  "bounds": {
+    "minlat": 40.7353155,
+    "minlon": -73.9187249,
+    "maxlat": 40.7364958,
+    "maxlon": -73.9088962
+  },
+  "geometry": [
+    { "lat": 40.7364958, "lon": -73.9088962 },
+    { "lat": 40.7354975, "lon": -73.9164535 },
+    { "lat": 40.7354658, "lon": -73.9167344 },
+    { "lat": 40.7354399, "lon": -73.9170061 },
+    { "lat": 40.7354221, "lon": -73.9172919 },
+    { "lat": 40.7353662, "lon": -73.9181593 },
+    { "lat": 40.7353447, "lon": -73.9184445 },
+    { "lat": 40.7353155, "lon": -73.9187249 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "destination:lanes": "Brooklyn Queens Expressway;Staten Island|Brooklyn Queens Expressway;Staten Island|Long Island Expressway;Midtown Tunnel;Eastern Long Island;Greenpoint Avenue",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "||slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 46735749,
+  "bounds": {
+    "minlat": 40.7364958,
+    "minlon": -73.9088962,
+    "maxlat": 40.7377141,
+    "maxlon": -73.9050334
+  },
+  "geometry": [
+    { "lat": 40.7377141, "lon": -73.9050334 },
+    { "lat": 40.7376070, "lon": -73.9052758 },
+    { "lat": 40.7371628, "lon": -73.9062753 },
+    { "lat": 40.7371075, "lon": -73.9064086 },
+    { "lat": 40.7370568, "lon": -73.9065277 },
+    { "lat": 40.7370100, "lon": -73.9066509 },
+    { "lat": 40.7369630, "lon": -73.9067765 },
+    { "lat": 40.7369176, "lon": -73.9069028 },
+    { "lat": 40.7368730, "lon": -73.9070414 },
+    { "lat": 40.7368322, "lon": -73.9071764 },
+    { "lat": 40.7367965, "lon": -73.9072962 },
+    { "lat": 40.7367590, "lon": -73.9074349 },
+    { "lat": 40.7367235, "lon": -73.9075757 },
+    { "lat": 40.7366920, "lon": -73.9077131 },
+    { "lat": 40.7366626, "lon": -73.9078484 },
+    { "lat": 40.7366339, "lon": -73.9079853 },
+    { "lat": 40.7366067, "lon": -73.9081296 },
+    { "lat": 40.7365839, "lon": -73.9082647 },
+    { "lat": 40.7365615, "lon": -73.9084040 },
+    { "lat": 40.7365428, "lon": -73.9085404 },
+    { "lat": 40.7364958, "lon": -73.9088962 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46737072,
+  "bounds": {
+    "minlat": 40.7502939,
+    "minlon": -73.8971596,
+    "maxlat": 40.7506588,
+    "maxlon": -73.8970600
+  },
+  "geometry": [
+    { "lat": 40.7502939, "lon": -73.8970600 },
+    { "lat": 40.7504178, "lon": -73.8970992 },
+    { "lat": 40.7505409, "lon": -73.8971334 },
+    { "lat": 40.7506588, "lon": -73.8971596 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46737079,
+  "bounds": {
+    "minlat": 40.7490129,
+    "minlon": -73.8972560,
+    "maxlat": 40.7503125,
+    "maxlon": -73.8964985
+  },
+  "geometry": [
+    { "lat": 40.7503125, "lon": -73.8972560 },
+    { "lat": 40.7501724, "lon": -73.8971905 },
+    { "lat": 40.7500705, "lon": -73.8971401 },
+    { "lat": 40.7499701, "lon": -73.8970856 },
+    { "lat": 40.7498607, "lon": -73.8970217 },
+    { "lat": 40.7490129, "lon": -73.8964985 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46738934,
+  "bounds": {
+    "minlat": 40.7595127,
+    "minlon": -73.9015455,
+    "maxlat": 40.7597588,
+    "maxlon": -73.9014883
+  },
+  "geometry": [
+    { "lat": 40.7597588, "lon": -73.9015455 },
+    { "lat": 40.7595127, "lon": -73.9014883 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46738937,
+  "bounds": {
+    "minlat": 40.7597625,
+    "minlon": -73.9040308,
+    "maxlat": 40.7670580,
+    "maxlon": -73.9014414
+  },
+  "geometry": [
+    { "lat": 40.7597625, "lon": -73.9014414 },
+    { "lat": 40.7603275, "lon": -73.9015725 },
+    { "lat": 40.7610853, "lon": -73.9017516 },
+    { "lat": 40.7611933, "lon": -73.9017762 },
+    { "lat": 40.7613001, "lon": -73.9018015 },
+    { "lat": 40.7614095, "lon": -73.9018286 },
+    { "lat": 40.7615209, "lon": -73.9018538 },
+    { "lat": 40.7616325, "lon": -73.9018804 },
+    { "lat": 40.7617353, "lon": -73.9019060 },
+    { "lat": 40.7618426, "lon": -73.9019328 },
+    { "lat": 40.7619520, "lon": -73.9019610 },
+    { "lat": 40.7620619, "lon": -73.9019931 },
+    { "lat": 40.7621667, "lon": -73.9020250 },
+    { "lat": 40.7622755, "lon": -73.9020625 },
+    { "lat": 40.7623809, "lon": -73.9021029 },
+    { "lat": 40.7625098, "lon": -73.9021534 },
+    { "lat": 40.7627804, "lon": -73.9022667 },
+    { "lat": 40.7650731, "lon": -73.9032025 },
+    { "lat": 40.7670580, "lon": -73.9040308 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "destination:lanes": "Robert F. Kennedy Bridge;Manhattan;Bronx|Astoria Boulevard West",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 46738942,
+  "bounds": {
+    "minlat": 40.7595201,
+    "minlon": -73.9014414,
+    "maxlat": 40.7597625,
+    "maxlon": -73.9013846
+  },
+  "geometry": [
+    { "lat": 40.7595201, "lon": -73.9013846 },
+    { "lat": 40.7597625, "lon": -73.9014414 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46738950,
+  "bounds": {
+    "minlat": 40.7575559,
+    "minlon": -73.9009774,
+    "maxlat": 40.7577848,
+    "maxlon": -73.9008754
+  },
+  "geometry": [
+    { "lat": 40.7577848, "lon": -73.9009774 },
+    { "lat": 40.7575559, "lon": -73.9008754 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 46738964,
+  "bounds": {
+    "minlat": 40.7551682,
+    "minlon": -73.9000088,
+    "maxlat": 40.7560642,
+    "maxlon": -73.8993904
+  },
+  "geometry": [
+    { "lat": 40.7560642, "lon": -73.9000088 },
+    { "lat": 40.7558793, "lon": -73.8998855 },
+    { "lat": 40.7556809, "lon": -73.8997513 },
+    { "lat": 40.7555443, "lon": -73.8996552 },
+    { "lat": 40.7551682, "lon": -73.8993904 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 46738973,
+  "bounds": {
+    "minlat": 40.7517754,
+    "minlon": -73.8976417,
+    "maxlat": 40.7522617,
+    "maxlon": -73.8975518
+  },
+  "geometry": [
+    { "lat": 40.7522617, "lon": -73.8976417 },
+    { "lat": 40.7520520, "lon": -73.8975887 },
+    { "lat": 40.7517754, "lon": -73.8975518 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 92360162,
+  "bounds": {
+    "minlat": 40.7382581,
+    "minlon": -73.9033640,
+    "maxlat": 40.7384040,
+    "maxlon": -73.9029572
+  },
+  "geometry": [
+    { "lat": 40.7382581, "lon": -73.9033640 },
+    { "lat": 40.7384040, "lon": -73.9029572 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "destination:lanes": "none|none|none;Queens Boulevard;65th Place",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|through;slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 92360168,
+  "bounds": {
+    "minlat": 40.7383965,
+    "minlon": -73.9033359,
+    "maxlat": 40.7395560,
+    "maxlon": -73.9005910
+  },
+  "geometry": [
+    { "lat": 40.7395560, "lon": -73.9005910 },
+    { "lat": 40.7394312, "lon": -73.9008003 },
+    { "lat": 40.7392982, "lon": -73.9010388 },
+    { "lat": 40.7392037, "lon": -73.9012265 },
+    { "lat": 40.7390944, "lon": -73.9014575 },
+    { "lat": 40.7389927, "lon": -73.9017015 },
+    { "lat": 40.7389001, "lon": -73.9019458 },
+    { "lat": 40.7383965, "lon": -73.9033359 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 92360171,
+  "bounds": {
+    "minlat": 40.7395153,
+    "minlon": -73.9004241,
+    "maxlat": 40.7408102,
+    "maxlon": -73.8987779
+  },
+  "geometry": [
+    { "lat": 40.7395153, "lon": -73.9004241 },
+    { "lat": 40.7395907, "lon": -73.9003091 },
+    { "lat": 40.7396792, "lon": -73.9001875 },
+    { "lat": 40.7398251, "lon": -73.8999927 },
+    { "lat": 40.7408102, "lon": -73.8987779 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 122625680,
+  "bounds": {
+    "minlat": 40.7484103,
+    "minlon": -73.8963857,
+    "maxlat": 40.7490611,
+    "maxlon": -73.8959801
+  },
+  "geometry": [
+    { "lat": 40.7484103, "lon": -73.8959801 },
+    { "lat": 40.7490611, "lon": -73.8963857 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 122625684,
+  "bounds": {
+    "minlat": 40.7435498,
+    "minlon": -73.8956106,
+    "maxlat": 40.7465787,
+    "maxlon": -73.8946680
+  },
+  "geometry": [
+    { "lat": 40.7465787, "lon": -73.8950692 },
+    { "lat": 40.7462735, "lon": -73.8949174 },
+    { "lat": 40.7461394, "lon": -73.8948504 },
+    { "lat": 40.7460411, "lon": -73.8948084 },
+    { "lat": 40.7459290, "lon": -73.8947670 },
+    { "lat": 40.7458282, "lon": -73.8947362 },
+    { "lat": 40.7457115, "lon": -73.8947081 },
+    { "lat": 40.7456143, "lon": -73.8946925 },
+    { "lat": 40.7455126, "lon": -73.8946767 },
+    { "lat": 40.7453938, "lon": -73.8946680 },
+    { "lat": 40.7452787, "lon": -73.8946703 },
+    { "lat": 40.7451570, "lon": -73.8946761 },
+    { "lat": 40.7450376, "lon": -73.8946916 },
+    { "lat": 40.7449021, "lon": -73.8947163 },
+    { "lat": 40.7447640, "lon": -73.8947515 },
+    { "lat": 40.7446566, "lon": -73.8947902 },
+    { "lat": 40.7445300, "lon": -73.8948421 },
+    { "lat": 40.7444195, "lon": -73.8948905 },
+    { "lat": 40.7443183, "lon": -73.8949324 },
+    { "lat": 40.7441586, "lon": -73.8950302 },
+    { "lat": 40.7440407, "lon": -73.8951292 },
+    { "lat": 40.7439499, "lon": -73.8952060 },
+    { "lat": 40.7438464, "lon": -73.8952983 },
+    { "lat": 40.7437488, "lon": -73.8953880 },
+    { "lat": 40.7436493, "lon": -73.8954958 },
+    { "lat": 40.7435498, "lon": -73.8956106 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 122625687,
+  "bounds": {
+    "minlat": 40.7352134,
+    "minlon": -73.9195366,
+    "maxlat": 40.7353155,
+    "maxlon": -73.9187249
+  },
+  "geometry": [
+    { "lat": 40.7353155, "lon": -73.9187249 },
+    { "lat": 40.7352134, "lon": -73.9195366 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 122625691,
+  "bounds": {
+    "minlat": 40.7525571,
+    "minlon": -73.8985397,
+    "maxlat": 40.7538722,
+    "maxlon": -73.8977384
+  },
+  "geometry": [
+    { "lat": 40.7538722, "lon": -73.8985397 },
+    { "lat": 40.7530035, "lon": -73.8979796 },
+    { "lat": 40.7529094, "lon": -73.8979194 },
+    { "lat": 40.7528093, "lon": -73.8978615 },
+    { "lat": 40.7527567, "lon": -73.8978328 },
+    { "lat": 40.7527041, "lon": -73.8978041 },
+    { "lat": 40.7525571, "lon": -73.8977384 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 122625697,
+  "bounds": {
+    "minlat": 40.7544681,
+    "minlon": -73.8996400,
+    "maxlat": 40.7561066,
+    "maxlon": -73.8987232
+  },
+  "geometry": [
+    { "lat": 40.7544681, "lon": -73.8987232 },
+    { "lat": 40.7549928, "lon": -73.8990910 },
+    { "lat": 40.7551834, "lon": -73.8992160 },
+    { "lat": 40.7552890, "lon": -73.8992826 },
+    { "lat": 40.7553910, "lon": -73.8993429 },
+    { "lat": 40.7554893, "lon": -73.8993918 },
+    { "lat": 40.7555971, "lon": -73.8994401 },
+    { "lat": 40.7557016, "lon": -73.8994833 },
+    { "lat": 40.7557774, "lon": -73.8995134 },
+    { "lat": 40.7558822, "lon": -73.8995542 },
+    { "lat": 40.7560192, "lon": -73.8996073 },
+    { "lat": 40.7561066, "lon": -73.8996400 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "destination": "Triborough Bridge;Manhattan;Bronx",
+    "destination:ref": "I 278 East",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 183103088,
+  "bounds": {
+    "minlat": 40.7434781,
+    "minlon": -73.8955031,
+    "maxlat": 40.7455388,
+    "maxlon": -73.8944795
+  },
+  "geometry": [
+    { "lat": 40.7434781, "lon": -73.8955031 },
+    { "lat": 40.7436868, "lon": -73.8952699 },
+    { "lat": 40.7438008, "lon": -73.8951598 },
+    { "lat": 40.7439294, "lon": -73.8950416 },
+    { "lat": 40.7440551, "lon": -73.8949432 },
+    { "lat": 40.7441593, "lon": -73.8948663 },
+    { "lat": 40.7442528, "lon": -73.8947935 },
+    { "lat": 40.7443562, "lon": -73.8947290 },
+    { "lat": 40.7444501, "lon": -73.8946783 },
+    { "lat": 40.7445808, "lon": -73.8946196 },
+    { "lat": 40.7447033, "lon": -73.8945761 },
+    { "lat": 40.7448208, "lon": -73.8945389 },
+    { "lat": 40.7449643, "lon": -73.8945031 },
+    { "lat": 40.7450834, "lon": -73.8944872 },
+    { "lat": 40.7451906, "lon": -73.8944799 },
+    { "lat": 40.7453059, "lon": -73.8944795 },
+    { "lat": 40.7454279, "lon": -73.8944872 },
+    { "lat": 40.7455388, "lon": -73.8945012 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 183103096,
+  "bounds": {
+    "minlat": 40.7431586,
+    "minlon": -73.8959015,
+    "maxlat": 40.7434781,
+    "maxlon": -73.8955031
+  },
+  "geometry": [
+    { "lat": 40.7431586, "lon": -73.8959015 },
+    { "lat": 40.7434781, "lon": -73.8955031 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 183103101,
+  "bounds": {
+    "minlat": 40.7432336,
+    "minlon": -73.8959950,
+    "maxlat": 40.7435498,
+    "maxlon": -73.8956106
+  },
+  "geometry": [
+    { "lat": 40.7435498, "lon": -73.8956106 },
+    { "lat": 40.7432336, "lon": -73.8959950 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 183103108,
+  "bounds": {
+    "minlat": 40.7421587,
+    "minlon": -73.8973062,
+    "maxlat": 40.7432336,
+    "maxlon": -73.8959950
+  },
+  "geometry": [
+    { "lat": 40.7432336, "lon": -73.8959950 },
+    { "lat": 40.7421587, "lon": -73.8973062 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "destination:lanes": "none|none|Queens Boulevard;58th Street",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|through;slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 239620365,
+  "bounds": {
+    "minlat": 40.7506146,
+    "minlon": -73.8975028,
+    "maxlat": 40.7513490,
+    "maxlon": -73.8973619
+  },
+  "geometry": [
+    { "lat": 40.7513490, "lon": -73.8975028 },
+    { "lat": 40.7510158, "lon": -73.8974551 },
+    { "lat": 40.7508142, "lon": -73.8974155 },
+    { "lat": 40.7507085, "lon": -73.8973890 },
+    { "lat": 40.7506146, "lon": -73.8973619 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 239620371,
+  "bounds": {
+    "minlat": 40.7509119,
+    "minlon": -73.8972871,
+    "maxlat": 40.7515218,
+    "maxlon": -73.8972034
+  },
+  "geometry": [
+    { "lat": 40.7509119, "lon": -73.8972034 },
+    { "lat": 40.7510662, "lon": -73.8972259 },
+    { "lat": 40.7515218, "lon": -73.8972871 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "destination:lanes": "Triborough Bridge;Manhattan;Bronx|Triborough Bridge;Manhattan;Bronx;Grand Central Parkway East;LaGuardia Airport|Grand Central Parkway East;LaGuardia Airport;Astoria Boulevard|Northern Boulevard",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 759079542,
+  "bounds": {
+    "minlat": 40.7560642,
+    "minlon": -73.9001856,
+    "maxlat": 40.7563418,
+    "maxlon": -73.9000088
+  },
+  "geometry": [
+    { "lat": 40.7563418, "lon": -73.9001856 },
+    { "lat": 40.7560642, "lon": -73.9000088 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 759079543,
+  "bounds": {
+    "minlat": 40.7563418,
+    "minlon": -73.9004916,
+    "maxlat": 40.7568310,
+    "maxlon": -73.9001856
+  },
+  "geometry": [
+    { "lat": 40.7568310, "lon": -73.9004916 },
+    { "lat": 40.7565391, "lon": -73.9003099 },
+    { "lat": 40.7563418, "lon": -73.9001856 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 759079546,
+  "bounds": {
+    "minlat": 40.7561066,
+    "minlon": -73.8997752,
+    "maxlat": 40.7564505,
+    "maxlon": -73.8996400
+  },
+  "geometry": [
+    { "lat": 40.7561066, "lon": -73.8996400 },
+    { "lat": 40.7564505, "lon": -73.8997752 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "destination": "Triborough Bridge;Manhattan;Bronx",
+    "destination:ref": "I 278 East",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 759079547,
+  "bounds": {
+    "minlat": 40.7544681,
+    "minlon": -73.8989653,
+    "maxlat": 40.7549887,
+    "maxlon": -73.8987232
+  },
+  "geometry": [
+    { "lat": 40.7544681, "lon": -73.8987232 },
+    { "lat": 40.7549887, "lon": -73.8989653 }
+  ],
+  "tags": {
+    "destination": "La Guardia Airport",
+    "destination:street": "Grand Central Parkway East",
+    "hgv": "designated",
+    "highway": "motorway",
+    "junction:ref": "42",
+    "lanes": "2",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 759079548,
+  "bounds": {
+    "minlat": 40.7538828,
+    "minlon": -73.8987232,
+    "maxlat": 40.7544681,
+    "maxlon": -73.8983584
+  },
+  "geometry": [
+    { "lat": 40.7538828, "lon": -73.8983584 },
+    { "lat": 40.7544681, "lon": -73.8987232 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "|through;slight_right|slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 759079549,
+  "bounds": {
+    "minlat": 40.7538722,
+    "minlon": -73.8989151,
+    "maxlat": 40.7544379,
+    "maxlon": -73.8985397
+  },
+  "geometry": [
+    { "lat": 40.7544379, "lon": -73.8989151 },
+    { "lat": 40.7538722, "lon": -73.8985397 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "|||merge_to_left"
+  }
+},
+{
+  "type": "way",
+  "id": 759079551,
+  "bounds": {
+    "minlat": 40.7544379,
+    "minlon": -73.8993904,
+    "maxlat": 40.7551682,
+    "maxlon": -73.8989151
+  },
+  "geometry": [
+    { "lat": 40.7551682, "lon": -73.8993904 },
+    { "lat": 40.7544379, "lon": -73.8989151 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 759079554,
+  "bounds": {
+    "minlat": 40.7522617,
+    "minlon": -73.8977384,
+    "maxlat": 40.7525571,
+    "maxlon": -73.8976417
+  },
+  "geometry": [
+    { "lat": 40.7525571, "lon": -73.8977384 },
+    { "lat": 40.7524179, "lon": -73.8976851 },
+    { "lat": 40.7522617, "lon": -73.8976417 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 759079559,
+  "bounds": {
+    "minlat": 40.7503125,
+    "minlon": -73.8973619,
+    "maxlat": 40.7506146,
+    "maxlon": -73.8972560
+  },
+  "geometry": [
+    { "lat": 40.7506146, "lon": -73.8973619 },
+    { "lat": 40.7505025, "lon": -73.8973276 },
+    { "lat": 40.7504076, "lon": -73.8972940 },
+    { "lat": 40.7503125, "lon": -73.8972560 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 759079565,
+  "bounds": {
+    "minlat": 40.7596932,
+    "minlon": -73.8988907,
+    "maxlat": 40.7601852,
+    "maxlon": -73.8985487
+  },
+  "geometry": [
+    { "lat": 40.7601852, "lon": -73.8985487 },
+    { "lat": 40.7596932, "lon": -73.8988907 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "concrete",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 759079566,
+  "bounds": {
+    "minlat": 40.7596513,
+    "minlon": -73.8987989,
+    "maxlat": 40.7601450,
+    "maxlon": -73.8984622
+  },
+  "geometry": [
+    { "lat": 40.7596513, "lon": -73.8987989 },
+    { "lat": 40.7601450, "lon": -73.8984622 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "concrete",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 947292650,
+  "bounds": {
+    "minlat": 40.7513490,
+    "minlon": -73.8975518,
+    "maxlat": 40.7517754,
+    "maxlon": -73.8975028
+  },
+  "geometry": [
+    { "lat": 40.7517754, "lon": -73.8975518 },
+    { "lat": 40.7513490, "lon": -73.8975028 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "destination:lanes": "none|none|Queens Boulevard;58 Street|Broadway;Roosevelt Avenue",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 958123849,
+  "bounds": {
+    "minlat": 40.7384040,
+    "minlon": -73.9029572,
+    "maxlat": 40.7395153,
+    "maxlon": -73.9004241
+  },
+  "geometry": [
+    { "lat": 40.7384040, "lon": -73.9029572 },
+    { "lat": 40.7387589, "lon": -73.9019761 },
+    { "lat": 40.7388126, "lon": -73.9018331 },
+    { "lat": 40.7388567, "lon": -73.9017128 },
+    { "lat": 40.7389038, "lon": -73.9015905 },
+    { "lat": 40.7389509, "lon": -73.9014739 },
+    { "lat": 40.7390065, "lon": -73.9013503 },
+    { "lat": 40.7390677, "lon": -73.9012210 },
+    { "lat": 40.7391258, "lon": -73.9011040 },
+    { "lat": 40.7391877, "lon": -73.9009833 },
+    { "lat": 40.7392516, "lon": -73.9008664 },
+    { "lat": 40.7393108, "lon": -73.9007589 },
+    { "lat": 40.7393782, "lon": -73.9006429 },
+    { "lat": 40.7394429, "lon": -73.9005383 },
+    { "lat": 40.7395153, "lon": -73.9004241 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 958817931,
+  "bounds": {
+    "minlat": 40.7455388,
+    "minlon": -73.8947108,
+    "maxlat": 40.7462652,
+    "maxlon": -73.8945012
+  },
+  "geometry": [
+    { "lat": 40.7455388, "lon": -73.8945012 },
+    { "lat": 40.7456374, "lon": -73.8945179 },
+    { "lat": 40.7457475, "lon": -73.8945397 },
+    { "lat": 40.7458612, "lon": -73.8945712 },
+    { "lat": 40.7459530, "lon": -73.8945971 },
+    { "lat": 40.7460540, "lon": -73.8946316 },
+    { "lat": 40.7461610, "lon": -73.8946706 },
+    { "lat": 40.7462652, "lon": -73.8947108 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "destination:lanes": "none|none|none|Broadway;Roosevelt Avenue",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|none|slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 958817932,
+  "bounds": {
+    "minlat": 40.7462652,
+    "minlon": -73.8959801,
+    "maxlat": 40.7484103,
+    "maxlon": -73.8947108
+  },
+  "geometry": [
+    { "lat": 40.7462652, "lon": -73.8947108 },
+    { "lat": 40.7464143, "lon": -73.8947851 },
+    { "lat": 40.7465545, "lon": -73.8948618 },
+    { "lat": 40.7466725, "lon": -73.8949301 },
+    { "lat": 40.7474639, "lon": -73.8953955 },
+    { "lat": 40.7484103, "lon": -73.8959801 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 958829894,
+  "bounds": {
+    "minlat": 40.7395560,
+    "minlon": -73.9005910,
+    "maxlat": 40.7421587,
+    "maxlon": -73.8973062
+  },
+  "geometry": [
+    { "lat": 40.7421587, "lon": -73.8973062 },
+    { "lat": 40.7410741, "lon": -73.8986519 },
+    { "lat": 40.7399973, "lon": -73.8999665 },
+    { "lat": 40.7398432, "lon": -73.9001664 },
+    { "lat": 40.7396967, "lon": -73.9003729 },
+    { "lat": 40.7395560, "lon": -73.9005910 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "destination:lanes": "none|none|Long Island Expressway;Midtown Tunnel;Eastern Long Island;Greenpoint Avenue;Queens Boulevard;58th Street",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|through;slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 995763053,
+  "bounds": {
+    "minlat": 40.7506588,
+    "minlon": -73.8972034,
+    "maxlat": 40.7509119,
+    "maxlon": -73.8971596
+  },
+  "geometry": [
+    { "lat": 40.7506588, "lon": -73.8971596 },
+    { "lat": 40.7507648, "lon": -73.8971804 },
+    { "lat": 40.7509119, "lon": -73.8972034 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1256994525,
+  "bounds": {
+    "minlat": 40.7382350,
+    "minlon": -73.9037856,
+    "maxlat": 40.7383361,
+    "maxlon": -73.9035041
+  },
+  "geometry": [
+    { "lat": 40.7383361, "lon": -73.9035041 },
+    { "lat": 40.7382350, "lon": -73.9037856 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1256994526,
+  "bounds": {
+    "minlat": 40.7380941,
+    "minlon": -73.9038125,
+    "maxlat": 40.7381989,
+    "maxlon": -73.9035259
+  },
+  "geometry": [
+    { "lat": 40.7380941, "lon": -73.9038125 },
+    { "lat": 40.7381602, "lon": -73.9036317 },
+    { "lat": 40.7381885, "lon": -73.9035543 },
+    { "lat": 40.7381989, "lon": -73.9035259 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1256994527,
+  "bounds": {
+    "minlat": 40.7383361,
+    "minlon": -73.9035041,
+    "maxlat": 40.7383965,
+    "maxlon": -73.9033359
+  },
+  "geometry": [
+    { "lat": 40.7383965, "lon": -73.9033359 },
+    { "lat": 40.7383361, "lon": -73.9035041 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1256994528,
+  "bounds": {
+    "minlat": 40.7381989,
+    "minlon": -73.9035259,
+    "maxlat": 40.7382581,
+    "maxlon": -73.9033640
+  },
+  "geometry": [
+    { "lat": 40.7381989, "lon": -73.9035259 },
+    { "lat": 40.7382581, "lon": -73.9033640 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1433505940,
+  "bounds": {
+    "minlat": 40.7597588,
+    "minlon": -73.9029555,
+    "maxlat": 40.7641847,
+    "maxlon": -73.9015455
+  },
+  "geometry": [
+    { "lat": 40.7641847, "lon": -73.9029555 },
+    { "lat": 40.7625246, "lon": -73.9022693 },
+    { "lat": 40.7623860, "lon": -73.9022152 },
+    { "lat": 40.7622588, "lon": -73.9021712 },
+    { "lat": 40.7621434, "lon": -73.9021320 },
+    { "lat": 40.7620333, "lon": -73.9020983 },
+    { "lat": 40.7619186, "lon": -73.9020663 },
+    { "lat": 40.7618113, "lon": -73.9020365 },
+    { "lat": 40.7616045, "lon": -73.9019849 },
+    { "lat": 40.7609590, "lon": -73.9018311 },
+    { "lat": 40.7605234, "lon": -73.9017282 },
+    { "lat": 40.7597588, "lon": -73.9015455 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "maxspeed:advisory": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1433505943,
+  "bounds": {
+    "minlat": 40.7577848,
+    "minlon": -73.9014883,
+    "maxlat": 40.7595127,
+    "maxlon": -73.9009774
+  },
+  "geometry": [
+    { "lat": 40.7595127, "lon": -73.9014883 },
+    { "lat": 40.7593313, "lon": -73.9014461 },
+    { "lat": 40.7591493, "lon": -73.9014033 },
+    { "lat": 40.7590312, "lon": -73.9013741 },
+    { "lat": 40.7589309, "lon": -73.9013501 },
+    { "lat": 40.7588294, "lon": -73.9013263 },
+    { "lat": 40.7587242, "lon": -73.9012985 },
+    { "lat": 40.7586215, "lon": -73.9012705 },
+    { "lat": 40.7585099, "lon": -73.9012382 },
+    { "lat": 40.7584030, "lon": -73.9012043 },
+    { "lat": 40.7582944, "lon": -73.9011686 },
+    { "lat": 40.7581868, "lon": -73.9011320 },
+    { "lat": 40.7580789, "lon": -73.9010928 },
+    { "lat": 40.7579730, "lon": -73.9010534 },
+    { "lat": 40.7577848, "lon": -73.9009774 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1433505944,
+  "bounds": {
+    "minlat": 40.7578540,
+    "minlon": -73.9013846,
+    "maxlat": 40.7595201,
+    "maxlon": -73.9006219
+  },
+  "geometry": [
+    { "lat": 40.7578540, "lon": -73.9006219 },
+    { "lat": 40.7579070, "lon": -73.9006569 },
+    { "lat": 40.7583165, "lon": -73.9009127 },
+    { "lat": 40.7584119, "lon": -73.9009696 },
+    { "lat": 40.7585089, "lon": -73.9010251 },
+    { "lat": 40.7586124, "lon": -73.9010813 },
+    { "lat": 40.7587151, "lon": -73.9011301 },
+    { "lat": 40.7588224, "lon": -73.9011765 },
+    { "lat": 40.7589307, "lon": -73.9012176 },
+    { "lat": 40.7590350, "lon": -73.9012521 },
+    { "lat": 40.7591432, "lon": -73.9012851 },
+    { "lat": 40.7592515, "lon": -73.9013156 },
+    { "lat": 40.7595201, "lon": -73.9013846 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1433505945,
+  "bounds": {
+    "minlat": 40.7564505,
+    "minlon": -73.9001494,
+    "maxlat": 40.7571252,
+    "maxlon": -73.8997752
+  },
+  "geometry": [
+    { "lat": 40.7564505, "lon": -73.8997752 },
+    { "lat": 40.7565398, "lon": -73.8998109 },
+    { "lat": 40.7566207, "lon": -73.8998509 },
+    { "lat": 40.7566863, "lon": -73.8998864 },
+    { "lat": 40.7567490, "lon": -73.8999228 },
+    { "lat": 40.7569209, "lon": -73.9000259 },
+    { "lat": 40.7571252, "lon": -73.9001494 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1433505946,
+  "bounds": {
+    "minlat": 40.7568310,
+    "minlon": -73.9008754,
+    "maxlat": 40.7575559,
+    "maxlon": -73.9004916
+  },
+  "geometry": [
+    { "lat": 40.7575559, "lon": -73.9008754 },
+    { "lat": 40.7574492, "lon": -73.9008250 },
+    { "lat": 40.7573361, "lon": -73.9007693 },
+    { "lat": 40.7572355, "lon": -73.9007173 },
+    { "lat": 40.7571291, "lon": -73.9006591 },
+    { "lat": 40.7568310, "lon": -73.9004916 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "destination:lanes": "Brooklyn;Staten Island|none|Northern Boulevard",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 1433505947,
+  "bounds": {
+    "minlat": 40.7525660,
+    "minlon": -73.8983584,
+    "maxlat": 40.7538828,
+    "maxlon": -73.8975415
+  },
+  "geometry": [
+    { "lat": 40.7525660, "lon": -73.8975415 },
+    { "lat": 40.7526013, "lon": -73.8975582 },
+    { "lat": 40.7526429, "lon": -73.8975781 },
+    { "lat": 40.7526791, "lon": -73.8975967 },
+    { "lat": 40.7526997, "lon": -73.8976073 },
+    { "lat": 40.7527389, "lon": -73.8976296 },
+    { "lat": 40.7527844, "lon": -73.8976561 },
+    { "lat": 40.7528355, "lon": -73.8976882 },
+    { "lat": 40.7533138, "lon": -73.8979983 },
+    { "lat": 40.7534588, "lon": -73.8980889 },
+    { "lat": 40.7535737, "lon": -73.8981618 },
+    { "lat": 40.7536995, "lon": -73.8982414 },
+    { "lat": 40.7537943, "lon": -73.8983008 },
+    { "lat": 40.7538828, "lon": -73.8983584 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1433505948,
+  "bounds": {
+    "minlat": 40.7522894,
+    "minlon": -73.8975415,
+    "maxlat": 40.7525660,
+    "maxlon": -73.8974274
+  },
+  "geometry": [
+    { "lat": 40.7522894, "lon": -73.8974274 },
+    { "lat": 40.7523268, "lon": -73.8974413 },
+    { "lat": 40.7523599, "lon": -73.8974538 },
+    { "lat": 40.7524022, "lon": -73.8974709 },
+    { "lat": 40.7524401, "lon": -73.8974866 },
+    { "lat": 40.7524883, "lon": -73.8975072 },
+    { "lat": 40.7525366, "lon": -73.8975287 },
+    { "lat": 40.7525660, "lon": -73.8975415 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1433505949,
+  "bounds": {
+    "minlat": 40.7515218,
+    "minlon": -73.8974274,
+    "maxlat": 40.7522894,
+    "maxlon": -73.8972871
+  },
+  "geometry": [
+    { "lat": 40.7515218, "lon": -73.8972871 },
+    { "lat": 40.7516691, "lon": -73.8973055 },
+    { "lat": 40.7519355, "lon": -73.8973455 },
+    { "lat": 40.7520551, "lon": -73.8973649 },
+    { "lat": 40.7521727, "lon": -73.8973925 },
+    { "lat": 40.7522144, "lon": -73.8974044 },
+    { "lat": 40.7522384, "lon": -73.8974112 },
+    { "lat": 40.7522676, "lon": -73.8974201 },
+    { "lat": 40.7522894, "lon": -73.8974274 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1436301736,
+  "bounds": {
+    "minlat": 40.7579099,
+    "minlon": -73.8996995,
+    "maxlat": 40.7596513,
+    "maxlon": -73.8987989
+  },
+  "geometry": [
+    { "lat": 40.7579099, "lon": -73.8996995 },
+    { "lat": 40.7579630, "lon": -73.8996889 },
+    { "lat": 40.7580147, "lon": -73.8996772 },
+    { "lat": 40.7580673, "lon": -73.8996634 },
+    { "lat": 40.7581204, "lon": -73.8996480 },
+    { "lat": 40.7581708, "lon": -73.8996323 },
+    { "lat": 40.7582250, "lon": -73.8996135 },
+    { "lat": 40.7582764, "lon": -73.8995943 },
+    { "lat": 40.7583843, "lon": -73.8995525 },
+    { "lat": 40.7584880, "lon": -73.8995077 },
+    { "lat": 40.7585818, "lon": -73.8994622 },
+    { "lat": 40.7586869, "lon": -73.8994103 },
+    { "lat": 40.7587884, "lon": -73.8993575 },
+    { "lat": 40.7588847, "lon": -73.8993029 },
+    { "lat": 40.7589906, "lon": -73.8992397 },
+    { "lat": 40.7590911, "lon": -73.8991782 },
+    { "lat": 40.7591885, "lon": -73.8991168 },
+    { "lat": 40.7592790, "lon": -73.8990559 },
+    { "lat": 40.7593750, "lon": -73.8989895 },
+    { "lat": 40.7596513, "lon": -73.8987989 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1436301737,
+  "bounds": {
+    "minlat": 40.7578871,
+    "minlon": -73.8999287,
+    "maxlat": 40.7596932,
+    "maxlon": -73.8988907
+  },
+  "geometry": [
+    { "lat": 40.7596932, "lon": -73.8988907 },
+    { "lat": 40.7591436, "lon": -73.8992733 },
+    { "lat": 40.7590435, "lon": -73.8993423 },
+    { "lat": 40.7589486, "lon": -73.8994072 },
+    { "lat": 40.7588520, "lon": -73.8994728 },
+    { "lat": 40.7587555, "lon": -73.8995362 },
+    { "lat": 40.7586574, "lon": -73.8995979 },
+    { "lat": 40.7585546, "lon": -73.8996570 },
+    { "lat": 40.7584529, "lon": -73.8997125 },
+    { "lat": 40.7583419, "lon": -73.8997646 },
+    { "lat": 40.7582405, "lon": -73.8998080 },
+    { "lat": 40.7581338, "lon": -73.8998484 },
+    { "lat": 40.7580908, "lon": -73.8998638 },
+    { "lat": 40.7580284, "lon": -73.8998850 },
+    { "lat": 40.7579641, "lon": -73.8999056 },
+    { "lat": 40.7579205, "lon": -73.8999190 },
+    { "lat": 40.7578871, "lon": -73.8999287 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "concrete",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1436301738,
+  "bounds": {
+    "minlat": 40.7560933,
+    "minlon": -73.9000334,
+    "maxlat": 40.7573005,
+    "maxlon": -73.8998458
+  },
+  "geometry": [
+    { "lat": 40.7573005, "lon": -73.9000267 },
+    { "lat": 40.7572332, "lon": -73.9000309 },
+    { "lat": 40.7571646, "lon": -73.9000330 },
+    { "lat": 40.7571070, "lon": -73.9000334 },
+    { "lat": 40.7570437, "lon": -73.9000321 },
+    { "lat": 40.7569948, "lon": -73.9000299 },
+    { "lat": 40.7569423, "lon": -73.9000268 },
+    { "lat": 40.7568718, "lon": -73.9000217 },
+    { "lat": 40.7568124, "lon": -73.9000162 },
+    { "lat": 40.7567559, "lon": -73.9000099 },
+    { "lat": 40.7566912, "lon": -73.9000012 },
+    { "lat": 40.7566240, "lon": -73.8999903 },
+    { "lat": 40.7565548, "lon": -73.8999760 },
+    { "lat": 40.7564984, "lon": -73.8999636 },
+    { "lat": 40.7563934, "lon": -73.8999385 },
+    { "lat": 40.7563458, "lon": -73.8999260 },
+    { "lat": 40.7563220, "lon": -73.8999197 },
+    { "lat": 40.7562769, "lon": -73.8999069 },
+    { "lat": 40.7562432, "lon": -73.8998966 },
+    { "lat": 40.7562081, "lon": -73.8998857 },
+    { "lat": 40.7561488, "lon": -73.8998657 },
+    { "lat": 40.7560933, "lon": -73.8998458 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "concrete",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1436301740,
+  "bounds": {
+    "minlat": 40.7551682,
+    "minlon": -73.8998458,
+    "maxlat": 40.7560933,
+    "maxlon": -73.8993904
+  },
+  "geometry": [
+    { "lat": 40.7560933, "lon": -73.8998458 },
+    { "lat": 40.7560675, "lon": -73.8998352 },
+    { "lat": 40.7560417, "lon": -73.8998246 },
+    { "lat": 40.7559912, "lon": -73.8998028 },
+    { "lat": 40.7559407, "lon": -73.8997810 },
+    { "lat": 40.7558912, "lon": -73.8997585 },
+    { "lat": 40.7558383, "lon": -73.8997335 },
+    { "lat": 40.7557772, "lon": -73.8997037 },
+    { "lat": 40.7557209, "lon": -73.8996746 },
+    { "lat": 40.7556835, "lon": -73.8996549 },
+    { "lat": 40.7551682, "lon": -73.8993904 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "concrete",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1436301741,
+  "bounds": {
+    "minlat": 40.7573005,
+    "minlon": -73.9000267,
+    "maxlat": 40.7576633,
+    "maxlon": -73.8999825
+  },
+  "geometry": [
+    { "lat": 40.7576633, "lon": -73.8999825 },
+    { "lat": 40.7576344, "lon": -73.8999876 },
+    { "lat": 40.7576055, "lon": -73.8999927 },
+    { "lat": 40.7575506, "lon": -73.9000018 },
+    { "lat": 40.7574962, "lon": -73.9000089 },
+    { "lat": 40.7574402, "lon": -73.9000152 },
+    { "lat": 40.7573861, "lon": -73.9000205 },
+    { "lat": 40.7573005, "lon": -73.9000267 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "concrete",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1436301743,
+  "bounds": {
+    "minlat": 40.7576633,
+    "minlon": -73.8999825,
+    "maxlat": 40.7578871,
+    "maxlon": -73.8999287
+  },
+  "geometry": [
+    { "lat": 40.7578871, "lon": -73.8999287 },
+    { "lat": 40.7578533, "lon": -73.8999381 },
+    { "lat": 40.7578333, "lon": -73.8999435 },
+    { "lat": 40.7578118, "lon": -73.8999490 },
+    { "lat": 40.7577868, "lon": -73.8999552 },
+    { "lat": 40.7577604, "lon": -73.8999614 },
+    { "lat": 40.7577350, "lon": -73.8999672 },
+    { "lat": 40.7576916, "lon": -73.8999767 },
+    { "lat": 40.7576633, "lon": -73.8999825 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "concrete",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1436301745,
+  "bounds": {
+    "minlat": 40.7569199,
+    "minlon": -73.8997377,
+    "maxlat": 40.7576808,
+    "maxlon": -73.8996637
+  },
+  "geometry": [
+    { "lat": 40.7569199, "lon": -73.8996637 },
+    { "lat": 40.7570209, "lon": -73.8996848 },
+    { "lat": 40.7571175, "lon": -73.8997008 },
+    { "lat": 40.7572082, "lon": -73.8997145 },
+    { "lat": 40.7572744, "lon": -73.8997230 },
+    { "lat": 40.7573368, "lon": -73.8997295 },
+    { "lat": 40.7573790, "lon": -73.8997326 },
+    { "lat": 40.7574366, "lon": -73.8997359 },
+    { "lat": 40.7574874, "lon": -73.8997374 },
+    { "lat": 40.7575469, "lon": -73.8997377 },
+    { "lat": 40.7576192, "lon": -73.8997349 },
+    { "lat": 40.7576808, "lon": -73.8997306 }
+  ],
+  "tags": {
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1436301747,
+  "bounds": {
+    "minlat": 40.7576808,
+    "minlon": -73.8997306,
+    "maxlat": 40.7579099,
+    "maxlon": -73.8996995
+  },
+  "geometry": [
+    { "lat": 40.7576808, "lon": -73.8997306 },
+    { "lat": 40.7577146, "lon": -73.8997278 },
+    { "lat": 40.7577389, "lon": -73.8997256 },
+    { "lat": 40.7577750, "lon": -73.8997212 },
+    { "lat": 40.7578063, "lon": -73.8997172 },
+    { "lat": 40.7578546, "lon": -73.8997096 },
+    { "lat": 40.7579099, "lon": -73.8996995 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "hgv": "designated",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway East",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tiger:cfcc": "A11;A15;A11:A15",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base_1": "Brooklyn Queens",
+    "tiger:name_type_1": "Expy",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1479950200,
+  "bounds": {
+    "minlat": 40.7571252,
+    "minlon": -73.9006219,
+    "maxlat": 40.7578540,
+    "maxlon": -73.9001494
+  },
+  "geometry": [
+    { "lat": 40.7571252, "lon": -73.9001494 },
+    { "lat": 40.7578540, "lon": -73.9006219 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway West",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt",
+    "turn:lanes": "none|none|slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 1522841946,
+  "bounds": {
+    "minlat": 40.7424154,
+    "minlon": -73.8968132,
+    "maxlat": 40.7431586,
+    "maxlon": -73.8959015
+  },
+  "geometry": [
+    { "lat": 40.7424154, "lon": -73.8968132 },
+    { "lat": 40.7431586, "lon": -73.8959015 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1523619502,
+  "bounds": {
+    "minlat": 40.7408102,
+    "minlon": -73.8987779,
+    "maxlat": 40.7424154,
+    "maxlon": -73.8968132
+  },
+  "geometry": [
+    { "lat": 40.7408102, "lon": -73.8987779 },
+    { "lat": 40.7410493, "lon": -73.8984905 },
+    { "lat": 40.7424154, "lon": -73.8968132 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1526095156,
+  "bounds": {
+    "minlat": 40.7465787,
+    "minlon": -73.8961233,
+    "maxlat": 40.7483941,
+    "maxlon": -73.8950692
+  },
+  "geometry": [
+    { "lat": 40.7483941, "lon": -73.8961233 },
+    { "lat": 40.7474726, "lon": -73.8955799 },
+    { "lat": 40.7469418, "lon": -73.8952754 },
+    { "lat": 40.7467551, "lon": -73.8951659 },
+    { "lat": 40.7465787, "lon": -73.8950692 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "cutting": "yes",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1527600811,
+  "bounds": {
+    "minlat": 40.7377141,
+    "minlon": -73.9050334,
+    "maxlat": 40.7382350,
+    "maxlon": -73.9037856
+  },
+  "geometry": [
+    { "lat": 40.7382350, "lon": -73.9037856 },
+    { "lat": 40.7381454, "lon": -73.9040241 },
+    { "lat": 40.7380410, "lon": -73.9042876 },
+    { "lat": 40.7379361, "lon": -73.9045329 },
+    { "lat": 40.7378264, "lon": -73.9047835 },
+    { "lat": 40.7377141, "lon": -73.9050334 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "hgv": "designated",
+    "highway": "motorway",
+    "horse": "no",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "45 mph",
+    "name": "Brooklyn-Queens Expressway",
+    "oneway": "yes",
+    "ref": "I 278",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}
