@@ -122,11 +122,17 @@ station = {
 # existing throat. Each is drawn as proposed track, either along an existing OSM
 # way's nodes (an upgraded alignment) or as a short polyline of lon/lat points.
 extras = [
-    {"name": "MOW alignment becomes Grand Central Branch track D's through track", "along_way": 1024878681},
-    # terminal track 8 merges into D further railroad-west (from near 30th Avenue, easing
-    # over onto D where the MOW spur begins), so the D/MOW line carries both to the bridge
-    {"name": "terminal track 8 merges into D", "join": {"from_way": 565313987, "from_node": [-73.9200507, 40.7494873],
-                                                        "to_way": 247955456, "to_node": [-73.9171903, 40.7500749]}},
+    # The MOW alignment becomes Grand Central Branch track D's through track. The old
+    # MOW spur bent towards D at the old Y; the new line carries straight on along the
+    # MOW bearing (which is also D's bearing west of the Y) and meets D at the Y itself.
+    {"name": "MOW alignment becomes Grand Central Branch track D's through track",
+     "join": {"from_way": 339978534, "from_node": [-73.9151686, 40.7504217], "reverse": True,
+              "to_way": 247955456, "to_node": [-73.9171903, 40.7500749]}},
+    # terminal track 8 crosses over onto D at the old Y (leaving 8 near 30th Avenue), so
+    # the D line carries both to the bridge
+    {"name": "terminal track 8 crosses over onto D at the old Y",
+     "join": {"from_way": 565313987, "from_node": [-73.9200507, 40.7494873],
+              "to_way": 247955456, "to_node": [-73.9171903, 40.7500749]}},
 ]
 
 track_spacing = 3.95  # metres between track centres, as measured between the Main Line tracks (13 ft)
