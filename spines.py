@@ -105,3 +105,13 @@ VIEW_SX, VIEW_SY, VIEW_TX, VIEW_TY = 0.9790981, 0.9790981, -21.682839, 89.792042
 def geo_to_svg(lat, lon):
     z = FRAME_A * complex(*merc(lat, lon)) + FRAME_B
     return VIEW_SX * z.real + VIEW_TX, VIEW_SY * (z.imag - Y0) + VIEW_TY
+
+def svg_to_geo(x, y):
+    """inverse of geo_to_svg: SVG-frame px -> (lat, lon)"""
+    zx = (x - VIEW_TX) / VIEW_SX
+    zy = (y - VIEW_TY) / VIEW_SY + Y0
+    m = (complex(zx, zy) - FRAME_B) / FRAME_A
+    n = 256 * 2**16
+    lon = m.real / n * 360 - 180
+    lat = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * m.imag / n))))
+    return lat, lon

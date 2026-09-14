@@ -15,6 +15,12 @@ python3 export_svg.py   # -> lirr_reroute.svg
   (colour/width by usage and service, white casings, black bridge casings, screened tunnels).
   Each way is one editable path; casing/screen layers are locked `<use>` clones of it.
 - `export_svg.py` – assembles the basemap and the spines into `lirr_reroute.svg`.
+- `export_geojson.py` – the spines as GeoJSON in WGS84 (`lirr_reroute.geojson`), one way per
+  track (`TRACKS` sets how many, at 4.5 m spacing) plus the station, tagged as proposed railway.
+  Usable in JOSM, uMap, geojson.io, or as an overlay:
+- `overlay.html` + `serve_overlay.py` – shows the GeoJSON on top of an OpenRailwayMap instance
+  (e.g. the NixOS container from the OpenRailwayMap-vector `nix` branch):
+  `python3 serve_overlay.py http://10.233.2.2:8000`, then open http://localhost:8765/crayon/overlay.html.
 
 Legacy (the original draft, traced off a Railmap app screenshot): `9099.png`, `9103.png`,
 `osm.py`, `bway.py`, `osm_design2.py`, `osm_tracks.npz`, `bway_nw.npy`,
