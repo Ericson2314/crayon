@@ -18,23 +18,25 @@ alignments = {
         "elements": [
             {"tangent": 200},
             {"curve": {"radius": -1500, "spiral": 200, "arc": 813}},   # onto the CSX corridor
-            {"tangent": 500},
-            {"curve": {"radius": 800, "spiral": 100, "arc": 405}},     # CSX bends west
-            {"tangent": 303},
-            {"curve": {"radius": 1000, "spiral": 120, "arc": 444}},    # turn west into Harold
-            {"tangent": 400},
+            {"tangent": 679},
+            {"curve": {"radius": 800, "spiral": 100, "arc": 399}},     # up to Broadway, onto its bearing
+            {"tangent": 400},                                            # along Broadway, above the IND subway
+            # TODO Harold: from here the six tracks have to be woven into Harold
+            # interlocking with the Northeast Corridor and the existing Main Line /
+            # Port Washington tracks; that tie-in is not designed yet.
         ],
     },
     # Port Washington connection: two tracks of its own (5 and 6, east of the
-    # main four) that merge into the main line north of the station, run
-    # through the station, and south of it curve east onto the Port
-    # Washington branch at Elmhurst Avenue.
+    # main four) that run beside the main line from Harold, through the
+    # station, and south of it curve east onto the Port Washington branch at
+    # Elmhurst Avenue. Six tracks from Harold to the divergence; Broadway is
+    # wide enough for them.
     "lirr-pw": {
         "diverges_from": {
             "alignment": "lirr-main",
-            "merge_near": [-73.8955, 40.7480],   # where tracks 5/6 join the main four (north of the station)
-            "near": [-73.893392, 40.744826],         # where the connection leaves the main alignment
-            "tracks": [5, 6],
+            "near": [-73.893466, 40.74495],         # where the connection leaves the main alignment
+            "tracks": 2,                          # its own tracks, numbered after the main line's
+            "side": "east",                       # beside the main line's easternmost track
             "reverse": True,
         },
         "elements": [

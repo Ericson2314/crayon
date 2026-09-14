@@ -31,28 +31,20 @@ for name in order:
         pts = G.trace((x, y), bearing, a["elements"])
         traced[name] = pts
         # the branch's own tracks: numbered beyond the parent's, so they lie outside its
-        # outermost track; from the merge point to the divergence they run parallel to
-        # the parent alignment, tapering into the parent's outer track at the merge end
-        all_offsets = offsets(max(div["tracks"]))
+        # outermost track; from the parent's end (Harold) to the divergence they run
+        # parallel to the parent alignment, then follow the branch's own elements
+        # positive offsets are to the left of the direction of travel; the parent runs
+        # roughly north here, so east is negative. The branch's tracks sit outside the
+        # parent's outermost track on the given side, and are numbered after the parent's.
+        outer = (parent["tracks"] - 1) / 2 * track_spacing
+        side = -1 if div["side"] == "east" else 1
         sign = -1 if div.get("reverse") else 1
-        s_merge, i_merge = G.chainage_of(ppts, to_xy(*div["merge_near"]))
-        lo, hi = sorted((i, i_merge))
-        TAPER = 80  # metres
         tracks[name] = []
-        for n in div["tracks"]:
-            d = all_offsets[n - 1]
-            parallel = G.offset(ppts[lo:hi + 1], d)
-            outer = G.offset(ppts[lo:hi + 1], all_offsets[parent["tracks"] - 1])
-            # taper: blend from own offset to the parent's outer track over the last TAPER metres before the merge
-            k = int(TAPER / G.STEP)
-            merged = []
-            for j, (pp, oo) in enumerate(zip(parallel, outer)):
-                dist_to_merge = (len(parallel) - 1 - j) * G.STEP if i_merge > i else j * G.STEP
-                f = min(1.0, dist_to_merge / TAPER)   # 1 = own offset, 0 = on the outer track
-                merged.append((oo[0] + f * (pp[0] - oo[0]), oo[1] + f * (pp[1] - oo[1])))
+        for k in range(div["tracks"]):
+            d = side * (outer + (k + 1) * track_spacing)
+            parallel = G.offset(ppts[i:], d)            # from the divergence to the parent's end
             own = G.offset(pts, sign * d)
-            line = (merged[::-1] if i_merge > i else merged) + own[1:]
-            tracks[name].append((n, line))
+            tracks[name].append((parent["tracks"] + k + 1, parallel[::-1] + own[1:]))
         print(f"{name}: diverges from {div['alignment']} at chainage {s:.0f} m, bearing {bearing:.1f}°")
     print(f"{name}: length {len(pts) * G.STEP:.0f} m, end bearing {pts[-1][2]:.1f}°, minimum radius {G.min_radius(a['elements']):.0f} m, end at {to_lonlat(pts[-1][0], pts[-1][1])}")
 
