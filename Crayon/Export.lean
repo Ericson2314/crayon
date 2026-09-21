@@ -82,7 +82,7 @@ def traceAll (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float)) : IO T
       pts := trace (toXY a.start) a.bearing a.elements
       t := { t with traced := t.traced ++ [(name, pts)] }
       match station with
-      | some st => if name == main then t := { t with stationS := some (chainageOf pts (toXY st.near)).1 }
+      | some st => if name == main then t := { t with stationS := some (chainageOf pts (toXY st.near)).s }
       | none => pure ()
       let ss := t.stationS
       let lines := (offsets a.tracks).zipIdx.map fun (d, n) =>
@@ -93,9 +93,9 @@ def traceAll (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float)) : IO T
       let ppts := ((t.traced.find? (·.1 == div.alignment)).map (·.2)).getD #[]
       let s := div.chainage
       let i := (Float.round (s / STEP)).toUInt64.toNat
-      let (x, y, b) := pointAt ppts s
-      let bearing := if div.reverse then fmod (b + 180.0) 360.0 else b
-      pts := trace ⟨x, y⟩ bearing a.elements
+      let p := pointAt ppts s
+      let bearing := if div.reverse then fmod (p.bearing + deg180) deg360 else p.bearing
+      pts := trace p.xy bearing a.elements
       t := { t with traced := t.traced ++ [(name, pts)] }
       -- the branch's own tracks: numbered beyond the parent's, so they lie outside its
       -- outermost track on the given side; from the parent's end (Harold) to the divergence
@@ -128,6 +128,7 @@ def traceAll (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float)) : IO T
 -- --- tails: at a through alignment's end tie, tracks with their own node leave the band on a
 --     curve + tangent onto their own way (the ladder into the existing tracks)
 
+def halfM : Float := 0.5
 def thetaLo : Float := -60.0
 def thetaHi : Float := 60.0
 def gridStep : Float := 0.5
@@ -136,6 +137,28 @@ def crossTolerance : Float := -0.3
 def landTolerance : Float := 0.3
 def sameWayTolerance : Float := 6.0
 def tiny : Float := 1e-9
+
+/-- a tail found: the band kept up to the leaving point, the reverse curve, the straight run
+from its end to the node, the radius, and how many points before the band's end it leaves -/
+structure TailLanding where
+  base : Line
+  curve : Array Pt
+  along : Float
+  radius : Float
+  nb : Nat
+
+/-- a guided tail found: as `TailLanding`, but landing at index `j` of the guide line -/
+structure GuideLanding where
+  base : Line
+  curve : Array Pt
+  j : Nat
+  radius : Float
+  nb : Nat
+
+/-- a curve built for a guide point's tangent, and where along that tangent it ends -/
+structure CurveEnd where
+  curve : Array Pt
+  along : Float
 
 /-- radii a tail tries, gentlest first; a gentler curve wins over a later start -/
 def RADII : List Float := [3000.0, 2000.0, 1500.0, 1000.0, 700.0, 500.0, 350.0, 250.0]
@@ -166,12 +189,11 @@ def tail (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : Na
   let ⟨nx, ny⟩ := target
   let wpts := (osm.wayNodes way).map toXY
   let k := argmin wpts (dist · target)
-  let seg := if k > 0 then (wpts[k - 1]!, wpts[k]!) else (wpts[k]!, wpts[k + 1]!)
-  let wb0 := segmentBearingXY seg.1 seg.2
+  let wb0 := if k > 0 then segmentBearingXY wpts[k - 1]! wpts[k]! else segmentBearingXY wpts[k]! wpts[k + 1]!
   let tFinal := match (as.get main).elements.getLast? with | some (.tangent t) => t | _ => f0
   let maxBack := nBack.getD (truncNat (tFinal / STEP))
-  -- leave the band nb points before its end, radius R -> (base, curve trace, along, R, nb)
-  let attempt (nb : Nat) (R : Float) : Option (Line × Array Pt × Float × Float × Nat) := Id.run do
+  -- leave the band nb points before its end, radius R
+  let attempt (nb : Nat) (R : Float) : Option TailLanding := Id.run do
     let base := if nb < points.size then points.extract 0 (points.size - nb) else points.extract 0 1
     if base.size < 2 then return none
     let ⟨bx, bY⟩ := base.back!; let ⟨ax, ay⟩ := base[base.size - 2]!
@@ -189,8 +211,8 @@ def tail (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : Na
       let pts := traceTail theta; let p := pts.back!
       let alongD := along p.x p.y p.bearing target
       if alongD < minStraight then return none
-      return some (base, pts, alongD, R, nb)
-  let mut best : Option (Line × Array Pt × Float × Float × Nat) := none
+      return some ⟨base, pts, alongD, R, nb⟩
+  let mut best : Option TailLanding := none
   match nBack with
   | some nb =>
     for R in RADII do
@@ -207,7 +229,7 @@ def tail (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : Na
   | none =>
     IO.println s!"  tail to way {way}: no reverse curve lands on the node; straight extension instead"
     return points.push ⟨nx, ny⟩
-  | some (base, pts, alongD, R, nb) =>
+  | some ⟨base, pts, alongD, R, nb⟩ =>
     let p := pts.back!; let theta := radians (deg90 - p.bearing)
     let ux := Float.cos theta; let uy := Float.sin theta
     let n := truncNat (alongD / STEP)
@@ -271,7 +293,7 @@ def beside (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : 
   let maxBack := truncNat ((tFinal + 300.0) / STEP)   -- may start within the end of the curve before the final tangent
   -- leave the band nb points before its end: a reverse curve at radius R that lands tangentially
   -- on the line at some point, staying on the band's side of it throughout
-  let attempt (nb : Nat) (R : Float) : Option (Line × Array Pt × Nat × Float × Nat) := Id.run do
+  let attempt (nb : Nat) (R : Float) : Option GuideLanding := Id.run do
     let base := points.extract 0 (points.size - nb)
     if base.size < 2 then return none
     let ⟨bx, bY⟩ := base.back!; let ⟨ax, ay⟩ := base[base.size - 2]!
@@ -280,7 +302,7 @@ def beside (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : 
     let side := if lateralAt line (nearest bx bY) bx bY > f0 then f1 else -f1   -- which side of the line the band is on
     -- the curve landing parallel to the line's tangent at point j: (its points, the signed
     -- distance along that tangent from line[j] to where the curve ends)
-    let curveTo (j : Nat) : Option (Array Pt × Float) := Id.run do
+    let curveTo (j : Nat) : Option CurveEnd := Id.run do
       let wb := bearingAt line j; let turn := turnBetween brg wb
       let th := radians (deg90 - wb); let g := line[j]!
       let cosTh := Float.cos th; let sinTh := Float.sin th
@@ -302,27 +324,27 @@ def beside (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : 
         let worst := fmin (every5.map fun p => side * lateralAt line (nearest p.x p.y) p.x p.y) f0
         if worst < crossTolerance then continue   -- crosses the line
         let p := cand.back!
-        return some (cand, (p.x - g.x) * cosTh + (p.y - g.y) * sinTh)
+        return some ⟨cand, (p.x - g.x) * cosTh + (p.y - g.y) * sinTh⟩
       return none
     -- the landing point: where the curve built for line[j]'s tangent ends at line[j] itself
-    let mut prev : Option (Array Pt × Float) := none
+    let mut prev : Option CurveEnd := none
     let mut j := 0
     while j + 15 < line.size do
       match curveTo j with
       | none => prev := none
-      | some (cand0, alongD) =>
+      | some ⟨cand0, alongD⟩ =>
         let mut cand := cand0
         match prev with
-        | some (pc, pa) =>
+        | some ⟨pc, pa⟩ =>
           if pa * alongD <= f0 then
             cand := if Float.abs alongD <= Float.abs pa then cand else pc
             let p := cand.back!; let jj := nearest p.x p.y
-            if Float.abs (lateralAt line jj p.x p.y) <= landTolerance && jj + 15 < line.size then return some (base, cand, jj, R, nb)
+            if Float.abs (lateralAt line jj p.x p.y) <= landTolerance && jj + 15 < line.size then return some ⟨base, cand, jj, R, nb⟩
         | none => pure ()
-        prev := some (cand, alongD)
+        prev := some ⟨cand, alongD⟩
       j := j + 5
     return none
-  let mut best : Option (Line × Array Pt × Nat × Float × Nat) := none
+  let mut best : Option GuideLanding := none
   for R in RADII do
     if best.isSome then break
     let mut nb := max 5 (truncNat (leave / STEP))
@@ -334,7 +356,7 @@ def beside (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : 
   | none =>
     IO.println s!"  beside {guideWays}: no reverse curve reaches the guide; plain tail instead"
     tail ctx as points node way spiral none leave
-  | some (base, pts, j, R, nb) =>
+  | some ⟨base, pts, j, R, nb⟩ =>
     IO.println s!"  tail to way {way}: leaves the band {fixed (nb.toFloat * STEP) 0} m before its end, reverse curve at R {fixed R 0} m onto a line {if off >= 0.0 then "+" else ""}{fixed off 1} m beside {guideWays}, then follows it {fixed ((line.size - 1 - j).toFloat * STEP) 0} m"
     tail ctx as (base ++ (pts.extract 1 pts.size).map Pt.xy ++ line.extract (j + 1) line.size) node way spiral
 
@@ -401,8 +423,8 @@ def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J := Id.run d
       let p0 := if atStart then line[0]! else line.back!            -- the track's end on the tie
       let p1 := if atStart then line[1]! else line[line.size - 2]!
       let wpts := (osm.wayNodes tie.way).map toXY
-      let ux := p0.1 - p1.1; let uy := p0.2 - p1.2                   -- direction away from the alignment
-      let ahead := (List.range wpts.size).filter fun j => (wpts[j]!.1 - p0.1) * ux + (wpts[j]!.2 - p0.2) * uy > 0.5
+      let ux := p0.x - p1.x; let uy := p0.y - p1.y                   -- direction away from the alignment
+      let ahead := (List.range wpts.size).filter fun j => (wpts[j]!.x - p0.x) * ux + (wpts[j]!.y - p0.y) * uy > halfM
       match ahead with
       | [] => continue
       | a0 :: _ =>
@@ -453,8 +475,8 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float))
   let toXY := ctx.fr.toXY; let coord := coord ctx.fr
   let ppts := ((t.traced.find? (·.1 == ctx.c.main)).map (·.2)).getD #[]
   let main := as.get ctx.c.main
-  let (s, i) := chainageOf ppts (toXY station.near)
-  let half := truncNat (station.length / 2.0 / STEP)
+  let ⟨s, i⟩ := chainageOf ppts (toXY station.near)
+  let half := truncNat (station.length / f2 / STEP)
   let seg := ppts.extract (i - half) (i + half + 1)
   let stationOffset (n : Nat) : Float := trackOffsetBase ctx as n main + stationShift shifts n
   let mut edges : List Float := []

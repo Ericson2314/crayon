@@ -11,16 +11,20 @@ def TOL_DEG : Float := 0.01      -- degrees, for the reference track (the tie's 
 def TOL_DEG_OTHER : Float := 0.5 -- the other tracks are parallel offsets; the OSM ways are not exactly parallel
 def BASELINE : Nat := 5          -- points (~20 m) over which the final slope is measured
 
-/-- (distance, bearing of that segment) from p to the nearest point of the way -/
-def nearestOnWay (ctx : Ctx) (way : Nat) (p : XY) : Float × Float := Id.run do
+/-- the nearest point of a way to a point: how far, and the bearing of that segment -/
+structure WayHit where
+  dist : Float
+  bearing : Float
+
+def nearestOnWay (ctx : Ctx) (way : Nat) (p : XY) : WayHit := Id.run do
   let pts := (ctx.osm.wayNodes way).map ctx.fr.toXY
-  let mut best : Float × Float := (1e18, f0)
+  let mut best : WayHit := ⟨1e18, f0⟩
   for i in [0:pts.size - 1] do
     let a := pts[i]!; let b := pts[i + 1]!
     let dx := b.x - a.x; let dy := b.y - a.y
     let t := if dx == f0 && dy == f0 then f0 else max f0 (min f1 (((p.x - a.x) * dx + (p.y - a.y) * dy) / (dx * dx + dy * dy)))
     let d := dist p ⟨a.x + t * dx, a.y + t * dy⟩
-    if d < best.1 then best := (d, fmod (degrees (Float.atan2 dx dy)) deg360)
+    if d < best.dist then best := ⟨d, fmod (degrees (Float.atan2 dx dy)) deg360⟩
   return best
 
 def coordsOf (g : Json) : Array LonLat :=
@@ -67,8 +71,8 @@ def run (c : Crayon) : IO UInt32 := do
             let adjacent := (if i + 1 < pts.size then [(pts[i]!, pts[i + 1]!)] else []) ++ (if i > 0 then [(pts[i - 1]!, pts[i]!)] else [])
             (dist e (toXY node), fmin (adjacent.map fun (p, q) => slopeDiff (segmentBearing p q)) 0.0)
           | none =>
-            let (d, wb) := nearestOnWay ctx t.way e
-            (d, slopeDiff wb)
+            let hit := nearestOnWay ctx t.way e
+            (hit.dist, slopeDiff hit.bearing)
         let exact := t.node.isSome || t.tail
         let ok := d <= (if exact then TOL_M else TOL_M_OTHER) && dbrg <= (if exact then TOL_DEG else TOL_DEG_OTHER)
         if !ok && !t.reportOnly then failures := failures + 1

@@ -85,6 +85,20 @@ def shortest (x : Float) (decimals : Nat) : String :=
 def fmin (xs : List Float) (dflt : Float) : Float := xs.foldl min (xs.headD dflt)
 def fmax (xs : List Float) (dflt : Float) : Float := xs.foldl max (xs.headD dflt)
 
+/-! Small fixed-length vectors for the solvers: unknowns, residuals, Jacobians. -/
+abbrev Vec2 := Vector Float 2
+abbrev Vec3 := Vector Float 3
+abbrev Mat2 := Vector Vec2 2   -- rows
+
+def Vec2.dot (u v : Vec2) : Float := u[0] * v[0] + u[1] * v[1]
+def Vec2.axpy (a : Float) (x y : Vec2) : Vec2 := #v[a * x[0] + y[0], a * x[1] + y[1]]
+
+def Mat2.det (J : Mat2) : Float := J[0][0] * J[1][1] - J[0][1] * J[1][0]
+/-- the x with J x = -r (Cramer's rule) -/
+def Mat2.solveNeg (J : Mat2) (r : Vec2) : Vec2 :=
+  let det := J.det
+  #v[(-r[0] * J[1][1] + r[1] * J[0][1]) / det, (-J[0][0] * r[1] + J[1][0] * r[0]) / det]
+
 /-- bisection for a root of `f` on [lo, hi] (60 halvings), `none` if the ends agree in sign -/
 def bisect (f : Float → Float) (lo hi : Float) (iters : Nat := 60) : Option Float := Id.run do
   let mut lo := lo; let mut hi := hi
