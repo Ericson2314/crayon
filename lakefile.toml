@@ -10,6 +10,10 @@ name = "Crayon"
 name = "JacksonHeights"
 srcDir = "crayons/jackson-heights"
 
+[[lean_lib]]
+name = "EmpireConnection"
+srcDir = "crayons/empire-connection"
+
 [[lean_exe]]
 name = "crayon"
 root = "Main"

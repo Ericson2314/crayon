@@ -35,6 +35,8 @@ structure Tie where
   tail : Bool := false
   leave : Float := 0.0
   beside : List Nat := []
+  /-- the test reports this tie but does not fail on it (the existing track is mapped roughly) -/
+  reportOnly : Bool := false
 deriving Repr, Inhabited
 
 structure Ties where

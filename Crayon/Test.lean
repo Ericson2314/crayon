@@ -70,10 +70,11 @@ def run (c : Crayon) : IO UInt32 := do
             (d, slopeDiff wb)
         let exact := t.node.isSome || t.tail
         let ok := d <= (if exact then TOL_M else TOL_M_OTHER) && dbrg <= (if exact then TOL_DEG else TOL_DEG_OTHER)
-        if !ok then failures := failures + 1
+        if !ok && !t.reportOnly then failures := failures + 1
         let which := if atStart then "start" else "end"
         let what := if t.node.isSome then "on node" else "on way"
-        IO.println s!"{if ok then "ok  " else "FAIL"} {name} {which} track {n} {what} {t.way}: off by {fixed d 4} m, slope off by {fixed dbrg 4}°"
+        let status := if ok then "ok  " else if t.reportOnly then "note" else "FAIL"
+        IO.println s!"{status} {name} {which} track {n} {what} {t.way}: off by {fixed d 4} m, slope off by {fixed dbrg 4}°"
   return if failures > 0 then 1 else 0
 
 end Crayon.Test

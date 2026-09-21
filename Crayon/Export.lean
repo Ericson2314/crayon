@@ -10,19 +10,19 @@ abbrev Line := Array XY
 -- --- station: platforms in Woodside's pattern, and the track spacing that makes room for them ---
 
 def trackOffsetBase (ctx : Ctx) (as : Alignments) (n : Nat) (main : RAlignment) : Float :=
-  let station := ctx.c.station; let trackSpacing := ctx.c.trackSpacing
+  let trackSpacing := ctx.c.trackSpacing
   let o := offsets trackSpacing main.tracks
   if n <= main.tracks then o[n - 1]!
   else
-    let side := match as.branchOf station.on with
+    let side := match as.branchOf ctx.c.main with
       | some (_, b) => (match b.divergesFrom with | some d => if d.side == .east then -1.0 else 1.0 | none => 1.0)
       | none => 1.0
     side * ((main.tracks - 1).toFloat / 2.0 * trackSpacing + (n - main.tracks).toFloat * trackSpacing)
 
 /-- extra lateral offset per track through the station (left positive), for island platforms -/
 def stationShifts (ctx : Ctx) (as : Alignments) : List (Nat × Float) := Id.run do
-  let station := ctx.c.station
-  let main := as.get station.on
+  let some station := ctx.c.station | return []
+  let main := as.get ctx.c.main
   let mut shifts : List (Nat × Float) := []
   for pf in station.platforms do
     match pf.between with
@@ -44,14 +44,14 @@ def stationShift (shifts : List (Nat × Float)) (n : Nat) : Float :=
   ((shifts.find? (·.1 == n)).map (·.2)).getD 0.0
 
 /-- 0 outside the station, 1 on the platforms, cosine ramps over `taper` before and after -/
-def stationTaper (station : Station) (stationS : Option Float) (s : Float) : Float :=
-  match stationS with
-  | none => 0.0
-  | some ss =>
-    let half := station.length / 2.0; let tp := station.taper; let ds := Float.abs (s - ss)
-    if ds <= half then 1.0
-    else if ds >= half + tp then 0.0
-    else 0.5 * (1.0 + Float.cos (pi * (ds - half) / tp))
+def stationTaper (station : Option Station) (stationS : Option Float) (s : Float) : Float :=
+  match station, stationS with
+  | some station, some ss =>
+    let halfL := station.length / f2; let tp := station.taper; let ds := Float.abs (s - ss)
+    if ds <= halfL then f1
+    else if ds >= halfL + tp then f0
+    else half * (f1 + Float.cos (pi * (ds - halfL) / tp))
+  | _, _ => f0
 
 def offsetProfile (points : Array Pt) (dOfS : Float → Float) : Line :=
   points.zipIdx.map fun (p, k) => p.offsetBy (dOfS (k.toFloat * STEP))
@@ -71,7 +71,7 @@ def fmtLonLat (p : LonLat) : String := s!"[{shortest p.lon 8}, {shortest p.lat 8
 
 /-- trace every alignment (through ones first, then those diverging from them) and lay out its tracks -/
 def traceAll (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float)) : IO Traced := do
-  let station := ctx.c.station; let toXY := ctx.fr.toXY; let toLonLat := ctx.fr.toLonLat
+  let main := ctx.c.main; let station := ctx.c.station; let toXY := ctx.fr.toXY; let toLonLat := ctx.fr.toLonLat
   let trackSpacing := ctx.c.trackSpacing; let offsets := offsets trackSpacing; let osm := ctx.osm
   let mut t : Traced := {}
   let order := as.filter (·.2.divergesFrom.isNone) ++ as.filter (·.2.divergesFrom.isSome)
@@ -81,7 +81,9 @@ def traceAll (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float)) : IO T
     | none =>
       pts := trace (toXY a.start) a.bearing a.elements
       t := { t with traced := t.traced ++ [(name, pts)] }
-      if name == station.on then t := { t with stationS := some (chainageOf pts (toXY station.near)).1 }
+      match station with
+      | some st => if name == main then t := { t with stationS := some (chainageOf pts (toXY st.near)).1 }
+      | none => pure ()
       let ss := t.stationS
       let lines := (offsets a.tracks).zipIdx.map fun (d, n) =>
         (n + 1, offsetProfile pts fun s => d + stationShift shifts (n + 1) * stationTaper station ss s)
@@ -152,7 +154,7 @@ until it has to leave, and leaves on the gentlest radius that still works; only 
 point works does the radius tighten. -/
 def tail (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : Nat)
     (spiral : Float := 40.0) (nBack : Option Nat := none) (leave : Float := 0.0) : IO Line := do
-  let station := ctx.c.station; let toXY := ctx.fr.toXY; let toLonLat := ctx.fr.toLonLat
+  let main := ctx.c.main; let station := ctx.c.station; let toXY := ctx.fr.toXY; let toLonLat := ctx.fr.toLonLat
   let trackSpacing := ctx.c.trackSpacing; let offsets := offsets trackSpacing; let osm := ctx.osm
   let target := toXY node
   let ⟨nx, ny⟩ := target
@@ -160,7 +162,7 @@ def tail (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : Na
   let k := argmin wpts (dist · target)
   let seg := if k > 0 then (wpts[k - 1]!, wpts[k]!) else (wpts[k]!, wpts[k + 1]!)
   let wb0 := segmentBearingXY seg.1 seg.2
-  let tFinal := match (as.get station.on).elements.getLast? with | some (.tangent t) => t | _ => 0.0
+  let tFinal := match (as.get main).elements.getLast? with | some (.tangent t) => t | _ => f0
   let maxBack := nBack.getD (truncNat (tFinal / STEP))
   -- leave the band nb points before its end, radius R -> (base, curve trace, along, R, nb)
   let attempt (nb : Nat) (R : Float) : Option (Line × Array Pt × Float × Float × Nat) := Id.run do
@@ -240,7 +242,7 @@ at the offset the node has from them, and follows that line in; `tail` then make
 metres land exactly on the node. -/
 def beside (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : Nat) (guideWays : List Nat)
     (spiral : Float := 40.0) (leave : Float := 0.0) : IO Line := do
-  let station := ctx.c.station; let toXY := ctx.fr.toXY; let toLonLat := ctx.fr.toLonLat
+  let main := ctx.c.main; let station := ctx.c.station; let toXY := ctx.fr.toXY; let toLonLat := ctx.fr.toLonLat
   let trackSpacing := ctx.c.trackSpacing; let offsets := offsets trackSpacing; let osm := ctx.osm
   let target := toXY node
   let ⟨nx, ny⟩ := target
@@ -259,7 +261,7 @@ def beside (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : 
   let first := ((List.range shifted.size).find? fun j => Float.abs (turnBetween (bearingAt shifted j) bandBrg) <= sameWayTolerance).getD 0
   let line := shifted.extract first shifted.size
   let nearest (x y : Float) : Nat := let q : XY := ⟨x, y⟩; argmin line (dist · q)
-  let tFinal := match (as.get station.on).elements.getLast? with | some (.tangent t) => t | _ => 0.0
+  let tFinal := match (as.get main).elements.getLast? with | some (.tangent t) => t | _ => f0
   let maxBack := truncNat ((tFinal + 300.0) / STEP)   -- may start within the end of the curve before the final tangent
   -- leave the band nb points before its end: a reverse curve at radius R that lands tangentially
   -- on the line at some point, staying on the band's side of it throughout
@@ -332,9 +334,8 @@ def beside (ctx : Ctx) (as : Alignments) (points : Line) (node : LonLat) (way : 
 
 /-- the ladder: every end tie of the main line with `tail` gets its tail -/
 def applyTails (ctx : Ctx) (as : Alignments) (t : Traced) : IO Traced := do
-  let station := ctx.c.station
   let mut t := t
-  let mainName := station.on
+  let mainName := ctx.c.main
   let main := as.get mainName
   for (n, tie) in main.ties.«end» do
     if !tie.tail then continue
@@ -360,9 +361,10 @@ def coordLL (p : LonLat) : J := J.arr [J.float p.lon 8, J.float p.lat 8]
 /-- OpenRailwayMap overlay format: `layer` names the tile layer whose style draws the feature,
 the rest are the properties that style keys on. Drawn as built: the style's "proposed" is
 a dotted line. -/
-def proposedTrack : List (String × J) :=
+def proposedTrack (c : Crayon) : List (String × J) :=
   [("layer", .str "railway_line_high"), ("feature", .str "rail"), ("state", .str "present"),
-   ("usage", .str "main"), ("highspeed", .bool false), ("crayon", .str "track")]
+   ("usage", .str "main"), ("highspeed", .bool false), ("crayon", .str "track")] ++
+  (if c.tunnel then [("tunnel", .bool true)] else [])
 
 def feature (props : List (String × J)) (geometry : J) : J :=
   J.obj [("type", .str "Feature"), ("properties", .obj props), ("geometry", geometry)]
@@ -377,15 +379,15 @@ def thin (l : Line) : List XY :=
 
 def trackFeatures (ctx : Ctx) (t : Traced) : List J :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.map fun (n, line) =>
-    feature (proposedTrack ++ [("alignment", .str name), ("track", J.nat n)]) (lineString ((thin line).map (coord ctx.fr)))) []
+    feature (proposedTrack ctx.c ++ [("alignment", .str name), ("track", J.nat n)]) (lineString ((thin line).map (coord ctx.fr)))) []
 
 /-- the eastern tie ways are hidden whole (they run on into the replaced stretch), so their kept
 parts are redrawn: from each track's start point along the way away from the alignment -/
 def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J := Id.run do
-  let station := ctx.c.station; let toXY := ctx.fr.toXY; let osm := ctx.osm
+  let toXY := ctx.fr.toXY; let osm := ctx.osm
   let mut kept : List (String × Line) := []
   for (name, a) in as do
-    let atStart := name == station.on
+    let atStart := name == ctx.c.main
     for (n, tie) in (if atStart then a.ties.start else a.ties.«end») do
       let line := ((t.tracksOf name).find? (·.1 == n)).map (·.2) |>.getD #[]
       let p0 := if atStart then line[0]! else line.back!            -- the track's end on the tie
@@ -425,7 +427,7 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
           base := base.push ⟨bx + (bx - ax) / d * kk.toFloat * STEP, bY + (bY - ay) / d * kk.toFloat * STEP⟩
       | none => pure ()
       let line ← tail ctx as base toNode toWay 40.0 (if atNode || after.isSome then some 1 else none)
-      out := out ++ [feature (proposedTrack ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
+      out := out ++ [feature (proposedTrack ctx.c ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
     | .along name ways between =>
       let mut chain := chainWays ctx ways
       match between with
@@ -434,14 +436,15 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
         let j := argmin chain fun c => dist (toXY c) (toXY q)
         chain := if i <= j then chain.extract i (j + 1) else (chain.extract j (i + 1)).reverse
       | none => pure ()
-      out := out ++ [feature (proposedTrack ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
+      out := out ++ [feature (proposedTrack ctx.c ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
   return out
 
 /-- the platforms, and the station area (the ORM-style blob) covering tracks and platforms -/
 def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float)) (t : Traced) : IO (List J) := do
-  let station := ctx.c.station; let toXY := ctx.fr.toXY; let coord := coord ctx.fr
-  let ppts := ((t.traced.find? (·.1 == station.on)).map (·.2)).getD #[]
-  let main := as.get station.on
+  let some station := ctx.c.station | return []
+  let toXY := ctx.fr.toXY; let coord := coord ctx.fr
+  let ppts := ((t.traced.find? (·.1 == ctx.c.main)).map (·.2)).getD #[]
+  let main := as.get ctx.c.main
   let (s, i) := chainageOf ppts (toXY station.near)
   let half := truncNat (station.length / 2.0 / STEP)
   let seg := ppts.extract (i - half) (i + half + 1)
@@ -474,7 +477,7 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float))
   out := out ++ [feature (props ++ [("layer", .str "standard_railway_grouped_stations")]) (polygon (ring ++ [ring.head!])),
                  feature (props ++ [("layer", .str "standard_railway_text_stations")])
                    (J.obj [("type", .str "Point"), ("coordinates", coord ppts[i]!.xy)])]
-  IO.println s!"station at chainage {fixed s 0} m of {station.on}; track shifts through it: {shifts.map fun (n, d) => s!"{n}: {shortest d 2}"}; {station.platforms.length} platforms"
+  IO.println s!"station at chainage {fixed s 0} m of {ctx.c.main}; track shifts through it: {shifts.map fun (n, d) => s!"{n}: {shortest d 2}"}; {station.platforms.length} platforms"
   return out
 
 def run (c : Crayon) : IO Unit := do

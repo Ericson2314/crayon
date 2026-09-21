@@ -12,7 +12,9 @@ structure Crayon where
   /-- the output GeoJSON's file name, in `dir` -/
   output : String
   alignments : List (String × Alignment)
-  station : Station
+  /-- the through alignment the others diverge from (whose end ties get the ladder of tails) -/
+  main : String
+  station : Option Station := none
   extras : List Extra := []
   /-- metres between track centres -/
   trackSpacing : Float
@@ -20,6 +22,8 @@ structure Crayon where
   origin : LonLat
   /-- the map view of the link, `zoom/lat/lon` -/
   view : String
+  /-- the new tracks are in tunnel (drawn so by the map) -/
+  tunnel : Bool := false
   /-- the existing tracks the overlay hides (the OSM data, the frame, the resolved alignments) -/
   replaced : OsmData → Frame → Alignments → List Nat
 

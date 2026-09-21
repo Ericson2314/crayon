@@ -27,6 +27,10 @@
           output = "lirr_reroute.geojson";
           view = "13/40.745/-73.9";
         };
+        empire-connection = {
+          output = "empire_connection.geojson";
+          view = "15.5/40.7545/-73.9965";
+        };
       };
 
       # the tool's source (with the crayons' design modules), without outputs and scratch

@@ -182,10 +182,12 @@ def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
 
 -- --- the station: the band centred over the combined corridor, on straight track ---
 
-def fitStation (ctx : Ctx) (roads : OsmData) (as : Alignments) : IO Alignments := do
-  let station := ctx.c.station; let toXY := ctx.fr.toXY; let trackSpacing := ctx.c.trackSpacing
+def fitStation (ctx : Ctx) (as : Alignments) : IO Alignments := do
+  let some station := ctx.c.station | return as
+  let roads ← loadOsm (ctx.c.path "osm_roads.json")
+  let toXY := ctx.fr.toXY; let trackSpacing := ctx.c.trackSpacing
   let osm := ctx.osm; let waySegments := waySegments ctx.fr; let traceA := traceA ctx.fr
-  let a := as.get station.on
+  let a := as.get ctx.c.main
   let E := a.elements.toArray
   let csx := waySegments osm station.over.way
   let bqe : Array Seg := roads.order.foldl (fun acc id =>
@@ -193,7 +195,7 @@ def fitStation (ctx : Ctx) (roads : OsmData) (as : Alignments) : IO Alignments :
     if w.tag "name" == some station.over.road then acc ++ waySegments roads id else acc) #[]
   let extra := (station.over.tracks - a.tracks).toFloat
   let bandOffset := -extra / f2 * trackSpacing        -- the six-track centre is right (east) of the main line's centre
-  let (_, branch) := (as.branchOf station.on).get!
+  let (_, branch) := (as.branchOf ctx.c.main).get!
   let div := branch.divergesFrom.get!
   -- centre of the combined corridor (CSX track and BQE median) and the CSX bearing
   let corridorAt (x y brg : Float) : XY × XY × Float :=
@@ -290,7 +292,7 @@ def fitStation (ctx : Ctx) (roads : OsmData) (as : Alignments) : IO Alignments :
   let E := (setTangent E 4 (t4 + extra)).set! 5 cA
   let (rA, _, arcA) := match cA with | .curve r ls arc => (r, ls, arc) | _ => (f0, f0, f0)
   IO.println s!"up to Broadway: station tangent {fixed t4 0}+{fixed extra 0} m, curve R {fixed (Float.abs rA) 0} m arc {fixed arcA 1} m onto the IND line (bearing {fixed wbA 1}°), lateral {latInd} m"
-  return as.set station.on { a with elements := E.toList }
+  return as.set ctx.c.main { a with elements := E.toList }
 
 -- --- end tie of a through alignment ---
 
@@ -334,11 +336,10 @@ def fitThroughEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
 
 def run (c : Crayon) : IO Unit := do
   let ctx ← Ctx.load c
-  let roads ← loadOsm (c.path "osm_roads.json")
   let mut as ← loadAlignments c.alignments (c.path "fit.json")
   as ← fitStartTies ctx as
   as ← fitEndTies ctx as          -- the branch, against the current main line
-  as ← fitStation ctx roads as    -- the corridor, bend, station and Broadway, given where the branch diverges
+  as ← fitStation ctx as          -- the corridor, bend, station and Broadway, given where the branch diverges
   as ← fitThroughEndTies ctx as   -- the main line into Sunnyside Junction
   as ← fitEndTies ctx as          -- the branch again, against the final main line
   writeFit c.alignments (c.path "fit.json") as
