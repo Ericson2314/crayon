@@ -1,24 +1,25 @@
 import Crayon.Spec
 /-! The proposal: through-run from Penn Station to Grand Central's lower level (the old
-Metro-North one, not Grand Central Madison). Two of Penn's south tracks, 3 and 4, carry on
-east past 7th Avenue as today, then turn north-east under Park Avenue and come into the
-south ends of lower-level tracks 106 and 107. -/
+Metro-North one, not Grand Central Madison). Two of Penn's five south tracks, 2 and 3 (the
+adjacent pair; 1 and 2 have a platform between them), which today end at 8th Avenue, carry
+on east under the south side of the station, then turn north-east under Park Avenue and
+come into the south ends of lower-level tracks 106 and 107. -/
 namespace PennGrandCentral
 open Crayon
 
 def link : Alignment := {
-  heading := some 119   -- east-south-east along the station tracks (the way for track 4 is mapped the other way)
+  heading := some 119   -- east-south-east along the station tracks
   tracks := 2
   ties := {
     start := [
-      (1, { way := 571475102, node := some ⟨-73.9893109, 40.7495482⟩ }),   -- the reference: track 3, where its eastward way begins
-      (2, { way := 571475070, reportOnly := true })]                        -- track 4 (its mapped line splays 6 m off track 3's here)
+      (1, { way := 571475143, node := some ⟨-73.9923030, 40.7493296⟩ }),   -- the reference: track 2's east end, at 8th Avenue
+      (2, { way := 571475141, reportOnly := true })]                        -- track 3 beside it (the pair is 4.6 m apart here, 3.9 m at Grand Central)
     «end» := [
       (1, { way := 804049798, node := some ⟨-73.9768325, 40.7530128⟩ }),   -- onto lower-level track 106 at its south end
       (2, { way := 759944985 })]                                            -- track 107 beside it
   }
   elements := [
-    .tangent .fit,             -- on east from the throat (fit: length so the curve lands on the terminal tracks' line)
+    .tangent .fit,             -- on east under the station's south side (fit: length so the curve lands on the terminal tracks' line)
     .curve 400 100 .fit,       -- the turn north-east under Park Avenue (fit: arc from the bearings)
     .tangent .fit]             -- up Park Avenue into the terminal (fit: length to the tie)
 }
@@ -30,8 +31,8 @@ def crayon : Crayon := {
   output := "penn_grand_central.geojson"
   alignments := [("link", link)]
   main := "link"
-  trackSpacing := 3.95
-  origin := ⟨-73.9893109, 40.7495482⟩   -- the start tie node
+  trackSpacing := 3.88   -- lower-level tracks 106 and 107, as mapped
+  origin := ⟨-73.9923030, 40.7493296⟩   -- the start tie node
   view := "14.6/40.7515/-73.983"
   tunnel := true
   replaced
