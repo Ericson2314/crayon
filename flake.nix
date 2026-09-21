@@ -31,6 +31,10 @@
           output = "empire_connection.geojson";
           view = "15.5/40.7545/-73.9965";
         };
+        penn-grand-central = {
+          output = "penn_grand_central.geojson";
+          view = "14.6/40.7515/-73.983";
+        };
       };
 
       # the tool's source (with the crayons' design modules), without outputs and scratch

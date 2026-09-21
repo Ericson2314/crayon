@@ -3,13 +3,15 @@ import Crayon.Export
 import Crayon.Test
 import JacksonHeights
 import EmpireConnection
+import PennGrandCentral
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
 repository root (the crayon's files are under its `dir`). -/
 
 /-- every crayon, by name -/
 def crayons : List (String × Crayon.Crayon) := [
   ("jackson-heights", JacksonHeights.crayon),
-  ("empire-connection", EmpireConnection.crayon)]
+  ("empire-connection", EmpireConnection.crayon),
+  ("penn-grand-central", PennGrandCentral.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test\n  names: {", ".intercalate (crayons.map (·.1))}"

@@ -14,6 +14,10 @@ srcDir = "crayons/jackson-heights"
 name = "EmpireConnection"
 srcDir = "crayons/empire-connection"
 
+[[lean_lib]]
+name = "PennGrandCentral"
+srcDir = "crayons/penn-grand-central"
+
 [[lean_exe]]
 name = "crayon"
 root = "Main"
