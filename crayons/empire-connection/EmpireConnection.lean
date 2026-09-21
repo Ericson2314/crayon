@@ -26,13 +26,15 @@ def penn : Alignment := {
     .tangent .fit]             -- along the north edge of the throat (fit: length to the tie)
 }
 
-/-- the west track: beside the Penn track off the West Side Line, straight on while that swings
-away, then its own swing east onto yard lead L3 where it begins at 10th Avenue -/
+/-- the west track: beside the Penn track off the West Side Line and round the first part of
+its swing (so it too is under the park), then its own, shorter swing east onto yard lead L3
+a little east of where that begins at 10th Avenue -/
 def yard : Alignment := {
   tracks := 1
   divergesFrom := some {
     alignment := "penn"
-    near := ⟨-73.9979340, 40.7584026⟩   -- at the start
+    near := ⟨-73.9993, 40.7569⟩         -- well into the Penn track's swing (on its straight the divergence
+                                        -- and the branch's own straight would be one and the same choice)
     chainage := .fit
     tracks := 1
     side := .right
@@ -40,11 +42,11 @@ def yard : Alignment := {
     fromStart := true }
   ties := {
     «end» := [
-      (2, { way := 572229926, node := some ⟨-73.9999180, 40.7534635⟩ })]     -- L3's west end, at 10th Avenue
+      (2, { way := 572229926, node := some ⟨-73.9986895, 40.7529391⟩ })]     -- L3, 115 m east of its west end at 10th Avenue
   }
   elements := [
-    .tangent 320,              -- straight on down 11th Avenue while the Penn track swings away
-    .curve 200 60 .fit,        -- east onto the lead (fit: radius and arc so the tangent lands on the node)
+    .tangent .fit,             -- straight on through the park while the Penn track swings on (fit: length)
+    .curve 240 60 .fit,        -- east onto the lead (fit: arc so the tangent lands on the node)
     .tangent 30]               -- a short tangent onto the existing straight
 }
 

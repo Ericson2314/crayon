@@ -147,58 +147,63 @@ def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
       -- the curve that is solved: the branch's first (any tangent before it is design)
       let ci := (els0.findIdx? fun e => match e with | .curve .. => true | _ => false).getD 0
       let (r0, _, arc0) := curveOf els0 ci
-      -- unknowns: divergence chainage, arc length and radius; the curve must end collinear with
-      -- the way (bearing, lateral) and a fixed short tangent before the node, so no new
-      -- straight duplicates the existing track
-      let traceFor (s arc R : Float) : Array Pt :=
-        let (x, y, b) := pointAt ppts s
-        let b := if div.reverse then fmod (b + deg180) deg360 else b
-        let els := setRadius (setArc els0 ci arc) ci (if r0 < f0 then -R else R)
-        trace ⟨x, y⟩ b (els.toList.take (ci + 1))       -- up to the end of the curve
+      -- unknowns: the divergence chainage and, when the design has a straight before the curve,
+      -- that straight's length (the radius is then the design's); otherwise the radius. The
+      -- curve's arc follows from the bearings (the parent's at the divergence, the way's at the
+      -- node), so that the curve ends collinear with the way; then the reference track must end
+      -- on the way's line (lateral) with a fixed short tangent before the node (along), so no
+      -- new straight duplicates the existing track.
+      let (_, ls, _) := curveOf els0 ci
+      let solveStraight : Bool := decide (ci > 0)
+      let bearingAt (s : Float) : Float :=
+        let (_, _, b) := pointAt ppts s
+        if div.reverse then fmod (b + deg180) deg360 else b
+      let wayBearing (s : Float) : Float :=
+        wayDirectionAt ctx tie.way node (fmod (bearingAt s + (if r0 > f0 then -deg90 else deg90)) deg360) false
+      let arcFor (s R : Float) : Float := max f0 (radians (Float.abs (turnBetween (bearingAt s) (wayBearing s))) * R - ls)
+      let radiusOf (v : Float) : Float := if solveStraight then Float.abs r0 else v
+      let elsFor (s v : Float) : Array Element :=
+        let R := radiusOf v
+        let els := setRadius (setArc els0 ci (arcFor s R)) ci (if r0 < f0 then -R else R)
+        if solveStraight then setTangent els (ci - 1) v else els
+      let traceFor (s v : Float) : Array Pt :=
+        let (x, y, _) := pointAt ppts s
+        trace ⟨x, y⟩ (bearingAt s) ((elsFor s v).toList.take (ci + 1))       -- up to the end of the curve
       let error (v : Array Float) : Array Float :=
-        let p := (traceFor v[0]! v[1]! v[2]!).back!
-        let wb := wayDirectionAt ctx tie.way node p.bearing false
+        let p := (traceFor v[0]! v[1]!).back!
+        let wb := wayBearing v[0]!
         let theta := radians (deg90 - p.bearing)
         let tx := p.x - d * Float.sin theta; let ty := p.y + d * Float.cos theta     -- reference track end
         let ux := Float.cos theta; let uy := Float.sin theta                        -- travel direction
         let lat := (n.y - ty) * ux - (n.x - tx) * uy                                 -- node's offset left of the track line
         let alongD := (n.x - tx) * ux + (n.y - ty) * uy                              -- node's distance ahead
-        #[turnBetween p.bearing wb, lat, alongD - branchTangent]
+        #[lat, alongD - branchTangent, turnBetween p.bearing wb]
       let s0 := if div.chainage >= f0 then div.chainage else (chainageOf ppts (toXY div.near)).1
-      -- a first guess for the arc from the turn between the parent's bearing at the divergence
-      -- and the way's (the fit.json value, if any, is at least as good and kept)
-      let arc0 := if div.chainage >= f0 then arc0 else
-        let (_, _, b0) := pointAt ppts s0
-        let b0 := if div.reverse then fmod (b0 + deg180) deg360 else b0
-        let wb := wayDirectionAt ctx tie.way node (fmod (b0 + (if r0 > f0 then -deg90 else deg90)) deg360) false
-        let (_, ls, _) := curveOf els0 ci
-        max f0 (radians (Float.abs (turnBetween b0 wb)) * Float.abs r0 - ls)   -- two spirals of ls turn ls/R together
-      let mut vals : Array Float := #[s0, arc0, Float.abs r0]
-      let merit (e : Array Float) : Float := max (Float.abs e[0]! * f100) (max (Float.abs e[1]!) (Float.abs e[2]!))
-      let norm (e : Array Float) : Float := (e[0]! * f100) * (e[0]! * f100) + e[1]! * e[1]! + e[2]! * e[2]!
+      let mut sr : Array Float := #[s0, if solveStraight then tangentOf els0 (ci - 1) else Float.abs r0]
+      let norm (e : Array Float) : Float := e[0]! * e[0]! + e[1]! * e[1]!
       for _ in [0:60] do
-        let e0 := error vals
-        if merit e0 < tol then break
-        let mut J : Array (Array Float) := #[#[f0, f0, f0], #[f0, f0, f0], #[f0, f0, f0]]
-        for k in [0:3] do
-          let e := error (vals.modify k (· + f1))
-          for i in [0:3] do J := J.modify i (·.set! k ((e[i]! - e0[i]!) / f1))
-        let step := solve3 J e0
-        let damp := max f1 (max (Float.abs step[0]! / f100) (max (Float.abs step[1]! / f100) (Float.abs step[2]! / f100)))
-        -- take the step, halving it while it does not improve the residual (the equations are
-        -- far from linear over a long step)
+        let e0 := error sr
+        if max (Float.abs e0[0]!) (Float.abs e0[1]!) < tol then break
+        let h := f1
+        let ea := error #[sr[0]! + h, sr[1]!]; let eb := error #[sr[0]!, sr[1]! + h]
+        let J := #[#[(ea[0]! - e0[0]!) / h, (eb[0]! - e0[0]!) / h], #[(ea[1]! - e0[1]!) / h, (eb[1]! - e0[1]!) / h]]
+        let det := J[0]![0]! * J[1]![1]! - J[0]![1]! * J[1]![0]!
+        if Float.abs det < tinyDet then break
+        let step := #[(-e0[0]! * J[1]![1]! + e0[1]! * J[0]![1]!) / det, (-J[0]![0]! * e0[1]! + J[1]![0]! * e0[0]!) / det]
+        -- take the step, halving it while it does not improve the residual
+        let damp := max f1 (max (Float.abs step[0]! / f100) (Float.abs step[1]! / f100))
         let mut scale := f1 / damp
-        let mut next := vals
+        let mut next := sr
         for _ in [0:12] do
-          next := (Array.range 3).map fun i => vals[i]! + step[i]! * scale
-          next := #[max f0 next[0]!, max f0 next[1]!, max f20 next[2]!]   -- keep the unknowns physical
+          next := #[max f0 (sr[0]! + step[0]! * scale), max (if solveStraight then f0 else f20) (sr[1]! + step[1]! * scale)]   -- keep the unknowns physical
           if norm (error next) < norm e0 then break
           scale := scale * half
-        vals := next
-      let e := error vals
-      let els := setTangent (setRadius (setArc els0 ci vals[1]!) ci (if r0 < f0 then -vals[2]! else vals[2]!)) (els0.size - 1) branchTangent
+        sr := next
+      let e := error sr
+      let vals : Array Float := #[sr[0]!, arcFor sr[0]! (radiusOf sr[1]!), radiusOf sr[1]!]   -- (chainage, arc, radius)
+      let els := setTangent (elsFor sr[0]! sr[1]!) (els0.size - 1) branchTangent
       as := as.set name { a with divergesFrom := some { div with chainage := vals[0]! }, elements := els.toList }
-      IO.println s!"{name} end: diverge at {fixed vals[0]! 1} m, R {fixed vals[2]! 1} m, arc {fixed vals[1]! 3} m, tangent {fixed branchTangent 0} m -> residual bearing {e[0]!}°, lateral {e[1]!} m, along {e[2]!} m"
+      IO.println s!"{name} end: diverge at {fixed vals[0]! 1} m, {if solveStraight then s!"straight {fixed sr[1]! 1} m, " else ""}R {fixed vals[2]! 1} m, arc {fixed vals[1]! 3} m, tangent {fixed branchTangent 0} m -> residual lateral {e[0]!} m, along {e[1]!} m (bearing {e[2]!}°)"
   return as
 
 -- --- the station: the band centred over the combined corridor, on straight track ---

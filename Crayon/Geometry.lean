@@ -42,6 +42,7 @@ def trace (start : XY) (bearingDeg : Float) (elements : List Element) : Array Pt
   let mut theta := radians (deg90 - bearingDeg)     -- math angle: east = 0, counter-clockwise
   let mut out : Array Pt := #[⟨x, y, bearingDeg, f0⟩]
   for (length, k0, k1) in curvatureProfile elements do
+    if length <= f0 then continue   -- a zero-length piece (a straight the fit has shrunk away) adds nothing
     let n := max 1 (ceilNat (length / STEP))
     let h := length / n.toFloat
     for i in [0:n] do
