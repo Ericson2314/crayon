@@ -174,17 +174,27 @@ def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
         let (_, ls, _) := curveOf els0 ci
         max f0 (radians (Float.abs (turnBetween b0 wb)) * Float.abs r0 - ls)   -- two spirals of ls turn ls/R together
       let mut vals : Array Float := #[s0, arc0, Float.abs r0]
-      for _ in [0:40] do
+      let merit (e : Array Float) : Float := max (Float.abs e[0]! * f100) (max (Float.abs e[1]!) (Float.abs e[2]!))
+      let norm (e : Array Float) : Float := (e[0]! * f100) * (e[0]! * f100) + e[1]! * e[1]! + e[2]! * e[2]!
+      for _ in [0:60] do
         let e0 := error vals
-        if max (Float.abs e0[0]! * f100) (max (Float.abs e0[1]!) (Float.abs e0[2]!)) < tol then break
+        if merit e0 < tol then break
         let mut J : Array (Array Float) := #[#[f0, f0, f0], #[f0, f0, f0], #[f0, f0, f0]]
         for k in [0:3] do
           let e := error (vals.modify k (· + f1))
           for i in [0:3] do J := J.modify i (·.set! k ((e[i]! - e0[i]!) / f1))
         let step := solve3 J e0
         let damp := max f1 (max (Float.abs step[0]! / f100) (max (Float.abs step[1]! / f100) (Float.abs step[2]! / f100)))
-        vals := (Array.range 3).map fun i => vals[i]! + step[i]! / damp
-        vals := #[max f0 vals[0]!, max f0 vals[1]!, max f20 vals[2]!]   -- keep the unknowns physical
+        -- take the step, halving it while it does not improve the residual (the equations are
+        -- far from linear over a long step)
+        let mut scale := f1 / damp
+        let mut next := vals
+        for _ in [0:12] do
+          next := (Array.range 3).map fun i => vals[i]! + step[i]! * scale
+          next := #[max f0 next[0]!, max f0 next[1]!, max f20 next[2]!]   -- keep the unknowns physical
+          if norm (error next) < norm e0 then break
+          scale := scale * half
+        vals := next
       let e := error vals
       let els := setTangent (setRadius (setArc els0 ci vals[1]!) ci (if r0 < f0 then -vals[2]! else vals[2]!)) (els0.size - 1) branchTangent
       as := as.set name { a with divergesFrom := some { div with chainage := vals[0]! }, elements := els.toList }
