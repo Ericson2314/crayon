@@ -1,0 +1,18 @@
+name = "crayon"
+defaultTargets = ["fit", "export", "test"]
+
+[[lean_lib]]
+name = "Crayon"
+
+[[lean_exe]]
+name = "fit"
+root = "Fit"
+
+[[lean_exe]]
+name = "export"
+root = "Export"
+
+[[lean_exe]]
+name = "test"
+root = "Test"
+

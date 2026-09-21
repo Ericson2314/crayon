@@ -1,0 +1,80 @@
+import Lean.Data.Json
+import Crayon.Resolve
+import Crayon.Osm
+import Crayon.Frame
+/-! The smoke test: at every tie, each track ends on its OSM way with the way's slope, and the
+reference track (and every tail) ends exactly on the tie node. Reads lirr_reroute.geojson. -/
+namespace Crayon.Test
+open Crayon Lean
+
+def TOL_M : Float := 0.02        -- metres, for the reference track (coordinates are exported to ~1 mm)
+def TOL_M_OTHER : Float := 0.1   -- the other tracks: the OSM ways are not exactly parallel to the reference
+def TOL_DEG : Float := 0.01      -- degrees, for the reference track (the tie's node)
+def TOL_DEG_OTHER : Float := 0.5 -- the other tracks are parallel offsets; the OSM ways are not exactly parallel
+def BASELINE : Nat := 5          -- points (~20 m) over which the final slope is measured
+
+/-- (distance, bearing of that segment) from p to the nearest point of the way -/
+def nearestOnWay (osm : OsmData) (way : Nat) (p : XY) : Float × Float := Id.run do
+  let pts := (osm.wayNodes way).map toXY
+  let mut best : Float × Float := (1e18, f0)
+  for i in [0:pts.size - 1] do
+    let a := pts[i]!; let b := pts[i + 1]!
+    let dx := b.x - a.x; let dy := b.y - a.y
+    let t := if dx == f0 && dy == f0 then f0 else max f0 (min f1 (((p.x - a.x) * dx + (p.y - a.y) * dy) / (dx * dx + dy * dy)))
+    let d := dist p ⟨a.x + t * dx, a.y + t * dy⟩
+    if d < best.1 then best := (d, fmod (degrees (Float.atan2 dx dy)) deg360)
+  return best
+
+def coordsOf (g : Json) : Array LonLat :=
+  match g.getObjVal? "coordinates" with
+  | .ok (Json.arr cs) => cs.filterMap fun c => match c with
+      | Json.arr #[a, b] => match a.getNum?, b.getNum? with
+        | .ok x, .ok y => some ⟨x.toFloat, y.toFloat⟩
+        | _, _ => none
+      | _ => none
+  | _ => #[]
+
+def run : IO UInt32 := do
+  let osm ← loadOsm "osm_rail.json"
+  let as ← loadAlignments
+  let g ← IO.ofExcept (Json.parse (← IO.FS.readFile "lirr_reroute.geojson"))
+  let features ← IO.ofExcept (g.getObjVal? "features" >>= Json.getArr?)
+  -- tracks are numbered across alignments (a connection's tracks run beside its parent's), so index by number
+  let mut tracks : List (Nat × String × Array LonLat) := []
+  for f in features do
+    let props := (f.getObjVal? "properties").toOption.getD Json.null
+    if (match props.getObjVal? "crayon" >>= Json.getStr? with | .ok "track" => false | _ => true) then continue
+    match props.getObjVal? "alignment" >>= Json.getStr?, props.getObjVal? "track" >>= Json.getNat? with
+    | .ok owner, .ok n => tracks := tracks ++ [(n, owner, coordsOf ((f.getObjVal? "geometry").toOption.getD Json.null))]
+    | _, _ => continue
+  let mut failures := 0
+  for (name, a) in as do
+    for (atStart, ties) in [(true, a.ties.start), (false, a.ties.«end»)] do
+      for (n, t) in ties do
+        let (owner, coords) := match tracks.find? (·.1 == n) with
+          | some (_, o, c) => (o, c)
+          | none => (name, #[])
+        -- a connection's track starts where its parent ends (it runs beside the parent from there)
+        let endAtStart := if owner == name then atStart else !atStart
+        let (pEnd, pIn) := if endAtStart then (coords[0]!, coords[BASELINE]!) else (coords.back!, coords[coords.size - 1 - BASELINE]!)
+        let e := toXY pEnd
+        let ours := segmentBearing pIn pEnd
+        let slopeDiff (b : Float) : Float := Float.abs (fmod (ours - b + deg90) deg180 - deg90)   -- way direction is arbitrary
+        let (d, dbrg) := match t.node with
+          | some node =>
+            -- the reference track: exactly the node, and the slope of the way segment our tangent runs along
+            let pts := osm.wayNodes t.way; let i := osm.nodeIndex t.way node
+            let adjacent := (if i + 1 < pts.size then [(pts[i]!, pts[i + 1]!)] else []) ++ (if i > 0 then [(pts[i - 1]!, pts[i]!)] else [])
+            (dist e (toXY node), fmin (adjacent.map fun (p, q) => slopeDiff (segmentBearing p q)) 0.0)
+          | none =>
+            let (d, wb) := nearestOnWay osm t.way e
+            (d, slopeDiff wb)
+        let exact := t.node.isSome || t.tail
+        let ok := d <= (if exact then TOL_M else TOL_M_OTHER) && dbrg <= (if exact then TOL_DEG else TOL_DEG_OTHER)
+        if !ok then failures := failures + 1
+        let which := if atStart then "start" else "end"
+        let what := if t.node.isSome then "on node" else "on way"
+        IO.println s!"{if ok then "ok  " else "FAIL"} {name} {which} track {n} {what} {t.way}: off by {fixed d 4} m, slope off by {fixed dbrg 4}°"
+  return if failures > 0 then 1 else 0
+
+end Crayon.Test

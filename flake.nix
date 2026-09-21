@@ -15,49 +15,84 @@
         "aarch64-darwin"
       ];
       forAll = f: nixpkgs.lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system});
+      # the source without outputs and scratch, so those do not rebuild everything
+      src = nixpkgs.lib.fileset.toSource {
+        root = ./.;
+        fileset = nixpkgs.lib.fileset.unions [
+          ./lakefile.toml
+          ./lake-manifest.json
+          ./lean-toolchain
+          ./Crayon
+          ./Fit.lean
+          ./Export.lean
+          ./Test.lean
+          ./fit.json
+          ./osm_rail.json
+          ./osm_roads.json
+        ];
+      };
     in
     {
+      packages = forAll (
+        pkgs:
+        let
+          # the three programs: `fit`, `export`, `test`
+          crayon = pkgs.stdenv.mkDerivation {
+            name = "crayon";
+            inherit src;
+            nativeBuildInputs = [ pkgs.lean4 ];
+            buildPhase = ''
+              export HOME=$TMPDIR
+              lake build
+            '';
+            installPhase = ''
+              mkdir -p $out/bin
+              cp .lake/build/bin/fit .lake/build/bin/export .lake/build/bin/test $out/bin/
+            '';
+          };
+          # the GeoJSON, rendered from the committed design and fit
+          geojson = pkgs.runCommand "lirr_reroute.geojson" { inherit src; } ''
+            cp $src/fit.json $src/osm_rail.json .
+            ${crayon}/bin/export
+            cp lirr_reroute.geojson $out
+          '';
+          # the link: openrailwaymap.app with the gzipped GeoJSON in its URL (nothing is hosted;
+          # the GeoJSON can also be pasted into the map's overlay field). For another instance,
+          # replace the host.
+          link = pkgs.runCommand "lirr_reroute.link" { nativeBuildInputs = [ pkgs.jq ]; } ''
+            packed=$(gzip -c -n ${geojson} | base64 -w0 | jq -sRr @uri)
+            printf 'https://openrailwaymap.app/#view=13/40.745/-73.9&overlay-base64=%s' "$packed" > $out
+          '';
+        in
+        {
+          inherit crayon geojson link;
+          default = geojson;
+        }
+      );
+
+      # the smoke test: every tie holds in the rendered GeoJSON
+      checks = forAll (
+        pkgs:
+        let
+          p = self.packages.${pkgs.system};
+        in
+        {
+          ties = pkgs.runCommand "lirr-crayon-ties" { inherit src; } ''
+            cp $src/fit.json $src/osm_rail.json .
+            cp ${p.geojson} lirr_reroute.geojson
+            ${p.crayon}/bin/test
+            touch $out
+          '';
+        }
+      );
+
       devShells = forAll (pkgs: {
         default = pkgs.mkShell {
           packages = [
-            pkgs.python3
             pkgs.lean4
+            pkgs.jq
           ];
         };
-      });
-
-      # the GeoJSON, rendered from the committed design and fit
-      packages = forAll (pkgs: {
-        default =
-          pkgs.runCommand "lirr_reroute.geojson"
-            {
-              nativeBuildInputs = [ pkgs.python3 ];
-              src = self;
-            }
-            ''
-              cp -r $src/. .
-              chmod -R u+w .
-              python3 export.py
-              cp lirr_reroute.geojson $out
-            '';
-      });
-
-      # the smoke test: every tie holds in the rendered GeoJSON
-      checks = forAll (pkgs: {
-        ties =
-          pkgs.runCommand "lirr-crayon-ties"
-            {
-              nativeBuildInputs = [ pkgs.python3 ];
-              src = self;
-              geojson = self.packages.${pkgs.system}.default;
-            }
-            ''
-              cp -r $src/. .
-              chmod -R u+w .
-              cp $geojson lirr_reroute.geojson
-              python3 test.py
-              touch $out
-            '';
       });
 
       formatter = forAll (
