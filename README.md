@@ -26,8 +26,3 @@ connection to the Port Washington Branch. Drawn on top of OpenRailwayMap data.
   overlay field. Nothing is hosted.
 - `osm_rail.json` – railway ways and stations from OpenStreetMap (Overpass export, ODbL),
   used to fit the alignment against the real tracks.
-
-Legacy (earlier drafts): the Inkscape/pixel-frame pipeline (`spines.py`, `export_svg.py`,
-`osm_svg.py`, `lirr_reroute.svg`) and the original screenshot tracing (`9099.png`, `9103.png`,
-`osm.py`, `bway.py`, `osm_design2.py`, `osm_tracks.npz`, `bway_nw.npy`,
-`jackson-heights-lirr-crayon.svg`); no longer part of the pipeline.
