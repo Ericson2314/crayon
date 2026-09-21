@@ -1,10 +1,10 @@
 """Smoke test: at every tie in alignment.py, each track ends on its OSM way with
 the way's slope, and the reference track ends exactly on the tie node.
-Run after fit.py and export_geojson.py:  python3 test_alignment.py"""
+Run after fit.py and export.py:  python3 test.py"""
 import json, math, sys
-import osmdata
+import crayon as G
+from crayon import to_xy
 from alignment import alignments
-from export_geojson import to_xy   # noqa (importing runs the export)
 
 TOL_M = 0.02       # metres, for the reference track (coordinates are exported to ~1 mm)
 TOL_M_OTHER = 0.1  # the other tracks: the OSM ways are not exactly parallel to the reference
@@ -14,7 +14,7 @@ BASELINE = 5       # points (~20 m) over which the final slope is measured
 
 def nearest_on_way(way_id, p):
     """(distance, bearing of that segment) from p to the nearest point of the way"""
-    pts = [to_xy(*q) for q in osmdata.way_nodes(way_id)]; best = (1e18, None)
+    pts = [to_xy(*q) for q in G.way_nodes(way_id)]; best = (1e18, None)
     for a, b in zip(pts, pts[1:]):
         dx, dy = b[0]-a[0], b[1]-a[1]
         t = 0 if dx == dy == 0 else max(0, min(1, ((p[0]-a[0])*dx + (p[1]-a[1])*dy) / (dx*dx + dy*dy)))
@@ -35,15 +35,15 @@ for name, a in alignments.items():
             at_start = (which == "start") if owner[n] == name else (which == "end")
             p_end, p_in = (coords[0], coords[BASELINE]) if at_start else (coords[-1], coords[-1 - BASELINE])
             end = to_xy(*p_end)
-            ours = osmdata.segment_bearing(to_xy, p_in, p_end)
+            ours = G.segment_bearing(to_xy, p_in, p_end)
             def slope_diff(b): return abs((ours - b + 90) % 180 - 90)      # way direction is arbitrary
             if "node" in t:
                 # the reference track: exactly the node, and the slope of the way segment our tangent runs along
                 dist = math.dist(end, to_xy(*t["node"]))
-                pts = osmdata.way_nodes(t["way"]); i = osmdata.node_index(t["way"], t["node"])
+                pts = G.way_nodes(t["way"]); i = G.node_index(t["way"], t["node"])
                 adjacent = [(pts[i], pts[i + 1])] if i + 1 < len(pts) else []
                 adjacent += [(pts[i - 1], pts[i])] if i > 0 else []
-                dbrg = min(slope_diff(osmdata.segment_bearing(to_xy, a_, b_)) for a_, b_ in adjacent)
+                dbrg = min(slope_diff(G.segment_bearing(to_xy, a_, b_)) for a_, b_ in adjacent)
             else:
                 dist, way_bearing = nearest_on_way(t["way"], end)
                 dbrg = slope_diff(way_bearing)

@@ -1,18 +1,14 @@
-"""Render alignment.py as GeoJSON (WGS84): one way per track, the station, and
-a report of the curve radii. Output: lirr_reroute.geojson."""
-import json, math
-import geometry as G
+"""Render alignment.py as lirr_reroute.geojson (WGS84), in OpenRailwayMap's overlay format:
+one way per track, the station and platforms, each naming the tile layer whose style draws it,
+and `hides`, the existing tracks the proposal replaces. Also writes lirr_reroute.link, a link
+to an OpenRailwayMap instance with the gzipped GeoJSON in its URL.
+
+    python3 export.py [instance URL, default https://openrailwaymap.app]
+"""
+import base64, gzip, json, math, sys, urllib.parse
+import crayon as G
+from crayon import to_xy, to_lonlat, offsets, replaced_ways
 from alignment import alignments, station, track_spacing, extras
-
-# local metres around the first alignment's start (fine at this scale)
-LON0, LAT0 = alignments["lirr-main"]["start"]
-M_LAT = 111320.0
-M_LON = 111320.0 * math.cos(math.radians(LAT0))
-to_xy = lambda lon, lat: ((lon - LON0) * M_LON, (lat - LAT0) * M_LAT)
-to_lonlat = lambda x, y: [round(LON0 + x / M_LON, 8), round(LAT0 + y / M_LAT, 8)]   # 8 decimals: ~1 mm
-
-def offsets(count):
-    return [(i - (count - 1) / 2) * track_spacing for i in range(count)]
 
 # --- station: platforms in Woodside's pattern, and the track spacing that makes room for them ---
 def track_offset_base(n, main):
@@ -105,9 +101,8 @@ def tail(points, node, way, spiral=40.0, n_back=None, leave=0.0):
     `leave` metres before the end of `points`): the track stays
     parallel to its neighbours in the band until it has to leave, and leaves on the gentlest
     radius (1500 m) that still works; only if no start point works does the radius tighten."""
-    import osmdata
     nx, ny = to_xy(*node)
-    wpts = [to_xy(*q) for q in osmdata.way_nodes(way)]; k = min(range(len(wpts)), key=lambda j: math.dist(wpts[j], (nx, ny)))
+    wpts = [to_xy(*q) for q in G.way_nodes(way)]; k = min(range(len(wpts)), key=lambda j: math.dist(wpts[j], (nx, ny)))
     seg = (wpts[k - 1], wpts[k]) if k > 0 else (wpts[k], wpts[k + 1])
     wb0 = math.degrees(math.atan2(seg[1][0] - seg[0][0], seg[1][1] - seg[0][1])) % 360
     t_final = alignments[station["on"]]["elements"][-1]["tangent"]
@@ -164,10 +159,9 @@ def tail(points, node, way, spiral=40.0, n_back=None, leave=0.0):
 
 def chain_ways(way_ids):
     """the nodes of existing ways joined end to end, each flipped as needed to meet the previous"""
-    import osmdata
     chain = []
     for wid in way_ids:
-        w = list(osmdata.way_nodes(wid))
+        w = list(G.way_nodes(wid))
         if chain and math.dist(to_xy(*chain[-1]), to_xy(*w[0])) > math.dist(to_xy(*chain[-1]), to_xy(*w[-1])): w.reverse()
         chain += w[1:] if chain else w
     return chain
@@ -292,7 +286,6 @@ for name, lines in tracks.items():
 
 # the eastern tie ways are hidden whole (they run on into the replaced stretch), so their
 # kept parts are redrawn: from each track's start point along the way away from the alignment
-import osmdata as _osm
 kept = []
 for name, a in alignments.items():
     side = "start" if name == station["on"] else "end"
@@ -300,7 +293,7 @@ for name, a in alignments.items():
         line = next(l for num, l in tracks[name] if num == n)
         p0 = line[0] if side == "start" else line[-1]                      # the track's end on the tie
         p1 = line[1] if side == "start" else line[-2]
-        wpts = [to_xy(*q) for q in _osm.way_nodes(t["way"])]
+        wpts = [to_xy(*q) for q in G.way_nodes(t["way"])]
         ux, uy = p0[0] - p1[0], p0[1] - p1[1]                              # direction away from the alignment
         ahead = [j for j, (x, y) in enumerate(wpts) if (x - p0[0]) * ux + (y - p0[1]) * uy > 0.5]
         if not ahead: continue
@@ -313,10 +306,9 @@ for k, (label, line) in enumerate(kept, 1):
         "geometry": {"type": "LineString", "coordinates": [to_lonlat(x, y) for x, y in line]}})
 
 # loose fix-up pieces in the existing throat
-import osmdata as _osm
 for k, ex in enumerate(extras, 1):
     if "join" in ex:
-        j = ex["join"]; wpts = _osm.way_nodes(j["from_way"]); i0 = _osm.node_index(j["from_way"], j["from_node"])
+        j = ex["join"]; wpts = G.way_nodes(j["from_way"]); i0 = G.node_index(j["from_way"], j["from_node"])
         # the existing track from the leaving point on, walked in 2 m steps so the tail can
         # start as late as it likes; with `reverse` the line starts at the node itself, heading
         # against the way's direction, and only the next node is used for the bearing
@@ -336,7 +328,7 @@ for k, ex in enumerate(extras, 1):
         # optionally only the part `between` two nodes
         chain = []
         for wid in ex["along_ways"]:
-            w = list(_osm.way_nodes(wid))
+            w = list(G.way_nodes(wid))
             if chain and math.dist(to_xy(*chain[-1]), to_xy(*w[0])) > math.dist(to_xy(*chain[-1]), to_xy(*w[-1])): w.reverse()
             chain += w[1:] if chain else w
         if "between" in ex:
@@ -378,7 +370,15 @@ features.append({"type": "Feature", "properties": {**props, "layer": "standard_r
 print(f"station at chainage {s:.0f} m of {station['on']}; track shifts through it: {_shifts}; {len(station.get('platforms', []))} platforms")
 
 # the existing tracks the proposal replaces, hidden under the overlay
-from replaced import replaced_ways
 hides = replaced_ways(to_xy)
-json.dump({"type": "FeatureCollection", "hides": hides, "features": features}, open("lirr_reroute.geojson", "w"), indent=1)
+collection = {"type": "FeatureCollection", "hides": hides, "features": features}
+json.dump(collection, open("lirr_reroute.geojson", "w"), indent=1)
 print(len(features), "features written,", len(hides), "existing ways hidden")
+
+# the link: the GeoJSON travels gzipped in the URL, nothing is hosted (it can also be pasted
+# into the map's overlay field)
+ORM = (sys.argv[1] if len(sys.argv) > 1 else "https://openrailwaymap.app").rstrip("/")
+packed = base64.b64encode(gzip.compress(json.dumps(collection).encode())).decode()
+link = f"{ORM}/#view=13/40.745/-73.9&overlay-base64={urllib.parse.quote(packed, safe='')}"
+open("lirr_reroute.link", "w").write(link)
+print(f"lirr_reroute.link written ({len(link)} characters)")

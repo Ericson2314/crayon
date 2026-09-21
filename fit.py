@@ -5,19 +5,18 @@ reference track runs along the named OSM way and ends exactly on its node.
 - an end tie on a diverging alignment solves the divergence chainage and the
   arc so the final tangent is collinear with the way, then sets the tangent
   length to land on the node.
-Rewrites alignment.py in place. Run, then export_geojson.py, then test_alignment.py."""
+Rewrites alignment.py in place. Run, then export.py, then test.py."""
 import json, math, re, copy
-import geometry as G
-import osmdata
+import crayon as G
+from crayon import to_xy, to_lonlat, offsets
 from alignment import alignments, track_spacing
-from export_geojson import to_xy, to_lonlat, offsets   # noqa: E402  (importing runs the export once)
 
 def way_direction_at(way_id, node, travel_bearing, which):
     """bearing of the way segment our tangent overlaps at `node`: for a start tie the
     segment we leave along, for an end tie the segment we arrive along (the way may
     kink at the node); oriented within 90° of travel_bearing"""
-    pts = osmdata.way_nodes(way_id); i = osmdata.node_index(way_id, node)
-    brg = osmdata.segment_bearing(to_xy, pts[i], pts[i + 1]) if i + 1 < len(pts) else osmdata.segment_bearing(to_xy, pts[i - 1], pts[i])
+    pts = G.way_nodes(way_id); i = G.node_index(way_id, node)
+    brg = G.segment_bearing(to_xy, pts[i], pts[i + 1]) if i + 1 < len(pts) else G.segment_bearing(to_xy, pts[i - 1], pts[i])
     forward = abs((brg - travel_bearing + 180) % 360 - 180) <= 90   # does the way run our way?
     # our tangent overlaps the segment behind the node (end tie) or ahead of it (start tie),
     # "behind/ahead" in our travel direction
@@ -26,7 +25,7 @@ def way_direction_at(way_id, node, travel_bearing, which):
     if use_next and i + 1 < len(pts): a, b = pts[i], pts[i + 1]
     elif not use_next and i > 0: a, b = pts[i - 1], pts[i]
     else: a, b = (pts[i], pts[i + 1]) if i + 1 < len(pts) else (pts[i - 1], pts[i])
-    brg = osmdata.segment_bearing(to_xy, a, b)
+    brg = G.segment_bearing(to_xy, a, b)
     return brg if abs((brg - travel_bearing + 180) % 360 - 180) <= 90 else (brg + 180) % 360
 
 def reference(tie):
@@ -77,7 +76,7 @@ def newton2(err, vals, steps, bounds, label):
     e = err(vals); print(f"{label}: {[round(v, 3) for v in vals]} -> residual {e[0]:.2e}, {e[1]:.2e}"); return vals
 
 def way_segments(way_id):
-    pts = [to_xy(*p) for p in osmdata.way_nodes(way_id)]; return list(zip(pts, pts[1:]))
+    pts = [to_xy(*p) for p in G.way_nodes(way_id)]; return list(zip(pts, pts[1:]))
 
 def nearest_on(segs, x, y):
     """(point, bearing) of the nearest point on the segments"""
@@ -246,7 +245,7 @@ def fit_station():
       # the curve after the station lands on the IND line under Broadway: its angle is the
       # difference of bearings, and the station tangent's length (beyond the platform minimum)
       # slides where it lands: bisect the extra length for lateral = 0
-      ind = [seg for wid, el in osmdata.ways.items() if el.get("tags", {}).get("railway") == "subway" and "Queens Boulevard" in el["tags"].get("name", "") for seg in way_segments(wid)]
+      ind = [seg for wid, el in G.ways.items() if el.get("tags", {}).get("railway") == "subway" and "Queens Boulevard" in el["tags"].get("name", "") for seg in way_segments(wid)]
       cA = E[5]["curve"]; RA = abs(cA["radius"]); lsA = cA["spiral"]
       def after_A(extra, RA=RA):
           els = copy.deepcopy(E); els[4]["tangent"] = t4 + extra
