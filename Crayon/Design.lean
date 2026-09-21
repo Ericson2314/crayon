@@ -10,6 +10,11 @@ curve arcs and tangent lengths that land on them, the divergence chainage) are `
 by the fitter into the crayon's fit.json; `Crayon.Resolve` merges the two. -/
 namespace Crayon
 
+/-- whether track is in tunnel, on the surface, or on a bridge (a flyover); the map draws each
+its own way -/
+inductive Level | tunnel | surface | bridge
+deriving Repr, Inhabited, DecidableEq
+
 /-- a design number that the fit solves, or one that is chosen -/
 inductive Fittable
   | fit
@@ -71,9 +76,10 @@ structure Alignment where
   ties : Ties := {}
   divergesFrom : Option Divergence := none
   elements : List DesignElement
-  /-- where the tracks pass between tunnel and the surface: at each, in order along the
-  alignment, the state flips from the crayon's `tunnel` -/
-  portals : List LonLat := []
+  /-- where the tracks change level (a portal, a bridge abutment): from each point on, in
+  order along the alignment, the tracks are at that level; before the first they are at the
+  crayon's `level` -/
+  levels : List (LonLat × Level) := []
 deriving Repr, Inhabited
 
 /-- a platform: a side platform `outside` a track, or an island `between` two -/

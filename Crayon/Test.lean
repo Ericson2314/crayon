@@ -43,7 +43,7 @@ def run (c : Crayon) : IO UInt32 := do
   let g ← IO.ofExcept (Json.parse (← IO.FS.readFile (c.path c.output)))
   let features ← IO.ofExcept (g.getObjVal? "features" >>= Json.getArr?)
   -- tracks are numbered across alignments (a connection's tracks run beside its parent's), so index
-  -- by number; a track cut at portals comes as several features in order, joined back up here
+  -- by number; a track cut at level changes comes as several features in order, joined back up here
   let mut tracks : List (Nat × String × Array LonLat) := []
   for f in features do
     let props := (f.getObjVal? "properties").toOption.getD Json.null

@@ -390,10 +390,13 @@ def coordLL (p : LonLat) : J := J.arr [J.float p.lon 8, J.float p.lat 8]
 /-- OpenRailwayMap overlay format: `layer` names the tile layer whose style draws the feature,
 the rest are the properties that style keys on. Drawn as built: the style's "proposed" is
 a dotted line. -/
-def proposedTrack (tunnel : Bool) : List (String × J) :=
+def proposedTrack (level : Level) : List (String × J) :=
   [("layer", .str "railway_line_high"), ("feature", .str "rail"), ("state", .str "present"),
    ("usage", .str "main"), ("highspeed", .bool false), ("crayon", .str "track")] ++
-  (if tunnel then [("tunnel", .bool true)] else [])
+  (match level with
+   | .tunnel => [("tunnel", .bool true)]
+   | .bridge => [("bridge", .bool true)]
+   | .surface => [])
 
 def feature (props : List (String × J)) (geometry : J) : J :=
   J.obj [("type", .str "Feature"), ("properties", .obj props), ("geometry", geometry)]
@@ -406,26 +409,26 @@ def thin (l : Line) : List XY :=
   let evens := (List.range l.size).filter (· % 2 == 0) |>.map (l[·]!)
   if l.size % 2 == 1 then evens else evens ++ [l.back!]
 
-/-- a track's polyline cut at its alignment's portals: (points, in tunnel) pieces. The portal's
-chainage is found on the traced centreline; a track's points run at the same chainage
-(tails and a branch's own run past the traced end fall into the last piece). -/
-def portalPieces (ctx : Ctx) (as : Alignments) (t : Traced) (name : String) (line : Line) : List (Line × Bool) := Id.run do
+/-- a track's polyline cut where its alignment changes level: (points, level) pieces. The
+change's chainage is found on the traced centreline; a track's points run at the same
+chainage (tails and a branch's own run past the traced end fall into the last piece). -/
+def levelPieces (ctx : Ctx) (as : Alignments) (t : Traced) (name : String) (line : Line) : List (Line × Level) := Id.run do
   let a := as.get name
   let ppts := ((t.traced.find? (·.1 == name)).map (·.2)).getD #[]
-  let cuts := (a.portals.map fun p => (chainageOf ppts (ctx.fr.toXY p)).index).filter (fun i => 0 < i && i < line.size)
-  let cuts := (cuts.toArray.qsort (· < ·)).toList
-  let mut pieces : List (Line × Bool) := []
+  let cuts := (a.levels.map fun (p, l) => ((chainageOf ppts (ctx.fr.toXY p)).index, l)).filter (fun (i, _) => 0 < i && i < line.size)
+  let cuts := (cuts.toArray.qsort (·.1 < ·.1)).toList
+  let mut pieces : List (Line × Level) := []
   let mut startAt := 0
-  let mut tunnel := ctx.c.tunnel
-  for i in cuts do
-    pieces := pieces ++ [(line.extract startAt (i + 1), tunnel)]   -- pieces share their portal point
-    startAt := i; tunnel := !tunnel
-  return pieces ++ [(line.extract startAt line.size, tunnel)]
+  let mut level := ctx.c.level
+  for (i, l) in cuts do
+    pieces := pieces ++ [(line.extract startAt (i + 1), level)]   -- pieces share the point where the level changes
+    startAt := i; level := l
+  return pieces ++ [(line.extract startAt line.size, level)]
 
 def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
-    acc ++ (portalPieces ctx as t name line).map fun (piece, tunnel) =>
-      feature (proposedTrack tunnel ++ [("alignment", .str name), ("track", J.nat n)]) (lineString ((thin piece).map (coord ctx.fr)))) []) []
+    acc ++ (levelPieces ctx as t name line).map fun (piece, level) =>
+      feature (proposedTrack level ++ [("alignment", .str name), ("track", J.nat n)]) (lineString ((thin piece).map (coord ctx.fr)))) []) []
 
 /-- the eastern tie ways are hidden whole (they run on into the replaced stretch), so their kept
 parts are redrawn: from each track's start point along the way away from the alignment -/
@@ -475,7 +478,7 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
           base := base.push ⟨bx + (bx - ax) / d * kk.toFloat * STEP, bY + (bY - ay) / d * kk.toFloat * STEP⟩
       | none => pure ()
       let line ← tail ctx as base toNode toWay 40.0 (if atNode || after.isSome then some 1 else none)
-      out := out ++ [feature (proposedTrack ctx.c.tunnel ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
+      out := out ++ [feature (proposedTrack ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
     | .along name ways between =>
       let mut chain := chainWays ctx ways
       match between with
@@ -484,7 +487,7 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
         let j := argmin chain fun c => dist (toXY c) (toXY q)
         chain := if i <= j then chain.extract i (j + 1) else (chain.extract j (i + 1)).reverse
       | none => pure ()
-      out := out ++ [feature (proposedTrack ctx.c.tunnel ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
+      out := out ++ [feature (proposedTrack ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
   return out
 
 /-- the platforms, and the station area (the ORM-style blob) covering tracks and platforms -/

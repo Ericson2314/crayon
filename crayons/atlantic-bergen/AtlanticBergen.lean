@@ -37,7 +37,7 @@ def link : Alignment := {
     .tangent .fit,              -- through the Bergen Arches (fit: length so the curve lands on the Main Line)
     .curve (-500) 60 .fit,      -- right onto the Main Line (fit: arc from the bearings)
     .tangent .fit]              -- onto the Main Line (fit: length to the tie)
-  portals := [⟨-74.052656, 40.731203⟩]   -- out of tunnel at the east end of the cut
+  levels := [(⟨-74.052656, 40.731203⟩, .surface)]   -- out of tunnel at the east end of the cut
 }
 
 def station : Station := {
@@ -62,7 +62,7 @@ def crayon : Crayon := {
   trackSpacing := 4.82   -- Main Line tracks 3 to 1 at the tie, as mapped
   origin := ⟨-73.977273, 40.684727⟩   -- the start tie node
   view := "12.3/40.715/-74.02"
-  tunnel := true
+  level := .tunnel
   replaced
 }
 

@@ -34,7 +34,7 @@ def crayon : Crayon := {
   trackSpacing := 3.88   -- lower-level tracks 106 and 107, as mapped
   origin := ⟨-73.9923030, 40.7493296⟩   -- the start tie node
   view := "14.6/40.7515/-73.983"
-  tunnel := true
+  level := .tunnel
   replaced
 }
 

@@ -64,7 +64,7 @@ def crayon : Crayon := {
   trackSpacing := 4.30   -- the West Side Line's pair, as mapped
   origin := ⟨-73.9979340, 40.7584026⟩   -- the start tie node
   view := "15.5/40.7545/-73.9965"
-  tunnel := true
+  level := .tunnel
   replaced
 }
 

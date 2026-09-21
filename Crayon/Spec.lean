@@ -22,8 +22,8 @@ structure Crayon where
   origin : LonLat
   /-- the map view of the link, `zoom/lat/lon` -/
   view : String
-  /-- the new tracks are in tunnel (drawn so by the map) -/
-  tunnel : Bool := false
+  /-- the level the new tracks start at (an alignment's `levels` change it along the way) -/
+  level : Level := .surface
   /-- the existing tracks the overlay hides (the OSM data, the frame, the resolved alignments) -/
   replaced : OsmData → Frame → Alignments → List Nat
 
