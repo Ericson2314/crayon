@@ -4,17 +4,18 @@ spiral-out (Euler spirals, so curvature ramps linearly); its radius is signed,
 positive turning left, negative turning right. Lengths in metres, bearings in
 degrees clockwise from north.
 
-Edit the numbers here; export_geojson.py renders the tracks from them and
-reports each curve's radius, so design speed can be checked.
+The design: what is chosen. Numbers that follow from it (where the ties put the
+start, the curve arcs and tangent lengths that land on them, the divergence
+chainage) are marked "fit" and solved by fit.py into fit.json; crayon.py merges
+the two. export.py renders the tracks and reports each curve's radius.
 """
 
 alignments = {
     # LIRR Main Line reroute: from the Main Line east of Woodside, north along
     # the CSX Fremont Secondary, then west into Harold interlocking.
     "lirr-main": {
-        # start point and bearing: set by fit.py from the tie below
-        "start": [-73.8788601, 40.7320486],
-        "bearing": 296.0383,
+        "start": "fit",      # point and bearing: from the start tie below
+        "bearing": "fit",
         "tracks": 4,
         # ties: where our tracks join existing OSM tracks exactly (way id and node);
         # fit.py makes the tangent collinear with the way and end on the node,
@@ -49,11 +50,11 @@ alignments = {
             4: {"way": 247950584},
         }}},
         "elements": [
-            {"tangent": 170.377},
-            {"curve": {"radius": -1500, "spiral": 200, "arc": 814.885}},   # onto the IBX/CSX corridor (fit.py: four tracks centred over the CSX track, parallel)
-            {"tangent": 245.081},                                          # over the IBX, through the Port Washington divergence (fit.py)
-            {"curve": {"radius": 2500, "spiral": 100, "arc": 95.404}},    # the gentle bend west onto the BQE once the six tracks are together (fit.py: arc = skew)
-            {"tangent": 398.544},                                          # through the station (fit.py: band centred over BQE+IBX, straight past the platform)
+            {"tangent": "fit"},
+            {"curve": {"radius": -1500, "spiral": 200, "arc": "fit"}},   # onto the IBX/CSX corridor (fit: four tracks centred over the CSX track, parallel)
+            {"tangent": "fit"},                                          # over the IBX, through the Port Washington divergence
+            {"curve": {"radius": 2500, "spiral": 100, "arc": "fit"}},    # the gentle bend west onto the BQE once the six tracks are together (fit: arc = skew)
+            {"tangent": "fit"},                                          # through the station (fit: band centred over BQE+IBX, straight past the platform)
             # From the station tangent: a curve up onto Broadway's line (above the IND
             # subway), a straight along it, then a curve down the wedge between the NEC's
             # Hell Gate approach and the existing LIRR tracks into Sunnyside Junction, onto
@@ -61,10 +62,10 @@ alignments = {
             # interlocking itself stays as it is. fit.py lengthens the station tangent so
             # the first curve lands on the IND line, solves the Broadway straight so the
             # second curve lands on the junction tie, and the final tangent to the node.
-            {"curve": {"radius": 347.680, "spiral": 100, "arc": 88.172}},     # up to Broadway (fit.py: arc from the bearings)
-            {"tangent": 335.874},                                          # along Broadway, above the IND subway (fit.py)
-            {"curve": {"radius": 600.000, "spiral": 100, "arc": 336.245}},     # down into the junction (fit.py: arc from the bearings)
-            {"tangent": 648.113},                                          # onto the existing tracks (fit.py: length to the tie)
+            {"curve": {"radius": "fit", "spiral": 100, "arc": "fit"}},   # up to Broadway (fit: arc from the bearings; radius 348 m or gentler, as the line allows)
+            {"tangent": "fit"},                                          # along Broadway, above the IND subway
+            {"curve": {"radius": 600, "spiral": 100, "arc": "fit"}},     # down into the junction (fit: arc from the bearings, and the turn's sign)
+            {"tangent": "fit"},                                          # onto the existing tracks (fit: length to the tie)
         ],
     },
     # Port Washington connection: two tracks of its own (5 and 6, east of the
@@ -76,7 +77,7 @@ alignments = {
         "diverges_from": {
             "alignment": "lirr-main",
             "near": [-73.8935751, 40.7447774],         # where the connection leaves the main alignment
-            "at": 1629.930,   # exact divergence chainage, metres (fit.py)
+            "at": "fit",                          # exact divergence chainage, metres
             "tracks": 2,                          # its own tracks, numbered after the main line's
             "side": "east",                       # beside the main line's easternmost track
             "reverse": True,
@@ -89,8 +90,8 @@ alignments = {
             6: {"way": 49175604},                                        # the northern one: on its way, same slope
         }}},
         "elements": [
-            {"curve": {"radius": 463.551, "spiral": 100, "arc": 598.669}},
-            {"tangent": 30.000},   # a short tangent onto the existing straight; fit.py sets the radius so track 5 ends on the tie node
+            {"curve": {"radius": "fit", "spiral": 100, "arc": "fit"}},   # fit: radius and arc so track 5 ends on the tie node
+            {"tangent": 30},   # a short tangent onto the existing straight
         ],
     },
 }

@@ -3,8 +3,7 @@ the way's slope, and the reference track ends exactly on the tie node.
 Run after fit.py and export.py:  python3 test.py"""
 import json, math, sys
 import crayon as G
-from crayon import to_xy
-from alignment import alignments
+from crayon import alignments, to_xy
 
 TOL_M = 0.02       # metres, for the reference track (coordinates are exported to ~1 mm)
 TOL_M_OTHER = 0.1  # the other tracks: the OSM ways are not exactly parallel to the reference

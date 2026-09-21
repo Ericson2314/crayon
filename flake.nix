@@ -26,10 +26,10 @@
         };
       });
 
-      # export + smoke test, from the committed alignment
-      checks = forAll (pkgs: {
-        ties =
-          pkgs.runCommand "lirr-crayon-ties"
+      # the GeoJSON, rendered from the committed design and fit
+      packages = forAll (pkgs: {
+        default =
+          pkgs.runCommand "lirr_reroute.geojson"
             {
               nativeBuildInputs = [ pkgs.python3 ];
               src = self;
@@ -38,8 +38,25 @@
               cp -r $src/. .
               chmod -R u+w .
               python3 export.py
-              python3 test.py
               cp lirr_reroute.geojson $out
+            '';
+      });
+
+      # the smoke test: every tie holds in the rendered GeoJSON
+      checks = forAll (pkgs: {
+        ties =
+          pkgs.runCommand "lirr-crayon-ties"
+            {
+              nativeBuildInputs = [ pkgs.python3 ];
+              src = self;
+              geojson = self.packages.${pkgs.system}.default;
+            }
+            ''
+              cp -r $src/. .
+              chmod -R u+w .
+              cp $geojson lirr_reroute.geojson
+              python3 test.py
+              touch $out
             '';
       });
 

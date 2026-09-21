@@ -7,8 +7,8 @@ to an OpenRailwayMap instance with the gzipped GeoJSON in its URL.
 """
 import base64, gzip, json, math, sys, urllib.parse
 import crayon as G
-from crayon import to_xy, to_lonlat, offsets, replaced_ways
-from alignment import alignments, station, track_spacing, extras
+from crayon import alignments, to_xy, to_lonlat, offsets, replaced_ways
+from alignment import station, track_spacing, extras
 
 # --- station: platforms in Woodside's pattern, and the track spacing that makes room for them ---
 def track_offset_base(n, main):

@@ -5,11 +5,12 @@ reference track runs along the named OSM way and ends exactly on its node.
 - an end tie on a diverging alignment solves the divergence chainage and the
   arc so the final tangent is collinear with the way, then sets the tangent
   length to land on the node.
-Rewrites alignment.py in place. Run, then export.py, then test.py."""
-import json, math, re, copy
+Writes the solved numbers to fit.json (crayon.py merges them into the design).
+Run, then export.py, then test.py."""
+import json, math, copy
 import crayon as G
-from crayon import to_xy, to_lonlat, offsets
-from alignment import alignments, track_spacing
+from crayon import alignments, to_xy, to_lonlat, offsets
+from alignment import track_spacing, station
 
 def way_direction_at(way_id, node, travel_bearing, which):
     """bearing of the way segment our tangent overlaps at `node`: for a start tie the
@@ -43,21 +44,19 @@ def track_offset(alignment, track):
     d = side * (outer + (track - parent["tracks"]) * track_spacing)
     return -d if div.get("reverse") else d
 
-src = open("alignment.py").read()
-
 # --- start ties: put the reference track on the node, alignment bearing along the way
 for name, a in alignments.items():
     tie = a.get("ties", {}).get("start")
     if not tie: continue
     tie = reference(tie)
-    brg = way_direction_at(tie["way"], tie["node"], a["bearing"], "start")
+    pts = G.way_nodes(tie["way"]); i = G.node_index(tie["way"], tie["node"])
+    rough = a["bearing"] if a["bearing"] != "fit" else G.segment_bearing(to_xy, pts[max(i - 1, 0)], pts[min(i + 1, len(pts) - 1)])
+    brg = way_direction_at(tie["way"], tie["node"], rough, "start")
     d = track_offset(name, tie["track"])          # track = centreline offset by d to the left
     theta = math.radians(90 - brg)
     nx, ny = to_xy(*tie["node"])
     cx, cy = nx + d * math.sin(theta), ny - d * math.cos(theta)   # centreline = track shifted right by d
     lon, lat = to_lonlat(cx, cy)
-    src = re.sub(r'("start": \[)[-\d.]+, [-\d.]+(\])', rf'\g<1>{lon:.7f}, {lat:.7f}\2', src, count=1)
-    src = re.sub(r'"bearing": [\d.]+,', f'"bearing": {brg:.4f},', src, count=1)
     a["start"] = [lon, lat]; a["bearing"] = brg
     print(f"{name} start: track {tie['track']} on way {tie['way']} node, bearing {brg:.4f}°")
 
@@ -93,7 +92,6 @@ def lateral(x, y, brg, q):
 
 # --- end ties on diverging alignments: solve (divergence chainage, arc), then the tangent length
 def fit_end_ties():
-  global src
   for name, a in alignments.items():
       tie = a.get("ties", {}).get("end")
       if not tie or "diverges_from" not in a: continue
@@ -121,7 +119,7 @@ def fit_end_ties():
           lateral = -(nx - tx) * uy + (ny - ty) * ux                    # node's offset left of the track line
           along = (nx - tx) * ux + (ny - ty) * uy                       # node's distance ahead
           return [(brg - wb + 180) % 360 - 180, lateral, along - TANGENT]
-      s0 = div["at"] if "at" in div else G.chainage_of(ppts, to_xy(*div["near"]))[0]
+      s0 = div["at"] if isinstance(div.get("at"), (int, float)) else G.chainage_of(ppts, to_xy(*div["near"]))[0]
       vals = [s0, a["elements"][0]["curve"]["arc"], abs(a["elements"][0]["curve"]["radius"])]
       def solve(J, r):
           M = [row[:] + [-v] for row, v in zip(J, r)]
@@ -145,21 +143,9 @@ def fit_end_ties():
       div["at"] = vals[0]; a["elements"][0]["curve"]["arc"] = vals[1]   # keep the in-memory model current too
       a["elements"][0]["curve"]["radius"] = math.copysign(vals[2], a["elements"][0]["curve"]["radius"])
       a["elements"][-1]["tangent"] = tangent = TANGENT
-      block_start = src.index(f'"{name}": {{')
-      block = src[block_start:]
-      if '"at":' in block[:block.index('"elements"')]:
-          block = re.sub(r'("at": )[\d.]+', rf'\g<1>{vals[0]:.3f}', block, count=1)
-      else:
-          block = re.sub(r'(\n(\s*)"near": \[[^\]]*\],[^\n]*)', rf'\1\n\2"at": {vals[0]:.3f},   # exact divergence chainage, metres (fit.py)', block, count=1)
-      block = re.sub(r'("radius": -?)[\d.]+', rf'\g<1>{vals[2]:.3f}', block, count=1)
-      block = re.sub(r'("arc": )[\d.]+', rf'\g<1>{vals[1]:.3f}', block, count=1)
-      block = re.sub(r'("tangent": )-?[\d.]+', rf'\g<1>{tangent:.3f}', block, count=1)
-      src = src[:block_start] + block
       print(f"{name} end: diverge at {vals[0]:.1f} m, R {vals[2]:.1f} m, arc {vals[1]:.3f} m, tangent {tangent:.0f} m -> residual bearing {e[0]:.2e}°, lateral {e[1]:.2e} m, along {e[2]:.2e} m")
 
-from alignment import station
 def fit_station():
-  global src
   if "over" in station:
       a = alignments[station["on"]]; E = a["elements"]
       csx = way_segments(station["over"]["way"])
@@ -268,24 +254,11 @@ def fit_station():
       print(f"up to Broadway: station tangent {t4:.0f}+{extra:.0f} m, curve R {abs(cAsolved['radius']):.0f} m arc {cAsolved['arc']:.1f} m onto the IND line (bearing {wbA:.1f}°), lateral {lat_ind:.2e} m")
       # --- 4) the curve after the station: its radius is a design value in alignment.py; its arc is
       #        set by fit_through_end_ties so that the line lands on the junction tie
-      # --- write the numbers back, element by element (each has its own comment marker)
-      def setnum(pattern, value):
-          global src
-          src, n = re.subn(pattern, lambda m: m.group(1) + f"{value:.3f}" + m.group(2), src, count=1)
-          assert n == 1, pattern
-      setnum(r'(\{"tangent": )[\d.]+(\},\s*\n\s*\{"curve": \{"radius": [-\d.]+, "spiral": 200)', t1)
-      setnum(r'("spiral": 200, "arc": )[\d.]+(\}\},\s*# onto the IBX)', arc1)
-      setnum(r'(\{"tangent": )[\d.]+(\},\s*# over the IBX)', t2)
-      setnum(r'("arc": )[\d.]+(\}\},\s*# the gentle bend)', arc2)
-      setnum(r'(\{"tangent": )[\d.]+(\},\s*# through the station)', t4 + extra)
-      setnum(r'("radius": )[-\d.]+(, "spiral": 100, "arc": [\d.]+\}\},\s*# up to Broadway)', cAsolved["radius"])
-      setnum(r'("spiral": 100, "arc": )[\d.]+(\}\},\s*# up to Broadway)', cAsolved["arc"])
 
 
 def fit_through_end_ties():
     """end tie of a through alignment: solve the tangent before the last curve and the last
     curve's arc so the reference track is collinear with the way, then the final tangent to the node"""
-    global src
     for name, a in alignments.items():
         tie = a.get("ties", {}).get("end")
         if not tie or "diverges_from" in a: continue
@@ -319,25 +292,14 @@ def fit_through_end_ties():
         E[-3]["tangent"] = tB; E[-2]["curve"]["radius"] = els[-2]["curve"]["radius"]; E[-2]["curve"]["arc"] = els[-2]["curve"]["arc"]
         arc = E[-2]["curve"]["arc"]
         def trace_final(): return G.trace(to_xy(*a["start"]), a["bearing"], E)
-        vals = [1000.0 / R, arc]
-        vals = [1000.0 / R, arc]
-        vals = [1000.0 / R, arc]
-        vals = [1000.0 / R, arc]
         pts = trace_final(); x, y, brg, _ = pts[-1]
         theta = math.radians(90 - brg); ux, uy = math.cos(theta), math.sin(theta)
         tx, ty = x - d * math.sin(theta), y + d * math.cos(theta)
         E[-1]["tangent"] += (nx - tx) * ux + (ny - ty) * uy
-        def setnum(pattern, value):
-            global src
-            src, n = re.subn(pattern, lambda m: m.group(1) + f"{value:.3f}" + m.group(2), src, count=1); assert n == 1, pattern
-        setnum(r'(\{"tangent": )[\d.]+(\},\s*# along Broadway)', tB)
-        setnum(r'("radius": )[-\d.]+(, "spiral": 100, "arc": [\d.]+\}\},\s*# down into the junction)', E[-2]["curve"]["radius"])
-        setnum(r'("spiral": 100, "arc": )[\d.]+(\}\},\s*# down into the junction)', arc)
-        setnum(r'(\{"tangent": )[\d.]+(\},\s*# onto the existing tracks)', E[-1]["tangent"])
         print(f"{name} end: Broadway straight {tB:.0f} m, then turns {turn:+.1f}° from {brg_in:.1f}° to {wb:.1f}° at R {R:.0f} m (arc {arc:.1f} m); final tangent {E[-1]['tangent']:.1f} m; residual lateral {lat_err(tB):.2e} m")
 
 fit_end_ties()        # the branch, against the current main line
 fit_station()         # the corridor, bend, station and Broadway, given where the branch diverges
 fit_through_end_ties()  # the main line into Sunnyside Junction
 fit_end_ties()        # the branch again, against the final main line
-open("alignment.py", "w").write(src)
+G.write_fit(alignments)

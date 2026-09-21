@@ -1,8 +1,60 @@
 """The pieces the pipeline shares: alignment geometry (tangents and spiral-arc-spiral curves
 integrated by curvature into polylines of local metres), the local metre frame, access to the
 OpenStreetMap railway data in osm_rail.json, and the existing tracks the proposal replaces."""
-import json, math
-from alignment import alignments, track_spacing
+import copy, json, math
+import alignment as design
+from alignment import track_spacing
+
+# --- the design plus the fitted numbers -------------------------------------------------------
+FIT_FILE = "fit.json"
+# stand-ins for "fit" values before fit.py has run (fit.py starts its solvers from these)
+GUESS = {"tangent": 300.0, "arc": 300.0, "radius": 500.0}
+
+def load():
+    """alignment.py's alignments with every "fit" value taken from fit.json (or a guess)"""
+    a = copy.deepcopy(design.alignments)
+    try: fit = json.load(open(FIT_FILE))
+    except FileNotFoundError: fit = {}
+    for name, al in a.items():
+        f = fit.get(name, {})
+        for key in ("start", "bearing"):
+            if al.get(key) == "fit": al[key] = f.get(key, "fit")
+        div = al.get("diverges_from")
+        if div and div.get("at") == "fit": div["at"] = f.get("at", "fit")
+        for i, el in enumerate(al["elements"]):
+            fe = f.get("elements", [{}] * len(al["elements"]))[i]
+            if "tangent" in el:
+                if el["tangent"] == "fit": el["tangent"] = fe.get("tangent", GUESS["tangent"])
+            else:
+                c = el["curve"]
+                for key in ("radius", "arc"):
+                    if c[key] == "fit": c[key] = fe.get(key, GUESS[key])
+                # the design may give a magnitude and leave the sign to the fit
+                if "radius" in fe: c["radius"] = fe["radius"]
+    return a
+
+def write_fit(a):
+    """the fitted numbers of `a` (those marked "fit" in the design, and any curve radius the fit
+    changed) to fit.json"""
+    out = {}
+    for name, al in a.items():
+        d = design.alignments[name]; f = {}
+        for key in ("start", "bearing"):
+            if d.get(key) == "fit": f[key] = [round(v, 7) for v in al[key]] if key == "start" else round(al[key], 4)
+        if d.get("diverges_from", {}).get("at") == "fit": f["at"] = round(al["diverges_from"]["at"], 3)
+        f["elements"] = []
+        for de, el in zip(d["elements"], al["elements"]):
+            fe = {}
+            if "tangent" in de:
+                if de["tangent"] == "fit": fe["tangent"] = round(el["tangent"], 3)
+            else:
+                for key in ("radius", "arc"):
+                    if de["curve"][key] == "fit" or el["curve"][key] != de["curve"][key]: fe[key] = round(el["curve"][key], 3)
+            f["elements"].append(fe)
+        out[name] = f
+    json.dump(out, open(FIT_FILE, "w"), indent=1)
+
+alignments = load()
 
 # --- geometry ---------------------------------------------------------------------------------
 STEP = 2.0   # metres between output points
@@ -65,7 +117,8 @@ def point_at(points, s):
 
 # --- local metre frame ----------------------------------------------------------------------
 # local metres around the first alignment's start (fine at this scale)
-LON0, LAT0 = alignments["lirr-main"]["start"]
+# (the origin is a design point: the main line's start tie node)
+LON0, LAT0 = next(t["node"] for t in design.alignments["lirr-main"]["ties"]["start"]["tracks"].values() if "node" in t)
 M_LAT = 111320.0
 M_LON = 111320.0 * math.cos(math.radians(LAT0))
 to_xy = lambda lon, lat: ((lon - LON0) * M_LON, (lat - LAT0) * M_LAT)
