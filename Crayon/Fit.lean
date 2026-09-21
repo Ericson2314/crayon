@@ -231,16 +231,17 @@ def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
 
 def fitStation (ctx : Ctx) (as : Alignments) : IO Alignments := do
   let some station := ctx.c.station | return as
+  let some over := station.over | return as   -- a station with no corridor to fit to is just a place on the line
   let roads ← loadOsm (ctx.c.path "osm_roads.json")
   let toXY := ctx.fr.toXY; let trackSpacing := ctx.c.trackSpacing
   let osm := ctx.osm; let waySegments := waySegments ctx.fr; let traceA := traceA ctx.fr
   let a := as.get ctx.c.main
   let E := a.elements.toArray
-  let csx := waySegments osm station.over.way
+  let csx := waySegments osm over.way
   let bqe : Array Seg := roads.order.foldl (fun acc id =>
     let w := roads.way id
-    if w.tag "name" == some station.over.road then acc ++ waySegments roads id else acc) #[]
-  let extra := (station.over.tracks - a.tracks).toFloat
+    if w.tag "name" == some over.road then acc ++ waySegments roads id else acc) #[]
+  let extra := (over.tracks - a.tracks).toFloat
   let bandOffset := -extra / f2 * trackSpacing        -- the six-track centre is right (east) of the main line's centre
   let (_, branch) := (as.branchOf ctx.c.main).get!
   let div := branch.divergesFrom.get!

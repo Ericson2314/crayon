@@ -21,3 +21,7 @@ srcDir = "crayons/penn-grand-central"
 [[lean_exe]]
 name = "crayon"
 root = "Main"
+
+[[lean_lib]]
+name = "AtlanticBergen"
+srcDir = "crayons/atlantic-bergen"

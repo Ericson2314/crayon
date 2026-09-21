@@ -35,6 +35,10 @@
           output = "penn_grand_central.geojson";
           view = "14.6/40.7515/-73.983";
         };
+        atlantic-bergen = {
+          output = "atlantic_bergen.geojson";
+          view = "12.3/40.715/-74.02";
+        };
       };
 
       # the tool's source (with the crayons' design modules), without outputs and scratch

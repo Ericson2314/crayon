@@ -50,3 +50,6 @@ and its GeoJSON. New crayons are added to `lakefile.toml`, `Main.lean` and `flak
 - `penn-grand-central` – through-running from Penn Station: tracks 3 and 4 east past 7th
   Avenue, then north-east under Park Avenue into Grand Central's lower level (tracks 106
   and 107) from the south.
+- `atlantic-bergen` – a regional through-line: Atlantic Terminal under the East River to a
+  new Financial District stop, under the Hudson to Jersey City, up Bergen Hill in the
+  reopened Bergen Arches, onto the NJ Transit Main Line at West End.

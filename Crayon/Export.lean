@@ -33,7 +33,8 @@ def stationShifts (ctx : Ctx) (as : Alignments) : List (Nat × Float) := Id.run 
       let gap := Float.abs (oa - ob)
       if gap < need then   -- move track b (and everything beyond it on that side) outwards
         let direction := if ob > oa then 1.0 else -1.0
-        for n in [1:main.tracks + 3] do
+        let total := main.tracks + (((as.branchOf ctx.c.main).map (·.2.tracks)).getD 0)
+        for n in [1:total + 1] do
           let on := trackOffsetBase ctx as n main
           if (on - oa) * direction >= (ob - oa) * direction - 1e-9 && n != a then
             let cur := ((shifts.find? (·.1 == n)).map (·.2)).getD 0.0
@@ -389,10 +390,10 @@ def coordLL (p : LonLat) : J := J.arr [J.float p.lon 8, J.float p.lat 8]
 /-- OpenRailwayMap overlay format: `layer` names the tile layer whose style draws the feature,
 the rest are the properties that style keys on. Drawn as built: the style's "proposed" is
 a dotted line. -/
-def proposedTrack (c : Crayon) : List (String × J) :=
+def proposedTrack (tunnel : Bool) : List (String × J) :=
   [("layer", .str "railway_line_high"), ("feature", .str "rail"), ("state", .str "present"),
    ("usage", .str "main"), ("highspeed", .bool false), ("crayon", .str "track")] ++
-  (if c.tunnel then [("tunnel", .bool true)] else [])
+  (if tunnel then [("tunnel", .bool true)] else [])
 
 def feature (props : List (String × J)) (geometry : J) : J :=
   J.obj [("type", .str "Feature"), ("properties", .obj props), ("geometry", geometry)]
@@ -405,9 +406,26 @@ def thin (l : Line) : List XY :=
   let evens := (List.range l.size).filter (· % 2 == 0) |>.map (l[·]!)
   if l.size % 2 == 1 then evens else evens ++ [l.back!]
 
-def trackFeatures (ctx : Ctx) (t : Traced) : List J :=
-  t.tracks.foldl (fun acc (name, lines) => acc ++ lines.map fun (n, line) =>
-    feature (proposedTrack ctx.c ++ [("alignment", .str name), ("track", J.nat n)]) (lineString ((thin line).map (coord ctx.fr)))) []
+/-- a track's polyline cut at its alignment's portals: (points, in tunnel) pieces. The portal's
+chainage is found on the traced centreline; a track's points run at the same chainage
+(tails and a branch's own run past the traced end fall into the last piece). -/
+def portalPieces (ctx : Ctx) (as : Alignments) (t : Traced) (name : String) (line : Line) : List (Line × Bool) := Id.run do
+  let a := as.get name
+  let ppts := ((t.traced.find? (·.1 == name)).map (·.2)).getD #[]
+  let cuts := (a.portals.map fun p => (chainageOf ppts (ctx.fr.toXY p)).index).filter (fun i => 0 < i && i < line.size)
+  let cuts := (cuts.toArray.qsort (· < ·)).toList
+  let mut pieces : List (Line × Bool) := []
+  let mut startAt := 0
+  let mut tunnel := ctx.c.tunnel
+  for i in cuts do
+    pieces := pieces ++ [(line.extract startAt (i + 1), tunnel)]   -- pieces share their portal point
+    startAt := i; tunnel := !tunnel
+  return pieces ++ [(line.extract startAt line.size, tunnel)]
+
+def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J :=
+  t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
+    acc ++ (portalPieces ctx as t name line).map fun (piece, tunnel) =>
+      feature (proposedTrack tunnel ++ [("alignment", .str name), ("track", J.nat n)]) (lineString ((thin piece).map (coord ctx.fr)))) []) []
 
 /-- the eastern tie ways are hidden whole (they run on into the replaced stretch), so their kept
 parts are redrawn: from each track's start point along the way away from the alignment -/
@@ -457,7 +475,7 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
           base := base.push ⟨bx + (bx - ax) / d * kk.toFloat * STEP, bY + (bY - ay) / d * kk.toFloat * STEP⟩
       | none => pure ()
       let line ← tail ctx as base toNode toWay 40.0 (if atNode || after.isSome then some 1 else none)
-      out := out ++ [feature (proposedTrack ctx.c ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
+      out := out ++ [feature (proposedTrack ctx.c.tunnel ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
     | .along name ways between =>
       let mut chain := chainWays ctx ways
       match between with
@@ -466,7 +484,7 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
         let j := argmin chain fun c => dist (toXY c) (toXY q)
         chain := if i <= j then chain.extract i (j + 1) else (chain.extract j (i + 1)).reverse
       | none => pure ()
-      out := out ++ [feature (proposedTrack ctx.c ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
+      out := out ++ [feature (proposedTrack ctx.c.tunnel ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
   return out
 
 /-- the platforms, and the station area (the ORM-style blob) covering tracks and platforms -/
@@ -489,8 +507,9 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float))
         (min oa ob + gap, max oa ob - gap)
       | none, some o' =>
         let o := stationOffset o'
-        -- the side away from the other tracks
-        let others := ((List.range (main.tracks + 2)).map (· + 1)).filter (· != o') |>.map stationOffset
+        -- the side away from the other tracks (the main's, and a branch's beside them)
+        let total := main.tracks + (((as.branchOf ctx.c.main).map (·.2.tracks)).getD 0)
+        let others := ((List.range total).map (· + 1)).filter (· != o') |>.map stationOffset
         let outward := if o >= fmax others 0.0 then 1.0 else -1.0
         let e1 := o + outward * gap; let e2 := o + outward * (gap + pf.width)
         (min e1 e2, max e1 e2)
@@ -516,7 +535,7 @@ def run (c : Crayon) : IO Unit := do
   let shifts := stationShifts ctx as
   let t ← traceAll ctx as shifts
   let t ← applyTails ctx as t
-  let features := trackFeatures ctx t ++ keptFeatures ctx as t ++ (← extraFeatures ctx as) ++ (← stationFeatures ctx as shifts t)
+  let features := trackFeatures ctx as t ++ keptFeatures ctx as t ++ (← extraFeatures ctx as) ++ (← stationFeatures ctx as shifts t)
   -- the existing tracks the proposal replaces, hidden under the overlay
   let hides := c.replaced ctx.osm ctx.fr as
   let collection := J.obj [("type", .str "FeatureCollection"), ("hides", .arr (hides.map J.nat)), ("features", .arr features)]

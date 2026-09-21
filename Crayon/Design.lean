@@ -71,6 +71,9 @@ structure Alignment where
   ties : Ties := {}
   divergesFrom : Option Divergence := none
   elements : List DesignElement
+  /-- where the tracks pass between tunnel and the surface: at each, in order along the
+  alignment, the state flips from the crayon's `tunnel` -/
+  portals : List LonLat := []
 deriving Repr, Inhabited
 
 /-- a platform: a side platform `outside` a track, or an island `between` two -/
@@ -96,10 +99,12 @@ structure Station where
   length : Float           -- platform length, metres
   platforms : List Platform
   edgeGap : Float          -- platform edge to track centreline, metres
-  taper : Float            -- metres over which tracks move to their station spacing
-  over : Over
-  bendAfterDivergence : Float   -- metres north of the divergence before the bend starts
-  tangentMargin : Float    -- straight track past the platform ends
+  taper : Float := 0.0     -- metres over which tracks move to their station spacing
+  /-- the corridor the station sits over, if the fit is to centre the band on it and land the
+  curve after it on a line (the Jackson Heights fit) -/
+  over : Option Over := none
+  bendAfterDivergence : Float := 0.0   -- metres north of the divergence before the bend starts
+  tangentMargin : Float := 20.0   -- straight track past the platform ends
 deriving Repr, Inhabited
 
 /-- loose pieces of new track that are not part of an alignment: fix-ups in the existing

@@ -42,13 +42,18 @@ def run (c : Crayon) : IO UInt32 := do
   let as ← loadAlignments c.alignments (c.path "fit.json")
   let g ← IO.ofExcept (Json.parse (← IO.FS.readFile (c.path c.output)))
   let features ← IO.ofExcept (g.getObjVal? "features" >>= Json.getArr?)
-  -- tracks are numbered across alignments (a connection's tracks run beside its parent's), so index by number
+  -- tracks are numbered across alignments (a connection's tracks run beside its parent's), so index
+  -- by number; a track cut at portals comes as several features in order, joined back up here
   let mut tracks : List (Nat × String × Array LonLat) := []
   for f in features do
     let props := (f.getObjVal? "properties").toOption.getD Json.null
     if (match props.getObjVal? "crayon" >>= Json.getStr? with | .ok "track" => false | _ => true) then continue
     match props.getObjVal? "alignment" >>= Json.getStr?, props.getObjVal? "track" >>= Json.getNat? with
-    | .ok owner, .ok n => tracks := tracks ++ [(n, owner, coordsOf ((f.getObjVal? "geometry").toOption.getD Json.null))]
+    | .ok owner, .ok n =>
+      let coords := coordsOf ((f.getObjVal? "geometry").toOption.getD Json.null)
+      tracks := match tracks.find? (·.1 == n) with
+        | some (_, o, prev) => tracks.map fun (m, o', c) => if m == n then (m, o', c ++ coords.extract 1 coords.size) else (m, o', c)
+        | none => tracks ++ [(n, owner, coords)]
     | _, _ => continue
   let mut failures := 0
   for (name, a) in as do
