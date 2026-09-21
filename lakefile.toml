@@ -25,3 +25,15 @@ root = "Main"
 [[lean_lib]]
 name = "AtlanticBergen"
 srcDir = "crayons/atlantic-bergen"
+
+[[lean_lib]]
+name = "HunterFlyover"
+srcDir = "crayons/hunter-flyover"
+
+[[lean_lib]]
+name = "ShellFlyover"
+srcDir = "crayons/shell-flyover"
+
+[[lean_lib]]
+name = "QueensFlyover"
+srcDir = "crayons/queens-flyover"

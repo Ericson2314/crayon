@@ -1,0 +1,5882 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-09-21T22:52:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 6097707922,
+  "lat": 40.9114243,
+  "lon": -73.7841844,
+  "tags": {
+    "addr:city": "New Rochelle",
+    "addr:housenumber": "24",
+    "addr:state": "NY",
+    "addr:street": "Station Plaza",
+    "name": "New Rochelle",
+    "name:br": "Ar Roc'hell-Nevez",
+    "name:fr": "La Nouvelle-Rochelle",
+    "network": "Amtrak;Metro-North Railroad",
+    "operator": "Amtrak",
+    "platforms": "2",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "NRO",
+    "ref:nrhp": "09000837",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q7011306",
+    "wikipedia": "en:New Rochelle station"
+  }
+},
+{
+  "type": "way",
+  "id": 51864973,
+  "bounds": {
+    "minlat": 40.9136406,
+    "minlon": -73.8024572,
+    "maxlat": 40.9855914,
+    "maxlon": -73.6845206
+  },
+  "nodes": [
+    10309189431,
+    862828675,
+    862828606,
+    862828651,
+    862828515,
+    862828556,
+    862828491,
+    862828537,
+    862828692,
+    862828740,
+    862828736,
+    862828487,
+    862828641,
+    862828689,
+    862828619,
+    862828659,
+    862828523,
+    862828577,
+    862828501,
+    862828710,
+    862828462,
+    862828685,
+    862828727,
+    862828591,
+    7205082385,
+    862828637,
+    862828573,
+    862828611,
+    7780438964,
+    862828478,
+    862828520,
+    862828754,
+    862828497,
+    11750514557,
+    862828654,
+    862828705,
+    862828626,
+    862828677,
+    862828541,
+    862828588,
+    862828516,
+    862828560,
+    862828723,
+    862828474,
+    862828757,
+    862828500,
+    862828657,
+    862828708,
+    862828635
+  ],
+  "geometry": [
+    { "lat": 40.9855914, "lon": -73.6845206 },
+    { "lat": 40.9854839, "lon": -73.6848749 },
+    { "lat": 40.9851568, "lon": -73.6855682 },
+    { "lat": 40.9818263, "lon": -73.6907574 },
+    { "lat": 40.9787833, "lon": -73.6953592 },
+    { "lat": 40.9772832, "lon": -73.6977581 },
+    { "lat": 40.9763953, "lon": -73.6990521 },
+    { "lat": 40.9718121, "lon": -73.7058140 },
+    { "lat": 40.9711674, "lon": -73.7072700 },
+    { "lat": 40.9705031, "lon": -73.7089618 },
+    { "lat": 40.9700680, "lon": -73.7113712 },
+    { "lat": 40.9697082, "lon": -73.7132096 },
+    { "lat": 40.9690991, "lon": -73.7160275 },
+    { "lat": 40.9685889, "lon": -73.7178345 },
+    { "lat": 40.9681776, "lon": -73.7186673 },
+    { "lat": 40.9676042, "lon": -73.7198772 },
+    { "lat": 40.9662239, "lon": -73.7220194 },
+    { "lat": 40.9649504, "lon": -73.7237950 },
+    { "lat": 40.9639215, "lon": -73.7250860 },
+    { "lat": 40.9598370, "lon": -73.7298491 },
+    { "lat": 40.9587809, "lon": -73.7312266 },
+    { "lat": 40.9568249, "lon": -73.7333544 },
+    { "lat": 40.9544317, "lon": -73.7361239 },
+    { "lat": 40.9534033, "lon": -73.7382386 },
+    { "lat": 40.9514328, "lon": -73.7405851 },
+    { "lat": 40.9497719, "lon": -73.7425782 },
+    { "lat": 40.9483626, "lon": -73.7438340 },
+    { "lat": 40.9472599, "lon": -73.7446982 },
+    { "lat": 40.9469998, "lon": -73.7449421 },
+    { "lat": 40.9467110, "lon": -73.7452154 },
+    { "lat": 40.9449257, "lon": -73.7471076 },
+    { "lat": 40.9420325, "lon": -73.7502467 },
+    { "lat": 40.9356599, "lon": -73.7575622 },
+    { "lat": 40.9309069, "lon": -73.7634152 },
+    { "lat": 40.9294537, "lon": -73.7652045 },
+    { "lat": 40.9282356, "lon": -73.7669723 },
+    { "lat": 40.9259705, "lon": -73.7701824 },
+    { "lat": 40.9225474, "lon": -73.7748468 },
+    { "lat": 40.9191054, "lon": -73.7789618 },
+    { "lat": 40.9175874, "lon": -73.7809766 },
+    { "lat": 40.9166723, "lon": -73.7829208 },
+    { "lat": 40.9163715, "lon": -73.7839935 },
+    { "lat": 40.9160602, "lon": -73.7852799 },
+    { "lat": 40.9154955, "lon": -73.7882634 },
+    { "lat": 40.9149681, "lon": -73.7922856 },
+    { "lat": 40.9138069, "lon": -73.7984812 },
+    { "lat": 40.9136406, "lon": -73.7997226 },
+    { "lat": 40.9136684, "lon": -73.8010215 },
+    { "lat": 40.9137999, "lon": -73.8024572 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "name": "New York, Westchester and Boston Railway",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 62178137,
+  "bounds": {
+    "minlat": 40.9221438,
+    "minlon": -73.7749903,
+    "maxlat": 40.9499489,
+    "maxlon": -73.7408462
+  },
+  "nodes": [
+    4075779137,
+    8180578487,
+    4075779135,
+    4075779131,
+    895555032,
+    7905137185,
+    895555034,
+    7905137193,
+    895555036,
+    7905100084,
+    895555037,
+    778417751,
+    778417736,
+    778417743,
+    778417761,
+    778417806,
+    778296255,
+    13124265644,
+    778296291
+  ],
+  "geometry": [
+    { "lat": 40.9499489, "lon": -73.7408462 },
+    { "lat": 40.9490189, "lon": -73.7419082 },
+    { "lat": 40.9450731, "lon": -73.7464142 },
+    { "lat": 40.9428249, "lon": -73.7489847 },
+    { "lat": 40.9367717, "lon": -73.7559216 },
+    { "lat": 40.9355930, "lon": -73.7572649 },
+    { "lat": 40.9334553, "lon": -73.7597133 },
+    { "lat": 40.9332029, "lon": -73.7600007 },
+    { "lat": 40.9329766, "lon": -73.7602603 },
+    { "lat": 40.9323848, "lon": -73.7609481 },
+    { "lat": 40.9316720, "lon": -73.7618075 },
+    { "lat": 40.9310964, "lon": -73.7625174 },
+    { "lat": 40.9303526, "lon": -73.7635105 },
+    { "lat": 40.9294283, "lon": -73.7647948 },
+    { "lat": 40.9281579, "lon": -73.7665719 },
+    { "lat": 40.9262427, "lon": -73.7692544 },
+    { "lat": 40.9230987, "lon": -73.7736540 },
+    { "lat": 40.9222091, "lon": -73.7748989 },
+    { "lat": 40.9221438, "lon": -73.7749903 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207715,
+  "bounds": {
+    "minlat": 40.9071254,
+    "minlon": -73.7909571,
+    "maxlat": 40.9071403,
+    "maxlon": -73.7907898
+  },
+  "nodes": [
+    775943058,
+    775943188
+  ],
+  "geometry": [
+    { "lat": 40.9071254, "lon": -73.7909571 },
+    { "lat": 40.9071403, "lon": -73.7907898 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "30 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metro-North Railroad",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207717,
+  "bounds": {
+    "minlat": 40.9069222,
+    "minlon": -73.7927575,
+    "maxlat": 40.9070913,
+    "maxlon": -73.7909523
+  },
+  "nodes": [
+    775943019,
+    775943030,
+    775943161
+  ],
+  "geometry": [
+    { "lat": 40.9069222, "lon": -73.7927575 },
+    { "lat": 40.9070166, "lon": -73.7917511 },
+    { "lat": 40.9070913, "lon": -73.7909523 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207719,
+  "bounds": {
+    "minlat": 40.9069804,
+    "minlon": -73.7961584,
+    "maxlat": 40.9072287,
+    "maxlon": -73.7936445
+  },
+  "nodes": [
+    775943088,
+    775943228,
+    775943098,
+    775943197,
+    775943219,
+    775943086
+  ],
+  "geometry": [
+    { "lat": 40.9069804, "lon": -73.7936445 },
+    { "lat": 40.9069829, "lon": -73.7941360 },
+    { "lat": 40.9070069, "lon": -73.7945692 },
+    { "lat": 40.9070451, "lon": -73.7950096 },
+    { "lat": 40.9071358, "lon": -73.7956446 },
+    { "lat": 40.9072287, "lon": -73.7961584 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metro-North Railroad",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207722,
+  "bounds": {
+    "minlat": 40.9071590,
+    "minlon": -73.7909619,
+    "maxlat": 40.9071745,
+    "maxlon": -73.7907983
+  },
+  "nodes": [
+    775943222,
+    775943127
+  ],
+  "geometry": [
+    { "lat": 40.9071745, "lon": -73.7907983 },
+    { "lat": 40.9071590, "lon": -73.7909619 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207725,
+  "bounds": {
+    "minlat": 40.9071078,
+    "minlon": -73.7907817,
+    "maxlat": 40.9080627,
+    "maxlon": -73.7873994
+  },
+  "nodes": [
+    775943066,
+    775943145,
+    775943191,
+    775943040,
+    12956897461,
+    4075613965,
+    775943211,
+    4075613970,
+    4075613973,
+    60654370
+  ],
+  "geometry": [
+    { "lat": 40.9071078, "lon": -73.7907817 },
+    { "lat": 40.9071259, "lon": -73.7906161 },
+    { "lat": 40.9072293, "lon": -73.7899595 },
+    { "lat": 40.9073617, "lon": -73.7893510 },
+    { "lat": 40.9074549, "lon": -73.7890216 },
+    { "lat": 40.9075715, "lon": -73.7886095 },
+    { "lat": 40.9076852, "lon": -73.7882714 },
+    { "lat": 40.9077769, "lon": -73.7880440 },
+    { "lat": 40.9078670, "lon": -73.7878286 },
+    { "lat": 40.9080627, "lon": -73.7873994 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207729,
+  "bounds": {
+    "minlat": 40.9068815,
+    "minlon": -73.7936143,
+    "maxlat": 40.9068843,
+    "maxlon": -73.7934757
+  },
+  "nodes": [
+    775943035,
+    775943167
+  ],
+  "geometry": [
+    { "lat": 40.9068815, "lon": -73.7936143 },
+    { "lat": 40.9068843, "lon": -73.7934757 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207730,
+  "bounds": {
+    "minlat": 40.9069804,
+    "minlon": -73.7936445,
+    "maxlat": 40.9069839,
+    "maxlon": -73.7935105
+  },
+  "nodes": [
+    775943221,
+    775943088
+  ],
+  "geometry": [
+    { "lat": 40.9069839, "lon": -73.7935105 },
+    { "lat": 40.9069804, "lon": -73.7936445 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207734,
+  "bounds": {
+    "minlat": 40.9070913,
+    "minlon": -73.7909523,
+    "maxlat": 40.9071078,
+    "maxlon": -73.7907817
+  },
+  "nodes": [
+    775943161,
+    775943066
+  ],
+  "geometry": [
+    { "lat": 40.9070913, "lon": -73.7909523 },
+    { "lat": 40.9071078, "lon": -73.7907817 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "30 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207735,
+  "bounds": {
+    "minlat": 40.9055372,
+    "minlon": -73.7908839,
+    "maxlat": 40.9065103,
+    "maxlon": -73.7900873
+  },
+  "nodes": [
+    854833195,
+    60654378,
+    60654377,
+    60654376
+  ],
+  "geometry": [
+    { "lat": 40.9055372, "lon": -73.7908839 },
+    { "lat": 40.9057910, "lon": -73.7907083 },
+    { "lat": 40.9062051, "lon": -73.7903857 },
+    { "lat": 40.9065103, "lon": -73.7900873 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207737,
+  "bounds": {
+    "minlat": 40.9068815,
+    "minlon": -73.7961935,
+    "maxlat": 40.9071345,
+    "maxlon": -73.7936143
+  },
+  "nodes": [
+    775943106,
+    775943010,
+    775943141,
+    775943043,
+    775943134,
+    775943035
+  ],
+  "geometry": [
+    { "lat": 40.9071345, "lon": -73.7961935 },
+    { "lat": 40.9070348, "lon": -73.7956722 },
+    { "lat": 40.9069479, "lon": -73.7950372 },
+    { "lat": 40.9069041, "lon": -73.7945671 },
+    { "lat": 40.9068830, "lon": -73.7941412 },
+    { "lat": 40.9068815, "lon": -73.7936143 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207738,
+  "bounds": {
+    "minlat": 40.9069124,
+    "minlon": -73.7961818,
+    "maxlat": 40.9071659,
+    "maxlon": -73.7936237
+  },
+  "nodes": [
+    775943071,
+    775943205,
+    775943078,
+    775943158,
+    775943063,
+    775943151
+  ],
+  "geometry": [
+    { "lat": 40.9071659, "lon": -73.7961818 },
+    { "lat": 40.9070691, "lon": -73.7956625 },
+    { "lat": 40.9069784, "lon": -73.7950288 },
+    { "lat": 40.9069374, "lon": -73.7945690 },
+    { "lat": 40.9069130, "lon": -73.7941405 },
+    { "lat": 40.9069124, "lon": -73.7936237 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207741,
+  "bounds": {
+    "minlat": 40.9069124,
+    "minlon": -73.7936237,
+    "maxlat": 40.9069140,
+    "maxlon": -73.7934861
+  },
+  "nodes": [
+    775943151,
+    775943055
+  ],
+  "geometry": [
+    { "lat": 40.9069124, "lon": -73.7936237 },
+    { "lat": 40.9069140, "lon": -73.7934861 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207745,
+  "bounds": {
+    "minlat": 40.9069441,
+    "minlon": -73.7961701,
+    "maxlat": 40.9071973,
+    "maxlon": -73.7936334
+  },
+  "nodes": [
+    775943028,
+    114826432,
+    775943175,
+    114826434,
+    114826435,
+    114826436
+  ],
+  "geometry": [
+    { "lat": 40.9069441, "lon": -73.7936334 },
+    { "lat": 40.9069504, "lon": -73.7941434 },
+    { "lat": 40.9069745, "lon": -73.7945742 },
+    { "lat": 40.9070139, "lon": -73.7950240 },
+    { "lat": 40.9071031, "lon": -73.7956531 },
+    { "lat": 40.9071973, "lon": -73.7961701 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207747,
+  "bounds": {
+    "minlat": 40.9066556,
+    "minlon": -73.7900309,
+    "maxlat": 40.9080500,
+    "maxlon": -73.7875189
+  },
+  "nodes": [
+    254181969,
+    775943211,
+    775943077,
+    254181884,
+    254181968,
+    775943210
+  ],
+  "geometry": [
+    { "lat": 40.9080500, "lon": -73.7875189 },
+    { "lat": 40.9076852, "lon": -73.7882714 },
+    { "lat": 40.9073562, "lon": -73.7889412 },
+    { "lat": 40.9072421, "lon": -73.7891547 },
+    { "lat": 40.9070098, "lon": -73.7895557 },
+    { "lat": 40.9066556, "lon": -73.7900309 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207748,
+  "bounds": {
+    "minlat": 40.9071403,
+    "minlon": -73.7907898,
+    "maxlat": 40.9080500,
+    "maxlon": -73.7875189
+  },
+  "nodes": [
+    775943188,
+    775943090,
+    775943187,
+    3340955552,
+    775943089,
+    775943171,
+    12956897462,
+    775943074,
+    4075613966,
+    4075613969,
+    4075613971,
+    4075613975,
+    254181969
+  ],
+  "geometry": [
+    { "lat": 40.9071403, "lon": -73.7907898 },
+    { "lat": 40.9071548, "lon": -73.7906305 },
+    { "lat": 40.9072350, "lon": -73.7901158 },
+    { "lat": 40.9072555, "lon": -73.7899697 },
+    { "lat": 40.9073296, "lon": -73.7896486 },
+    { "lat": 40.9073963, "lon": -73.7893689 },
+    { "lat": 40.9074837, "lon": -73.7890399 },
+    { "lat": 40.9075315, "lon": -73.7888596 },
+    { "lat": 40.9076012, "lon": -73.7886309 },
+    { "lat": 40.9077211, "lon": -73.7882979 },
+    { "lat": 40.9078154, "lon": -73.7880589 },
+    { "lat": 40.9078971, "lon": -73.7878537 },
+    { "lat": 40.9080500, "lon": -73.7875189 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207751,
+  "bounds": {
+    "minlat": 40.9065941,
+    "minlon": -73.7898698,
+    "maxlat": 40.9071790,
+    "maxlon": -73.7891520
+  },
+  "nodes": [
+    60654374,
+    775943201,
+    775943102
+  ],
+  "geometry": [
+    { "lat": 40.9071790, "lon": -73.7891520 },
+    { "lat": 40.9069092, "lon": -73.7895306 },
+    { "lat": 40.9065941, "lon": -73.7898698 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 62207752,
+  "bounds": {
+    "minlat": 40.9069839,
+    "minlon": -73.7935105,
+    "maxlat": 40.9071918,
+    "maxlon": -73.7909665
+  },
+  "nodes": [
+    775943136,
+    775943231,
+    775943125,
+    775943221
+  ],
+  "geometry": [
+    { "lat": 40.9071918, "lon": -73.7909665 },
+    { "lat": 40.9071144, "lon": -73.7917630 },
+    { "lat": 40.9070212, "lon": -73.7927797 },
+    { "lat": 40.9069839, "lon": -73.7935105 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207755,
+  "bounds": {
+    "minlat": 40.9071918,
+    "minlon": -73.7909665,
+    "maxlat": 40.9072064,
+    "maxlon": -73.7908063
+  },
+  "nodes": [
+    775943037,
+    775943136
+  ],
+  "geometry": [
+    { "lat": 40.9072064, "lon": -73.7908063 },
+    { "lat": 40.9071918, "lon": -73.7909665 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207756,
+  "bounds": {
+    "minlat": 40.9065484,
+    "minlon": -73.7901529,
+    "maxlat": 40.9066556,
+    "maxlon": -73.7900309
+  },
+  "nodes": [
+    775943210,
+    254181967
+  ],
+  "geometry": [
+    { "lat": 40.9066556, "lon": -73.7900309 },
+    { "lat": 40.9065484, "lon": -73.7901529 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207759,
+  "bounds": {
+    "minlat": 40.9069539,
+    "minlon": -73.7927601,
+    "maxlat": 40.9071254,
+    "maxlon": -73.7909571
+  },
+  "nodes": [
+    775943186,
+    775943208,
+    775943058
+  ],
+  "geometry": [
+    { "lat": 40.9069539, "lon": -73.7927601 },
+    { "lat": 40.9070320, "lon": -73.7919100 },
+    { "lat": 40.9071254, "lon": -73.7909571 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207762,
+  "bounds": {
+    "minlat": 40.9065103,
+    "minlon": -73.7900873,
+    "maxlat": 40.9066205,
+    "maxlon": -73.7899696
+  },
+  "nodes": [
+    60654376,
+    775943111
+  ],
+  "geometry": [
+    { "lat": 40.9065103, "lon": -73.7900873 },
+    { "lat": 40.9066205, "lon": -73.7899696 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207766,
+  "bounds": {
+    "minlat": 40.9069450,
+    "minlon": -73.7934969,
+    "maxlat": 40.9071590,
+    "maxlon": -73.7909619
+  },
+  "nodes": [
+    775943127,
+    775943006,
+    114826429,
+    13124186256,
+    114826430,
+    114826431
+  ],
+  "geometry": [
+    { "lat": 40.9071590, "lon": -73.7909619 },
+    { "lat": 40.9071433, "lon": -73.7911218 },
+    { "lat": 40.9070814, "lon": -73.7917619 },
+    { "lat": 40.9069884, "lon": -73.7927388 },
+    { "lat": 40.9069855, "lon": -73.7927692 },
+    { "lat": 40.9069450, "lon": -73.7934969 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62207768,
+  "bounds": {
+    "minlat": 40.9069441,
+    "minlon": -73.7936334,
+    "maxlat": 40.9069450,
+    "maxlon": -73.7934969
+  },
+  "nodes": [
+    114826431,
+    775943028
+  ],
+  "geometry": [
+    { "lat": 40.9069450, "lon": -73.7934969 },
+    { "lat": 40.9069441, "lon": -73.7936334 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62263290,
+  "bounds": {
+    "minlat": 40.9138146,
+    "minlon": -73.7821276,
+    "maxlat": 40.9146740,
+    "maxlon": -73.7814091
+  },
+  "nodes": [
+    777906193,
+    777906185,
+    254182000
+  ],
+  "geometry": [
+    { "lat": 40.9138146, "lon": -73.7821276 },
+    { "lat": 40.9141887, "lon": -73.7818122 },
+    { "lat": 40.9146740, "lon": -73.7814091 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62263292,
+  "bounds": {
+    "minlat": 40.9152378,
+    "minlon": -73.7808555,
+    "maxlat": 40.9157972,
+    "maxlon": -73.7803343
+  },
+  "nodes": [
+    777906228,
+    777906197,
+    777906181
+  ],
+  "geometry": [
+    { "lat": 40.9152378, "lon": -73.7808555 },
+    { "lat": 40.9154722, "lon": -73.7806328 },
+    { "lat": 40.9157972, "lon": -73.7803343 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62264378,
+  "bounds": {
+    "minlat": 40.9163533,
+    "minlon": -73.7800479,
+    "maxlat": 40.9169748,
+    "maxlon": -73.7795096
+  },
+  "nodes": [
+    777989573,
+    777989557
+  ],
+  "geometry": [
+    { "lat": 40.9163533, "lon": -73.7800479 },
+    { "lat": 40.9169748, "lon": -73.7795096 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62264379,
+  "bounds": {
+    "minlat": 40.9135823,
+    "minlon": -73.7820355,
+    "maxlat": 40.9154066,
+    "maxlon": -73.7806296
+  },
+  "nodes": [
+    777989528,
+    777989553,
+    777989539,
+    13124265645,
+    13124265646
+  ],
+  "geometry": [
+    { "lat": 40.9135823, "lon": -73.7820355 },
+    { "lat": 40.9137590, "lon": -73.7818976 },
+    { "lat": 40.9152951, "lon": -73.7807136 },
+    { "lat": 40.9153845, "lon": -73.7806452 },
+    { "lat": 40.9154066, "lon": -73.7806296 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "8",
+    "service": "yard",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62264380,
+  "bounds": {
+    "minlat": 40.9183220,
+    "minlon": -73.7785796,
+    "maxlat": 40.9192467,
+    "maxlon": -73.7779178
+  },
+  "nodes": [
+    777989561,
+    777989546,
+    777989537
+  ],
+  "geometry": [
+    { "lat": 40.9183220, "lon": -73.7785796 },
+    { "lat": 40.9187455, "lon": -73.7782649 },
+    { "lat": 40.9192467, "lon": -73.7779178 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62264381,
+  "bounds": {
+    "minlat": 40.9141952,
+    "minlon": -73.7816724,
+    "maxlat": 40.9150616,
+    "maxlon": -73.7810541
+  },
+  "nodes": [
+    60654361,
+    777906176
+  ],
+  "geometry": [
+    { "lat": 40.9141952, "lon": -73.7816724 },
+    { "lat": 40.9150616, "lon": -73.7810541 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "railway": "rail",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297448,
+  "bounds": {
+    "minlat": 40.9220947,
+    "minlon": -73.7749264,
+    "maxlat": 40.9499121,
+    "maxlon": -73.7407621
+  },
+  "nodes": [
+    778296328,
+    778296288,
+    778417770,
+    778417732,
+    778417738,
+    778417801,
+    778417727,
+    895555023,
+    895555024,
+    7905137186,
+    7905100083,
+    7905137189,
+    895555027,
+    4075779129,
+    4075779133,
+    8180578485,
+    4075779136
+  ],
+  "geometry": [
+    { "lat": 40.9220947, "lon": -73.7749264 },
+    { "lat": 40.9230498, "lon": -73.7735955 },
+    { "lat": 40.9261907, "lon": -73.7691971 },
+    { "lat": 40.9281084, "lon": -73.7665092 },
+    { "lat": 40.9293789, "lon": -73.7647359 },
+    { "lat": 40.9303022, "lon": -73.7634438 },
+    { "lat": 40.9310416, "lon": -73.7624513 },
+    { "lat": 40.9316250, "lon": -73.7617297 },
+    { "lat": 40.9323398, "lon": -73.7608766 },
+    { "lat": 40.9329339, "lon": -73.7601920 },
+    { "lat": 40.9331640, "lon": -73.7599289 },
+    { "lat": 40.9355533, "lon": -73.7571927 },
+    { "lat": 40.9367256, "lon": -73.7558559 },
+    { "lat": 40.9427780, "lon": -73.7489193 },
+    { "lat": 40.9450174, "lon": -73.7463479 },
+    { "lat": 40.9489710, "lon": -73.7418362 },
+    { "lat": 40.9499121, "lon": -73.7407621 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297449,
+  "bounds": {
+    "minlat": 40.9177284,
+    "minlon": -73.7789283,
+    "maxlat": 40.9194032,
+    "maxlon": -73.7776855
+  },
+  "nodes": [
+    778296212,
+    778296215,
+    778296340
+  ],
+  "geometry": [
+    { "lat": 40.9177284, "lon": -73.7789283 },
+    { "lat": 40.9184078, "lon": -73.7784157 },
+    { "lat": 40.9194032, "lon": -73.7776855 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297451,
+  "bounds": {
+    "minlat": 40.9172359,
+    "minlon": -73.7793137,
+    "maxlat": 40.9176592,
+    "maxlon": -73.7789288
+  },
+  "nodes": [
+    778296282,
+    778296285
+  ],
+  "geometry": [
+    { "lat": 40.9172359, "lon": -73.7793137 },
+    { "lat": 40.9176592, "lon": -73.7789288 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297453,
+  "bounds": {
+    "minlat": 40.9080627,
+    "minlon": -73.7873994,
+    "maxlat": 40.9108478,
+    "maxlon": -73.7841744
+  },
+  "nodes": [
+    60654370,
+    13124186257,
+    60654369,
+    775943023,
+    60654368,
+    60654367,
+    60654366,
+    60654365,
+    60654364,
+    60654363,
+    6098896736,
+    6098896735,
+    3340955368,
+    3340955365,
+    3340955554
+  ],
+  "geometry": [
+    { "lat": 40.9080627, "lon": -73.7873994 },
+    { "lat": 40.9081594, "lon": -73.7872167 },
+    { "lat": 40.9082971, "lon": -73.7869568 },
+    { "lat": 40.9083950, "lon": -73.7867816 },
+    { "lat": 40.9085820, "lon": -73.7864890 },
+    { "lat": 40.9087594, "lon": -73.7862332 },
+    { "lat": 40.9090028, "lon": -73.7859049 },
+    { "lat": 40.9093281, "lon": -73.7855445 },
+    { "lat": 40.9096283, "lon": -73.7852530 },
+    { "lat": 40.9100096, "lon": -73.7849311 },
+    { "lat": 40.9103196, "lon": -73.7846826 },
+    { "lat": 40.9105172, "lon": -73.7845183 },
+    { "lat": 40.9107158, "lon": -73.7843039 },
+    { "lat": 40.9108197, "lon": -73.7842017 },
+    { "lat": 40.9108478, "lon": -73.7841744 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297455,
+  "bounds": {
+    "minlat": 40.9168450,
+    "minlon": -73.7795018,
+    "maxlat": 40.9195268,
+    "maxlon": -73.7773711
+  },
+  "nodes": [
+    778296274,
+    778296219,
+    777989544
+  ],
+  "geometry": [
+    { "lat": 40.9195268, "lon": -73.7773711 },
+    { "lat": 40.9172073, "lon": -73.7791639 },
+    { "lat": 40.9168450, "lon": -73.7795018 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "10",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 62297456,
+  "bounds": {
+    "minlat": 40.9158452,
+    "minlon": -73.7802935,
+    "maxlat": 40.9161162,
+    "maxlon": -73.7800847
+  },
+  "nodes": [
+    777906240,
+    777989566
+  ],
+  "geometry": [
+    { "lat": 40.9158452, "lon": -73.7802935 },
+    { "lat": 40.9161162, "lon": -73.7800847 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "8",
+    "service": "yard",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297457,
+  "bounds": {
+    "minlat": 40.9158978,
+    "minlon": -73.7803986,
+    "maxlat": 40.9161952,
+    "maxlon": -73.7801720
+  },
+  "nodes": [
+    777989534,
+    8180578482,
+    777989548
+  ],
+  "geometry": [
+    { "lat": 40.9161952, "lon": -73.7801720 },
+    { "lat": 40.9161763, "lon": -73.7801864 },
+    { "lat": 40.9158978, "lon": -73.7803986 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297458,
+  "bounds": {
+    "minlat": 40.9171721,
+    "minlon": -73.7794106,
+    "maxlat": 40.9180802,
+    "maxlon": -73.7787659
+  },
+  "nodes": [
+    778296332,
+    778296230
+  ],
+  "geometry": [
+    { "lat": 40.9180802, "lon": -73.7787659 },
+    { "lat": 40.9171721, "lon": -73.7794106 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297460,
+  "bounds": {
+    "minlat": 40.9159248,
+    "minlon": -73.7804344,
+    "maxlat": 40.9162223,
+    "maxlon": -73.7802056
+  },
+  "nodes": [
+    777989568,
+    8180578481,
+    777989575
+  ],
+  "geometry": [
+    { "lat": 40.9162223, "lon": -73.7802056 },
+    { "lat": 40.9161946, "lon": -73.7802269 },
+    { "lat": 40.9159248, "lon": -73.7804344 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297461,
+  "bounds": {
+    "minlat": 40.9161162,
+    "minlon": -73.7800847,
+    "maxlat": 40.9198170,
+    "maxlon": -73.7771972
+  },
+  "nodes": [
+    777989566,
+    777989559,
+    777989544,
+    777989580,
+    778296308
+  ],
+  "geometry": [
+    { "lat": 40.9161162, "lon": -73.7800847 },
+    { "lat": 40.9161880, "lon": -73.7800308 },
+    { "lat": 40.9168450, "lon": -73.7795018 },
+    { "lat": 40.9190926, "lon": -73.7777593 },
+    { "lat": 40.9198170, "lon": -73.7771972 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "8",
+    "service": "yard",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297463,
+  "bounds": {
+    "minlat": 40.9177908,
+    "minlon": -73.7788261,
+    "maxlat": 40.9205471,
+    "maxlon": -73.7766237
+  },
+  "nodes": [
+    13124265648,
+    778296239,
+    778296278,
+    778296206
+  ],
+  "geometry": [
+    { "lat": 40.9177908, "lon": -73.7788261 },
+    { "lat": 40.9197952, "lon": -73.7772620 },
+    { "lat": 40.9201790, "lon": -73.7769456 },
+    { "lat": 40.9205471, "lon": -73.7766237 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "6",
+    "service": "yard",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297465,
+  "bounds": {
+    "minlat": 40.9159567,
+    "minlon": -73.7804642,
+    "maxlat": 40.9162543,
+    "maxlon": -73.7802365
+  },
+  "nodes": [
+    777906195,
+    8180578483,
+    777906232
+  ],
+  "geometry": [
+    { "lat": 40.9162543, "lon": -73.7802365 },
+    { "lat": 40.9162131, "lon": -73.7802681 },
+    { "lat": 40.9159567, "lon": -73.7804642 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297467,
+  "bounds": {
+    "minlat": 40.9158720,
+    "minlon": -73.7803672,
+    "maxlat": 40.9161672,
+    "maxlon": -73.7801387
+  },
+  "nodes": [
+    778296249,
+    8180578484,
+    778296305
+  ],
+  "geometry": [
+    { "lat": 40.9158720, "lon": -73.7803672 },
+    { "lat": 40.9161581, "lon": -73.7801458 },
+    { "lat": 40.9161672, "lon": -73.7801387 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62297468,
+  "bounds": {
+    "minlat": 40.9138146,
+    "minlon": -73.7821276,
+    "maxlat": 40.9159567,
+    "maxlon": -73.7804642
+  },
+  "nodes": [
+    777906232,
+    777906241,
+    777906193
+  ],
+  "geometry": [
+    { "lat": 40.9159567, "lon": -73.7804642 },
+    { "lat": 40.9145226, "lon": -73.7815750 },
+    { "lat": 40.9138146, "lon": -73.7821276 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 62306856,
+  "bounds": {
+    "minlat": 40.9220701,
+    "minlon": -73.7748945,
+    "maxlat": 40.9498929,
+    "maxlon": -73.7407181
+  },
+  "nodes": [
+    60654353,
+    60654352,
+    778417781,
+    254182042,
+    254182044,
+    254182045,
+    254182046,
+    254182047,
+    254182048,
+    254182049,
+    254182051,
+    254182054,
+    254182057,
+    7905137188,
+    778417763,
+    895555144,
+    7905137191,
+    254182065,
+    4075779128,
+    4075779132,
+    8180578488,
+    854833265
+  ],
+  "geometry": [
+    { "lat": 40.9220701, "lon": -73.7748945 },
+    { "lat": 40.9230220, "lon": -73.7735669 },
+    { "lat": 40.9261633, "lon": -73.7691690 },
+    { "lat": 40.9280838, "lon": -73.7664820 },
+    { "lat": 40.9282510, "lon": -73.7662760 },
+    { "lat": 40.9286740, "lon": -73.7656750 },
+    { "lat": 40.9290960, "lon": -73.7650750 },
+    { "lat": 40.9293660, "lon": -73.7646920 },
+    { "lat": 40.9297640, "lon": -73.7641260 },
+    { "lat": 40.9302784, "lon": -73.7634142 },
+    { "lat": 40.9306958, "lon": -73.7628042 },
+    { "lat": 40.9309146, "lon": -73.7625091 },
+    { "lat": 40.9316042, "lon": -73.7616965 },
+    { "lat": 40.9329123, "lon": -73.7601604 },
+    { "lat": 40.9331445, "lon": -73.7598943 },
+    { "lat": 40.9351777, "lon": -73.7575667 },
+    { "lat": 40.9355326, "lon": -73.7571591 },
+    { "lat": 40.9367043, "lon": -73.7558210 },
+    { "lat": 40.9427581, "lon": -73.7488852 },
+    { "lat": 40.9449971, "lon": -73.7463159 },
+    { "lat": 40.9489468, "lon": -73.7417999 },
+    { "lat": 40.9498929, "lon": -73.7407181 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 71918041,
+  "bounds": {
+    "minlat": 40.9053731,
+    "minlon": -73.7909069,
+    "maxlat": 40.9055145,
+    "maxlon": -73.7908120
+  },
+  "nodes": [
+    775943122,
+    775943025
+  ],
+  "geometry": [
+    { "lat": 40.9055145, "lon": -73.7908120 },
+    { "lat": 40.9053731, "lon": -73.7909069 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "bridge": "abandoned",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918045,
+  "bounds": {
+    "minlat": 40.8967261,
+    "minlon": -73.7969538,
+    "maxlat": 40.9007036,
+    "maxlon": -73.7942759
+  },
+  "nodes": [
+    854833090,
+    854832999,
+    254181958,
+    854833064,
+    254181956
+  ],
+  "geometry": [
+    { "lat": 40.9007036, "lon": -73.7942759 },
+    { "lat": 40.9002854, "lon": -73.7945471 },
+    { "lat": 40.8985436, "lon": -73.7957239 },
+    { "lat": 40.8971066, "lon": -73.7966966 },
+    { "lat": 40.8967261, "lon": -73.7969538 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "6",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918050,
+  "bounds": {
+    "minlat": 40.9055145,
+    "minlon": -73.7908120,
+    "maxlat": 40.9064438,
+    "maxlon": -73.7900233
+  },
+  "nodes": [
+    775943180,
+    775943083,
+    854833086,
+    775943217,
+    775943122
+  ],
+  "geometry": [
+    { "lat": 40.9064438, "lon": -73.7900233 },
+    { "lat": 40.9061085, "lon": -73.7903579 },
+    { "lat": 40.9059174, "lon": -73.7905073 },
+    { "lat": 40.9057672, "lon": -73.7906247 },
+    { "lat": 40.9055145, "lon": -73.7908120 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918067,
+  "bounds": {
+    "minlat": 40.8960969,
+    "minlon": -73.7972621,
+    "maxlat": 40.8962521,
+    "maxlon": -73.7971608
+  },
+  "nodes": [
+    60654382,
+    854833027
+  ],
+  "geometry": [
+    { "lat": 40.8960969, "lon": -73.7972621 },
+    { "lat": 40.8962521, "lon": -73.7971608 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918081,
+  "bounds": {
+    "minlat": 40.9007692,
+    "minlon": -73.7941250,
+    "maxlat": 40.9011070,
+    "maxlon": -73.7938961
+  },
+  "nodes": [
+    854833186,
+    854833224
+  ],
+  "geometry": [
+    { "lat": 40.9007692, "lon": -73.7941250 },
+    { "lat": 40.9011070, "lon": -73.7938961 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918102,
+  "bounds": {
+    "minlat": 40.9021868,
+    "minlon": -73.7932709,
+    "maxlat": 40.9023394,
+    "maxlon": -73.7931686
+  },
+  "nodes": [
+    854833046,
+    854833199
+  ],
+  "geometry": [
+    { "lat": 40.9023394, "lon": -73.7931686 },
+    { "lat": 40.9021868, "lon": -73.7932709 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918104,
+  "bounds": {
+    "minlat": 40.9065759,
+    "minlon": -73.7898366,
+    "maxlat": 40.9072777,
+    "maxlon": -73.7889309
+  },
+  "nodes": [
+    854832973,
+    854833126,
+    854833026,
+    854833183
+  ],
+  "geometry": [
+    { "lat": 40.9065759, "lon": -73.7898366 },
+    { "lat": 40.9067730, "lon": -73.7896060 },
+    { "lat": 40.9070632, "lon": -73.7892314 },
+    { "lat": 40.9072777, "lon": -73.7889309 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918105,
+  "bounds": {
+    "minlat": 40.9007036,
+    "minlon": -73.7942759,
+    "maxlat": 40.9010420,
+    "maxlon": -73.7940464
+  },
+  "nodes": [
+    854833160,
+    854833090
+  ],
+  "geometry": [
+    { "lat": 40.9010420, "lon": -73.7940464 },
+    { "lat": 40.9007036, "lon": -73.7942759 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918108,
+  "bounds": {
+    "minlat": 40.9221192,
+    "minlon": -73.7749584,
+    "maxlat": 40.9499304,
+    "maxlon": -73.7408039
+  },
+  "nodes": [
+    854833163,
+    8180578486,
+    4075779134,
+    4075779130,
+    100617352,
+    7905137187,
+    7905137190,
+    100617353,
+    7905100082,
+    7905137192,
+    60654346,
+    778417777,
+    60654347,
+    60654348,
+    60654349,
+    60654350,
+    254182018,
+    254182017
+  ],
+  "geometry": [
+    { "lat": 40.9499304, "lon": -73.7408039 },
+    { "lat": 40.9489946, "lon": -73.7418716 },
+    { "lat": 40.9450428, "lon": -73.7463801 },
+    { "lat": 40.9428024, "lon": -73.7489527 },
+    { "lat": 40.9367479, "lon": -73.7558868 },
+    { "lat": 40.9355736, "lon": -73.7572292 },
+    { "lat": 40.9331812, "lon": -73.7599691 },
+    { "lat": 40.9329549, "lon": -73.7602269 },
+    { "lat": 40.9323610, "lon": -73.7609142 },
+    { "lat": 40.9316517, "lon": -73.7617707 },
+    { "lat": 40.9310722, "lon": -73.7624863 },
+    { "lat": 40.9303306, "lon": -73.7634763 },
+    { "lat": 40.9293992, "lon": -73.7647608 },
+    { "lat": 40.9281352, "lon": -73.7665359 },
+    { "lat": 40.9273629, "lon": -73.7676275 },
+    { "lat": 40.9262135, "lon": -73.7692279 },
+    { "lat": 40.9230777, "lon": -73.7736251 },
+    { "lat": 40.9221192, "lon": -73.7749584 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 71918117,
+  "bounds": {
+    "minlat": 40.9059174,
+    "minlon": -73.7905073,
+    "maxlat": 40.9064272,
+    "maxlon": -73.7899932
+  },
+  "nodes": [
+    854833086,
+    854833238,
+    854833141,
+    854832930
+  ],
+  "geometry": [
+    { "lat": 40.9059174, "lon": -73.7905073 },
+    { "lat": 40.9060941, "lon": -73.7903217 },
+    { "lat": 40.9062029, "lon": -73.7902184 },
+    { "lat": 40.9064272, "lon": -73.7899932 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918120,
+  "bounds": {
+    "minlat": 40.8961216,
+    "minlon": -73.7973497,
+    "maxlat": 40.8962840,
+    "maxlon": -73.7972450
+  },
+  "nodes": [
+    254181955,
+    254181954
+  ],
+  "geometry": [
+    { "lat": 40.8962840, "lon": -73.7972450 },
+    { "lat": 40.8961216, "lon": -73.7973497 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918123,
+  "bounds": {
+    "minlat": 40.9064438,
+    "minlon": -73.7900233,
+    "maxlat": 40.9065941,
+    "maxlon": -73.7898698
+  },
+  "nodes": [
+    775943102,
+    775943180
+  ],
+  "geometry": [
+    { "lat": 40.9065941, "lon": -73.7898698 },
+    { "lat": 40.9064438, "lon": -73.7900233 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "bridge": "abandoned",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918137,
+  "bounds": {
+    "minlat": 40.9011070,
+    "minlon": -73.7938961,
+    "maxlat": 40.9021663,
+    "maxlon": -73.7931790
+  },
+  "nodes": [
+    854833224,
+    854832988
+  ],
+  "geometry": [
+    { "lat": 40.9011070, "lon": -73.7938961 },
+    { "lat": 40.9021663, "lon": -73.7931790 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918139,
+  "bounds": {
+    "minlat": 40.8991893,
+    "minlon": -73.7950605,
+    "maxlat": 40.9008392,
+    "maxlon": -73.7939755
+  },
+  "nodes": [
+    854832994,
+    854833149
+  ],
+  "geometry": [
+    { "lat": 40.9008392, "lon": -73.7939755 },
+    { "lat": 40.8991893, "lon": -73.7950605 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918158,
+  "bounds": {
+    "minlat": 40.8971066,
+    "minlon": -73.7966966,
+    "maxlat": 40.8985136,
+    "maxlon": -73.7956396
+  },
+  "nodes": [
+    854833064,
+    854833217
+  ],
+  "geometry": [
+    { "lat": 40.8971066, "lon": -73.7966966 },
+    { "lat": 40.8985136, "lon": -73.7956396 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:traffic_mode": "mixed",
+    "service": "crossover",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918162,
+  "bounds": {
+    "minlat": 40.9064272,
+    "minlon": -73.7899932,
+    "maxlat": 40.9065759,
+    "maxlon": -73.7898366
+  },
+  "nodes": [
+    854832930,
+    854832973
+  ],
+  "geometry": [
+    { "lat": 40.9064272, "lon": -73.7899932 },
+    { "lat": 40.9065759, "lon": -73.7898366 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "bridge": "abandoned",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918178,
+  "bounds": {
+    "minlat": 40.9023194,
+    "minlon": -73.7930751,
+    "maxlat": 40.9027381,
+    "maxlon": -73.7927910
+  },
+  "nodes": [
+    854833256,
+    60654379
+  ],
+  "geometry": [
+    { "lat": 40.9023194, "lon": -73.7930751 },
+    { "lat": 40.9027381, "lon": -73.7927910 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918185,
+  "bounds": {
+    "minlat": 40.9011645,
+    "minlon": -73.7937550,
+    "maxlat": 40.9021411,
+    "maxlon": -73.7930951
+  },
+  "nodes": [
+    854832943,
+    854833100
+  ],
+  "geometry": [
+    { "lat": 40.9021411, "lon": -73.7930951 },
+    { "lat": 40.9011645, "lon": -73.7937550 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918186,
+  "bounds": {
+    "minlat": 40.9055593,
+    "minlon": -73.7909814,
+    "maxlat": 40.9065484,
+    "maxlon": -73.7901529
+  },
+  "nodes": [
+    254181967,
+    254181966,
+    254181965,
+    854833012
+  ],
+  "geometry": [
+    { "lat": 40.9065484, "lon": -73.7901529 },
+    { "lat": 40.9062388, "lon": -73.7904873 },
+    { "lat": 40.9058238, "lon": -73.7907971 },
+    { "lat": 40.9055593, "lon": -73.7909814 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 71918191,
+  "bounds": {
+    "minlat": 40.8989417,
+    "minlon": -73.7953511,
+    "maxlat": 40.9002854,
+    "maxlon": -73.7945471
+  },
+  "nodes": [
+    854832999,
+    854833021
+  ],
+  "geometry": [
+    { "lat": 40.9002854, "lon": -73.7945471 },
+    { "lat": 40.8989417, "lon": -73.7953511 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:traffic_mode": "mixed",
+    "service": "crossover",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918195,
+  "bounds": {
+    "minlat": 40.9021663,
+    "minlon": -73.7931790,
+    "maxlat": 40.9023194,
+    "maxlon": -73.7930751
+  },
+  "nodes": [
+    854832988,
+    854833256
+  ],
+  "geometry": [
+    { "lat": 40.9021663, "lon": -73.7931790 },
+    { "lat": 40.9023194, "lon": -73.7930751 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918198,
+  "bounds": {
+    "minlat": 40.9008392,
+    "minlon": -73.7939755,
+    "maxlat": 40.9011645,
+    "maxlon": -73.7937550
+  },
+  "nodes": [
+    854833100,
+    854832994
+  ],
+  "geometry": [
+    { "lat": 40.9011645, "lon": -73.7937550 },
+    { "lat": 40.9008392, "lon": -73.7939755 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "bridge": "yes",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918238,
+  "bounds": {
+    "minlat": 40.9054045,
+    "minlon": -73.7909772,
+    "maxlat": 40.9055372,
+    "maxlon": -73.7908839
+  },
+  "nodes": [
+    854833226,
+    854833195
+  ],
+  "geometry": [
+    { "lat": 40.9054045, "lon": -73.7909772 },
+    { "lat": 40.9055372, "lon": -73.7908839 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "fixme": "Verify nominal electrification voltage; reconcile 12.5 kV Hell Gate Line continuity with documentation citing 13 kV.",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 71918258,
+  "bounds": {
+    "minlat": 40.9021411,
+    "minlon": -73.7930951,
+    "maxlat": 40.9023018,
+    "maxlon": -73.7929874
+  },
+  "nodes": [
+    854833263,
+    854832943
+  ],
+  "geometry": [
+    { "lat": 40.9023018, "lon": -73.7929874 },
+    { "lat": 40.9021411, "lon": -73.7930951 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "bridge": "yes",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918260,
+  "bounds": {
+    "minlat": 40.9054170,
+    "minlon": -73.7910754,
+    "maxlat": 40.9055593,
+    "maxlon": -73.7909814
+  },
+  "nodes": [
+    854833012,
+    11328857551,
+    254181963
+  ],
+  "geometry": [
+    { "lat": 40.9055593, "lon": -73.7909814 },
+    { "lat": 40.9054437, "lon": -73.7910577 },
+    { "lat": 40.9054170, "lon": -73.7910754 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "fixme": "Verify nominal electrification voltage; reconcile 12.5 kV Hell Gate Line continuity with documentation citing 13 kV.",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 71918292,
+  "bounds": {
+    "minlat": 40.9023018,
+    "minlon": -73.7929874,
+    "maxlat": 40.9053731,
+    "maxlon": -73.7909069
+  },
+  "nodes": [
+    775943025,
+    775943154,
+    854833263
+  ],
+  "geometry": [
+    { "lat": 40.9053731, "lon": -73.7909069 },
+    { "lat": 40.9052176, "lon": -73.7909913 },
+    { "lat": 40.9023018, "lon": -73.7929874 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 71918305,
+  "bounds": {
+    "minlat": 40.8956459,
+    "minlon": -73.7976239,
+    "maxlat": 40.8961216,
+    "maxlon": -73.7973497
+  },
+  "nodes": [
+    254181954,
+    8180578480,
+    443471250
+  ],
+  "geometry": [
+    { "lat": 40.8961216, "lon": -73.7973497 },
+    { "lat": 40.8960332, "lon": -73.7974007 },
+    { "lat": 40.8956459, "lon": -73.7976239 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918331,
+  "bounds": {
+    "minlat": 40.8933993,
+    "minlon": -73.7986013,
+    "maxlat": 40.8956190,
+    "maxlon": -73.7975353
+  },
+  "nodes": [
+    854833212,
+    60654384,
+    60654383
+  ],
+  "geometry": [
+    { "lat": 40.8933993, "lon": -73.7986013 },
+    { "lat": 40.8944920, "lon": -73.7980779 },
+    { "lat": 40.8956190, "lon": -73.7975353 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918338,
+  "bounds": {
+    "minlat": 40.8962521,
+    "minlon": -73.7971608,
+    "maxlat": 40.8967050,
+    "maxlon": -73.7968652
+  },
+  "nodes": [
+    854833027,
+    60654381
+  ],
+  "geometry": [
+    { "lat": 40.8962521, "lon": -73.7971608 },
+    { "lat": 40.8967050, "lon": -73.7968652 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918350,
+  "bounds": {
+    "minlat": 40.9023394,
+    "minlon": -73.7931686,
+    "maxlat": 40.9027676,
+    "maxlon": -73.7928790
+  },
+  "nodes": [
+    854833131,
+    854833046
+  ],
+  "geometry": [
+    { "lat": 40.9027676, "lon": -73.7928790 },
+    { "lat": 40.9023394, "lon": -73.7931686 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 71918352,
+  "bounds": {
+    "minlat": 40.9010420,
+    "minlon": -73.7940464,
+    "maxlat": 40.9021868,
+    "maxlon": -73.7932709
+  },
+  "nodes": [
+    854833199,
+    854833160
+  ],
+  "geometry": [
+    { "lat": 40.9021868, "lon": -73.7932709 },
+    { "lat": 40.9010420, "lon": -73.7940464 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 84306079,
+  "bounds": {
+    "minlat": 40.9066205,
+    "minlon": -73.7899696,
+    "maxlat": 40.9080627,
+    "maxlon": -73.7873994
+  },
+  "nodes": [
+    775943111,
+    60654375,
+    60654374,
+    60654373,
+    60654372,
+    775943120,
+    60654370
+  ],
+  "geometry": [
+    { "lat": 40.9066205, "lon": -73.7899696 },
+    { "lat": 40.9068806, "lon": -73.7896507 },
+    { "lat": 40.9071790, "lon": -73.7891520 },
+    { "lat": 40.9072969, "lon": -73.7889292 },
+    { "lat": 40.9073932, "lon": -73.7887373 },
+    { "lat": 40.9076409, "lon": -73.7882416 },
+    { "lat": 40.9080627, "lon": -73.7873994 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 327349007,
+  "bounds": {
+    "minlat": 40.9072064,
+    "minlon": -73.7908063,
+    "maxlat": 40.9102551,
+    "maxlon": -73.7848815
+  },
+  "nodes": [
+    777906205,
+    775943068,
+    775943202,
+    775943165,
+    775943081,
+    775943178,
+    775943047,
+    775943130,
+    775943097,
+    775943196,
+    775943062,
+    4075613974,
+    775943157,
+    4075613968,
+    775943225,
+    775943069,
+    775943056,
+    775943169,
+    775943037
+  ],
+  "geometry": [
+    { "lat": 40.9102551, "lon": -73.7848815 },
+    { "lat": 40.9096843, "lon": -73.7853673 },
+    { "lat": 40.9093592, "lon": -73.7856804 },
+    { "lat": 40.9090609, "lon": -73.7860217 },
+    { "lat": 40.9087830, "lon": -73.7864016 },
+    { "lat": 40.9086544, "lon": -73.7865852 },
+    { "lat": 40.9084907, "lon": -73.7868494 },
+    { "lat": 40.9083795, "lon": -73.7870440 },
+    { "lat": 40.9082264, "lon": -73.7873478 },
+    { "lat": 40.9080663, "lon": -73.7876683 },
+    { "lat": 40.9079619, "lon": -73.7878990 },
+    { "lat": 40.9078822, "lon": -73.7880840 },
+    { "lat": 40.9077771, "lon": -73.7883483 },
+    { "lat": 40.9076609, "lon": -73.7886712 },
+    { "lat": 40.9075903, "lon": -73.7889024 },
+    { "lat": 40.9074605, "lon": -73.7893898 },
+    { "lat": 40.9073126, "lon": -73.7899899 },
+    { "lat": 40.9072235, "lon": -73.7906552 },
+    { "lat": 40.9072064, "lon": -73.7908063 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 327349008,
+  "bounds": {
+    "minlat": 40.9102403,
+    "minlon": -73.7848460,
+    "maxlat": 40.9125760,
+    "maxlon": -73.7830351
+  },
+  "nodes": [
+    3340955558,
+    254181995,
+    254794770,
+    254181993,
+    254181991,
+    254181990
+  ],
+  "geometry": [
+    { "lat": 40.9125760, "lon": -73.7830351 },
+    { "lat": 40.9125060, "lon": -73.7830930 },
+    { "lat": 40.9124280, "lon": -73.7831520 },
+    { "lat": 40.9119014, "lon": -73.7835548 },
+    { "lat": 40.9106925, "lon": -73.7844936 },
+    { "lat": 40.9102403, "lon": -73.7848460 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 327349009,
+  "bounds": {
+    "minlat": 40.9108241,
+    "minlon": -73.7843283,
+    "maxlat": 40.9125518,
+    "maxlon": -73.7829622
+  },
+  "nodes": [
+    3340955556,
+    777906179,
+    7100222036,
+    7100222035,
+    3340955363
+  ],
+  "geometry": [
+    { "lat": 40.9125518, "lon": -73.7829622 },
+    { "lat": 40.9124730, "lon": -73.7830235 },
+    { "lat": 40.9111321, "lon": -73.7840577 },
+    { "lat": 40.9108639, "lon": -73.7842944 },
+    { "lat": 40.9108241, "lon": -73.7843283 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 327349010,
+  "bounds": {
+    "minlat": 40.9108478,
+    "minlon": -73.7841744,
+    "maxlat": 40.9125156,
+    "maxlon": -73.7828734
+  },
+  "nodes": [
+    3340955554,
+    3340955364,
+    60654362,
+    3340955555
+  ],
+  "geometry": [
+    { "lat": 40.9108478, "lon": -73.7841744 },
+    { "lat": 40.9110862, "lon": -73.7839725 },
+    { "lat": 40.9124285, "lon": -73.7829398 },
+    { "lat": 40.9125156, "lon": -73.7828734 }
+  ],
+  "tags": {
+    "alt_name": "Northeast Corridor",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "30 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 327349011,
+  "bounds": {
+    "minlat": 40.9125156,
+    "minlon": -73.7828734,
+    "maxlat": 40.9141952,
+    "maxlon": -73.7816724
+  },
+  "nodes": [
+    3340955555,
+    777906199,
+    13124265655,
+    6615925088,
+    777906184,
+    60654361
+  ],
+  "geometry": [
+    { "lat": 40.9125156, "lon": -73.7828734 },
+    { "lat": 40.9129108, "lon": -73.7825835 },
+    { "lat": 40.9134091, "lon": -73.7822533 },
+    { "lat": 40.9134700, "lon": -73.7822130 },
+    { "lat": 40.9137498, "lon": -73.7820182 },
+    { "lat": 40.9141952, "lon": -73.7816724 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 327349012,
+  "bounds": {
+    "minlat": 40.9125518,
+    "minlon": -73.7829622,
+    "maxlat": 40.9150616,
+    "maxlon": -73.7810541
+  },
+  "nodes": [
+    777906176,
+    777906191,
+    13124265654,
+    777906208,
+    3340955556
+  ],
+  "geometry": [
+    { "lat": 40.9150616, "lon": -73.7810541 },
+    { "lat": 40.9137735, "lon": -73.7820540 },
+    { "lat": 40.9134325, "lon": -73.7823038 },
+    { "lat": 40.9126918, "lon": -73.7828464 },
+    { "lat": 40.9125518, "lon": -73.7829622 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 327349013,
+  "bounds": {
+    "minlat": 40.9102551,
+    "minlon": -73.7848815,
+    "maxlat": 40.9122280,
+    "maxlon": -73.7833510
+  },
+  "nodes": [
+    3340955557,
+    777906174,
+    777906205
+  ],
+  "geometry": [
+    { "lat": 40.9122280, "lon": -73.7833510 },
+    { "lat": 40.9104108, "lon": -73.7847612 },
+    { "lat": 40.9102551, "lon": -73.7848815 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 327349014,
+  "bounds": {
+    "minlat": 40.9125760,
+    "minlon": -73.7830351,
+    "maxlat": 40.9146740,
+    "maxlon": -73.7814091
+  },
+  "nodes": [
+    254182000,
+    254181999,
+    254181998,
+    13124265653,
+    254181997,
+    254181996,
+    3340955558
+  ],
+  "geometry": [
+    { "lat": 40.9146740, "lon": -73.7814091 },
+    { "lat": 40.9140593, "lon": -73.7818777 },
+    { "lat": 40.9137921, "lon": -73.7820901 },
+    { "lat": 40.9134530, "lon": -73.7823540 },
+    { "lat": 40.9129978, "lon": -73.7827083 },
+    { "lat": 40.9126882, "lon": -73.7829424 },
+    { "lat": 40.9125760, "lon": -73.7830351 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 340682533,
+  "bounds": {
+    "minlat": 40.9071745,
+    "minlon": -73.7907983,
+    "maxlat": 40.9102403,
+    "maxlon": -73.7848460
+  },
+  "nodes": [
+    254181990,
+    254181989,
+    775943103,
+    254181988,
+    254181987,
+    254181986,
+    254181985,
+    254181984,
+    3340955551,
+    254181983,
+    254181980,
+    4075613972,
+    60654371,
+    4075613967,
+    114826425,
+    114826426,
+    114826427,
+    114826428,
+    775943222
+  ],
+  "geometry": [
+    { "lat": 40.9102403, "lon": -73.7848460 },
+    { "lat": 40.9096636, "lon": -73.7853297 },
+    { "lat": 40.9093446, "lon": -73.7856463 },
+    { "lat": 40.9090136, "lon": -73.7860132 },
+    { "lat": 40.9087618, "lon": -73.7863568 },
+    { "lat": 40.9086330, "lon": -73.7865534 },
+    { "lat": 40.9084617, "lon": -73.7868215 },
+    { "lat": 40.9083557, "lon": -73.7870054 },
+    { "lat": 40.9081891, "lon": -73.7873254 },
+    { "lat": 40.9080359, "lon": -73.7876444 },
+    { "lat": 40.9079299, "lon": -73.7878748 },
+    { "lat": 40.9078495, "lon": -73.7880714 },
+    { "lat": 40.9077478, "lon": -73.7883272 },
+    { "lat": 40.9076276, "lon": -73.7886522 },
+    { "lat": 40.9075600, "lon": -73.7888785 },
+    { "lat": 40.9074267, "lon": -73.7893762 },
+    { "lat": 40.9072854, "lon": -73.7899750 },
+    { "lat": 40.9071918, "lon": -73.7906640 },
+    { "lat": 40.9071745, "lon": -73.7907983 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 340723781,
+  "bounds": {
+    "minlat": 40.9080500,
+    "minlon": -73.7875189,
+    "maxlat": 40.9108241,
+    "maxlon": -73.7843283
+  },
+  "nodes": [
+    3340955363,
+    775943027,
+    3340955367,
+    775943129,
+    775943224,
+    775943092,
+    775943190,
+    775943059,
+    775943153,
+    775943094,
+    854833035,
+    13124186258,
+    775943099,
+    254181969
+  ],
+  "geometry": [
+    { "lat": 40.9108241, "lon": -73.7843283 },
+    { "lat": 40.9106394, "lon": -73.7844788 },
+    { "lat": 40.9102128, "lon": -73.7848110 },
+    { "lat": 40.9100506, "lon": -73.7849418 },
+    { "lat": 40.9096437, "lon": -73.7852933 },
+    { "lat": 40.9093307, "lon": -73.7856075 },
+    { "lat": 40.9090127, "lon": -73.7859541 },
+    { "lat": 40.9087569, "lon": -73.7863062 },
+    { "lat": 40.9086068, "lon": -73.7865189 },
+    { "lat": 40.9084214, "lon": -73.7868085 },
+    { "lat": 40.9083239, "lon": -73.7869812 },
+    { "lat": 40.9081883, "lon": -73.7872403 },
+    { "lat": 40.9081566, "lon": -73.7873008 },
+    { "lat": 40.9080500, "lon": -73.7875189 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 657752864,
+  "bounds": {
+    "minlat": 40.9141952,
+    "minlon": -73.7816724,
+    "maxlat": 40.9152378,
+    "maxlon": -73.7808555
+  },
+  "nodes": [
+    60654361,
+    777906228
+  ],
+  "geometry": [
+    { "lat": 40.9141952, "lon": -73.7816724 },
+    { "lat": 40.9152378, "lon": -73.7808555 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 704473955,
+  "bounds": {
+    "minlat": 40.9171721,
+    "minlon": -73.7794106,
+    "maxlat": 40.9194032,
+    "maxlon": -73.7776855
+  },
+  "nodes": [
+    778296230,
+    778296340
+  ],
+  "geometry": [
+    { "lat": 40.9171721, "lon": -73.7794106 },
+    { "lat": 40.9194032, "lon": -73.7776855 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 704473956,
+  "bounds": {
+    "minlat": 40.9169748,
+    "minlon": -73.7795096,
+    "maxlat": 40.9172359,
+    "maxlon": -73.7793137
+  },
+  "nodes": [
+    777989557,
+    778296282
+  ],
+  "geometry": [
+    { "lat": 40.9169748, "lon": -73.7795096 },
+    { "lat": 40.9172359, "lon": -73.7793137 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 704473957,
+  "bounds": {
+    "minlat": 40.9163533,
+    "minlon": -73.7800479,
+    "maxlat": 40.9171721,
+    "maxlon": -73.7794106
+  },
+  "nodes": [
+    778296230,
+    777989573
+  ],
+  "geometry": [
+    { "lat": 40.9171721, "lon": -73.7794106 },
+    { "lat": 40.9163533, "lon": -73.7800479 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 704473958,
+  "bounds": {
+    "minlat": 40.9162223,
+    "minlon": -73.7802056,
+    "maxlat": 40.9180802,
+    "maxlon": -73.7787659
+  },
+  "nodes": [
+    778296332,
+    777989568
+  ],
+  "geometry": [
+    { "lat": 40.9180802, "lon": -73.7787659 },
+    { "lat": 40.9162223, "lon": -73.7802056 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 704473959,
+  "bounds": {
+    "minlat": 40.9149141,
+    "minlon": -73.7812198,
+    "maxlat": 40.9157724,
+    "maxlon": -73.7804948
+  },
+  "nodes": [
+    6615925089,
+    777906235
+  ],
+  "geometry": [
+    { "lat": 40.9149141, "lon": -73.7812198 },
+    { "lat": 40.9157724, "lon": -73.7804948 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 760263036,
+  "bounds": {
+    "minlat": 40.9180802,
+    "minlon": -73.7787659,
+    "maxlat": 40.9183220,
+    "maxlon": -73.7785796
+  },
+  "nodes": [
+    777989561,
+    778296332
+  ],
+  "geometry": [
+    { "lat": 40.9183220, "lon": -73.7785796 },
+    { "lat": 40.9180802, "lon": -73.7787659 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 760263037,
+  "bounds": {
+    "minlat": 40.9162543,
+    "minlon": -73.7802365,
+    "maxlat": 40.9192467,
+    "maxlon": -73.7779178
+  },
+  "nodes": [
+    777989537,
+    777989532,
+    777989542,
+    777906195
+  ],
+  "geometry": [
+    { "lat": 40.9192467, "lon": -73.7779178 },
+    { "lat": 40.9184795, "lon": -73.7785162 },
+    { "lat": 40.9179937, "lon": -73.7788882 },
+    { "lat": 40.9162543, "lon": -73.7802365 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 760263038,
+  "bounds": {
+    "minlat": 40.9157972,
+    "minlon": -73.7803343,
+    "maxlat": 40.9158452,
+    "maxlon": -73.7802935
+  },
+  "nodes": [
+    777906181,
+    777906240
+  ],
+  "geometry": [
+    { "lat": 40.9157972, "lon": -73.7803343 },
+    { "lat": 40.9158452, "lon": -73.7802935 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "8",
+    "service": "yard",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 760263039,
+  "bounds": {
+    "minlat": 40.9146740,
+    "minlon": -73.7814091,
+    "maxlat": 40.9149141,
+    "maxlon": -73.7812198
+  },
+  "nodes": [
+    6615925089,
+    254182000
+  ],
+  "geometry": [
+    { "lat": 40.9149141, "lon": -73.7812198 },
+    { "lat": 40.9146740, "lon": -73.7814091 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 760263040,
+  "bounds": {
+    "minlat": 40.9150616,
+    "minlon": -73.7810541,
+    "maxlat": 40.9157724,
+    "maxlon": -73.7804948
+  },
+  "nodes": [
+    777906235,
+    777906176
+  ],
+  "geometry": [
+    { "lat": 40.9157724, "lon": -73.7804948 },
+    { "lat": 40.9150616, "lon": -73.7810541 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 760263041,
+  "bounds": {
+    "minlat": 40.9149141,
+    "minlon": -73.7812198,
+    "maxlat": 40.9159248,
+    "maxlon": -73.7804344
+  },
+  "nodes": [
+    777989575,
+    6615925089
+  ],
+  "geometry": [
+    { "lat": 40.9159248, "lon": -73.7804344 },
+    { "lat": 40.9149141, "lon": -73.7812198 }
+  ],
+  "tags": {
+    "alt_name": "Northeast Corridor",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 760263042,
+  "bounds": {
+    "minlat": 40.9122280,
+    "minlon": -73.7833510,
+    "maxlat": 40.9138146,
+    "maxlon": -73.7821276
+  },
+  "nodes": [
+    777906193,
+    13124265652,
+    777906234,
+    3340955557
+  ],
+  "geometry": [
+    { "lat": 40.9138146, "lon": -73.7821276 },
+    { "lat": 40.9134695, "lon": -73.7823940 },
+    { "lat": 40.9123742, "lon": -73.7832397 },
+    { "lat": 40.9122280, "lon": -73.7833510 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 760263043,
+  "bounds": {
+    "minlat": 40.9157724,
+    "minlon": -73.7804948,
+    "maxlat": 40.9158978,
+    "maxlon": -73.7803986
+  },
+  "nodes": [
+    777989548,
+    777906235
+  ],
+  "geometry": [
+    { "lat": 40.9158978, "lon": -73.7803986 },
+    { "lat": 40.9157724, "lon": -73.7804948 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 792729003,
+  "bounds": {
+    "minlat": 40.8989417,
+    "minlon": -73.7953511,
+    "maxlat": 40.9007692,
+    "maxlon": -73.7941250
+  },
+  "nodes": [
+    854833021,
+    60654380,
+    854833186
+  ],
+  "geometry": [
+    { "lat": 40.8989417, "lon": -73.7953511 },
+    { "lat": 40.9002617, "lon": -73.7944593 },
+    { "lat": 40.9007692, "lon": -73.7941250 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "6",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 792729004,
+  "bounds": {
+    "minlat": 40.8985136,
+    "minlon": -73.7956396,
+    "maxlat": 40.8989417,
+    "maxlon": -73.7953511
+  },
+  "nodes": [
+    854833217,
+    854833021
+  ],
+  "geometry": [
+    { "lat": 40.8985136, "lon": -73.7956396 },
+    { "lat": 40.8989417, "lon": -73.7953511 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "6",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 794155568,
+  "bounds": {
+    "minlat": 40.9161880,
+    "minlon": -73.7800308,
+    "maxlat": 40.9171744,
+    "maxlon": -73.7792992
+  },
+  "nodes": [
+    777989559,
+    778296325,
+    13124265647
+  ],
+  "geometry": [
+    { "lat": 40.9161880, "lon": -73.7800308 },
+    { "lat": 40.9165786, "lon": -73.7797543 },
+    { "lat": 40.9171744, "lon": -73.7792992 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "6",
+    "service": "yard",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794155569,
+  "bounds": {
+    "minlat": 40.9172359,
+    "minlon": -73.7793137,
+    "maxlat": 40.9177284,
+    "maxlon": -73.7789283
+  },
+  "nodes": [
+    778296282,
+    778296212
+  ],
+  "geometry": [
+    { "lat": 40.9172359, "lon": -73.7793137 },
+    { "lat": 40.9177284, "lon": -73.7789283 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794155570,
+  "bounds": {
+    "minlat": 40.9161672,
+    "minlon": -73.7801387,
+    "maxlat": 40.9169748,
+    "maxlon": -73.7795096
+  },
+  "nodes": [
+    778296305,
+    777989557
+  ],
+  "geometry": [
+    { "lat": 40.9161672, "lon": -73.7801387 },
+    { "lat": 40.9169748, "lon": -73.7795096 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794155571,
+  "bounds": {
+    "minlat": 40.9161952,
+    "minlon": -73.7801720,
+    "maxlat": 40.9163533,
+    "maxlon": -73.7800479
+  },
+  "nodes": [
+    777989573,
+    777989534
+  ],
+  "geometry": [
+    { "lat": 40.9163533, "lon": -73.7800479 },
+    { "lat": 40.9161952, "lon": -73.7801720 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "railway": "rail",
+    "railway:track_ref": "2",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794155572,
+  "bounds": {
+    "minlat": 40.9152378,
+    "minlon": -73.7808555,
+    "maxlat": 40.9158720,
+    "maxlon": -73.7803672
+  },
+  "nodes": [
+    777906228,
+    778296249
+  ],
+  "geometry": [
+    { "lat": 40.9152378, "lon": -73.7808555 },
+    { "lat": 40.9158720, "lon": -73.7803672 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568608,
+  "bounds": {
+    "minlat": 40.9069140,
+    "minlon": -73.7934861,
+    "maxlat": 40.9069539,
+    "maxlon": -73.7927601
+  },
+  "nodes": [
+    775943055,
+    775943186
+  ],
+  "geometry": [
+    { "lat": 40.9069140, "lon": -73.7934861 },
+    { "lat": 40.9069539, "lon": -73.7927601 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568609,
+  "bounds": {
+    "minlat": 40.9068843,
+    "minlon": -73.7934757,
+    "maxlat": 40.9069222,
+    "maxlon": -73.7927575
+  },
+  "nodes": [
+    775943167,
+    775943019
+  ],
+  "geometry": [
+    { "lat": 40.9068843, "lon": -73.7934757 },
+    { "lat": 40.9069222, "lon": -73.7927575 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568614,
+  "bounds": {
+    "minlat": 40.9195076,
+    "minlon": -73.7775606,
+    "maxlat": 40.9220701,
+    "maxlon": -73.7748945
+  },
+  "nodes": [
+    6615925085,
+    60654358,
+    60654357,
+    778296342,
+    60654356,
+    60654355,
+    778296242,
+    60654354,
+    60654353
+  ],
+  "geometry": [
+    { "lat": 40.9195076, "lon": -73.7775606 },
+    { "lat": 40.9200553, "lon": -73.7771111 },
+    { "lat": 40.9205731, "lon": -73.7766508 },
+    { "lat": 40.9209427, "lon": -73.7762881 },
+    { "lat": 40.9211528, "lon": -73.7760565 },
+    { "lat": 40.9214017, "lon": -73.7757693 },
+    { "lat": 40.9216165, "lon": -73.7755045 },
+    { "lat": 40.9218381, "lon": -73.7752153 },
+    { "lat": 40.9220701, "lon": -73.7748945 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568615,
+  "bounds": {
+    "minlat": 40.9195217,
+    "minlon": -73.7776002,
+    "maxlat": 40.9220947,
+    "maxlon": -73.7749264
+  },
+  "nodes": [
+    6615925086,
+    778296233,
+    778296201,
+    778296299,
+    778296336,
+    778296227,
+    778296262,
+    778296223,
+    778296184,
+    778296328
+  ],
+  "geometry": [
+    { "lat": 40.9195217, "lon": -73.7776002 },
+    { "lat": 40.9200630, "lon": -73.7771516 },
+    { "lat": 40.9203319, "lon": -73.7769234 },
+    { "lat": 40.9205963, "lon": -73.7766876 },
+    { "lat": 40.9209647, "lon": -73.7763219 },
+    { "lat": 40.9211732, "lon": -73.7760941 },
+    { "lat": 40.9214283, "lon": -73.7758015 },
+    { "lat": 40.9216362, "lon": -73.7755406 },
+    { "lat": 40.9218563, "lon": -73.7752541 },
+    { "lat": 40.9220947, "lon": -73.7749264 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568616,
+  "bounds": {
+    "minlat": 40.9195476,
+    "minlon": -73.7776388,
+    "maxlat": 40.9221192,
+    "maxlon": -73.7749584
+  },
+  "nodes": [
+    254182017,
+    254182015,
+    254182013,
+    778296280,
+    254182012,
+    254182011,
+    778296266,
+    254182007,
+    254182006,
+    254182005
+  ],
+  "geometry": [
+    { "lat": 40.9221192, "lon": -73.7749584 },
+    { "lat": 40.9218766, "lon": -73.7752880 },
+    { "lat": 40.9216605, "lon": -73.7755748 },
+    { "lat": 40.9214521, "lon": -73.7758331 },
+    { "lat": 40.9211973, "lon": -73.7761296 },
+    { "lat": 40.9209894, "lon": -73.7763572 },
+    { "lat": 40.9206137, "lon": -73.7767292 },
+    { "lat": 40.9203508, "lon": -73.7769685 },
+    { "lat": 40.9200806, "lon": -73.7771959 },
+    { "lat": 40.9195476, "lon": -73.7776388 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568617,
+  "bounds": {
+    "minlat": 40.9195606,
+    "minlon": -73.7776762,
+    "maxlat": 40.9221438,
+    "maxlon": -73.7749903
+  },
+  "nodes": [
+    778296291,
+    778296316,
+    778296196,
+    13124265651,
+    778296320,
+    778296270,
+    778296236,
+    778296310,
+    778296209,
+    777989578,
+    6615925087
+  ],
+  "geometry": [
+    { "lat": 40.9221438, "lon": -73.7749903 },
+    { "lat": 40.9218999, "lon": -73.7753191 },
+    { "lat": 40.9216825, "lon": -73.7756080 },
+    { "lat": 40.9215853, "lon": -73.7757303 },
+    { "lat": 40.9214755, "lon": -73.7758684 },
+    { "lat": 40.9212167, "lon": -73.7761684 },
+    { "lat": 40.9210109, "lon": -73.7763943 },
+    { "lat": 40.9206317, "lon": -73.7767693 },
+    { "lat": 40.9203673, "lon": -73.7770065 },
+    { "lat": 40.9201037, "lon": -73.7772320 },
+    { "lat": 40.9195606, "lon": -73.7776762 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568618,
+  "bounds": {
+    "minlat": 40.9192467,
+    "minlon": -73.7779178,
+    "maxlat": 40.9195606,
+    "maxlon": -73.7776762
+  },
+  "nodes": [
+    6615925087,
+    13124265650,
+    777989537
+  ],
+  "geometry": [
+    { "lat": 40.9195606, "lon": -73.7776762 },
+    { "lat": 40.9195298, "lon": -73.7776985 },
+    { "lat": 40.9192467, "lon": -73.7779178 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568619,
+  "bounds": {
+    "minlat": 40.9183220,
+    "minlon": -73.7785796,
+    "maxlat": 40.9195476,
+    "maxlon": -73.7776388
+  },
+  "nodes": [
+    254182005,
+    254182004,
+    254182003,
+    777989561
+  ],
+  "geometry": [
+    { "lat": 40.9195476, "lon": -73.7776388 },
+    { "lat": 40.9191342, "lon": -73.7779398 },
+    { "lat": 40.9189375, "lon": -73.7780981 },
+    { "lat": 40.9183220, "lon": -73.7785796 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568620,
+  "bounds": {
+    "minlat": 40.9194032,
+    "minlon": -73.7776855,
+    "maxlat": 40.9195217,
+    "maxlon": -73.7776002
+  },
+  "nodes": [
+    778296340,
+    6615925086
+  ],
+  "geometry": [
+    { "lat": 40.9194032, "lon": -73.7776855 },
+    { "lat": 40.9195217, "lon": -73.7776002 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568621,
+  "bounds": {
+    "minlat": 40.9177284,
+    "minlon": -73.7789283,
+    "maxlat": 40.9195076,
+    "maxlon": -73.7775606
+  },
+  "nodes": [
+    778296212,
+    60654359,
+    6615925085
+  ],
+  "geometry": [
+    { "lat": 40.9177284, "lon": -73.7789283 },
+    { "lat": 40.9189594, "lon": -73.7779600 },
+    { "lat": 40.9195076, "lon": -73.7775606 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "New Haven Line",
+    "old_name:1970": "Shore Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "source:old_name:1970": "New Haven Region Timetable No. 2, January 18, 1970",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568622,
+  "bounds": {
+    "minlat": 40.9072287,
+    "minlon": -73.8003136,
+    "maxlat": 40.9081468,
+    "maxlon": -73.7961584
+  },
+  "nodes": [
+    775943086,
+    775943212,
+    12956897466,
+    7426943202
+  ],
+  "geometry": [
+    { "lat": 40.9072287, "lon": -73.7961584 },
+    { "lat": 40.9073952, "lon": -73.7969181 },
+    { "lat": 40.9080503, "lon": -73.7998777 },
+    { "lat": 40.9081468, "lon": -73.8003136 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "3",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568623,
+  "bounds": {
+    "minlat": 40.9071973,
+    "minlon": -73.8015856,
+    "maxlat": 40.9083965,
+    "maxlon": -73.7961701
+  },
+  "nodes": [
+    114826436,
+    114826437,
+    12956897465,
+    7426943203
+  ],
+  "geometry": [
+    { "lat": 40.9071973, "lon": -73.7961701 },
+    { "lat": 40.9073649, "lon": -73.7969289 },
+    { "lat": 40.9080209, "lon": -73.7998901 },
+    { "lat": 40.9083965, "lon": -73.8015856 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568624,
+  "bounds": {
+    "minlat": 40.9071659,
+    "minlon": -73.8046607,
+    "maxlat": 40.9090420,
+    "maxlon": -73.7961818
+  },
+  "nodes": [
+    7426943207,
+    775943115,
+    12956897464,
+    775943052,
+    775943071
+  ],
+  "geometry": [
+    { "lat": 40.9090420, "lon": -73.8046607 },
+    { "lat": 40.9085794, "lon": -73.8025678 },
+    { "lat": 40.9079890, "lon": -73.7999007 },
+    { "lat": 40.9073340, "lon": -73.7969417 },
+    { "lat": 40.9071659, "lon": -73.7961818 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "source": "Yahoo",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 794568625,
+  "bounds": {
+    "minlat": 40.9071345,
+    "minlon": -73.8062598,
+    "maxlat": 40.9093625,
+    "maxlon": -73.7961935
+  },
+  "nodes": [
+    7426943209,
+    775943017,
+    12956897463,
+    775943149,
+    775943106
+  ],
+  "geometry": [
+    { "lat": 40.9093625, "lon": -73.8062598 },
+    { "lat": 40.9085461, "lon": -73.8025789 },
+    { "lat": 40.9079577, "lon": -73.7999162 },
+    { "lat": 40.9073023, "lon": -73.7969500 },
+    { "lat": 40.9071345, "lon": -73.7961935 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "4",
+    "ref": "NHV",
+    "reporting_marks": "MNCW",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016730,
+  "bounds": {
+    "minlat": 40.8956190,
+    "minlon": -73.7975353,
+    "maxlat": 40.8960969,
+    "maxlon": -73.7972621
+  },
+  "nodes": [
+    60654383,
+    8180578479,
+    60654382
+  ],
+  "geometry": [
+    { "lat": 40.8956190, "lon": -73.7975353 },
+    { "lat": 40.8960015, "lon": -73.7973166 },
+    { "lat": 40.8960969, "lon": -73.7972621 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016731,
+  "bounds": {
+    "minlat": 40.8934217,
+    "minlon": -73.7986922,
+    "maxlat": 40.8956459,
+    "maxlon": -73.7976239
+  },
+  "nodes": [
+    443471250,
+    254181951,
+    854833000
+  ],
+  "geometry": [
+    { "lat": 40.8956459, "lon": -73.7976239 },
+    { "lat": 40.8945247, "lon": -73.7981675 },
+    { "lat": 40.8934217, "lon": -73.7986922 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016732,
+  "bounds": {
+    "minlat": 40.8967050,
+    "minlon": -73.7968652,
+    "maxlat": 40.8985136,
+    "maxlon": -73.7956396
+  },
+  "nodes": [
+    60654381,
+    854833217
+  ],
+  "geometry": [
+    { "lat": 40.8967050, "lon": -73.7968652 },
+    { "lat": 40.8985136, "lon": -73.7956396 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "6",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016733,
+  "bounds": {
+    "minlat": 40.8962840,
+    "minlon": -73.7972450,
+    "maxlat": 40.8967261,
+    "maxlon": -73.7969538
+  },
+  "nodes": [
+    254181956,
+    254181955
+  ],
+  "geometry": [
+    { "lat": 40.8967261, "lon": -73.7969538 },
+    { "lat": 40.8962840, "lon": -73.7972450 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1221490376,
+  "bounds": {
+    "minlat": 40.9052596,
+    "minlon": -73.7911820,
+    "maxlat": 40.9054170,
+    "maxlon": -73.7910754
+  },
+  "nodes": [
+    254181963,
+    13124265643,
+    11328857544,
+    11328857547
+  ],
+  "geometry": [
+    { "lat": 40.9054170, "lon": -73.7910754 },
+    { "lat": 40.9053180, "lon": -73.7911424 },
+    { "lat": 40.9052646, "lon": -73.7911786 },
+    { "lat": 40.9052596, "lon": -73.7911820 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "fixme": "Verify nominal electrification voltage; reconcile 12.5 kV Hell Gate Line continuity with documentation citing 13 kV.",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 1221490377,
+  "bounds": {
+    "minlat": 40.9052267,
+    "minlon": -73.7910976,
+    "maxlat": 40.9054045,
+    "maxlon": -73.7909772
+  },
+  "nodes": [
+    11328857548,
+    11328857546,
+    11328857545,
+    854833226
+  ],
+  "geometry": [
+    { "lat": 40.9052267, "lon": -73.7910976 },
+    { "lat": 40.9052317, "lon": -73.7910941 },
+    { "lat": 40.9052427, "lon": -73.7910867 },
+    { "lat": 40.9054045, "lon": -73.7909772 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "fixme": "Verify nominal electrification voltage; reconcile 12.5 kV Hell Gate Line continuity with documentation citing 13 kV.",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Haven Line",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NHV",
+    "usage": "main",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 1392239095,
+  "bounds": {
+    "minlat": 40.9027676,
+    "minlon": -73.7928790,
+    "maxlat": 40.9030088,
+    "maxlon": -73.7927147
+  },
+  "nodes": [
+    12887777101,
+    854833131
+  ],
+  "geometry": [
+    { "lat": 40.9030088, "lon": -73.7927147 },
+    { "lat": 40.9027676, "lon": -73.7928790 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 1392239096,
+  "bounds": {
+    "minlat": 40.9027381,
+    "minlon": -73.7927910,
+    "maxlat": 40.9029767,
+    "maxlon": -73.7926286
+  },
+  "nodes": [
+    60654379,
+    12887776000
+  ],
+  "geometry": [
+    { "lat": 40.9027381, "lon": -73.7927910 },
+    { "lat": 40.9029767, "lon": -73.7926286 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 1392239097,
+  "bounds": {
+    "minlat": 40.9029767,
+    "minlon": -73.7926286,
+    "maxlat": 40.9052267,
+    "maxlon": -73.7910976
+  },
+  "nodes": [
+    12887776000,
+    11328857550,
+    11328857548
+  ],
+  "geometry": [
+    { "lat": 40.9029767, "lon": -73.7926286 },
+    { "lat": 40.9052215, "lon": -73.7911009 },
+    { "lat": 40.9052267, "lon": -73.7910976 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "fixme": "Verify nominal electrification voltage; reconcile 12.5 kV Hell Gate Line continuity with documentation citing 13 kV.",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "6",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1392239098,
+  "bounds": {
+    "minlat": 40.9030088,
+    "minlon": -73.7927147,
+    "maxlat": 40.9052596,
+    "maxlon": -73.7911820
+  },
+  "nodes": [
+    11328857547,
+    11328857549,
+    12887777101
+  ],
+  "geometry": [
+    { "lat": 40.9052596, "lon": -73.7911820 },
+    { "lat": 40.9052540, "lon": -73.7911856 },
+    { "lat": 40.9030088, "lon": -73.7927147 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "fixme": "Verify nominal electrification voltage; reconcile 12.5 kV Hell Gate Line continuity with documentation citing 13 kV.",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "100 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "6",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1427620494,
+  "bounds": {
+    "minlat": 40.9154066,
+    "minlon": -73.7806296,
+    "maxlat": 40.9157972,
+    "maxlon": -73.7803343
+  },
+  "nodes": [
+    13124265646,
+    777906181
+  ],
+  "geometry": [
+    { "lat": 40.9154066, "lon": -73.7806296 },
+    { "lat": 40.9157972, "lon": -73.7803343 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "8",
+    "service": "yard",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 1427620495,
+  "bounds": {
+    "minlat": 40.9176592,
+    "minlon": -73.7789288,
+    "maxlat": 40.9177908,
+    "maxlon": -73.7788261
+  },
+  "nodes": [
+    778296285,
+    13124265648
+  ],
+  "geometry": [
+    { "lat": 40.9176592, "lon": -73.7789288 },
+    { "lat": 40.9177908, "lon": -73.7788261 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "6",
+    "service": "yard",
+    "voltage": "13000"
+  }
+},
+{
+  "type": "way",
+  "id": 1427620496,
+  "bounds": {
+    "minlat": 40.9171744,
+    "minlon": -73.7792992,
+    "maxlat": 40.9176592,
+    "maxlon": -73.7789288
+  },
+  "nodes": [
+    13124265647,
+    778296285
+  ],
+  "geometry": [
+    { "lat": 40.9171744, "lon": -73.7792992 },
+    { "lat": 40.9176592, "lon": -73.7789288 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "New Rochelle Yard",
+    "operator": "Metro-North Railroad",
+    "owner": "Metropolitan Transportation Authority",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "6",
+    "service": "yard",
+    "voltage": "13000"
+  }
+}
+
+  ]
+}

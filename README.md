@@ -47,9 +47,17 @@ and its GeoJSON. New crayons are added to `lakefile.toml`, `Main.lean` and `flak
 - `empire-connection` – a double-track Empire Connection: off the West Side Line at 11th
   Avenue, under Bella Abzug Park, the east track onto Penn Station's 10C and the west one
   onto West Side Yard lead L3.
-- `penn-grand-central` – through-running from Penn Station: tracks 3 and 4 east past 7th
-  Avenue, then north-east under Park Avenue into Grand Central's lower level (tracks 106
-  and 107) from the south.
+- `penn-grand-central` – through-running from Penn Station: tracks 2 and 3 on east from
+  their ends at 8th Avenue, then north-east under Park Avenue into Grand Central's lower
+  level (tracks 106 and 107) from the south.
 - `atlantic-bergen` – a regional through-line: Atlantic Terminal under the East River to a
   new Financial District stop, under the Hudson to Jersey City, up Bergen Hill in the
   reopened Bergen Arches, onto the NJ Transit Main Line at West End.
+- `hunter-flyover` – Hunter interlocking, Newark: the Raritan Valley Line connection
+  carried over Northeast Corridor tracks 5, 4 and 3 onto track 2, the New York-bound side.
+- `shell-flyover` – Shell interlocking, New Rochelle: the Hell Gate line connection off New
+  Haven Line track 2 at the west end of the station, over tracks 1 and 3, down onto Hell
+  Gate line track 1.
+- `queens-flyover` – Queens interlocking, Floral Park: the Hempstead Branch's westbound
+  track over the Main Line east of the station, along the north side of the station, down
+  onto the Main Line's north track west of it.

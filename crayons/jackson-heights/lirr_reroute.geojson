@@ -188,7 +188,8 @@
     "highspeed": false,
     "crayon": "track",
     "alignment": "lirr-main",
-    "track": 1
+    "track": 1,
+    "way_length": 4190.2
    },
    "geometry": {
     "type": "LineString",
@@ -4406,7 +4407,8 @@
     "highspeed": false,
     "crayon": "track",
     "alignment": "lirr-main",
-    "track": 2
+    "track": 2,
+    "way_length": 4187.7
    },
    "geometry": {
     "type": "LineString",
@@ -8628,7 +8630,8 @@
     "highspeed": false,
     "crayon": "track",
     "alignment": "lirr-main",
-    "track": 3
+    "track": 3,
+    "way_length": 4125.2
    },
    "geometry": {
     "type": "LineString",
@@ -12790,7 +12793,8 @@
     "highspeed": false,
     "crayon": "track",
     "alignment": "lirr-main",
-    "track": 4
+    "track": 4,
+    "way_length": 4126.2
    },
    "geometry": {
     "type": "LineString",
@@ -16956,7 +16960,8 @@
     "highspeed": false,
     "crayon": "track",
     "alignment": "lirr-pw",
-    "track": 5
+    "track": 5,
+    "way_length": 3325.8
    },
    "geometry": {
     "type": "LineString",
@@ -20318,7 +20323,8 @@
     "highspeed": false,
     "crayon": "track",
     "alignment": "lirr-pw",
-    "track": 6
+    "track": 6,
+    "way_length": 3317.1
    },
    "geometry": {
     "type": "LineString",

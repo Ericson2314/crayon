@@ -347,7 +347,11 @@ def fitThroughEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
     if a.divergesFrom.isSome || a.ties.«end».isEmpty then continue
     let (track, tie) := reference a.ties.«end»
     let node := tie.node.get!
-    let E := a.elements.toArray; let d := trackOffset ctx as name track
+    -- the final tangent is solved afresh (a stale fit could otherwise be traced or, if negative, dropped)
+    let E := setTangent a.elements.toArray (a.elements.length - 1) f0
+    -- the reference track's offset from the centreline; landing it `offset` left of the way is
+    -- landing a track that much further right on the way
+    let d := trackOffset ctx as name track - tie.offset
     let n := toXY node
     -- The junction curve's angle is fixed by the bearings before and after it (Broadway's and
     -- the tie way's), so its arc follows from its design radius; the Broadway straight's length

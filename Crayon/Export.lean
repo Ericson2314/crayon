@@ -425,10 +425,16 @@ def levelPieces (ctx : Ctx) (as : Alignments) (t : Traced) (name : String) (line
     startAt := i; level := l
   return pieces ++ [(line.extract startAt line.size, level)]
 
+/-- a polyline's length in metres -/
+def lineLength (l : Line) : Float :=
+  (List.range (l.size - 1)).foldl (fun acc i => acc + dist l[i]! l[i + 1]!) f0
+
 def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
     acc ++ (levelPieces ctx as t name line).map fun (piece, level) =>
-      feature (proposedTrack level ++ [("alignment", .str name), ("track", J.nat n)]) (lineString ((thin piece).map (coord ctx.fr)))) []) []
+      -- the style's bridge layers cull short ways by `way_length` at low zoom, so every piece says how long it is
+      feature (proposedTrack level ++ [("alignment", .str name), ("track", J.nat n), ("way_length", J.float (lineLength piece) 1)])
+        (lineString ((thin piece).map (coord ctx.fr)))) []) []
 
 /-- the eastern tie ways are hidden whole (they run on into the replaced stretch), so their kept
 parts are redrawn: from each track's start point along the way away from the alignment -/

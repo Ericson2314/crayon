@@ -25,7 +25,8 @@
     "crayon": "track",
     "tunnel": true,
     "alignment": "penn",
-    "track": 1
+    "track": 1,
+    "way_length": 761.4
    },
    "geometry": {
     "type": "LineString",
@@ -812,7 +813,8 @@
     "crayon": "track",
     "tunnel": true,
     "alignment": "yard",
-    "track": 2
+    "track": 2,
+    "way_length": 765.3
    },
    "geometry": {
     "type": "LineString",

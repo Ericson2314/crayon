@@ -42,6 +42,10 @@ structure Tie where
   beside : List Nat := []
   /-- the test reports this tie but does not fail on it (the existing track is mapped roughly) -/
   reportOnly : Bool := false
+  /-- at a through alignment's end, the reference track lands not on the way's line but this
+  far to its left (in the alignment's direction); with `tail`, the tail then brings it onto
+  the way at the node -/
+  offset : Float := 0.0
 deriving Repr, Inhabited
 
 structure Ties where

@@ -5,6 +5,9 @@ import JacksonHeights
 import EmpireConnection
 import PennGrandCentral
 import AtlanticBergen
+import HunterFlyover
+import ShellFlyover
+import QueensFlyover
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
 repository root (the crayon's files are under its `dir`). -/
 
@@ -13,7 +16,10 @@ def crayons : List (String × Crayon.Crayon) := [
   ("jackson-heights", JacksonHeights.crayon),
   ("empire-connection", EmpireConnection.crayon),
   ("penn-grand-central", PennGrandCentral.crayon),
-  ("atlantic-bergen", AtlanticBergen.crayon)]
+  ("atlantic-bergen", AtlanticBergen.crayon),
+  ("hunter-flyover", HunterFlyover.crayon),
+  ("shell-flyover", ShellFlyover.crayon),
+  ("queens-flyover", QueensFlyover.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test\n  names: {", ".intercalate (crayons.map (·.1))}"

@@ -39,6 +39,18 @@
           output = "atlantic_bergen.geojson";
           view = "12.3/40.715/-74.02";
         };
+        hunter-flyover = {
+          output = "hunter_flyover.geojson";
+          view = "16.2/40.7142/-74.1855";
+        };
+        shell-flyover = {
+          output = "shell_flyover.geojson";
+          view = "16.2/40.908/-73.788";
+        };
+        queens-flyover = {
+          output = "queens_flyover.geojson";
+          view = "15.5/40.7245/-73.703";
+        };
       };
 
       # the tool's source (with the crayons' design modules), without outputs and scratch
