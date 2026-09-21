@@ -1,0 +1,26 @@
+import Crayon.Fit
+import Crayon.Export
+import Crayon.Test
+import JacksonHeights
+/-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
+repository root (the crayon's files are under its `dir`). -/
+
+/-- every crayon, by name -/
+def crayons : List (String × Crayon.Crayon) := [
+  ("jackson-heights", JacksonHeights.crayon)]
+
+def usage : String :=
+  s!"usage: crayon <name> fit|export|test\n  names: {", ".intercalate (crayons.map (·.1))}"
+
+def main (args : List String) : IO UInt32 := do
+  match args with
+  | [name, step] =>
+    match crayons.find? (·.1 == name) with
+    | none => IO.eprintln s!"no crayon {name}\n{usage}"; return 2
+    | some (_, c) =>
+      match step with
+      | "fit" => Crayon.Fit.run c; return 0
+      | "export" => Crayon.Export.run c; return 0
+      | "test" => Crayon.Test.run c
+      | _ => IO.eprintln usage; return 2
+  | _ => IO.eprintln usage; return 2

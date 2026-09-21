@@ -1,5 +1,5 @@
 {
-  description = "LIRR reroute sketch through Jackson Heights: alignment, fit, GeoJSON overlay";
+  description = "Railway crayons: alignments fitted to OpenStreetMap, rendered as OpenRailwayMap overlays";
 
   # TODO: pinned (2026-09-21) to a nixpkgs revision whose lean4 is in the binary cache,
   # because nixos-unstable at the time had been evaluated before lean4 built. Once
@@ -11,37 +11,49 @@
   outputs =
     { self, nixpkgs }:
     let
+      lib = nixpkgs.lib;
       systems = [
         "x86_64-linux"
         "aarch64-linux"
         "aarch64-darwin"
       ];
-      forAll = f: nixpkgs.lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system});
-      # the source without outputs and scratch, so those do not rebuild everything
-      src = nixpkgs.lib.fileset.toSource {
+      forAll = f: lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system});
+
+      # the crayons: a directory under crayons/ each, with the design module, the OSM
+      # extracts, fit.json and the output. `output` is the GeoJSON's file name; `view` the
+      # link's map view.
+      crayons = {
+        jackson-heights = {
+          output = "lirr_reroute.geojson";
+          view = "13/40.745/-73.9";
+        };
+      };
+
+      # the tool's source (with the crayons' design modules), without outputs and scratch
+      toolSrc = lib.fileset.toSource {
         root = ./.;
-        fileset = nixpkgs.lib.fileset.unions [
-          ./lakefile.toml
-          ./lake-manifest.json
-          ./lean-toolchain
-          ./Crayon
-          ./Fit.lean
-          ./Export.lean
-          ./Test.lean
-          ./fit.json
-          ./osm_rail.json
-          ./osm_roads.json
-        ];
+        fileset = lib.fileset.unions (
+          [
+            ./lakefile.toml
+            ./lake-manifest.json
+            ./lean-toolchain
+            ./Crayon
+            ./Main.lean
+          ]
+          ++ lib.mapAttrsToList (
+            name: _: lib.fileset.fileFilter (f: f.hasExt "lean") (./crayons + "/${name}")
+          ) crayons
+        );
       };
     in
     {
       packages = forAll (
         pkgs:
         let
-          # the three programs: `fit`, `export`, `test`
+          # the tool: `crayon <name> fit|export|test`
           crayon = pkgs.stdenv.mkDerivation {
             name = "crayon";
-            inherit src;
+            src = toolSrc;
             nativeBuildInputs = [ pkgs.lean4 ];
             buildPhase = ''
               export HOME=$TMPDIR
@@ -49,43 +61,57 @@
             '';
             installPhase = ''
               mkdir -p $out/bin
-              cp .lake/build/bin/fit .lake/build/bin/export .lake/build/bin/test $out/bin/
+              cp .lake/build/bin/crayon $out/bin/
             '';
           };
-          # the GeoJSON, rendered from the committed design and fit
-          geojson = pkgs.runCommand "lirr_reroute.geojson" { inherit src; } ''
-            cp $src/fit.json $src/osm_rail.json .
-            ${crayon}/bin/export
-            cp lirr_reroute.geojson $out
-          '';
-          # the link: openrailwaymap.app with the gzipped GeoJSON in its URL (nothing is hosted;
-          # the GeoJSON can also be pasted into the map's overlay field). For another instance,
-          # replace the host.
-          link = pkgs.runCommand "lirr_reroute.link" { nativeBuildInputs = [ pkgs.jq ]; } ''
-            packed=$(gzip -c -n ${geojson} | base64 -w0 | jq -sRr @uri)
-            printf 'https://openrailwaymap.app/#view=13/40.745/-73.9&overlay-base64=%s' "$packed" > $out
-          '';
+          # per crayon: the GeoJSON rendered from the committed design and fit, and the link
+          # (openrailwaymap.app with the gzipped GeoJSON in its URL: nothing is hosted, and the
+          # GeoJSON can also be pasted into the map's overlay field; replace the host for another
+          # instance)
+          perCrayon =
+            name: c:
+            let
+              dir = ./crayons + "/${name}";
+              geojson = pkgs.runCommand "${name}-${c.output}" { } ''
+                mkdir -p crayons/${name}
+                cp ${dir}/fit.json ${dir}/osm_rail.json crayons/${name}/
+                ${crayon}/bin/crayon ${name} export
+                cp crayons/${name}/${c.output} $out
+              '';
+              link = pkgs.runCommand "${name}.link" { nativeBuildInputs = [ pkgs.jq ]; } ''
+                packed=$(gzip -c -n ${geojson} | base64 -w0 | jq -sRr @uri)
+                printf 'https://openrailwaymap.app/#view=${c.view}&overlay-base64=%s' "$packed" > $out
+              '';
+            in
+            {
+              ${name} = geojson;
+              "${name}-link" = link;
+            };
         in
-        {
-          inherit crayon geojson link;
-          default = geojson;
-        }
+        { inherit crayon; } // lib.concatMapAttrs perCrayon crayons
       );
 
-      # the smoke test: every tie holds in the rendered GeoJSON
+      # the smoke test per crayon: every tie holds in the rendered GeoJSON
       checks = forAll (
         pkgs:
         let
           p = self.packages.${pkgs.system};
         in
-        {
-          ties = pkgs.runCommand "lirr-crayon-ties" { inherit src; } ''
-            cp $src/fit.json $src/osm_rail.json .
-            cp ${p.geojson} lirr_reroute.geojson
-            ${p.crayon}/bin/test
-            touch $out
-          '';
-        }
+        lib.concatMapAttrs (
+          name: c:
+          let
+            dir = ./crayons + "/${name}";
+          in
+          {
+            "${name}-ties" = pkgs.runCommand "${name}-ties" { } ''
+              mkdir -p crayons/${name}
+              cp ${dir}/fit.json ${dir}/osm_rail.json crayons/${name}/
+              cp ${p.${name}} crayons/${name}/${c.output}
+              ${p.crayon}/bin/crayon ${name} test
+              touch $out
+            '';
+          }
+        ) crayons
       );
 
       devShells = forAll (pkgs: {
@@ -102,7 +128,7 @@
         pkgs.treefmt.withConfig {
           runtimeInputs = [ pkgs.gitMinimal ];
           settings.formatter.nixfmt = {
-            command = pkgs.lib.getExe pkgs.nixfmt;
+            command = lib.getExe pkgs.nixfmt;
             includes = [ "*.nix" ];
           };
         }

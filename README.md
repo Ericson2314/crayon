@@ -1,34 +1,46 @@
-# LIRR reroute sketch (Queens)
+# Railway crayons
 
-A proposal to reroute the LIRR Main Line from Harold interlocking along the CSX
-Fremont Secondary to a new Jackson Heights station at Roosevelt Avenue, with a
-connection to the Port Washington Branch, drawn as an overlay on OpenRailwayMap.
+Proposals for new railway alignments, drawn as overlays on OpenRailwayMap: each is a
+horizontal alignment (tangents and spiral–arc–spiral curves) tied exactly to existing
+tracks in OpenStreetMap, fitted, and rendered as GeoJSON in the map's overlay format.
 
-Written in Lean 4 (a Lake project; `nix develop` gives the toolchain).
+The repository is a tool and the crayons it works on, kept apart.
 
-- `Crayon/Design.lean` – the source: a railway horizontal alignment per line (start point
-  and bearing, then tangents and spiral–arc–spiral curves with radii and lengths), the
-  branch as a divergence from the main alignment, the station, and the *ties*: OSM ways
-  and nodes that the tracks must join exactly at each end. Numbers that follow from the
-  design are marked `fit`.
-- `fit` (`Crayon/Fit.lean`) – solves those numbers into `fit.json` so the ties hold and the
-  station sits over the corridor: start point and bearing, curve arcs and radii, tangent
-  lengths, the divergence chainage.
-- `export` (`Crayon/Export.lean`) – renders `lirr_reroute.geojson` (WGS84) in OpenRailwayMap's
-  overlay format: one way per track, the station and platforms, each naming the tile layer
-  whose style draws it, and `hides`, the existing tracks the proposal replaces
-  (`Crayon/Replaced.lean`). Prints the minimum curve radius of each line.
-- `test` (`Crayon/Test.lean`) – the smoke test: at every tie, end point on the OSM node (1 cm)
-  and final slope equal to the way's (0.01°).
-- `Crayon/Geometry.lean`, `Frame.lean`, `Osm.lean`, `Resolve.lean` – what those share: the
-  alignment geometry (Euler spirals, integrated by curvature), the local metre frame, access
-  to the OSM data, and the design merged with `fit.json`.
-- `osm_rail.json`, `osm_roads.json` – railway ways and stations, and the BQE, from
-  OpenStreetMap (Overpass export, ODbL), which the alignment is fitted against.
+## The tool (`Crayon/`, `Main.lean`)
 
-Pipeline: `lake build && .lake/build/bin/fit && .lake/build/bin/export && .lake/build/bin/test`.
-With Nix: `nix build` renders the GeoJSON, `nix build .#link` a link to openrailwaymap.app
-that carries the gzipped GeoJSON in its URL (replace the host for another instance), and
-`nix flake check` runs the smoke test. The overlay needs an OpenRailwayMap with overlay
-support (the `geojson-overlay` branch of the OpenRailwayMap-vector fork); the GeoJSON can
-also be pasted into that map's overlay field.
+Lean 4, a Lake project; `nix develop` gives the toolchain. `crayon <name> fit|export|test`
+runs one step on one crayon, from the repository root:
+
+- `fit` (`Crayon/Fit.lean`) solves the numbers the design leaves to it (marked `fit`) into
+  the crayon's `fit.json`, so the ties hold and the station sits over its corridor: start
+  point and bearing, curve arcs and radii, tangent lengths, the divergence chainage.
+- `export` (`Crayon/Export.lean`) renders the crayon's GeoJSON (WGS84) in OpenRailwayMap's
+  overlay format: one way per track, the station and platforms, each naming the tile
+  layer whose style draws it, and `hides`, the existing tracks the proposal replaces.
+  Prints the minimum curve radius of each line.
+- `test` (`Crayon/Test.lean`) is the smoke test: at every tie, end point on the OSM node
+  (1 cm) and final slope equal to the way's (0.01°).
+
+`Crayon/Design.lean` defines what a design is made of, `Spec.lean` what a crayon is
+(design, station, extras, track spacing, metre-frame origin, the tracks it hides);
+`Geometry.lean` traces alignments (Euler spirals, integrated by curvature), `Frame.lean`
+is the local metre frame, `Osm.lean` reads the OSM extracts, `Resolve.lean` merges a
+design with its `fit.json`.
+
+Pipeline: `lake build && .lake/build/bin/crayon <name> fit && … export && … test`.
+With Nix: `nix build .#<name>` renders the GeoJSON, `nix build .#<name>-link` a link to
+openrailwaymap.app that carries the gzipped GeoJSON in its URL (replace the host for
+another instance), and `nix flake check` runs every crayon's smoke test. The overlay
+needs an OpenRailwayMap with overlay support (the `geojson-overlay` branch of the
+OpenRailwayMap-vector fork); the GeoJSON can also be pasted into that map's overlay field.
+
+## The crayons (`crayons/<name>/`)
+
+Each is a directory with its design as a Lean module (the source: alignments, ties,
+station, extras, and a `crayon` record naming the rest), the OpenStreetMap extracts it is
+fitted against (`osm_rail.json`, `osm_roads.json`: Overpass exports, ODbL), its `fit.json`,
+and its GeoJSON. New crayons are added to `lakefile.toml`, `Main.lean` and `flake.nix`.
+
+- `jackson-heights` – reroute the LIRR Main Line from Harold interlocking along the CSX
+  Fremont Secondary to a new Jackson Heights station at Roosevelt Avenue, with a
+  connection to the Port Washington Branch.

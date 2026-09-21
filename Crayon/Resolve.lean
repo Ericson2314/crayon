@@ -47,7 +47,6 @@ def guessTangent : Float := 300.0
 def guessArc : Float := 300.0
 def guessRadius : Float := 500.0
 
-def fitFile : System.FilePath := "fit.json"
 
 private def jf (j : Json) (k : String) : Option Float :=
   match j.getObjVal? k >>= Json.getNum? with | .ok n => some n.toFloat | _ => none
@@ -78,15 +77,15 @@ def resolve (design : List (String × Alignment)) (fit : Json) : Alignments :=
     let elements := d.elements.zipIdx.map fun (de, i) => resolveElement de (fes.getD i Json.null)
     (name, { start, bearing, tracks := d.tracks, ties := d.ties, divergesFrom := div, elements })
 
-def loadAlignments : IO Alignments := do
+def loadAlignments (design : List (String × Alignment)) (fitFile : System.FilePath) : IO Alignments := do
   let fit ← if ← fitFile.pathExists then
       IO.ofExcept (Json.parse (← IO.FS.readFile fitFile))
     else pure Json.null
-  return resolve alignments fit
+  return resolve design fit
 
 /-- the fitted numbers of `as` (those `fit` in the design, and any curve radius the fit changed) -/
-def writeFit (as : Alignments) : IO Unit := do
-  let entries := alignments.map fun (name, d) =>
+def writeFit (design : List (String × Alignment)) (fitFile : System.FilePath) (as : Alignments) : IO Unit := do
+  let entries := design.map fun (name, d) =>
     let a := as.get name
     let fields :=
       (match d.start with | none => [("start", J.arr [J.float a.start.lon 7, J.float a.start.lat 7])] | some _ => []) ++

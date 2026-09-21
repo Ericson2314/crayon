@@ -1,6 +1,4 @@
-import Crayon.Resolve
-import Crayon.Osm
-import Crayon.Frame
+import Crayon.Spec
 /-! Fit the free numbers of the design so that its ties hold: at each tie, our reference track
 runs along the named OSM way and ends exactly on its node.
 
@@ -41,14 +39,15 @@ def tangentOf (els : Array Element) (i : Nat) : Float := match els[i]! with | .t
 def curveOf (els : Array Element) (i : Nat) : Float × Float × Float :=
   match els[i]! with | .curve r ls arc => (r, ls, arc) | _ => (f0, f0, f0)
 
-def traceA (a : RAlignment) (els : Array Element) : Array Pt := trace (toXY a.start) a.bearing els.toList
+def traceA (fr : Frame) (a : RAlignment) (els : Array Element) : Array Pt := trace (fr.toXY a.start) a.bearing els.toList
 
 -- --- ways ---
 
 /-- bearing of the way segment our tangent overlaps at `node`: for a start tie the segment we
 leave along, for an end tie the segment we arrive along (the way may kink at the node);
 oriented within 90° of travelBearing -/
-def wayDirectionAt (osm : OsmData) (way : Nat) (node : LonLat) (travelBearing : Float) (atStart : Bool) : Float :=
+def wayDirectionAt (ctx : Ctx) (way : Nat) (node : LonLat) (travelBearing : Float) (atStart : Bool) : Float :=
+  let osm := ctx.osm; let segmentBearing := ctx.fr.segmentBearing
   let pts := osm.wayNodes way; let i := osm.nodeIndex way node
   let brg := if i + 1 < pts.size then segmentBearing pts[i]! pts[i + 1]! else segmentBearing pts[i - 1]! pts[i]!
   let forward := Float.abs (turnBetween brg travelBearing) <= deg90   -- does the way run our way?
@@ -68,10 +67,11 @@ def reference (ties : List (Nat × Tie)) : Nat × Tie :=
   | some t => t
   | none => panic! "a tie needs one track with a node"
 
-def trackOffset (as : Alignments) (name : String) (track : Nat) : Float :=
+def trackOffset (ctx : Ctx) (as : Alignments) (name : String) (track : Nat) : Float :=
+  let trackSpacing := ctx.c.trackSpacing
   let a := as.get name
   match a.divergesFrom with
-  | none => (offsets a.tracks)[track - 1]!
+  | none => (offsets trackSpacing a.tracks)[track - 1]!
   | some div =>
     let parent := as.get div.alignment
     let outer := (parent.tracks - 1).toFloat / f2 * trackSpacing
@@ -79,8 +79,8 @@ def trackOffset (as : Alignments) (name : String) (track : Nat) : Float :=
     let d := side * (outer + (track.toFloat - parent.tracks.toFloat) * trackSpacing)
     if div.reverse then -d else d
 
-def waySegments (osm : OsmData) (way : Nat) : Array Seg :=
-  let pts := (osm.wayNodes way).map toXY
+def waySegments (fr : Frame) (osm : OsmData) (way : Nat) : Array Seg :=
+  let pts := (osm.wayNodes way).map fr.toXY
   (Array.range (pts.size - 1)).map fun i => (pts[i]!, pts[i + 1]!)
 
 /-- (point, bearing) of the nearest point on the segments -/
@@ -96,7 +96,8 @@ def nearestOn (segs : Array Seg) (x y : Float) : XY × Float := Id.run do
 
 -- --- start ties: put the reference track on the node, alignment bearing along the way ---
 
-def fitStartTies (osm : OsmData) (as : Alignments) : IO Alignments := do
+def fitStartTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
+  let osm := ctx.osm; let toXY := ctx.fr.toXY; let toLonLat := ctx.fr.toLonLat; let segmentBearing := ctx.fr.segmentBearing
   let mut as := as
   for (name, a) in as do
     if a.ties.start.isEmpty then continue
@@ -104,8 +105,8 @@ def fitStartTies (osm : OsmData) (as : Alignments) : IO Alignments := do
     let node := tie.node.get!
     let pts := osm.wayNodes tie.way; let i := osm.nodeIndex tie.way node
     let rough := segmentBearing pts[if i == 0 then 0 else i - 1]! pts[min (i + 1) (pts.size - 1)]!
-    let brg := wayDirectionAt osm tie.way node rough true
-    let d := trackOffset as name track          -- track = centreline offset by d to the left
+    let brg := wayDirectionAt ctx tie.way node rough true
+    let d := trackOffset ctx as name track      -- track = centreline offset by d to the left
     let theta := radians (deg90 - brg)
     let n := toXY node
     let c : XY := ⟨n.x + d * Float.sin theta, n.y - d * Float.cos theta⟩   -- centreline = track shifted right by d
@@ -128,7 +129,8 @@ def solve3 (J : Array (Array Float)) (r : Array Float) : Array Float := Id.run d
         M := M.set! k ((Array.range 4).map fun c => M[k]![c]! - f * M[i]![c]!)
   return (Array.range 3).map fun i => M[i]![3]! / M[i]![i]!
 
-def fitEndTies (osm : OsmData) (as : Alignments) : IO Alignments := do
+def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
+  let toXY := ctx.fr.toXY; let traceA := traceA ctx.fr
   let mut as := as
   for (name, a) in as do
     match a.divergesFrom with
@@ -139,7 +141,7 @@ def fitEndTies (osm : OsmData) (as : Alignments) : IO Alignments := do
       let node := tie.node.get!
       let parent := as.get div.alignment
       let ppts := traceA parent parent.elements.toArray
-      let d := trackOffset as name track
+      let d := trackOffset ctx as name track
       let n := toXY node
       let els0 := a.elements.toArray
       let (r0, _, arc0) := curveOf els0 0
@@ -153,7 +155,7 @@ def fitEndTies (osm : OsmData) (as : Alignments) : IO Alignments := do
         trace ⟨x, y⟩ b (els.toList.dropLast)          -- up to the end of the curve
       let error (v : Array Float) : Array Float :=
         let p := (traceFor v[0]! v[1]! v[2]!).back!
-        let wb := wayDirectionAt osm tie.way node p.bearing false
+        let wb := wayDirectionAt ctx tie.way node p.bearing false
         let theta := radians (deg90 - p.bearing)
         let tx := p.x - d * Float.sin theta; let ty := p.y + d * Float.cos theta     -- reference track end
         let ux := Float.cos theta; let uy := Float.sin theta                        -- travel direction
@@ -180,7 +182,9 @@ def fitEndTies (osm : OsmData) (as : Alignments) : IO Alignments := do
 
 -- --- the station: the band centred over the combined corridor, on straight track ---
 
-def fitStation (osm : OsmData) (roads : OsmData) (as : Alignments) : IO Alignments := do
+def fitStation (ctx : Ctx) (roads : OsmData) (as : Alignments) : IO Alignments := do
+  let station := ctx.c.station; let toXY := ctx.fr.toXY; let trackSpacing := ctx.c.trackSpacing
+  let osm := ctx.osm; let waySegments := waySegments ctx.fr; let traceA := traceA ctx.fr
   let a := as.get station.on
   let E := a.elements.toArray
   let csx := waySegments osm station.over.way
@@ -290,13 +294,14 @@ def fitStation (osm : OsmData) (roads : OsmData) (as : Alignments) : IO Alignmen
 
 -- --- end tie of a through alignment ---
 
-def fitThroughEndTies (osm : OsmData) (as : Alignments) : IO Alignments := do
+def fitThroughEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
+  let toXY := ctx.fr.toXY; let traceA := traceA ctx.fr
   let mut as := as
   for (name, a) in as do
     if a.divergesFrom.isSome || a.ties.«end».isEmpty then continue
     let (track, tie) := reference a.ties.«end»
     let node := tie.node.get!
-    let E := a.elements.toArray; let d := trackOffset as name track
+    let E := a.elements.toArray; let d := trackOffset ctx as name track
     let n := toXY node
     -- The junction curve's angle is fixed by the bearings before and after it (Broadway's and
     -- the tie way's), so its arc follows from its design radius; the Broadway straight's length
@@ -305,7 +310,7 @@ def fitThroughEndTies (osm : OsmData) (as : Alignments) : IO Alignments := do
     let traceFor (tB : Float) : Array Pt × Array Element × Float × Float × Float :=
       let els := setTangent E (E.size - 3) tB
       let pre := trace (toXY a.start) a.bearing (els.toList.take (E.size - 2)); let brgIn := pre.back!.bearing
-      let wb := wayDirectionAt osm tie.way node (fmod (brgIn - 45.0) deg360) false
+      let wb := wayDirectionAt ctx tie.way node (fmod (brgIn - 45.0) deg360) false
       let turn := turnBetween brgIn wb
       let els := els.set! (E.size - 2) (.curve (if turn > f0 then R else -R) ls (max f0 (radians (Float.abs turn) * R - ls)))
       (traceA a els, els, turn, brgIn, wb)
@@ -327,15 +332,15 @@ def fitThroughEndTies (osm : OsmData) (as : Alignments) : IO Alignments := do
     IO.println s!"{name} end: Broadway straight {fixed tB 0} m, then turns {if turn >= f0 then "+" else ""}{fixed turn 1}° from {fixed brgIn 1}° to {fixed wb 1}° at R {fixed R 0} m (arc {fixed arc 1} m); final tangent {fixed (tangentOf els (E.size - 1)) 1} m; residual lateral {latErr tB} m"
   return as
 
-def run : IO Unit := do
-  let osm ← loadOsm "osm_rail.json"
-  let roads ← loadOsm "osm_roads.json"
-  let mut as ← loadAlignments
-  as ← fitStartTies osm as
-  as ← fitEndTies osm as          -- the branch, against the current main line
-  as ← fitStation osm roads as    -- the corridor, bend, station and Broadway, given where the branch diverges
-  as ← fitThroughEndTies osm as   -- the main line into Sunnyside Junction
-  as ← fitEndTies osm as          -- the branch again, against the final main line
-  writeFit as
+def run (c : Crayon) : IO Unit := do
+  let ctx ← Ctx.load c
+  let roads ← loadOsm (c.path "osm_roads.json")
+  let mut as ← loadAlignments c.alignments (c.path "fit.json")
+  as ← fitStartTies ctx as
+  as ← fitEndTies ctx as          -- the branch, against the current main line
+  as ← fitStation ctx roads as    -- the corridor, bend, station and Broadway, given where the branch diverges
+  as ← fitThroughEndTies ctx as   -- the main line into Sunnyside Junction
+  as ← fitEndTies ctx as          -- the branch again, against the final main line
+  writeFit c.alignments (c.path "fit.json") as
 
 end Crayon.Fit

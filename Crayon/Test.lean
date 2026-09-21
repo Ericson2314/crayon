@@ -1,7 +1,5 @@
 import Lean.Data.Json
-import Crayon.Resolve
-import Crayon.Osm
-import Crayon.Frame
+import Crayon.Spec
 /-! The smoke test: at every tie, each track ends on its OSM way with the way's slope, and the
 reference track (and every tail) ends exactly on the tie node. Reads lirr_reroute.geojson. -/
 namespace Crayon.Test
@@ -14,8 +12,8 @@ def TOL_DEG_OTHER : Float := 0.5 -- the other tracks are parallel offsets; the O
 def BASELINE : Nat := 5          -- points (~20 m) over which the final slope is measured
 
 /-- (distance, bearing of that segment) from p to the nearest point of the way -/
-def nearestOnWay (osm : OsmData) (way : Nat) (p : XY) : Float × Float := Id.run do
-  let pts := (osm.wayNodes way).map toXY
+def nearestOnWay (ctx : Ctx) (way : Nat) (p : XY) : Float × Float := Id.run do
+  let pts := (ctx.osm.wayNodes way).map ctx.fr.toXY
   let mut best : Float × Float := (1e18, f0)
   for i in [0:pts.size - 1] do
     let a := pts[i]!; let b := pts[i + 1]!
@@ -34,10 +32,11 @@ def coordsOf (g : Json) : Array LonLat :=
       | _ => none
   | _ => #[]
 
-def run : IO UInt32 := do
-  let osm ← loadOsm "osm_rail.json"
-  let as ← loadAlignments
-  let g ← IO.ofExcept (Json.parse (← IO.FS.readFile "lirr_reroute.geojson"))
+def run (c : Crayon) : IO UInt32 := do
+  let ctx ← Ctx.load c
+  let osm := ctx.osm; let toXY := ctx.fr.toXY; let segmentBearing := ctx.fr.segmentBearing
+  let as ← loadAlignments c.alignments (c.path "fit.json")
+  let g ← IO.ofExcept (Json.parse (← IO.FS.readFile (c.path c.output)))
   let features ← IO.ofExcept (g.getObjVal? "features" >>= Json.getArr?)
   -- tracks are numbered across alignments (a connection's tracks run beside its parent's), so index by number
   let mut tracks : List (Nat × String × Array LonLat) := []
@@ -67,7 +66,7 @@ def run : IO UInt32 := do
             let adjacent := (if i + 1 < pts.size then [(pts[i]!, pts[i + 1]!)] else []) ++ (if i > 0 then [(pts[i - 1]!, pts[i]!)] else [])
             (dist e (toXY node), fmin (adjacent.map fun (p, q) => slopeDiff (segmentBearing p q)) 0.0)
           | none =>
-            let (d, wb) := nearestOnWay osm t.way e
+            let (d, wb) := nearestOnWay ctx t.way e
             (d, slopeDiff wb)
         let exact := t.node.isSome || t.tail
         let ok := d <= (if exact then TOL_M else TOL_M_OTHER) && dbrg <= (if exact then TOL_DEG else TOL_DEG_OTHER)

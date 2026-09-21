@@ -1,18 +1,15 @@
 name = "crayon"
-defaultTargets = ["fit", "export", "test"]
+defaultTargets = ["crayon"]
 
+# the tool
 [[lean_lib]]
 name = "Crayon"
 
-[[lean_exe]]
-name = "fit"
-root = "Fit"
+# the crayons: one module each, under crayons/<name>/
+[[lean_lib]]
+name = "JacksonHeights"
+srcDir = "crayons/jackson-heights"
 
 [[lean_exe]]
-name = "export"
-root = "Export"
-
-[[lean_exe]]
-name = "test"
-root = "Test"
-
+name = "crayon"
+root = "Main"
