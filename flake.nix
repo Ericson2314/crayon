@@ -1,9 +1,11 @@
 {
   description = "LIRR reroute sketch through Jackson Heights: alignment, fit, GeoJSON overlay";
 
-  # nixos-unstable, but pinned for now to a revision whose lean4 is in the binary cache
-  # (the channel's current revision was evaluated before lean4 built); drop the rev when
-  # the channel has caught up.
+  # TODO: pinned (2026-09-21) to a nixpkgs revision whose lean4 is in the binary cache,
+  # because nixos-unstable at the time had been evaluated before lean4 built. Once
+  #   nix path-info --store https://cache.nixos.org github:NixOS/nixpkgs/nixos-unstable#lean4
+  # succeeds, change this back to "github:NixOS/nixpkgs/nixos-unstable" and run
+  # `nix flake update`.
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/35e212742ceab4ae1dcfbfd9039a39215c816e8e";
 
   outputs =
