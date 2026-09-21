@@ -44,7 +44,8 @@ structure Ties where
   «end» : List (Nat × Tie) := []
 deriving Repr, Inhabited
 
-inductive Side | east | west
+/-- which side of the parent's band a branch's tracks lie on, in the parent's direction of travel -/
+inductive Side | right | left
 deriving Repr, Inhabited, DecidableEq
 
 structure Divergence where
@@ -52,13 +53,20 @@ structure Divergence where
   near : LonLat          -- where the connection leaves the main alignment
   chainage : Fittable    -- exact divergence chainage, metres
   tracks : Nat           -- its own tracks, numbered after the main line's
-  side : Side            -- beside the main line's outermost track on this side
+  side : Side            -- beside the parent's outermost track on this side
   reverse : Bool         -- runs the other way along the parent
+  /-- the branch's tracks run beside the parent from the parent's start to the divergence
+  (rather than from its end), and its own elements carry on in the parent's direction -/
+  fromStart : Bool := false
 deriving Repr, Inhabited
 
 structure Alignment where
   start : Option LonLat := none   -- none: from the start tie
   bearing : Fittable := .fit
+  /-- roughly which way the alignment sets off (degrees clockwise from north), so the fit knows
+  which way along the start tie's way it leaves; needed when the way's own direction is the
+  other way -/
+  heading : Option Float := none
   tracks : Nat
   ties : Ties := {}
   divergesFrom : Option Divergence := none

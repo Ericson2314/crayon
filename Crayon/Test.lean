@@ -53,8 +53,9 @@ def run (c : Crayon) : IO UInt32 := do
         let (owner, coords) := match tracks.find? (·.1 == n) with
           | some (_, o, c) => (o, c)
           | none => (name, #[])
-        -- a connection's track starts where its parent ends (it runs beside the parent from there)
-        let endAtStart := if owner == name then atStart else !atStart
+        -- a branch's track runs beside its parent from the parent's end (or, `fromStart`, its start)
+        let fromStart := match (as.get owner).divergesFrom with | some dv => dv.fromStart | none => true
+        let endAtStart := if owner == name || fromStart then atStart else !atStart
         let (pEnd, pIn) := if endAtStart then (coords[0]!, coords[BASELINE]!) else (coords.back!, coords[coords.size - 1 - BASELINE]!)
         let e := toXY pEnd
         let ours := segmentBearing pIn pEnd

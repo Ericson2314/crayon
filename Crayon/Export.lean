@@ -15,7 +15,7 @@ def trackOffsetBase (ctx : Ctx) (as : Alignments) (n : Nat) (main : RAlignment) 
   if n <= main.tracks then o[n - 1]!
   else
     let side := match as.branchOf ctx.c.main with
-      | some (_, b) => (match b.divergesFrom with | some d => if d.side == .east then -1.0 else 1.0 | none => 1.0)
+      | some (_, b) => (match b.divergesFrom with | some d => if d.side == .right then -f1 else f1 | none => 1.0)
       | none => 1.0
     side * ((main.tracks - 1).toFloat / 2.0 * trackSpacing + (n - main.tracks).toFloat * trackSpacing)
 
@@ -102,17 +102,23 @@ def traceAll (ctx : Ctx) (as : Alignments) (shifts : List (Nat × Float)) : IO T
       -- they run parallel to the parent alignment, then follow the branch's own elements.
       -- Positive offsets are to the left of the direction of travel.
       let outer := (parent.tracks - 1).toFloat / 2.0 * trackSpacing
-      let side := if div.side == .east then -1.0 else 1.0
-      let sign := if div.reverse then -1.0 else 1.0
+      let side := if div.side == .right then -f1 else f1
+      let sign := if div.reverse then -f1 else f1
       let ss := t.stationS
       let mut lines : List (Nat × Line) := []
       for k in [0:div.tracks] do
         let d := side * (outer + (k + 1).toFloat * trackSpacing)
         -- through the station the pair moves outwards to make room for the island platform
         let num := parent.tracks + k + 1
-        let parallel := offsetProfile (ppts.extract i ppts.size) fun s => d + stationShift shifts num * stationTaper station ss (s + i.toFloat * STEP)
         let own := offset pts (sign * d)
-        lines := lines ++ [(num, parallel.reverse ++ own.extract 1 own.size)]
+        if div.fromStart then
+          -- beside the parent from its start to the divergence, then on
+          let parallel := offsetProfile (ppts.extract 0 (i + 1)) fun s => d + stationShift shifts num * stationTaper station ss s
+          lines := lines ++ [(num, parallel ++ own.extract 1 own.size)]
+        else
+          -- beside the parent from its end back to the divergence, then the branch's own way
+          let parallel := offsetProfile (ppts.extract i ppts.size) fun s => d + stationShift shifts num * stationTaper station ss (s + i.toFloat * STEP)
+          lines := lines ++ [(num, parallel.reverse ++ own.extract 1 own.size)]
       t := { t with tracks := t.tracks ++ [(name, lines)] }
       IO.println s!"{name}: diverges from {div.alignment} at chainage {fixed s 0} m, bearing {fixed bearing 1}°"
     let last := pts.back!
@@ -389,7 +395,9 @@ def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J := Id.run d
   for (name, a) in as do
     let atStart := name == ctx.c.main
     for (n, tie) in (if atStart then a.ties.start else a.ties.«end») do
-      let line := ((t.tracksOf name).find? (·.1 == n)).map (·.2) |>.getD #[]
+      -- tracks are numbered across alignments (a branch's run beside its parent's), so look everywhere
+      let line := (t.tracks.foldl (fun acc (_, ls) => acc ++ ls) []).find? (·.1 == n) |>.map (·.2) |>.getD #[]
+      if line.size < 2 then continue
       let p0 := if atStart then line[0]! else line.back!            -- the track's end on the tie
       let p1 := if atStart then line[1]! else line[line.size - 2]!
       let wpts := (osm.wayNodes tie.way).map toXY

@@ -75,7 +75,7 @@ def trackOffset (ctx : Ctx) (as : Alignments) (name : String) (track : Nat) : Fl
   | some div =>
     let parent := as.get div.alignment
     let outer := (parent.tracks - 1).toFloat / f2 * trackSpacing
-    let side := if div.side == .east then -f1 else f1
+    let side := if div.side == .right then -f1 else f1
     let d := side * (outer + (track.toFloat - parent.tracks.toFloat) * trackSpacing)
     if div.reverse then -d else d
 
@@ -104,7 +104,7 @@ def fitStartTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
     let (track, tie) := reference a.ties.start
     let node := tie.node.get!
     let pts := osm.wayNodes tie.way; let i := osm.nodeIndex tie.way node
-    let rough := segmentBearing pts[if i == 0 then 0 else i - 1]! pts[min (i + 1) (pts.size - 1)]!
+    let rough := a.heading.getD (segmentBearing pts[if i == 0 then 0 else i - 1]! pts[min (i + 1) (pts.size - 1)]!)
     let brg := wayDirectionAt ctx tie.way node rough true
     let d := trackOffset ctx as name track      -- track = centreline offset by d to the left
     let theta := radians (deg90 - brg)
@@ -144,15 +144,17 @@ def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
       let d := trackOffset ctx as name track
       let n := toXY node
       let els0 := a.elements.toArray
-      let (r0, _, arc0) := curveOf els0 0
+      -- the curve that is solved: the branch's first (any tangent before it is design)
+      let ci := (els0.findIdx? fun e => match e with | .curve .. => true | _ => false).getD 0
+      let (r0, _, arc0) := curveOf els0 ci
       -- unknowns: divergence chainage, arc length and radius; the curve must end collinear with
       -- the way (bearing, lateral) and a fixed short tangent before the node, so no new
       -- straight duplicates the existing track
       let traceFor (s arc R : Float) : Array Pt :=
         let (x, y, b) := pointAt ppts s
         let b := if div.reverse then fmod (b + deg180) deg360 else b
-        let els := setRadius (setArc els0 0 arc) 0 (if r0 < f0 then -R else R)
-        trace ⟨x, y⟩ b (els.toList.dropLast)          -- up to the end of the curve
+        let els := setRadius (setArc els0 ci arc) ci (if r0 < f0 then -R else R)
+        trace ⟨x, y⟩ b (els.toList.take (ci + 1))       -- up to the end of the curve
       let error (v : Array Float) : Array Float :=
         let p := (traceFor v[0]! v[1]! v[2]!).back!
         let wb := wayDirectionAt ctx tie.way node p.bearing false
@@ -163,6 +165,14 @@ def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
         let alongD := (n.x - tx) * ux + (n.y - ty) * uy                              -- node's distance ahead
         #[turnBetween p.bearing wb, lat, alongD - branchTangent]
       let s0 := if div.chainage >= f0 then div.chainage else (chainageOf ppts (toXY div.near)).1
+      -- a first guess for the arc from the turn between the parent's bearing at the divergence
+      -- and the way's (the fit.json value, if any, is at least as good and kept)
+      let arc0 := if div.chainage >= f0 then arc0 else
+        let (_, _, b0) := pointAt ppts s0
+        let b0 := if div.reverse then fmod (b0 + deg180) deg360 else b0
+        let wb := wayDirectionAt ctx tie.way node (fmod (b0 + (if r0 > f0 then -deg90 else deg90)) deg360) false
+        let (_, ls, _) := curveOf els0 ci
+        max f0 (radians (Float.abs (turnBetween b0 wb)) * Float.abs r0 - ls)   -- two spirals of ls turn ls/R together
       let mut vals : Array Float := #[s0, arc0, Float.abs r0]
       for _ in [0:40] do
         let e0 := error vals
@@ -174,8 +184,9 @@ def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
         let step := solve3 J e0
         let damp := max f1 (max (Float.abs step[0]! / f100) (max (Float.abs step[1]! / f100) (Float.abs step[2]! / f100)))
         vals := (Array.range 3).map fun i => vals[i]! + step[i]! / damp
+        vals := #[max f0 vals[0]!, max f0 vals[1]!, max f20 vals[2]!]   -- keep the unknowns physical
       let e := error vals
-      let els := setTangent (setRadius (setArc els0 0 vals[1]!) 0 (if r0 < f0 then -vals[2]! else vals[2]!)) (els0.size - 1) branchTangent
+      let els := setTangent (setRadius (setArc els0 ci vals[1]!) ci (if r0 < f0 then -vals[2]! else vals[2]!)) (els0.size - 1) branchTangent
       as := as.set name { a with divergesFrom := some { div with chainage := vals[0]! }, elements := els.toList }
       IO.println s!"{name} end: diverge at {fixed vals[0]! 1} m, R {fixed vals[2]! 1} m, arc {fixed vals[1]! 3} m, tangent {fixed branchTangent 0} m -> residual bearing {e[0]!}°, lateral {e[1]!} m, along {e[2]!} m"
   return as

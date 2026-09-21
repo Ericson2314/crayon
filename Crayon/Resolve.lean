@@ -14,11 +14,13 @@ structure RDivergence where
   tracks : Nat
   side : Side
   reverse : Bool
+  fromStart : Bool
 deriving Repr, Inhabited
 
 structure RAlignment where
   start : LonLat
   bearing : Float
+  heading : Option Float
   tracks : Nat
   ties : Ties
   divergesFrom : Option RDivergence
@@ -72,10 +74,10 @@ def resolve (design : List (String × Alignment)) (fit : Json) : Alignments :=
         | _ => ⟨0.0, 0.0⟩
     let bearing := match d.bearing with | .val x => x | .fit => (jf f "bearing").getD 0.0
     let div := d.divergesFrom.map fun dv => {
-      alignment := dv.alignment, near := dv.near, tracks := dv.tracks, side := dv.side, reverse := dv.reverse
+      alignment := dv.alignment, near := dv.near, tracks := dv.tracks, side := dv.side, reverse := dv.reverse, fromStart := dv.fromStart
       chainage := match dv.chainage with | .val x => x | .fit => (jf f "at").getD (-1.0) }   -- -1: not yet fitted
     let elements := d.elements.zipIdx.map fun (de, i) => resolveElement de (fes.getD i Json.null)
-    (name, { start, bearing, tracks := d.tracks, ties := d.ties, divergesFrom := div, elements })
+    (name, { start, bearing, heading := d.heading, tracks := d.tracks, ties := d.ties, divergesFrom := div, elements })
 
 def loadAlignments (design : List (String × Alignment)) (fitFile : System.FilePath) : IO Alignments := do
   let fit ← if ← fitFile.pathExists then
