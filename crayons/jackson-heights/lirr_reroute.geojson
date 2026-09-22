@@ -23678,7 +23678,7 @@
     "highspeed": false,
     "crayon": "kept",
     "track": "kept-1",
-    "name": "lirr-main track 1: the existing track east of the tie"
+    "name": "lirr-main track 1: the existing track beyond the tie"
    },
    "geometry": {
     "type": "LineString",
@@ -23704,7 +23704,7 @@
     "highspeed": false,
     "crayon": "kept",
     "track": "kept-2",
-    "name": "lirr-main track 2: the existing track east of the tie"
+    "name": "lirr-main track 2: the existing track beyond the tie"
    },
    "geometry": {
     "type": "LineString",
@@ -23730,7 +23730,7 @@
     "highspeed": false,
     "crayon": "kept",
     "track": "kept-3",
-    "name": "lirr-main track 3: the existing track east of the tie"
+    "name": "lirr-main track 3: the existing track beyond the tie"
    },
    "geometry": {
     "type": "LineString",
@@ -23756,7 +23756,7 @@
     "highspeed": false,
     "crayon": "kept",
     "track": "kept-4",
-    "name": "lirr-main track 4: the existing track east of the tie"
+    "name": "lirr-main track 4: the existing track beyond the tie"
    },
    "geometry": {
     "type": "LineString",
@@ -23782,7 +23782,7 @@
     "highspeed": false,
     "crayon": "kept",
     "track": "kept-5",
-    "name": "lirr-pw track 5: the existing track east of the tie"
+    "name": "lirr-pw track 5: the existing track beyond the tie"
    },
    "geometry": {
     "type": "LineString",
@@ -23808,7 +23808,7 @@
     "highspeed": false,
     "crayon": "kept",
     "track": "kept-6",
-    "name": "lirr-pw track 6: the existing track east of the tie"
+    "name": "lirr-pw track 6: the existing track beyond the tie"
    },
    "geometry": {
     "type": "LineString",

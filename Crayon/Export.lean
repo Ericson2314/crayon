@@ -447,14 +447,15 @@ def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J :=
       feature (proposedTrack level ++ [("alignment", .str name), ("track", J.nat n), ("way_length", J.float (lineLength piece) 1)])
         (lineString ((thin piece).map (coord ctx.fr)))) []) []
 
-/-- the eastern tie ways are hidden whole (they run on into the replaced stretch), so their kept
-parts are redrawn: from each track's start point along the way away from the alignment -/
-def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J := Id.run do
+/-- a tie way that is hidden whole (it runs on into the replaced stretch) has its kept part
+redrawn: from the track's end point along the way away from the alignment -/
+def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (hides : List Nat) : List J := Id.run do
   let toXY := ctx.fr.toXY; let osm := ctx.osm
   let mut kept : List (String × Line) := []
   for (name, a) in as do
-    let atStart := name == ctx.c.main
-    for (n, tie) in (if atStart then a.ties.start else a.ties.«end») do
+    for (atStart, ties) in [(true, a.ties.start), (false, a.ties.«end»)] do
+    for (n, tie) in ties do
+      if !hides.contains tie.way then continue
       -- tracks are numbered across alignments (a branch's run beside its parent's), so look everywhere
       let line := (t.tracks.foldl (fun acc (_, ls) => acc ++ ls) []).find? (·.1 == n) |>.map (·.2) |>.getD #[]
       if line.size < 2 then continue
@@ -468,7 +469,7 @@ def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J := Id.run d
       | a0 :: _ =>
         let seq := if a0 > 0 && a0.toFloat >= wpts.size.toFloat / 2.0 then wpts.extract a0 wpts.size
                    else (wpts.extract 0 ((ahead.foldl max 0) + 1)).reverse
-        kept := kept ++ [(s!"{name} track {n}: the existing track east of the tie", #[p0] ++ seq)]
+        kept := kept ++ [(s!"{name} track {n}: the existing track beyond the tie", #[p0] ++ seq)]
   return kept.zipIdx.map fun ((label, line), k) =>
     feature [("layer", .str "railway_line_high"), ("feature", .str "rail"), ("state", .str "present"), ("usage", .str "main"),
              ("highspeed", .bool false), ("crayon", .str "kept"), ("track", .str s!"kept-{k + 1}"), ("name", .str label)]
@@ -575,9 +576,9 @@ def run (c : Crayon) : IO Unit := do
   let t ← applyTails ctx as t
   let mut stations : List J := []
   for st in c.stations do stations := stations ++ (← stationFeatures ctx as shifts t st)
-  let features := trackFeatures ctx as t ++ keptFeatures ctx as t ++ (← extraFeatures ctx as) ++ stations
   -- the existing tracks the proposal replaces, hidden under the overlay
   let hides := c.replaced ctx.osm ctx.fr as
+  let features := trackFeatures ctx as t ++ keptFeatures ctx as t hides ++ (← extraFeatures ctx as) ++ stations
   let collection := J.obj [("type", .str "FeatureCollection"), ("hides", .arr (hides.map J.nat)), ("features", .arr features)]
   IO.FS.writeFile (c.path c.output) (collection.renderPretty ++ "\n")
   IO.println s!"{features.length} features written, {hides.length} existing ways hidden"

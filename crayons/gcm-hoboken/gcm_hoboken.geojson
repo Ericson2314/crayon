@@ -13821,58 +13821,6 @@
   {
    "type": "Feature",
    "properties": {
-    "layer": "railway_line_high",
-    "feature": "rail",
-    "state": "present",
-    "usage": "main",
-    "highspeed": false,
-    "crayon": "kept",
-    "track": "kept-1",
-    "name": "link track 1: the existing track east of the tie"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      -73.97948997,
-      40.74979101
-     ],
-     [
-      -73.9775854,
-      40.7524039
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "layer": "railway_line_high",
-    "feature": "rail",
-    "state": "present",
-    "usage": "main",
-    "highspeed": false,
-    "crayon": "kept",
-    "track": "kept-2",
-    "name": "link track 2: the existing track east of the tie"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      -73.97944543,
-      40.74977239
-     ],
-     [
-      -73.9773918,
-      40.7523223
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "layer": "standard_railway_platforms",
     "feature": "platform",
     "state": "present",

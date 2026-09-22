@@ -1141,36 +1141,6 @@
      ]
     ]
    }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "layer": "railway_line_high",
-    "feature": "rail",
-    "state": "present",
-    "usage": "main",
-    "highspeed": false,
-    "crayon": "kept",
-    "track": "kept-1",
-    "name": "flyover track 1: the existing track east of the tie"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      -73.784811,
-      40.9102128
-     ],
-     [
-      -73.7844788,
-      40.9106394
-     ],
-     [
-      -73.7843283,
-      40.9108241
-     ]
-    ]
-   }
   }
  ]
 }
