@@ -98,8 +98,8 @@ def tonnelleCircle : Station := {
 def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat :=
   -- the Erie side's way into Hoboken goes: the Main Line from West End south-east into the
   -- Morris & Essex junction and the Bergen tunnels. Tracks 3 and 1 become the link (their tie
-  -- ways are hidden whole and redrawn north of the tie); 2 and 4 cross over onto them north
-  -- of West End (`extras`) and go from there. The West End wye towards Kearny stays.
+  -- ways are hidden whole and redrawn north of the tie); 4 crosses over onto 2 and 2 onto 1
+  -- north of West End (`extras`), and 2 and 4 go from there. The West End wye towards Kearny stays.
   [220548474, 220548475,                                            -- Main Line 3 and 1 (the tie ways)
    220548476, 220548480,                                            -- Main Line 2 and 4 from the crossovers to West End
    220548287, 220548294, 220548326, 220548345,                      -- the four tracks over the West End bridge
@@ -107,13 +107,15 @@ def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat :=
    801748458, 801748459, 801748460, 801748461, 801748464, 801748465, 801748466,   -- into the Morris & Essex tracks
    340951393, 340951410]                                            -- the last stubs before the tunnel
 
-/-- the Main and Bergen County lines' four tracks funnel into the link's two: north of West
-End, track 2 crosses over onto 1 and track 4 onto 3 -/
+/-- the Main and Bergen County lines' four tracks funnel into the link's two, in stages so
+nothing crosses a live track: north of West End track 4 crosses over onto 2, then 2 (with
+4's traffic) onto 1; 3 is untouched. Track 2 is redrawn as far as its crossover. -/
 def extras : List Extra := [
-  .join "Main Line 2 onto 1" 220548476 ⟨-74.0692876, 40.7493484⟩ false (some 0) false
-        220548475 ⟨-74.0687660, 40.7477235⟩,
-  .join "Main Line 4 onto 3" 220548480 ⟨-74.0693453, 40.7493736⟩ false (some 0) false
-        220548474 ⟨-74.0685895, 40.7473139⟩]
+  .join "Main Line 4 onto 2" 220548480 ⟨-74.0693453, 40.7493736⟩ false (some 0) false
+        220548476 ⟨-74.0688186, 40.7477165⟩,
+  .along "Main Line 2 to its crossover" [220548476] (some (⟨-74.0692876, 40.7493484⟩, ⟨-74.0687114, 40.7473461⟩)),
+  .join "Main Line 2 onto 1" 220548476 ⟨-74.0687114, 40.7473461⟩ false (some 0) false
+        220548475 ⟨-74.0682319, 40.7458958⟩]
 
 def crayon : Crayon := {
   dir := "crayons/atlantic-bergen"
