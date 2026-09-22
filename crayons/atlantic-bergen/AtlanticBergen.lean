@@ -6,8 +6,8 @@ north-west under downtown Brooklyn (Borough Hall), under the East River to lower
 City to the foot of Bergen Hill, where it comes into the open in the reopened Bergen Arches
 (the Erie cut). Where the Morris & Essex lines cross the cut on their way into the Bergen
 tunnels to Hoboken is a transfer station (Tonnelle Circle): platforms in the cut, and
-platforms on the four Morris & Essex tracks above, on the open stretch between the crossing
-and the tunnel portal. At the west end of the cut the link joins the NJ Transit Main Line
+platforms on the four Morris & Essex tracks above, on the short plain stretch over the
+crossing between the West End switches and the tunnel portal. At the west end of the cut the link joins the NJ Transit Main Line
 at West End, so trains carry on to Secaucus and the Main and Bergen County lines, rather
 than merging with the Hoboken trains as the Main Line does today.
 
@@ -77,9 +77,10 @@ def newport : Station := {
   edgeGap := 1.6
 }
 
-/-- the transfer: platforms in the cut, and on the Morris & Essex tracks above on their open
-stretch between the crossing and the Bergen tunnel portal (the tracks are 4.2 m apart, so
-side platforms outside the outer two, 3 to the north and 4 to the south) -/
+/-- the transfer: platforms in the cut, and on the Morris & Essex tracks above, on the 180 m
+of plain track over the crossing between the West End interlocking's switches and the Bergen
+tunnel portal (the tracks are 4.2 m apart, so side platforms outside the outer two, 3 to the
+north and 4 to the south) -/
 def tonnelleCircle : Station := {
   name := "Tonnelle Circle"
   on := "link"
@@ -88,10 +89,10 @@ def tonnelleCircle : Station := {
   platforms := sides
   edgeGap := 1.6
   transfer := [
-    { ref := "C", ways := [220548300, 220548308, 801748469, 801748468, 801748467], side := .right,   -- north of track 3 (the ways run west)
-      centre := ⟨-74.0648, 40.7408⟩, length := 250, width := 5.0 },
-    { ref := "D", ways := [220548296, 340951399, 214500836], side := .right,                          -- south of track 4 (the ways run east)
-      centre := ⟨-74.0648, 40.7407⟩, length := 250, width := 5.0 }]
+    { ref := "C", ways := [214528373, 220548300, 220548308, 801748469], side := .right,   -- north of track 3 (the ways run west)
+      centre := ⟨-74.0634, 40.7406⟩, length := 180, width := 5.0 },
+    { ref := "D", ways := [220548296, 340951399, 214500836], side := .right,              -- south of track 4 (the ways run east)
+      centre := ⟨-74.0634, 40.7405⟩, length := 180, width := 5.0 }]
 }
 
 def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat := []
