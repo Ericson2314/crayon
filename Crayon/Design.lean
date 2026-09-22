@@ -102,6 +102,18 @@ structure Over where
   tracks : Nat
 deriving Repr, Inhabited
 
+/-- a platform on an existing line at a transfer station: beside the track made of `ways`
+joined end to end, on its `side` in the first way's mapped direction, centred at the point
+of it nearest `centre` -/
+structure TransferPlatform where
+  ref : String
+  ways : List Nat
+  side : Side
+  centre : LonLat
+  length : Float
+  width : Float
+deriving Repr, Inhabited
+
 structure Station where
   name : String
   on : String
@@ -115,6 +127,8 @@ structure Station where
   over : Option Over := none
   bendAfterDivergence : Float := 0.0   -- metres north of the divergence before the bend starts
   tangentMargin : Float := 20.0   -- straight track past the platform ends
+  /-- platforms on the existing line crossed here, for the transfer -/
+  transfer : List TransferPlatform := []
 deriving Repr, Inhabited
 
 /-- loose pieces of new track that are not part of an alignment: fix-ups in the existing

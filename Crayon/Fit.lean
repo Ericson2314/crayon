@@ -230,8 +230,9 @@ def fitEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
 -- --- the station: the band centred over the combined corridor, on straight track ---
 
 def fitStation (ctx : Ctx) (as : Alignments) : IO Alignments := do
-  let some station := ctx.c.station | return as
-  let some over := station.over | return as   -- a station with no corridor to fit to is just a place on the line
+  -- a station with no corridor to fit to is just a place on the line
+  let some station := ctx.c.stations.find? (·.over.isSome) | return as
+  let some over := station.over | return as
   let roads ← loadOsm (ctx.c.path "osm_roads.json")
   let toXY := ctx.fr.toXY; let trackSpacing := ctx.c.trackSpacing
   let osm := ctx.osm; let waySegments := waySegments ctx.fr; let traceA := traceA ctx.fr

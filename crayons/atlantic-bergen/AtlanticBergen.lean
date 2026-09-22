@@ -1,14 +1,21 @@
 import Crayon.Spec
-/-! The proposal: a regional through-line from Atlantic Terminal in Brooklyn under the East
-River to a new Financial District stop in Manhattan, under the Hudson to Jersey City, up
-through Bergen Hill in the reopened Bergen Arches (the Erie cut), and onto the NJ Transit
-Main Line at West End, where the Main and Bergen County lines run north to Secaucus.
+/-! The proposal: a regional through-line from Atlantic Terminal in Brooklyn to New Jersey,
+the Brooklyn–Hudson County link of the through-running plan. From the terminal it runs
+north-west under downtown Brooklyn (Borough Hall), under the East River to lower Manhattan
+(Fulton St–WTC), under the Hudson to Jersey City's waterfront (Newport), and on under Jersey
+City to the foot of Bergen Hill, where it comes into the open in the reopened Bergen Arches
+(the Erie cut). Where the Morris & Essex lines cross the cut on their way into the Bergen
+tunnels to Hoboken is a transfer station (Tonnelle Circle): platforms in the cut, and
+platforms on the four Morris & Essex tracks above, on the open stretch between the crossing
+and the tunnel portal. At the west end of the cut the link joins the NJ Transit Main Line
+at West End, so trains carry on to Secaucus and the Main and Bergen County lines, rather
+than merging with the Hoboken trains as the Main Line does today.
 
-The route is laid out by tangent points, with the last straight and curve solved by the
-fit onto the Main Line. In tunnel from the terminal to the east end of the cut, then in the
-open. Choices made without asking: the Financial District stop is under the South Street
-side of the district at about Old Slip; the Hudson crossing runs from there to Exchange
-Place; the Main Line is joined on its eastern pair, tracks 3 and 1. -/
+The route is laid out by tangent points through the stops, with the last straight and curve
+solved by the fit onto the Main Line. In tunnel from the terminal to the east end of the cut,
+then in the open. Choices made without asking: the stops sit under Court Street at Borough
+Hall, under Fulton Street at Fulton Center, and under the PATH station at Newport; the Main
+Line is joined on its eastern pair, tracks 3 and 1. -/
 namespace AtlanticBergen
 open Crayon
 
@@ -24,31 +31,67 @@ def link : Alignment := {
       (2, { way := 220548475 })]                                            -- Main Line track 1 beside it
   }
   elements := [
-    .tangent 246.955,           -- out of the terminal
-    .curve 600 60 182.724,      -- left onto Atlantic Avenue's line
-    .tangent 1377.642,          -- under Atlantic Avenue to the waterfront
-    .curve (-600) 60 271.941,   -- right, under the East River
-    .tangent 1117.883,          -- into Manhattan; the Financial District stop
-    .curve 600 60 168.262,      -- left, towards the Hudson
-    .tangent 2314.324,          -- under the Hudson to Exchange Place
-    .curve (-600) 60 8.619,     -- a nudge right at Exchange Place
-    .tangent 2086.570,          -- across Jersey City to the foot of Bergen Hill
-    .curve (-600) 60 11.289,    -- a nudge right onto the cut's line
-    .tangent .fit,              -- through the Bergen Arches (fit: length so the curve lands on the Main Line)
+    .tangent 310.546,           -- out of the terminal
+    .curve 600 60 78.853,       -- left, towards Borough Hall
+    .tangent 1401.707,          -- under downtown Brooklyn; Borough Hall
+    .curve (-600) 60 149.440,   -- right, onto the East River crossing's line
+    .tangent 3545.614,          -- under the East River and lower Manhattan; Fulton St–WTC
+    .curve 600 60 390.295,      -- left, under the Hudson, onto the waterfront's line
+    .tangent 1845.012,          -- under the Hudson and Jersey City's waterfront; Newport
+    .curve (-600) 60 320.133,   -- right, onto the cut's line at the foot of Bergen Hill
+    .tangent .fit,              -- through the Bergen Arches; Tonnelle Circle (fit: length so the curve lands on the Main Line)
     .curve (-500) 60 .fit,      -- right onto the Main Line (fit: arc from the bearings)
     .tangent .fit]              -- onto the Main Line (fit: length to the tie)
   levels := [(⟨-74.052656, 40.731203⟩, .surface)]   -- out of tunnel at the east end of the cut
 }
 
-def station : Station := {
-  name := "Financial District"
+/-- two side platforms on the link's pair -/
+def sides : List Platform := [
+  { ref := "A", outside := some 1, width := 5.0 },
+  { ref := "B", outside := some 2, width := 5.0 }]
+
+def boroughHall : Station := {
+  name := "Borough Hall"
   on := "link"
-  near := ⟨-74.0062, 40.7024⟩   -- under South Street at Old Slip
+  near := ⟨-73.9906, 40.6928⟩   -- under Court Street at Joralemon Street
   length := 250
-  platforms := [
-    { ref := "A", outside := some 1, width := 5.0 },
-    { ref := "B", outside := some 2, width := 5.0 }]
+  platforms := sides
   edgeGap := 1.6
+}
+
+def fultonStWtc : Station := {
+  name := "Fulton St–WTC"
+  on := "link"
+  near := ⟨-74.0105, 40.7111⟩   -- between Fulton Center and the World Trade Center
+  length := 250
+  platforms := sides
+  edgeGap := 1.6
+}
+
+def newport : Station := {
+  name := "Newport"
+  on := "link"
+  near := ⟨-74.0348, 40.7268⟩   -- under the PATH station
+  length := 250
+  platforms := sides
+  edgeGap := 1.6
+}
+
+/-- the transfer: platforms in the cut, and on the Morris & Essex tracks above on their open
+stretch between the crossing and the Bergen tunnel portal (the tracks are 4.2 m apart, so
+side platforms outside the outer two, 3 to the north and 4 to the south) -/
+def tonnelleCircle : Station := {
+  name := "Tonnelle Circle"
+  on := "link"
+  near := ⟨-74.0636, 40.7405⟩   -- under the Morris & Essex bridge over the cut
+  length := 250
+  platforms := sides
+  edgeGap := 1.6
+  transfer := [
+    { ref := "C", ways := [220548300, 220548308, 801748469, 801748468, 801748467], side := .right,   -- north of track 3 (the ways run west)
+      centre := ⟨-74.0648, 40.7408⟩, length := 250, width := 5.0 },
+    { ref := "D", ways := [220548296, 340951399, 214500836], side := .right,                          -- south of track 4 (the ways run east)
+      centre := ⟨-74.0648, 40.7407⟩, length := 250, width := 5.0 }]
 }
 
 def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat := []
@@ -58,7 +101,7 @@ def crayon : Crayon := {
   output := "atlantic_bergen.geojson"
   alignments := [("link", link)]
   main := "link"
-  station := some station
+  stations := [boroughHall, fultonStWtc, newport, tonnelleCircle]
   trackSpacing := 4.82   -- Main Line tracks 3 to 1 at the tie, as mapped
   origin := ⟨-73.977273, 40.684727⟩   -- the start tie node
   view := "12.3/40.715/-74.02"

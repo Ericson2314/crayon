@@ -173,7 +173,7 @@ def crayon : Crayon := {
   output := "lirr_reroute.geojson"
   alignments := [("lirr-main", lirrMain), ("lirr-pw", lirrPw)]
   main := "lirr-main"
-  station := some station
+  stations := [station]
   extras
   trackSpacing := 3.95   -- as measured between the Main Line tracks (13 ft)
   origin := ⟨-73.8788293, 40.7320964⟩   -- the main line's start tie node

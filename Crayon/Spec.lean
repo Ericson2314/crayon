@@ -14,7 +14,7 @@ structure Crayon where
   alignments : List (String × Alignment)
   /-- the through alignment the others diverge from (whose end ties get the ladder of tails) -/
   main : String
-  station : Option Station := none
+  stations : List Station := []
   extras : List Extra := []
   /-- metres between track centres -/
   trackSpacing : Float
