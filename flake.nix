@@ -61,6 +61,14 @@
         };
       };
 
+      # the through-running proposals together, as one overlay (`jackson-heights` is a
+      # separate idea, the tool's test case, and stays out)
+      combined = {
+        name = "through-running";
+        crayons = lib.attrNames (lib.filterAttrs (name: _: name != "jackson-heights") crayons);
+        view = "11.2/40.71/-74.0";
+      };
+
       # the tool's source (with the crayons' design modules), without outputs and scratch
       toolSrc = lib.fileset.toSource {
         root = ./.;
@@ -96,10 +104,9 @@
               cp .lake/build/bin/crayon $out/bin/
             '';
           };
-          # per crayon: the GeoJSON rendered from the committed design and fit, and the link
-          # (openrailwaymap.app with the gzipped GeoJSON in its URL: nothing is hosted, and the
-          # GeoJSON can also be pasted into the map's overlay field; replace the host for another
-          # instance)
+          # per crayon: the GeoJSON rendered from the committed design and fit, and its link
+          # (nothing is hosted: the GeoJSON is in the URL, and can also be pasted into the map's
+          # overlay field; replace the host for another instance)
           perCrayon =
             name: c:
             let
@@ -110,17 +117,33 @@
                 ${crayon}/bin/crayon ${name} export
                 cp crayons/${name}/${c.output} $out
               '';
-              link = pkgs.runCommand "${name}.link" { nativeBuildInputs = [ pkgs.jq ]; } ''
-                packed=$(gzip -c -n ${geojson} | base64 -w0 | jq -sRr @uri)
-                printf 'https://openrailwaymap.app/#view=${c.view}&overlay-base64=%s' "$packed" > $out
-              '';
             in
             {
               ${name} = geojson;
-              "${name}-link" = link;
+              "${name}-link" = link pkgs name c.view geojson;
             };
+          # the link: openrailwaymap.app with the gzipped GeoJSON in its URL
+          link =
+            pkgs: name: view: geojson:
+            pkgs.runCommand "${name}.link" { nativeBuildInputs = [ pkgs.jq ]; } ''
+              packed=$(gzip -c -n ${geojson} | base64 -w0 | jq -sRr @uri)
+              printf 'https://openrailwaymap.app/#view=${view}&overlay-base64=%s' "$packed" > $out
+            '';
+          perCrayonPackages = lib.concatMapAttrs perCrayon crayons;
+          # the combined overlay: every crayon's features and hidden ways in one collection
+          combinedGeojson =
+            pkgs.runCommand "${combined.name}.geojson" { nativeBuildInputs = [ pkgs.jq ]; }
+              ''
+                jq -s '{type: "FeatureCollection", hides: (map(.hides) | add | unique), features: (map(.features) | add)}' \
+                  ${lib.concatMapStringsSep " " (name: "${perCrayonPackages.${name}}") combined.crayons} > $out
+              '';
         in
-        { inherit crayon; } // lib.concatMapAttrs perCrayon crayons
+        {
+          inherit crayon;
+          ${combined.name} = combinedGeojson;
+          "${combined.name}-link" = link pkgs combined.name combined.view combinedGeojson;
+        }
+        // perCrayonPackages
       );
 
       # the smoke test per crayon: every tie holds in the rendered GeoJSON

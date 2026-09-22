@@ -30,7 +30,9 @@ design with its `fit.json`.
 Pipeline: `lake build && .lake/build/bin/crayon <name> fit && … export && … test`.
 With Nix: `nix build .#<name>` renders the GeoJSON, `nix build .#<name>-link` a link to
 openrailwaymap.app that carries the gzipped GeoJSON in its URL (replace the host for
-another instance), and `nix flake check` runs every crayon's smoke test. The overlay
+another instance), and `nix flake check` runs every crayon's smoke test. `nix build
+.#through-running` (and `.#through-running-link`) puts every crayon but `jackson-heights`
+into one overlay: the through-running proposals together. The overlay
 needs an OpenRailwayMap with overlay support (the `geojson-overlay` branch of the
 OpenRailwayMap-vector fork); the GeoJSON can also be pasted into that map's overlay field.
 
@@ -41,7 +43,8 @@ station, extras, and a `crayon` record naming the rest), the OpenStreetMap extra
 fitted against (`osm_rail.json`, `osm_roads.json`: Overpass exports, ODbL), its `fit.json`,
 and its GeoJSON. New crayons are added to `lakefile.toml`, `Main.lean` and `flake.nix`.
 
-- `jackson-heights` – reroute the LIRR Main Line from Harold interlocking along the CSX
+- `jackson-heights` – (a separate idea, and the tool's test case; not in the combined
+  overlay) reroute the LIRR Main Line from Harold interlocking along the CSX
   Fremont Secondary to a new Jackson Heights station at Roosevelt Avenue, with a
   connection to the Port Washington Branch.
 - `empire-connection` – a double-track Empire Connection: off the West Side Line at 11th
