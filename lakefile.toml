@@ -37,3 +37,11 @@ srcDir = "crayons/shell-flyover"
 [[lean_lib]]
 name = "QueensFlyover"
 srcDir = "crayons/queens-flyover"
+
+[[lean_lib]]
+name = "GctStatenIsland"
+srcDir = "crayons/gct-staten-island"
+
+[[lean_lib]]
+name = "GcmHoboken"
+srcDir = "crayons/gcm-hoboken"

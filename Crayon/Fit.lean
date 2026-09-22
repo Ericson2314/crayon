@@ -19,6 +19,7 @@ structure Seg where
   b : XY
 
 def f3000 : Float := 3000.0
+def f20000 : Float := 20000.0
 def f1500 : Float := 1500.0
 def f2000 : Float := 2000.0
 def f250 : Float := 250.0
@@ -370,9 +371,9 @@ def fitThroughEndTies (ctx : Ctx) (as : Alignments) : IO Alignments := do
       let theta := radians (deg90 - p.bearing)
       let tx := p.x - d * Float.sin theta; let ty := p.y + d * Float.cos theta
       (n.y - ty) * Float.cos theta - (n.x - tx) * Float.sin theta
-    let tB ← match bisect latErr f1 f3000 with
+    let tB ← match bisect latErr f1 f20000 with
       | some v => pure v
-      | none => throw (IO.userError s!"{name}: no Broadway straight between 1 and 3000 m lands on the tie")
+      | none => throw (IO.userError s!"{name}: no Broadway straight between 1 and 20000 m lands on the tie")
     let jn := traceFor tB; let els := jn.els; let turn := jn.turn; let brgIn := jn.brgIn; let wb := jn.wb
     let p := jn.pts.back!
     let theta := radians (deg90 - p.bearing); let ux := Float.cos theta; let uy := Float.sin theta

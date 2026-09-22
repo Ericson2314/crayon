@@ -51,6 +51,14 @@
           output = "queens_flyover.geojson";
           view = "15.5/40.7245/-73.703";
         };
+        gct-staten-island = {
+          output = "gct_staten_island.geojson";
+          view = "12.2/40.70/-74.02";
+        };
+        gcm-hoboken = {
+          output = "gcm_hoboken.geojson";
+          view = "13.4/40.738/-74.005";
+        };
       };
 
       # the tool's source (with the crayons' design modules), without outputs and scratch

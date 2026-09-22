@@ -62,3 +62,10 @@ and its GeoJSON. New crayons are added to `lakefile.toml`, `Main.lean` and `flak
 - `queens-flyover` – Queens interlocking, Floral Park: the Hempstead Branch's westbound
   track over the Main Line east of the station, along the north side of the station, down
   onto the Main Line's north track west of it.
+- `gct-staten-island` – the Grand Central–Lower Manhattan–Staten Island link: from Grand
+  Central's lower level under Park Avenue South to Union Square, Fulton St–WTC, and under
+  the Upper Bay into the Staten Island Railway terminal at St. George.
+- `gcm-hoboken` – the Grand Central Madison–Union Square–Hoboken link: from Grand Central
+  Madison's tail tracks under Park Avenue South to Union Square, west under 4th Street to
+  West 4th Street, under the Hudson to a station beneath Hoboken Terminal, and up onto the
+  Morris & Essex tracks in the terminal approach.
