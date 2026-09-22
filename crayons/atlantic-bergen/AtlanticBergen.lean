@@ -95,7 +95,16 @@ def tonnelleCircle : Station := {
       centre := ⟨-74.0634, 40.7405⟩, length := 180, width := 5.0 }]
 }
 
-def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat := []
+def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat :=
+  -- the Erie side's way into Hoboken goes: the Main Line from West End south-east into the
+  -- Morris & Essex junction and the Bergen tunnels. Tracks 3 and 1 become the link (their tie
+  -- ways are hidden whole and redrawn north of the tie); 2 and 4 end at West End. The West
+  -- End wye towards Kearny stays.
+  [220548474, 220548475,                                            -- Main Line 3 and 1 (the tie ways)
+   220548287, 220548294, 220548326, 220548345,                      -- the four tracks over the West End bridge
+   220548282, 220548302, 220548324, 220548340,                      -- on south-east to the junction
+   801748458, 801748459, 801748460, 801748461, 801748464, 801748465, 801748466,   -- into the Morris & Essex tracks
+   340951393, 340951410]                                            -- the last stubs before the tunnel
 
 def crayon : Crayon := {
   dir := "crayons/atlantic-bergen"
