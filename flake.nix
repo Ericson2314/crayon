@@ -130,11 +130,12 @@
               printf 'https://openrailwaymap.app/#view=${view}&overlay-base64=%s' "$packed" > $out
             '';
           perCrayonPackages = lib.concatMapAttrs perCrayon crayons;
-          # the combined overlay: every crayon's features and hidden ways in one collection
+          # the combined overlay: every crayon's features in one collection, and the features
+          # they hide merged per tile layer
           combinedGeojson =
             pkgs.runCommand "${combined.name}.geojson" { nativeBuildInputs = [ pkgs.jq ]; }
               ''
-                jq -s '{type: "FeatureCollection", hides: (map(.hides) | add | unique), features: (map(.features) | add)}' \
+                jq -s '{type: "FeatureCollection", hides: (map(.hides | to_entries) | add | group_by(.key) | map({key: .[0].key, value: (map(.value) | add | unique)}) | from_entries), features: (map(.features) | add)}' \
                   ${lib.concatMapStringsSep " " (name: "${perCrayonPackages.${name}}") combined.crayons} > $out
               '';
         in

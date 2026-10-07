@@ -1,8 +1,10 @@
 {
  "type": "FeatureCollection",
- "hides": [
+ "hides": {
+  "railway_line_high": [
 
- ],
+  ]
+ },
  "features": [
   {
    "type": "Feature",
