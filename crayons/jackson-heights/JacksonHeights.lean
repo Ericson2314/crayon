@@ -109,8 +109,13 @@ def station : Station := {
   over := some { way := 1418821475, road := "Brooklyn-Queens Expressway", tracks := 6 }
   bendAfterDivergence := 0
   tangentMargin := 20
-  -- the IBX's proposed Roosevelt Avenue station (OSM node 13788466359), below the platforms
-  groupedWith := [⟨-73.8942285, 40.7461084⟩]
+  -- the IBX's proposed Roosevelt Avenue station (OSM node 13788466359), below the platforms,
+  -- and the Flushing Line's 69th Street (the ends of its two platforms, ways 426103098 and
+  -- 426103099, which its station area is built around), as the LIRR's Woodside and 61st
+  -- Street–Woodside were grouped
+  groupedWith := [⟨-73.8942285, 40.7461084⟩,
+                  ⟨-73.8974065, 40.7461739⟩, ⟨-73.8953908, 40.7463608⟩,
+                  ⟨-73.8974266, 40.7462948⟩, ⟨-73.8954042, 40.7464838⟩]
 }
 
 /-- New ML 4 carries straight on from the MOW tie and splits 40 m past it (the new Y, in place
@@ -167,19 +172,24 @@ def replaced (osm : OsmData) (fr : Frame) (as : Alignments) : List Nat := Id.run
                            46746230, 339978555,                  -- old ML 1 / ML 2 from there to the bridge
                            339978534, 339978529, 1024878681,     -- MOW spur
                            339978557, 1024878680, 1024878679,    -- ML 4 from 8's old merge to the MOW
-                           247955456, 565313987]                 -- D and 8 east of the Y
+                           247955456, 565313987,                 -- D and 8 east of the Y
+                           -- Port Washington tracks 1 and 2 near 40.738, -73.889: ways newer than
+                           -- osm_rail.json (13 September 2026), which OpenRailwayMap now draws there
+                           1564937978, 1564937979]
   return (replaced.eraseDups.toArray.qsort (· < ·)).toList
 
 /-- Woodside's LIRR station, which the reroute leaves without trains: the station (its area and
-label), its six platforms and its train stop positions, by their ids in OpenRailwayMap's tiles.
-The subway's 61st Street–Woodside, the entrances (some shared with it) and the stop area around
-both stay. -/
+label), its six platforms and its train stop positions, by their ids in OpenRailwayMap's tiles,
+and the stop area group outline around it and the subway's 61st Street–Woodside, as the map
+draws that outline only around more than one station. The subway station and the entrances
+(some shared with it) stay. -/
 def woodside : List (String × List TileId) := [
   ("standard_railway_grouped_stations", [.str "node-276233001-train-train-station"]),
   ("standard_railway_text_stations", [.str "node-276233001-train-train-station"]),
   ("standard_railway_platforms",
     [321219458, 321219459, 321219460, 321219461, 321219462, 321219463].map (.str s!"way-{·}")),
-  ("standard_railway_stop_positions", [2548015280, 276231993, 7087293616, 7087293617].map .num)]
+  ("standard_railway_stop_positions", [2548015280, 276231993, 7087293616, 7087293617].map .num),
+  ("standard_railway_grouped_station_areas", [.num 11195308])]
 
 def crayon : Crayon := {
   dir := "crayons/jackson-heights"
