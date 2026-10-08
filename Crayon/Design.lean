@@ -129,6 +129,10 @@ structure Station where
   tangentMargin : Float := 20.0   -- straight track past the platform ends
   /-- platforms on the existing line crossed here, for the transfer -/
   transfer : List TransferPlatform := []
+  /-- other stations this one is an interchange with (their positions), such as another line's
+  station at the same place: the export draws the stop area outline around them all, as the map
+  does around a stop area group's stations -/
+  groupedWith : List LonLat := []
 deriving Repr, Inhabited
 
 /-- loose pieces of new track that are not part of an alignment: fix-ups in the existing

@@ -525,7 +525,52 @@ def transferPlatform (ctx : Ctx) (station : Station) (tp : TransferPlatform) : J
            ("crayon", .str "platform"), ("ref", .str tp.ref), ("name", .str s!"Platform {tp.ref}")]
     (polygon (ring ++ [ring.head!]))
 
-/-- the platforms, and the station area (the ORM-style blob) covering tracks and platforms -/
+/-- the convex hull of points, counter-clockwise (Andrew's monotone chain) -/
+def convexHull (ps : List XY) : List XY := Id.run do
+  let pts := ps.toArray.qsort fun a b => a.x < b.x || (a.x == b.x && a.y < b.y)
+  if pts.size < 3 then return pts.toList
+  let cross (o a b : XY) : Float := (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x)
+  let mut lower : Array XY := #[]
+  for p in pts do
+    while lower.size >= 2 && cross lower[lower.size - 2]! lower[lower.size - 1]! p <= 0.0 do
+      lower := lower.pop
+    lower := lower.push p
+  let mut upper : Array XY := #[]
+  for p in pts.reverse do
+    while upper.size >= 2 && cross upper[upper.size - 2]! upper[upper.size - 1]! p <= 0.0 do
+      upper := upper.pop
+    upper := upper.push p
+  return (lower.pop ++ upper.pop).toList
+
+/-- a circle of `r` metres around `c`, as arc points every `step` degrees -/
+def circle (c : XY) (r : Float) (step : Float := 10.0) : List XY :=
+  (List.range (truncNat (deg360 / step))).map fun k =>
+    let a := radians (k.toFloat * step); ⟨c.x + r * Float.cos a, c.y + r * Float.sin a⟩
+
+/-- a convex polygon (counter-clockwise) grown by `r` metres with round corners, as PostGIS's
+`ST_Buffer` grows the convex hulls the map's station areas are made of: each corner becomes an
+arc, every `step` degrees, from the outward normal of the edge before it to that of the edge
+after it -/
+def bufferConvex (hull : List XY) (r : Float) (step : Float := 10.0) : List XY := Id.run do
+  let h := hull.toArray
+  if h.size < 3 then return circle (h.getD 0 ⟨0.0, 0.0⟩) r step
+  let normal (a b : XY) : Float := Float.atan2 (-(b.x - a.x)) (b.y - a.y)
+  let mut out : List XY := []
+  for i in [0:h.size] do
+    let v := h[i]!
+    let a0 := normal h[(i + h.size - 1) % h.size]! v
+    let a1' := normal v h[(i + 1) % h.size]!
+    let a1 := if a1' < a0 then a1' + f2 * pi else a1'
+    let n := ceilNat ((a1 - a0) / radians step)
+    for k in [0:n + 1] do
+      let a := a0 + (a1 - a0) * k.toFloat / (if n == 0 then f1 else n.toFloat)
+      out := out ++ [⟨v.x + r * Float.cos a, v.y + r * Float.sin a⟩]
+  return out
+
+/-- the platforms, and the station area (the map's blob: as the map draws a station, 50 m around
+the convex hull of its platforms), and the stop area outline around it and the stations it is an
+interchange with (20 m around the convex hull of their areas, as the map draws a stop area group,
+taking the others' areas as 50 m around their positions) -/
 def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced) (station : Station) : IO (List J) := do
   let toXY := ctx.fr.toXY; let coord := coord ctx.fr
   let ppts := ((t.traced.find? (·.1 == station.on)).map (·.2)).getD #[]
@@ -536,6 +581,7 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced)
   let seg := ppts.extract (i - half) (i + half + 1)
   let stationOffset (n : Nat) : Float := trackOffsetBase ctx as n main + stationShift shifts n
   let mut edges : List Float := []
+  let mut platformPoints : List XY := []
   let mut out : List J := []
   for pf in station.platforms do
     let gap := station.edgeGap
@@ -553,18 +599,29 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced)
         (min e1 e2, max e1 e2)
       | none, none => (0.0, 0.0)
     edges := edges ++ [lo, hi]
+    platformPoints := platformPoints ++ (offset seg hi).toList ++ (offset seg lo).toList
     let ring := (offset seg hi).toList.map coord ++ (offset seg lo).reverse.toList.map coord
     out := out ++ [feature [("layer", .str "standard_railway_platforms"), ("feature", .str "platform"), ("state", .str "present"),
                             ("crayon", .str "platform"), ("ref", .str pf.ref), ("name", .str s!"Platform {pf.ref}")]
                            (polygon (ring ++ [ring.head!]))]
   out := out ++ station.transfer.map (transferPlatform ctx station)
-  let (wLo, wHi) := (fmin edges 0.0 - 3.0, fmax edges 0.0 + 3.0)
-  let ring := (offset seg wHi).toList.map coord ++ (offset seg wLo).reverse.toList.map coord
-  let props : List (String × J) := [("feature", .str "station"), ("station", .str "rail"), ("state", .str "present"), ("name", .str station.name),
+  -- a station without platforms is the band its tracks span
+  let members := if platformPoints.isEmpty then
+      (offset seg (fmin edges 0.0)).toList ++ (offset seg (fmax edges 0.0)).toList
+    else platformPoints
+  let area := bufferConvex (convexHull members) 50.0
+  let ring := area.map coord
+  let props : List (String × J) := [("feature", .str "station"), ("station", .str "train"), ("state", .str "present"), ("name", .str station.name),
                                     ("label", .str station.name), ("localized_name", .str station.name), ("station_size", .str "normal"), ("crayon", .str "station")]
   out := out ++ [feature (props ++ [("layer", .str "standard_railway_grouped_stations")]) (polygon (ring ++ [ring.head!])),
                  feature (props ++ [("layer", .str "standard_railway_text_stations")])
                    (J.obj [("type", .str "Point"), ("coordinates", coord ppts[i]!.xy)])]
+  unless station.groupedWith.isEmpty do
+    let others := station.groupedWith.flatMap fun p => circle (toXY p) 50.0
+    let group := (bufferConvex (convexHull (area ++ others)) 20.0).map coord
+    out := out ++ [feature [("layer", .str "standard_railway_grouped_station_areas"),
+                            ("feature", .str "station_area_group"), ("crayon", .str "station")]
+                           (polygon (group ++ [group.head!]))]
   IO.println s!"{station.name}: at chainage {fixed s 0} m of {station.on}; track shifts through it: {shifts.map fun (n, d) => s!"{n}: {shortest d 2}"}; {station.platforms.length} platforms, {station.transfer.length} transfer platforms"
   return out
 

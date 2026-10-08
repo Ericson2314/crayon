@@ -109,6 +109,8 @@ def station : Station := {
   over := some { way := 1418821475, road := "Brooklyn-Queens Expressway", tracks := 6 }
   bendAfterDivergence := 0
   tangentMargin := 20
+  -- the IBX's proposed Roosevelt Avenue station (OSM node 13788466359), below the platforms
+  groupedWith := [⟨-73.8942285, 40.7461084⟩]
 }
 
 /-- New ML 4 carries straight on from the MOW tie and splits 40 m past it (the new Y, in place
