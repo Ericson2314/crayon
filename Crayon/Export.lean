@@ -577,12 +577,17 @@ def run (c : Crayon) : IO Unit := do
   let mut stations : List J := []
   for st in c.stations do stations := stations ++ (← stationFeatures ctx as shifts t st)
   -- the existing tracks the proposal replaces, hidden under the overlay: `hides` lists the
-  -- features to hide per tile layer, and OpenRailwayMap lists tracks by OSM way id
+  -- features to hide per tile layer, and OpenRailwayMap lists tracks by OSM way id; then the
+  -- crayon's other hidden features
   let hides := c.replaced ctx.osm ctx.fr as
   let features := trackFeatures ctx as t ++ keptFeatures ctx as t hides ++ (← extraFeatures ctx as) ++ stations
-  let collection := J.obj [("type", .str "FeatureCollection"),
-    ("hides", J.obj [("railway_line_high", .arr (hides.map J.nat))]), ("features", .arr features)]
+  let tileId : TileId → J := fun | .num n => J.nat n | .str s => .str s
+  let hidden := ("railway_line_high", .arr (hides.map J.nat))
+    :: c.hidesAlso.map fun (layer, ids) => (layer, .arr (ids.map tileId))
+  let collection := J.obj [("type", .str "FeatureCollection"), ("hides", J.obj hidden),
+    ("features", .arr features)]
   IO.FS.writeFile (c.path c.output) (collection.renderPretty ++ "\n")
-  IO.println s!"{features.length} features written, {hides.length} existing ways hidden"
+  let others := (c.hidesAlso.map (·.2.length)).foldl (· + ·) 0
+  IO.println s!"{features.length} features written, {hides.length} existing ways and {others} other features hidden"
 
 end Crayon.Export

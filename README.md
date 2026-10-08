@@ -17,7 +17,8 @@ runs one step on one crayon, from the repository root:
 - `export` (`Crayon/Export.lean`) renders the crayon's GeoJSON (WGS84) in OpenRailwayMap's
   overlay format: one way per track, the station and platforms, each naming the tile
   layer whose style draws it, and `hides`, the existing tracks the proposal replaces (by
-  OSM way id, under the `railway_line_high` tile layer).
+  OSM way id, under the `railway_line_high` tile layer) and any other features it replaces,
+  such as a station, which a crayon lists by tile layer (`hidesAlso`).
   Prints the minimum curve radius of each line.
 - `test` (`Crayon/Test.lean`) is the smoke test: at every tie, end point on the OSM node
   (1 cm) and final slope equal to the way's (0.01°).

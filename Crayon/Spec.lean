@@ -5,6 +5,12 @@ import Crayon.Resolve
 /-! A crayon: one proposal's data, which the tool (fit, export, test) works on. -/
 namespace Crayon
 
+/-- a feature's id in a tile layer, as OpenRailwayMap's tiles give it (their `id` property): a
+number, or a string such as `node-276233001-train-train-station` -/
+inductive TileId where
+  | num (n : Nat)
+  | str (s : String)
+
 structure Crayon where
   /-- the directory (relative to the repository root) with the crayon's OSM extracts,
   `fit.json` and output -/
@@ -26,6 +32,9 @@ structure Crayon where
   level : Level := .surface
   /-- the existing tracks the overlay hides (the OSM data, the frame, the resolved alignments) -/
   replaced : OsmData → Frame → Alignments → List Nat
+  /-- other existing features the overlay hides, such as a station the proposal leaves without
+  trains: by tile layer, their ids in that layer's tiles -/
+  hidesAlso : List (String × List TileId) := []
 
 /-- everything a run needs: the crayon, its frame and its OSM data -/
 structure Ctx where

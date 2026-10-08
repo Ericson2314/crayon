@@ -177,6 +177,26 @@
    1480366853,
    1480366854,
    1480366855
+  ],
+  "standard_railway_grouped_stations": [
+   "node-276233001-train-train-station"
+  ],
+  "standard_railway_text_stations": [
+   "node-276233001-train-train-station"
+  ],
+  "standard_railway_platforms": [
+   "way-321219458",
+   "way-321219459",
+   "way-321219460",
+   "way-321219461",
+   "way-321219462",
+   "way-321219463"
+  ],
+  "standard_railway_stop_positions": [
+   2548015280,
+   276231993,
+   7087293616,
+   7087293617
   ]
  },
  "features": [

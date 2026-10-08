@@ -168,6 +168,17 @@ def replaced (osm : OsmData) (fr : Frame) (as : Alignments) : List Nat := Id.run
                            247955456, 565313987]                 -- D and 8 east of the Y
   return (replaced.eraseDups.toArray.qsort (· < ·)).toList
 
+/-- Woodside's LIRR station, which the reroute leaves without trains: the station (its area and
+label), its six platforms and its train stop positions, by their ids in OpenRailwayMap's tiles.
+The subway's 61st Street–Woodside, the entrances (some shared with it) and the stop area around
+both stay. -/
+def woodside : List (String × List TileId) := [
+  ("standard_railway_grouped_stations", [.str "node-276233001-train-train-station"]),
+  ("standard_railway_text_stations", [.str "node-276233001-train-train-station"]),
+  ("standard_railway_platforms",
+    [321219458, 321219459, 321219460, 321219461, 321219462, 321219463].map (.str s!"way-{·}")),
+  ("standard_railway_stop_positions", [2548015280, 276231993, 7087293616, 7087293617].map .num)]
+
 def crayon : Crayon := {
   dir := "crayons/jackson-heights"
   output := "lirr_reroute.geojson"
@@ -179,6 +190,7 @@ def crayon : Crayon := {
   origin := ⟨-73.8788293, 40.7320964⟩   -- the main line's start tie node
   view := "13/40.745/-73.9"
   replaced
+  hidesAlso := woodside
 }
 
 end JacksonHeights
