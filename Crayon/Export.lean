@@ -1,7 +1,7 @@
 import Crayon.Spec
 /-! Rendering the design as GeoJSON in OpenRailwayMap's overlay format: one way per track (with
 the ladder of tails into the existing tracks at Harold), the station and platforms, the kept
-stubs of hidden tie ways, the loose fix-ups, and the existing features removed. Writes
+stubs of removed tie ways, the loose fix-ups, and the existing features removed. Writes
 lirr_reroute.geojson. -/
 namespace Crayon.Export
 open Crayon
@@ -451,15 +451,15 @@ def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
       feature "railway_line_high" (proposedTrack level ++ [("alignment", .str name), ("track", J.nat n), ("way_length", J.float (lineLength piece) 1)])
         (lineString ((thin piece).map (coord ctx.fr)))) []) []
 
-/-- a tie way that is hidden whole (it runs on into the replaced stretch) has its kept part
+/-- a tie way that is removed whole (it runs on into the replaced stretch) has its kept part
 redrawn: from the track's end point along the way away from the alignment -/
-def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (hides : List Nat) : List Feature := Id.run do
+def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (removed : List Nat) : List Feature := Id.run do
   let toXY := ctx.fr.toXY; let osm := ctx.osm
   let mut kept : List (String × Line) := []
   for (name, a) in as do
     for (atStart, ties) in [(true, a.ties.start), (false, a.ties.«end»)] do
     for (n, tie) in ties do
-      if !hides.contains tie.way then continue
+      if !removed.contains tie.way then continue
       -- tracks are numbered across alignments (a branch's run beside its parent's), so look everywhere
       let line := (t.tracks.foldl (fun acc (_, ls) => acc ++ ls) []).find? (·.1 == n) |>.map (·.2) |>.getD #[]
       if line.size < 2 then continue
@@ -659,24 +659,24 @@ def run (c : Crayon) : IO Unit := do
   let t ← applyTails ctx as t
   let mut stations : List Feature := []
   for st in c.stations do stations := stations ++ (← stationFeatures ctx as shifts t st)
-  -- the existing tracks the proposal replaces, hidden under the overlay: OpenRailwayMap lists
-  -- tracks by OSM way id in the `railway_line_high` tile layer; then the crayon's other hidden
+  -- the existing tracks the proposal replaces, removed by the overlay: OpenRailwayMap lists
+  -- tracks by OSM way id in the `railway_line_high` tile layer; then the crayon's other removed
   -- features, by tile layer
-  let hides := c.replaced ctx.osm ctx.fr as
-  let features := trackFeatures ctx as t ++ keptFeatures ctx as t hides ++ (← extraFeatures ctx as) ++ stations
-  let hidden : List Feature := hides.map (removedFeature ctx.osm "railway_line_high" <| .num ·) ++
-    c.hidesAlso.flatMap fun (layer, ids) => ids.map (removedFeature ctx.osm layer)
+  let replaced := c.replaced ctx.osm ctx.fr as
+  let features := trackFeatures ctx as t ++ keptFeatures ctx as t replaced ++ (← extraFeatures ctx as) ++ stations
+  let removed : List Feature := replaced.map (removedFeature ctx.osm "railway_line_high" <| .num ·) ++
+    c.removesAlso.flatMap fun (layer, ids) => ids.map (removedFeature ctx.osm layer)
   -- the overlay format: per tile layer, a collection of the features drawn as that layer
   -- (`added`) and one of the layer's existing features it removes (`removed`), each left out
   -- when empty
-  let layers := (features.map (·.1) ++ hidden.map (·.1)).eraseDups
+  let layers := (features.map (·.1) ++ removed.map (·.1)).eraseDups
   let collection (fs : List J) : J := J.obj [("type", .str "FeatureCollection"), ("features", .arr fs)]
   let overlay := J.obj <| layers.map fun layer =>
     let ofLayer (fs : List Feature) := fs.filterMap fun (l, f) => if l == layer then some f else none
     let part (key : String) (fs : List J) := if fs.isEmpty then [] else [(key, collection fs)]
-    (layer, J.obj (part "added" (ofLayer features) ++ part "removed" (ofLayer hidden)))
+    (layer, J.obj (part "added" (ofLayer features) ++ part "removed" (ofLayer removed)))
   IO.FS.writeFile (c.path c.output) (overlay.renderPretty ++ "\n")
-  let others := (c.hidesAlso.map (·.2.length)).foldl (· + ·) 0
-  IO.println s!"{features.length} features written, {hides.length} existing ways and {others} other features hidden"
+  let others := (c.removesAlso.map (·.2.length)).foldl (· + ·) 0
+  IO.println s!"{features.length} features written, {replaced.length} existing ways and {others} other features removed"
 
 end Crayon.Export

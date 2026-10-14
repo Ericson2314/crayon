@@ -73,7 +73,7 @@ def lirrPw : Alignment := {
   ties := {
     «end» := [
       -- onto the existing Port Washington straight where the curve ends, so no new tangent
-      -- duplicates it; the tie ways run on west of these nodes and are hidden, their kept
+      -- duplicates it; the tie ways run on west of these nodes and are removed, their kept
       -- parts redrawn
       (5, { way := 319903753, node := some ⟨-73.8836556, 40.7400978⟩ }),   -- the southern Port Washington track
       (6, { way := 49175604 })]                                            -- the northern one: on its way, same slope
@@ -128,7 +128,7 @@ def extras : List Extra := [
   .join "the Y: onto terminal track 8" 339978534 ⟨-73.9151686, 40.7504217⟩ true (some 40) false
         565313987 ⟨-73.9200507, 40.7494873⟩]
 
-/-- the existing tracks the proposal replaces (hidden under the overlay): every LIRR Main Line
+/-- the existing tracks the proposal replaces (removed by the overlay): every LIRR Main Line
 and Port Washington Branch way between the Jackson Heights start ties and the Harold end
 ties, plus the pieces at Harold that the new junction does away with -/
 def replaced (osm : OsmData) (fr : Frame) (as : Alignments) : List Nat := Id.run do
@@ -202,7 +202,7 @@ def crayon : Crayon := {
   origin := ⟨-73.8788293, 40.7320964⟩   -- the main line's start tie node
   view := "13/40.745/-73.9"
   replaced
-  hidesAlso := woodside
+  removesAlso := woodside
 }
 
 end JacksonHeights

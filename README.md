@@ -21,9 +21,9 @@ runs one step on one crayon, from the repository root:
   and platforms in the station layers); `removed` the layer's existing features the
   proposal takes away, each by its tile id as the Feature's `id`. Under `railway_line_high`
   these are the existing tracks the proposal replaces (by OSM way id); a crayon lists any
-  other features it replaces, such as a station, by tile layer (`hidesAlso`). The map uses
-  only a removed feature's `id`; its properties and geometry are a snapshot of the existing
-  feature as the proposal was drawn against it (the OSM tags and geometry from
+  other features it replaces, such as a station, by tile layer (`removesAlso`). The map
+  uses only a removed feature's `id`; its properties and geometry are a snapshot of the
+  existing feature as the proposal was drawn against it (the OSM tags and geometry from
   `osm_rail.json` where the id names a way or a stop position node there, else `null`), so
   that a change to it since shows the proposal needs rebasing. Prints the minimum curve
   radius of each line.
@@ -31,7 +31,7 @@ runs one step on one crayon, from the repository root:
   (1 cm) and final slope equal to the way's (0.01°).
 
 `Crayon/Design.lean` defines what a design is made of, `Spec.lean` what a crayon is
-(design, station, extras, track spacing, metre-frame origin, the tracks it hides);
+(design, station, extras, track spacing, metre-frame origin, the tracks it removes);
 `Geometry.lean` traces alignments (Euler spirals, integrated by curvature), `Frame.lean`
 is the local metre frame, `Osm.lean` reads the OSM extracts, `Resolve.lean` merges a
 design with its `fit.json`.
@@ -41,9 +41,11 @@ With Nix: `nix build .#<name>` renders the GeoJSON, `nix build .#<name>-link` a 
 openrailwaymap.app that carries the gzipped GeoJSON in its URL (replace the host for
 another instance), and `nix flake check` runs every crayon's smoke test. `nix build
 .#through-running` (and `.#through-running-link`) puts every crayon but `jackson-heights`
-into one overlay: the through-running proposals together. The overlay
-needs an OpenRailwayMap with overlay support (the `geojson-overlay` branch of the
-OpenRailwayMap-vector fork); the GeoJSON can also be pasted into that map's overlay field.
+into one overlay: the through-running proposals together. The overlay needs the
+`geojson-overlay` branch of the OpenRailwayMap-vector fork, which patches the overlay into
+the map's own tiles with the source combinators (`union`, `difference`, `geojson-layers`)
+of a MapLibre GL JS fork (its `source-combinators` branch); the GeoJSON can also be pasted
+into that map's overlay field.
 
 ## The crayons (`crayons/<name>/`)
 

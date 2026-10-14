@@ -30,11 +30,11 @@ structure Crayon where
   view : String
   /-- the level the new tracks start at (an alignment's `levels` change it along the way) -/
   level : Level := .surface
-  /-- the existing tracks the overlay hides (the OSM data, the frame, the resolved alignments) -/
+  /-- the existing tracks the overlay removes (the OSM data, the frame, the resolved alignments) -/
   replaced : OsmData → Frame → Alignments → List Nat
-  /-- other existing features the overlay hides, such as a station the proposal leaves without
+  /-- other existing features the overlay removes, such as a station the proposal leaves without
   trains: by tile layer, their ids in that layer's tiles -/
-  hidesAlso : List (String × List TileId) := []
+  removesAlso : List (String × List TileId) := []
 
 /-- everything a run needs: the crayon, its frame and its OSM data -/
 structure Ctx where
