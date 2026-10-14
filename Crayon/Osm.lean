@@ -14,19 +14,31 @@ deriving Inhabited
 
 def Way.tag (w : Way) (k : String) : Option String := (w.tags.find? (·.1 == k)).map (·.2)
 
+/-- a node exported on its own (a station, a stop position), with its tags -/
+structure Node where
+  id : Nat
+  tags : List (String × String)
+  pos : LonLat
+deriving Inhabited
+
 structure OsmData where
   ways : Std.HashMap Nat Way
   order : Array Nat   -- way ids in file order
+  nodes : Std.HashMap Nat Node
 
 def getFloat (j : Json) : Except String Float := do
   let n ← j.getNum?
   return n.toFloat
 
+/-- an element's tags, by key -/
+def parseTags (j : Json) : List (String × String) :=
+  match j.getObjVal? "tags" with
+  | .ok (Json.obj t) => (t.foldl (fun acc k v => match v with | .str s => (k, s) :: acc | _ => acc) []).reverse
+  | _ => []
+
 def parseWay (j : Json) : Except String Way := do
   let id ← j.getObjVal? "id" >>= Json.getNat?
-  let tags ← match j.getObjVal? "tags" with
-    | .ok (Json.obj t) => pure (t.foldl (fun acc k v => match v with | .str s => (k, s) :: acc | _ => acc) [])
-    | _ => pure []
+  let tags := parseTags j
   let geom ← match j.getObjVal? "geometry" with
     | .ok (Json.arr g) => g.mapM fun p => do
         let lon ← p.getObjVal? "lon" >>= getFloat
@@ -35,18 +47,30 @@ def parseWay (j : Json) : Except String Way := do
     | _ => pure #[]
   return { id, tags, geometry := geom }
 
+def parseNode (j : Json) : Except String Node := do
+  let id ← j.getObjVal? "id" >>= Json.getNat?
+  let lon ← j.getObjVal? "lon" >>= getFloat
+  let lat ← j.getObjVal? "lat" >>= getFloat
+  return { id, tags := parseTags j, pos := ⟨lon, lat⟩ }
+
 def loadOsm (path : System.FilePath) : IO OsmData := do
   let text ← IO.FS.readFile path
   let j ← IO.ofExcept (Json.parse text)
   let els ← IO.ofExcept (j.getObjVal? "elements" >>= Json.getArr?)
   let mut ways : Std.HashMap Nat Way := {}
   let mut order : Array Nat := #[]
+  let mut nodes : Std.HashMap Nat Node := {}
   for el in els do
-    if (match el.getObjVal? "type" >>= Json.getStr? with | .ok "way" => true | _ => false) then
+    match el.getObjVal? "type" >>= Json.getStr? with
+    | .ok "way" =>
       let w ← IO.ofExcept (parseWay el)
       ways := ways.insert w.id w
       order := order.push w.id
-  return { ways, order }
+    | .ok "node" =>
+      let n ← IO.ofExcept (parseNode el)
+      nodes := nodes.insert n.id n
+    | _ => pure ()
+  return { ways, order, nodes }
 
 def OsmData.way (d : OsmData) (id : Nat) : Way :=
   match d.ways[id]? with

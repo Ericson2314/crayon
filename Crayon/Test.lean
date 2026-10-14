@@ -41,8 +41,8 @@ def run (c : Crayon) : IO UInt32 := do
   let osm := ctx.osm; let toXY := ctx.fr.toXY; let segmentBearing := ctx.fr.segmentBearing
   let as ← loadAlignments c.alignments (c.path "fit.json")
   let g ← IO.ofExcept (Json.parse (← IO.FS.readFile (c.path c.output)))
-  -- the overlay is a collection per tile layer; the tracks are in `railway_line_high`'s
-  let features ← IO.ofExcept (g.getObjVal? "railway_line_high" >>= (·.getObjVal? "features") >>= Json.getArr?)
+  -- the overlay is per tile layer; the tracks are among `railway_line_high`'s added features
+  let features ← IO.ofExcept (g.getObjVal? "railway_line_high" >>= (·.getObjVal? "added") >>= (·.getObjVal? "features") >>= Json.getArr?)
   -- tracks are numbered across alignments (a connection's tracks run beside its parent's), so index
   -- by number; a track cut at level changes comes as several features in order, joined back up here
   let mut tracks : List (Nat × String × Array LonLat) := []

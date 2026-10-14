@@ -15,12 +15,18 @@ runs one step on one crayon, from the repository root:
   the crayon's `fit.json`, so the ties hold and the station sits over its corridor: start
   point and bearing, curve arcs and radii, tangent lengths, the divergence chainage.
 - `export` (`Crayon/Export.lean`) renders the crayon's GeoJSON (WGS84) in OpenRailwayMap's
-  overlay format: an object keyed by tile layer, each value a FeatureCollection of the
+  overlay format: an object keyed by tile layer, each value with up to two plain GeoJSON
+  FeatureCollections, `added` and `removed` (either left out when empty). `added` holds the
   features that layer's style draws (one way per track in `railway_line_high`, the station
-  and platforms in the station layers) with `hides`, the ids of that layer's existing
-  features to remove. Under `railway_line_high` these are the existing tracks the proposal
-  replaces (by OSM way id); a crayon lists any other features it replaces, such as a
-  station, by tile layer (`hidesAlso`). Prints the minimum curve radius of each line.
+  and platforms in the station layers); `removed` the layer's existing features the
+  proposal takes away, each by its tile id as the Feature's `id`. Under `railway_line_high`
+  these are the existing tracks the proposal replaces (by OSM way id); a crayon lists any
+  other features it replaces, such as a station, by tile layer (`hidesAlso`). The map uses
+  only a removed feature's `id`; its properties and geometry are a snapshot of the existing
+  feature as the proposal was drawn against it (the OSM tags and geometry from
+  `osm_rail.json` where the id names a way or a stop position node there, else `null`), so
+  that a change to it since shows the proposal needs rebasing. Prints the minimum curve
+  radius of each line.
 - `test` (`Crayon/Test.lean`) is the smoke test: at every tie, end point on the OSM node
   (1 cm) and final slope equal to the way's (0.01°).
 

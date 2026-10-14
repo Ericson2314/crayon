@@ -130,13 +130,13 @@
               printf 'https://openrailwaymap.app/#view=${view}&overlay-base64=%s' "$packed" > $out
             '';
           perCrayonPackages = lib.concatMapAttrs perCrayon crayons;
-          # the combined overlay: the crayons' collections merged per tile layer, their features
-          # concatenated and the ids they hide joined (without repeats; `hides` left out when
-          # there are none)
+          # the combined overlay: the crayons' overlays merged per tile layer, their `added`
+          # features concatenated and their `removed` ones joined (without repeats, by `id`);
+          # either collection left out when empty
           combinedGeojson =
             pkgs.runCommand "${combined.name}.geojson" { nativeBuildInputs = [ pkgs.jq ]; }
               ''
-                jq -s 'reduce (.[] | to_entries[]) as $l ({}; .[$l.key].features += $l.value.features | .[$l.key].hides += ($l.value.hides // [])) | map_values({type: "FeatureCollection"} + (if .hides == [] then {} else {hides: (.hides | unique)} end) + {features})' \
+                jq -s 'def collection($k; $fs): if $fs == [] then {} else {($k): {type: "FeatureCollection", features: $fs}} end; reduce (.[] | to_entries[]) as $l ({}; .[$l.key].added += ($l.value.added.features // []) | .[$l.key].removed += ($l.value.removed.features // [])) | map_values(collection("added"; .added) + collection("removed"; .removed | unique_by(.id)))' \
                   ${lib.concatMapStringsSep " " (name: "${perCrayonPackages.${name}}") combined.crayons} > $out
               '';
         in

@@ -1,7 +1,8 @@
 import Crayon.Spec
 /-! Rendering the design as GeoJSON in OpenRailwayMap's overlay format: one way per track (with
 the ladder of tails into the existing tracks at Harold), the station and platforms, the kept
-stubs of hidden tie ways, the loose fix-ups, and `hides`. Writes lirr_reroute.geojson. -/
+stubs of hidden tie ways, the loose fix-ups, and the existing features removed. Writes
+lirr_reroute.geojson. -/
 namespace Crayon.Export
 open Crayon
 
@@ -628,6 +629,28 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced)
   IO.println s!"{station.name}: at chainage {fixed s 0} m of {station.on}; track shifts through it: {shifts.map fun (n, d) => s!"{n}: {shortest d 2}"}; {station.platforms.length} platforms, {station.transfer.length} transfer platforms"
   return out
 
+def osmTags (tags : List (String × String)) : J := .obj (tags.map fun (k, v) => (k, .str v))
+
+/-- an existing feature the overlay removes, by its id in the layer's tiles: a snapshot of it as
+the overlay was made against, so that a change to it since shows the overlay needs redoing. The
+map goes by the id alone. Its OSM tags and geometry are given where the id names an element of
+the OSM extract, the way of a track (`railway_line_high`) or a platform (`way-…`) or the node of
+a stop position; else (a station, a stop area, an element not in the extract) they are null. -/
+def removedFeature (osm : OsmData) (layer : String) (id : TileId) : Feature :=
+  let ofWay (w : Nat) := (osm.ways[w]?).map fun w =>
+    (osmTags w.tags, lineString (w.geometry.toList.map coordLL))
+  let ofNode (n : Nat) := (osm.nodes[n]?).map fun n =>
+    (osmTags n.tags, J.obj [("type", .str "Point"), ("coordinates", coordLL n.pos)])
+  let (idJ, snapshot) := match id with
+    | .num n => (J.nat n,
+        if layer == "railway_line_high" then ofWay n
+        else if layer == "standard_railway_stop_positions" then ofNode n
+        else none)
+    | .str s => (J.str s,
+        if s.startsWith "way-" then (s.drop 4).toNat?.bind ofWay else none)
+  let (props, geometry) := snapshot.getD (.null, .null)
+  (layer, J.obj [("type", .str "Feature"), ("id", idJ), ("properties", props), ("geometry", geometry)])
+
 def run (c : Crayon) : IO Unit := do
   let ctx ← Ctx.load c
   let as ← loadAlignments c.alignments (c.path "fit.json")
@@ -641,17 +664,17 @@ def run (c : Crayon) : IO Unit := do
   -- features, by tile layer
   let hides := c.replaced ctx.osm ctx.fr as
   let features := trackFeatures ctx as t ++ keptFeatures ctx as t hides ++ (← extraFeatures ctx as) ++ stations
-  let tileId : TileId → J := fun | .num n => J.nat n | .str s => .str s
-  let hidden : List (String × J) := hides.map (("railway_line_high", J.nat ·)) ++
-    c.hidesAlso.flatMap fun (layer, ids) => ids.map ((layer, tileId ·))
-  -- the overlay format: per tile layer, a collection of the features drawn as that layer and
-  -- the ids of the layer's existing features to hide (each left out when there are none)
+  let hidden : List Feature := hides.map (removedFeature ctx.osm "railway_line_high" <| .num ·) ++
+    c.hidesAlso.flatMap fun (layer, ids) => ids.map (removedFeature ctx.osm layer)
+  -- the overlay format: per tile layer, a collection of the features drawn as that layer
+  -- (`added`) and one of the layer's existing features it removes (`removed`), each left out
+  -- when empty
   let layers := (features.map (·.1) ++ hidden.map (·.1)).eraseDups
+  let collection (fs : List J) : J := J.obj [("type", .str "FeatureCollection"), ("features", .arr fs)]
   let overlay := J.obj <| layers.map fun layer =>
-    let fs := features.filterMap fun (l, f) => if l == layer then some f else none
-    let hs := hidden.filterMap fun (l, id) => if l == layer then some id else none
-    (layer, J.obj ([("type", .str "FeatureCollection")] ++
-      (if hs.isEmpty then [] else [("hides", .arr hs)]) ++ [("features", .arr fs)]))
+    let ofLayer (fs : List Feature) := fs.filterMap fun (l, f) => if l == layer then some f else none
+    let part (key : String) (fs : List J) := if fs.isEmpty then [] else [(key, collection fs)]
+    (layer, J.obj (part "added" (ofLayer features) ++ part "removed" (ofLayer hidden)))
   IO.FS.writeFile (c.path c.output) (overlay.renderPretty ++ "\n")
   let others := (c.hidesAlso.map (·.2.length)).foldl (· + ·) 0
   IO.println s!"{features.length} features written, {hides.length} existing ways and {others} other features hidden"
