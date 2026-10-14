@@ -398,19 +398,22 @@ def applyTails (ctx : Ctx) (as : Alignments) (t : Traced) : IO Traced := do
 def coord (fr : Frame) (p : XY) : J := let ll := fr.toLonLat p; J.arr [J.float ll.lon 8, J.float ll.lat 8]
 def coordLL (p : LonLat) : J := J.arr [J.float p.lon 8, J.float p.lat 8]
 
-/-- OpenRailwayMap overlay format: `layer` names the tile layer whose style draws the feature,
-the rest are the properties that style keys on. Drawn as built: the style's "proposed" is
-a dotted line. -/
+/-- the properties the `railway_line_high` style keys on, for a new track. Drawn as built: the
+style's "proposed" is a dotted line. -/
 def proposedTrack (level : Level) : List (String × J) :=
-  [("layer", .str "railway_line_high"), ("feature", .str "rail"), ("state", .str "present"),
+  [("feature", .str "rail"), ("state", .str "present"),
    ("usage", .str "main"), ("highspeed", .bool false), ("crayon", .str "track")] ++
   (match level with
    | .tunnel => [("tunnel", .bool true)]
    | .bridge => [("bridge", .bool true)]
    | .surface => [])
 
-def feature (props : List (String × J)) (geometry : J) : J :=
-  J.obj [("type", .str "Feature"), ("properties", .obj props), ("geometry", geometry)]
+/-- a GeoJSON feature, with the tile layer whose style draws it: OpenRailwayMap's overlay
+format groups the features by tile layer -/
+abbrev Feature := String × J
+
+def feature (layer : String) (props : List (String × J)) (geometry : J) : Feature :=
+  (layer, J.obj [("type", .str "Feature"), ("properties", .obj props), ("geometry", geometry)])
 
 def lineString (coords : List J) : J := J.obj [("type", .str "LineString"), ("coordinates", .arr coords)]
 def polygon (ring : List J) : J := J.obj [("type", .str "Polygon"), ("coordinates", .arr [.arr ring])]
@@ -440,16 +443,16 @@ def levelPieces (ctx : Ctx) (as : Alignments) (t : Traced) (name : String) (line
 def lineLength (l : Line) : Float :=
   (List.range (l.size - 1)).foldl (fun acc i => acc + dist l[i]! l[i + 1]!) f0
 
-def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List J :=
+def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
     acc ++ (levelPieces ctx as t name line).map fun (piece, level) =>
       -- the style's bridge layers cull short ways by `way_length` at low zoom, so every piece says how long it is
-      feature (proposedTrack level ++ [("alignment", .str name), ("track", J.nat n), ("way_length", J.float (lineLength piece) 1)])
+      feature "railway_line_high" (proposedTrack level ++ [("alignment", .str name), ("track", J.nat n), ("way_length", J.float (lineLength piece) 1)])
         (lineString ((thin piece).map (coord ctx.fr)))) []) []
 
 /-- a tie way that is hidden whole (it runs on into the replaced stretch) has its kept part
 redrawn: from the track's end point along the way away from the alignment -/
-def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (hides : List Nat) : List J := Id.run do
+def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (hides : List Nat) : List Feature := Id.run do
   let toXY := ctx.fr.toXY; let osm := ctx.osm
   let mut kept : List (String × Line) := []
   for (name, a) in as do
@@ -471,14 +474,14 @@ def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (hides : List Nat) :
                    else (wpts.extract 0 ((ahead.foldl max 0) + 1)).reverse
         kept := kept ++ [(s!"{name} track {n}: the existing track beyond the tie", #[p0] ++ seq)]
   return kept.zipIdx.map fun ((label, line), k) =>
-    feature [("layer", .str "railway_line_high"), ("feature", .str "rail"), ("state", .str "present"), ("usage", .str "main"),
+    feature "railway_line_high" [("feature", .str "rail"), ("state", .str "present"), ("usage", .str "main"),
              ("highspeed", .bool false), ("crayon", .str "kept"), ("track", .str s!"kept-{k + 1}"), ("name", .str label)]
       (lineString (line.toList.map (coord ctx.fr)))
 
 /-- loose fix-up pieces in the existing throat -/
-def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
+def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List Feature) := do
   let toXY := ctx.fr.toXY; let osm := ctx.osm
-  let mut out : List J := []
+  let mut out : List Feature := []
   for (ex, k) in ctx.c.extras.zipIdx do
     match ex with
     | .join name fromWay fromNode reverse after atNode toWay toNode =>
@@ -496,7 +499,7 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
           base := base.push ⟨bx + (bx - ax) / d * kk.toFloat * STEP, bY + (bY - ay) / d * kk.toFloat * STEP⟩
       | none => pure ()
       let line ← tail ctx as base toNode toWay 40.0 (if atNode || after.isSome then some 1 else none)
-      out := out ++ [feature (proposedTrack ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
+      out := out ++ [feature "railway_line_high" (proposedTrack ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
     | .along name ways between =>
       let mut chain := chainWays ctx ways
       match between with
@@ -505,12 +508,12 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List J) := do
         let j := argmin chain fun c => dist (toXY c) (toXY q)
         chain := if i <= j then chain.extract i (j + 1) else (chain.extract j (i + 1)).reverse
       | none => pure ()
-      out := out ++ [feature (proposedTrack ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
+      out := out ++ [feature "railway_line_high" (proposedTrack ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
   return out
 
 /-- a platform beside an existing way: `length` metres of it about the node nearest `centre`,
 offset to its `side` -/
-def transferPlatform (ctx : Ctx) (station : Station) (tp : TransferPlatform) : J :=
+def transferPlatform (ctx : Ctx) (station : Station) (tp : TransferPlatform) : Feature :=
   let toXY := ctx.fr.toXY; let coord := coord ctx.fr
   let g := densify ((chainWays ctx tp.ways).map toXY)
   let c := toXY tp.centre
@@ -521,7 +524,7 @@ def transferPlatform (ctx : Ctx) (station : Station) (tp : TransferPlatform) : J
   let sideSign := if tp.side == .left then f1 else -f1
   let e1 := sideSign * station.edgeGap; let e2 := sideSign * (station.edgeGap + tp.width)
   let ring := (offset pts e2).toList.map coord ++ (offset pts e1).reverse.toList.map coord
-  feature [("layer", .str "standard_railway_platforms"), ("feature", .str "platform"), ("state", .str "present"),
+  feature "standard_railway_platforms" [("feature", .str "platform"), ("state", .str "present"),
            ("crayon", .str "platform"), ("ref", .str tp.ref), ("name", .str s!"Platform {tp.ref}")]
     (polygon (ring ++ [ring.head!]))
 
@@ -571,7 +574,7 @@ def bufferConvex (hull : List XY) (r : Float) (step : Float := 10.0) : List XY :
 the convex hull of its platforms), and the stop area outline around it and the stations it is an
 interchange with (20 m around the convex hull of their areas, as the map draws a stop area group,
 taking the others' areas as 50 m around their positions) -/
-def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced) (station : Station) : IO (List J) := do
+def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced) (station : Station) : IO (List Feature) := do
   let toXY := ctx.fr.toXY; let coord := coord ctx.fr
   let ppts := ((t.traced.find? (·.1 == station.on)).map (·.2)).getD #[]
   let main := as.get ctx.c.main
@@ -582,7 +585,7 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced)
   let stationOffset (n : Nat) : Float := trackOffsetBase ctx as n main + stationShift shifts n
   let mut edges : List Float := []
   let mut platformPoints : List XY := []
-  let mut out : List J := []
+  let mut out : List Feature := []
   for pf in station.platforms do
     let gap := station.edgeGap
     let (lo, hi) := match pf.between, pf.outside with
@@ -601,7 +604,7 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced)
     edges := edges ++ [lo, hi]
     platformPoints := platformPoints ++ (offset seg hi).toList ++ (offset seg lo).toList
     let ring := (offset seg hi).toList.map coord ++ (offset seg lo).reverse.toList.map coord
-    out := out ++ [feature [("layer", .str "standard_railway_platforms"), ("feature", .str "platform"), ("state", .str "present"),
+    out := out ++ [feature "standard_railway_platforms" [("feature", .str "platform"), ("state", .str "present"),
                             ("crayon", .str "platform"), ("ref", .str pf.ref), ("name", .str s!"Platform {pf.ref}")]
                            (polygon (ring ++ [ring.head!]))]
   out := out ++ station.transfer.map (transferPlatform ctx station)
@@ -613,14 +616,14 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced)
   let ring := area.map coord
   let props : List (String × J) := [("feature", .str "station"), ("station", .str "train"), ("state", .str "present"), ("name", .str station.name),
                                     ("label", .str station.name), ("localized_name", .str station.name), ("station_size", .str "normal"), ("crayon", .str "station")]
-  out := out ++ [feature (props ++ [("layer", .str "standard_railway_grouped_stations")]) (polygon (ring ++ [ring.head!])),
-                 feature (props ++ [("layer", .str "standard_railway_text_stations")])
+  out := out ++ [feature "standard_railway_grouped_stations" props (polygon (ring ++ [ring.head!])),
+                 feature "standard_railway_text_stations" props
                    (J.obj [("type", .str "Point"), ("coordinates", coord ppts[i]!.xy)])]
   unless station.groupedWith.isEmpty do
     let others := station.groupedWith.flatMap fun p => circle (toXY p) 50.0
     let group := (bufferConvex (convexHull (area ++ others)) 20.0).map coord
-    out := out ++ [feature [("layer", .str "standard_railway_grouped_station_areas"),
-                            ("feature", .str "station_area_group"), ("crayon", .str "station")]
+    out := out ++ [feature "standard_railway_grouped_station_areas"
+                           [("feature", .str "station_area_group"), ("crayon", .str "station")]
                            (polygon (group ++ [group.head!]))]
   IO.println s!"{station.name}: at chainage {fixed s 0} m of {station.on}; track shifts through it: {shifts.map fun (n, d) => s!"{n}: {shortest d 2}"}; {station.platforms.length} platforms, {station.transfer.length} transfer platforms"
   return out
@@ -631,19 +634,25 @@ def run (c : Crayon) : IO Unit := do
   let shifts := allShifts ctx as
   let t ← traceAll ctx as shifts
   let t ← applyTails ctx as t
-  let mut stations : List J := []
+  let mut stations : List Feature := []
   for st in c.stations do stations := stations ++ (← stationFeatures ctx as shifts t st)
-  -- the existing tracks the proposal replaces, hidden under the overlay: `hides` lists the
-  -- features to hide per tile layer, and OpenRailwayMap lists tracks by OSM way id; then the
-  -- crayon's other hidden features
+  -- the existing tracks the proposal replaces, hidden under the overlay: OpenRailwayMap lists
+  -- tracks by OSM way id in the `railway_line_high` tile layer; then the crayon's other hidden
+  -- features, by tile layer
   let hides := c.replaced ctx.osm ctx.fr as
   let features := trackFeatures ctx as t ++ keptFeatures ctx as t hides ++ (← extraFeatures ctx as) ++ stations
   let tileId : TileId → J := fun | .num n => J.nat n | .str s => .str s
-  let hidden := ("railway_line_high", .arr (hides.map J.nat))
-    :: c.hidesAlso.map fun (layer, ids) => (layer, .arr (ids.map tileId))
-  let collection := J.obj [("type", .str "FeatureCollection"), ("hides", J.obj hidden),
-    ("features", .arr features)]
-  IO.FS.writeFile (c.path c.output) (collection.renderPretty ++ "\n")
+  let hidden : List (String × J) := hides.map (("railway_line_high", J.nat ·)) ++
+    c.hidesAlso.flatMap fun (layer, ids) => ids.map ((layer, tileId ·))
+  -- the overlay format: per tile layer, a collection of the features drawn as that layer and
+  -- the ids of the layer's existing features to hide (each left out when there are none)
+  let layers := (features.map (·.1) ++ hidden.map (·.1)).eraseDups
+  let overlay := J.obj <| layers.map fun layer =>
+    let fs := features.filterMap fun (l, f) => if l == layer then some f else none
+    let hs := hidden.filterMap fun (l, id) => if l == layer then some id else none
+    (layer, J.obj ([("type", .str "FeatureCollection")] ++
+      (if hs.isEmpty then [] else [("hides", .arr hs)]) ++ [("features", .arr fs)]))
+  IO.FS.writeFile (c.path c.output) (overlay.renderPretty ++ "\n")
   let others := (c.hidesAlso.map (·.2.length)).foldl (· + ·) 0
   IO.println s!"{features.length} features written, {hides.length} existing ways and {others} other features hidden"
 
