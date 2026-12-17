@@ -69,7 +69,11 @@ srcDir = "crayons/second-avenue-phase-3"
 [[lean_lib]]
 name = "SecondAvenuePhase4"
 srcDir = "crayons/second-avenue-phase-4"
+
+[[lean_lib]]
 name = "Ibx"
 srcDir = "crayons/ibx"
+
+[[lean_lib]]
 name = "IbxAstoria"
 srcDir = "crayons/ibx-astoria"
