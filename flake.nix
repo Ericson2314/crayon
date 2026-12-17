@@ -84,21 +84,25 @@
           output = "second_avenue_phase_2.geojson";
           view = "14.2/40.797/-73.938";
           group = "a-better-billion";
+          phase = 0;
         };
         crosstown-125th-street = {
           output = "crosstown_125th_street.geojson";
           view = "14.6/40.810/-73.948";
           group = "a-better-billion";
+          phase = 1;
         };
         second-avenue-phase-3 = {
           output = "second_avenue_phase_3.geojson";
           view = "13.6/40.744/-73.976";
           group = "a-better-billion";
+          phase = 3;
         };
         second-avenue-phase-4 = {
           output = "second_avenue_phase_4.geojson";
           view = "14.6/40.716/-73.998";
           group = "a-better-billion";
+          phase = 3;
         };
       };
 
