@@ -59,13 +59,19 @@
           output = "gcm_hoboken.geojson";
           view = "13.4/40.738/-74.005";
         };
+        queenslink = {
+          output = "queenslink.geojson";
+          view = "13.4/40.703/-73.851";
+        };
       };
 
-      # the through-running proposals together, as one overlay (`jackson-heights` is a
-      # separate idea, the tool's test case, and stays out)
+      # the through-running proposals together, as one overlay (`jackson-heights`, a
+      # separate idea and the tool's test case, and `queenslink`, not the Alliance's, stay out)
       combined = {
         name = "through-running";
-        crayons = lib.attrNames (lib.filterAttrs (name: _: name != "jackson-heights") crayons);
+        crayons = lib.attrNames (
+          lib.filterAttrs (name: _: !lib.elem name [ "jackson-heights" "queenslink" ]) crayons
+        );
         view = "11.2/40.71/-74.0";
       };
 

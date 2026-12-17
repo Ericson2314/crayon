@@ -1,0 +1,136 @@
+import Crayon.Spec
+/-! The proposal: QueensLink (thequeenslink.org), the M train extended from the Queens
+Boulevard Line down the abandoned LIRR Rockaway Beach Branch to the IND Rockaway Line, the
+first north–south subway through central Queens. From the Queens Boulevard local tracks east
+of 63rd Drive–Rego Park, a new two-tube tunnel under 67th Avenue (QueensLink's alignment, one
+block east of the MTA's 66th Avenue one, so the Forest Hills Little League fields stay) reaches
+the branch at Fleet Street and runs under it to Metropolitan Avenue; the tracks come out south
+of the station, cross the LIRR Lower Montauk Branch (the NYAR freight tracks) and Union
+Turnpike on a new bridge, run through Forest Park in the old cut, on the embankment through
+Woodhaven and on a new viaduct in place of the old one through Ozone Park, and join the
+Rockaway Line where the A trains come down from the Fulton Street Line at Liberty Avenue. Four
+stations: Metropolitan Avenue–Parkside, Jamaica Avenue–104th Street (the J and Z), Atlantic
+Avenue–Woodhaven (the LIRR Atlantic Branch below), Liberty Avenue–Rockaway Boulevard (the A).
+
+The route is laid out by tangent points on the branch's own straights (the start straight is
+the Rockaway Line's, which is the branch's to within 3 m as far as Jamaica Avenue), with the
+67th Avenue straight and the turn onto Queens Boulevard solved by the fit onto local track 2.
+Drawn from the south: it starts on the Rockaway Line's tracks 4 and 3 where they are still
+straight, south of the A's ramp up to the Fulton Street Line.
+
+Choices made without asking: side platforms, 600 ft (183 m), as the old branch had; the
+junction with the Queens Boulevard locals just east of 63rd Drive's platforms, the tunnels
+running beside the line's box and the north one passing under the express tracks; the A's
+connection at Liberty Avenue is left as it is (the plan rebuilds it as a flying junction). -/
+namespace QueensLink
+open Crayon
+
+def line : Alignment := {
+  heading := some 340   -- north up the branch from the Rockaway Line
+  tracks := 2
+  ties := {
+    start := [
+      (1, { way := 46892612, node := some ⟨-73.8385261, 40.6775368⟩ }),   -- the reference: Rockaway Line track 4, the last node before the A's ramp bends away
+      (2, { way := 60093055 })]                                            -- track 3 beside it
+    -- the tunnels come along Queens Boulevard beside the line's box, south of it, and each
+    -- tails onto its local track east of 63rd Drive's platforms: the south one onto track 2,
+    -- the north one under the express tracks onto track 1
+    «end» := [
+      (2, { way := 818901045, node := some ⟨-73.8605909, 40.7294256⟩, tail := true, offset := 8.16 }),   -- the reference: local track 2
+      (1, { way := 818901105, node := some ⟨-73.8605296, 40.7295172⟩, tail := true })]                  -- local track 1
+  }
+  elements := [
+    .tangent 2056.848,          -- up the branch: Liberty Avenue, Atlantic Avenue, Jamaica Avenue
+    .curve 1800 60 303.395,     -- left, onto the branch's line through Forest Park
+    .tangent 998.280,           -- through Forest Park
+    .curve (-900) 60 353.785,   -- right, onto the bridge over the Lower Montauk and Union Turnpike
+    .tangent 1011.052,          -- Metropolitan Avenue; into the tunnel
+    .curve (-300) 40 122.476,   -- right at Fleet Street, off the branch and under 67th Avenue
+    .tangent .fit,              -- under 67th Avenue (fit: length so the turn lands beside the locals)
+    .curve 160 40 .fit,         -- left under Queens Boulevard (fit: arc from the bearings)
+    .tangent .fit]              -- along Queens Boulevard to the tails (fit: length to the tie)
+  levels := [
+    (⟨-73.83946, 40.67928⟩, .bridge),    -- onto the viaduct past the A's ramp, over Liberty Avenue
+    (⟨-73.84490, 40.69050⟩, .surface),   -- the embankment north of Atlantic Avenue
+    (⟨-73.84632, 40.69350⟩, .bridge),    -- over Jamaica Avenue
+    (⟨-73.84755, 40.69600⟩, .surface),   -- the embankment and Forest Park's cut
+    (⟨-73.85566, 40.70620⟩, .bridge),    -- the new bridge over Union Turnpike and the Lower Montauk
+    (⟨-73.85684, 40.70810⟩, .surface),   -- the covered section
+    (⟨-73.85710, 40.71000⟩, .tunnel)]    -- the portal, south of Metropolitan Avenue
+}
+
+/-- two side platforms -/
+def sides : List Platform := [
+  { ref := "A", outside := some 1, width := 4.5 },
+  { ref := "B", outside := some 2, width := 4.5 }]
+
+def libertyAvenue : Station := {
+  name := "Liberty Avenue–Rockaway Boulevard"
+  on := "line"
+  near := ⟨-73.8407, 40.6822⟩   -- on the viaduct north of Liberty Avenue
+  length := 183
+  platforms := sides
+  edgeGap := 1.6
+  groupedWith := [⟨-73.8437863, 40.6804488⟩]   -- the A's Rockaway Boulevard, by a passage along Liberty Avenue
+}
+
+def atlanticAvenue : Station := {
+  name := "Atlantic Avenue–Woodhaven"
+  on := "line"
+  near := ⟨-73.8443, 40.6894⟩   -- over Atlantic Avenue, and the LIRR's closed Woodhaven station below
+  length := 183
+  platforms := sides
+  edgeGap := 1.6
+}
+
+def jamaicaAvenue : Station := {
+  name := "Jamaica Avenue–104th Street"
+  on := "line"
+  near := ⟨-73.8464, 40.6940⟩   -- south of Jamaica Avenue, so the platforms end before the curve
+  length := 183
+  platforms := sides
+  edgeGap := 1.6
+  groupedWith := [⟨-73.8442743, 40.6951942⟩]   -- the J's 104th Street
+}
+
+def metropolitanAvenue : Station := {
+  name := "Metropolitan Avenue–Parkside"
+  on := "line"
+  near := ⟨-73.8573, 40.7115⟩   -- under Metropolitan Avenue
+  length := 183
+  platforms := sides
+  edgeGap := 1.6
+}
+
+def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat :=
+  -- the branch from the Rockaway Line to Fleet Street, rebuilt: the four-track viaduct through
+  -- Ozone Park and the two tracks north of Atlantic Avenue. North of Fleet Street the line is in
+  -- tunnel under 67th Avenue, and the branch there (Rego Park Gardens in the plan) stays.
+  [291268497, 291504347,                                                -- south of Liberty Avenue
+   291408296, 564150298, 291408295, 291408318,                          -- the viaduct, over Liberty Avenue
+   291408305, 291408329, 675190153, 675190155, 675190157, 675190154, 675190152, 675190151,
+   675190156, 291408330, 291408308, 675190150,
+   291408323, 291408326, 291408298, 291408309, 291408320, 291408306, 291408307, 291408299,
+   291408332, 291408327, 291408301, 291408331, 291408293, 291408322, 291408317, 291408304,
+   291408316, 1381847205, 1381847204, 291408325, 291408321, 1145467803,  -- to 97th Avenue
+   1381847203, 1145467802, 291408312, 291408311, 291504345, 291504349,   -- over Atlantic Avenue
+   291657880, 1239737150, 295768252, 291509566, 291509565,               -- over Jamaica Avenue
+   1315642951, 1315642950, 1315642952, 1315642953, 1315642949,          -- Forest Park
+   1315641492, 1315641491,                                              -- Union Turnpike
+   291710333, 291710326, 291710332, 291710328, 291710325,               -- Metropolitan Avenue
+   291710327, 291710331, 291710336, 291710329, 291710337, 291710330]    -- to Fleet Street
+
+def crayon : Crayon := {
+  dir := "crayons/queenslink"
+  output := "queenslink.geojson"
+  alignments := [("line", line)]
+  main := "line"
+  stations := [libertyAvenue, atlanticAvenue, jamaicaAvenue, metropolitanAvenue]
+  trackSpacing := 4.08   -- Rockaway Line tracks 3 and 4 at the tie, as mapped
+  origin := ⟨-73.8385261, 40.6775368⟩   -- the start tie node
+  view := "13.4/40.703/-73.851"
+  level := .surface
+  replaced
+}
+
+end QueensLink

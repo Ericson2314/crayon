@@ -45,3 +45,7 @@ srcDir = "crayons/gct-staten-island"
 [[lean_lib]]
 name = "GcmHoboken"
 srcDir = "crayons/gcm-hoboken"
+
+[[lean_lib]]
+name = "QueensLink"
+srcDir = "crayons/queenslink"
