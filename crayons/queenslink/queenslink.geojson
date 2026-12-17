@@ -15334,6 +15334,470 @@
        ]
       ]
      }
+    },
+    {
+     "type": "Feature",
+     "id": 95536909,
+     "properties": {
+      "bridge": "yes",
+      "electrified": "rail",
+      "frequency": "0",
+      "gauge": "1435",
+      "layer": "1",
+      "maxspeed": "20 mph",
+      "name": "IND Rockaway Line",
+      "operator": "New York City Transit Authority",
+      "operator:wikidata": "Q1325591",
+      "railway": "subway",
+      "railway:preferred_direction": "forward",
+      "railway:track_ref": "3",
+      "railway:track_ref:signals": "F3",
+      "voltage": "625"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.8416621,
+        40.6808176
+       ],
+       [
+        -73.8414813,
+        40.6808469
+       ],
+       [
+        -73.8414053,
+        40.680855
+       ],
+       [
+        -73.8413468,
+        40.6808591
+       ],
+       [
+        -73.8412584,
+        40.680862
+       ],
+       [
+        -73.8411506,
+        40.6808601
+       ],
+       [
+        -73.8410282,
+        40.6808479
+       ],
+       [
+        -73.8409092,
+        40.6808272
+       ],
+       [
+        -73.8407589,
+        40.6807888
+       ],
+       [
+        -73.8406052,
+        40.6807283
+       ],
+       [
+        -73.8404956,
+        40.6806687
+       ],
+       [
+        -73.840364,
+        40.6805778
+       ],
+       [
+        -73.8402611,
+        40.680482
+       ],
+       [
+        -73.8401714,
+        40.6803797
+       ],
+       [
+        -73.8400745,
+        40.6802393
+       ],
+       [
+        -73.839896,
+        40.679928
+       ],
+       [
+        -73.8396905,
+        40.6795837
+       ],
+       [
+        -73.839505,
+        40.679267
+       ],
+       [
+        -73.8393402,
+        40.6789884
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "id": 46340644,
+     "properties": {
+      "bridge": "yes",
+      "electrified": "rail",
+      "frequency": "0",
+      "gauge": "1435",
+      "layer": "1",
+      "maxspeed": "20 mph",
+      "name": "IND Rockaway Line",
+      "operator": "New York City Transit Authority",
+      "operator:wikidata": "Q1325591",
+      "railway": "subway",
+      "railway:preferred_direction": "forward",
+      "railway:track_ref": "4",
+      "railway:track_ref:signals": "F4",
+      "voltage": "625"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.8393108,
+        40.6790261
+       ],
+       [
+        -73.8399293,
+        40.6800768
+       ],
+       [
+        -73.8400399,
+        40.6802619
+       ],
+       [
+        -73.8401489,
+        40.6804235
+       ],
+       [
+        -73.8401987,
+        40.680483
+       ],
+       [
+        -73.8402531,
+        40.6805401
+       ],
+       [
+        -73.8403059,
+        40.6805875
+       ],
+       [
+        -73.8403639,
+        40.6806319
+       ],
+       [
+        -73.8404216,
+        40.6806717
+       ],
+       [
+        -73.8404838,
+        40.6807094
+       ],
+       [
+        -73.8405911,
+        40.6807635
+       ],
+       [
+        -73.840659,
+        40.6807924
+       ],
+       [
+        -73.8407259,
+        40.6808169
+       ],
+       [
+        -73.8408015,
+        40.6808415
+       ],
+       [
+        -73.8408796,
+        40.680862
+       ],
+       [
+        -73.8409998,
+        40.6808838
+       ],
+       [
+        -73.8410727,
+        40.6808934
+       ],
+       [
+        -73.8411446,
+        40.6808982
+       ],
+       [
+        -73.8412112,
+        40.680901
+       ],
+       [
+        -73.8412774,
+        40.6809001
+       ],
+       [
+        -73.8413493,
+        40.6808972
+       ],
+       [
+        -73.8414209,
+        40.6808911
+       ],
+       [
+        -73.8415186,
+        40.6808794
+       ],
+       [
+        -73.8415748,
+        40.6808695
+       ],
+       [
+        -73.8415819,
+        40.6808683
+       ],
+       [
+        -73.8416727,
+        40.6808523
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "id": 813014285,
+     "properties": {
+      "bridge": "yes",
+      "electrified": "rail",
+      "frequency": "0",
+      "gauge": "1435",
+      "layer": "2",
+      "level": "2",
+      "maxspeed": "20 mph",
+      "name": "IND Rockaway Line",
+      "operator": "New York City Transit Authority",
+      "operator:wikidata": "Q1325591",
+      "railway": "subway",
+      "railway:preferred_direction": "forward",
+      "railway:track_ref": "3",
+      "railway:track_ref:signals": "F3",
+      "voltage": "625"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.842004,
+        40.680754
+       ],
+       [
+        -73.8419555,
+        40.6807632
+       ],
+       [
+        -73.8418557,
+        40.6807817
+       ],
+       [
+        -73.8416621,
+        40.6808176
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "id": 813014286,
+     "properties": {
+      "bridge": "yes",
+      "electrified": "rail",
+      "frequency": "0",
+      "gauge": "1435",
+      "layer": "2",
+      "level": "2",
+      "maxspeed": "20 mph",
+      "name": "IND Rockaway Line",
+      "operator": "New York City Transit Authority",
+      "operator:wikidata": "Q1325591",
+      "railway": "subway",
+      "railway:preferred_direction": "forward",
+      "railway:track_ref": "4",
+      "railway:track_ref:signals": "F4",
+      "voltage": "625"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.8416727,
+        40.6808523
+       ],
+       [
+        -73.8418237,
+        40.6808243
+       ],
+       [
+        -73.8419529,
+        40.6808004
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "id": 360576294,
+     "properties": {
+      "bridge": "yes",
+      "electrified": "rail",
+      "frequency": "0",
+      "gauge": "1435",
+      "layer": "2",
+      "level": "2",
+      "maxspeed": "20 mph",
+      "name": "IND Rockaway Line",
+      "operator": "New York City Transit Authority",
+      "operator:wikidata": "Q1325591",
+      "railway": "subway",
+      "railway:preferred_direction": "forward",
+      "service": "crossover",
+      "voltage": "625"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.8419529,
+        40.6808004
+       ],
+       [
+        -73.8421058,
+        40.6807794
+       ],
+       [
+        -73.8422137,
+        40.6807666
+       ],
+       [
+        -73.8423256,
+        40.6807584
+       ],
+       [
+        -73.842509,
+        40.6807322
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "id": 426287754,
+     "properties": {
+      "bridge": "yes",
+      "electrified": "rail",
+      "frequency": "0",
+      "gauge": "1435",
+      "layer": "2",
+      "level": "2",
+      "maxspeed": "20 mph",
+      "name": "IND Fulton Street Line",
+      "operator": "New York City Transit Authority",
+      "operator:wikidata": "Q1325591",
+      "railway": "subway",
+      "railway:preferred_direction": "forward",
+      "railway:track_ref": "4",
+      "railway:track_ref:signals": "F4",
+      "service": "siding",
+      "voltage": "625"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.8419529,
+        40.6808004
+       ],
+       [
+        -73.8425391,
+        40.6806898
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "id": 426287755,
+     "properties": {
+      "bridge": "yes",
+      "electrified": "rail",
+      "frequency": "0",
+      "gauge": "1435",
+      "layer": "2",
+      "level": "2",
+      "maxspeed": "20 mph",
+      "name": "IND Fulton Street Line",
+      "operator": "New York City Transit Authority",
+      "operator:wikidata": "Q1325591",
+      "railway": "subway",
+      "railway:preferred_direction": "forward",
+      "railway:track_ref": "3",
+      "railway:track_ref:signals": "F3",
+      "voltage": "625"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.8425631,
+        40.6806466
+       ],
+       [
+        -73.842004,
+        40.680754
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "id": 360576296,
+     "properties": {
+      "bridge": "yes",
+      "electrified": "rail",
+      "frequency": "0",
+      "gauge": "1435",
+      "layer": "2",
+      "level": "2",
+      "maxspeed": "20 mph",
+      "operator": "New York City Transit Authority",
+      "operator:wikidata": "Q1325591",
+      "railway": "subway",
+      "railway:preferred_direction": "forward",
+      "service": "siding",
+      "voltage": "625"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.8425391,
+        40.6806898
+       ],
+       [
+        -73.8423321,
+        40.6807163
+       ],
+       [
+        -73.8421588,
+        40.6807333
+       ],
+       [
+        -73.842004,
+        40.680754
+       ]
+      ]
+     }
     }
    ]
   }

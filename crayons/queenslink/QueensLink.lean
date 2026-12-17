@@ -20,8 +20,11 @@ straight, south of the A's ramp up to the Fulton Street Line.
 
 Choices made without asking: side platforms, 600 ft (183 m), as the old branch had; the
 junction with the Queens Boulevard locals just east of 63rd Drive's platforms, the tunnels
-running beside the line's box and the north one passing under the express tracks; the A's
-connection at Liberty Avenue is left as it is (the plan rebuilds it as a flying junction). -/
+running beside the line's box and the north one passing under the express tracks.
+
+The M takes all the Rockaway service, to Far Rockaway and Rockaway Park (the plan leaves the
+split open; the Rockaway Park shuttle goes either way), so the A's connection down from the
+Fulton Street Line at Liberty Avenue goes and the A runs to Lefferts Boulevard only. -/
 namespace QueensLink
 open Crayon
 
@@ -118,7 +121,11 @@ def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat :=
    1315642951, 1315642950, 1315642952, 1315642953, 1315642949,          -- Forest Park
    1315641492, 1315641491,                                              -- Union Turnpike
    291710333, 291710326, 291710332, 291710328, 291710325,               -- Metropolitan Avenue
-   291710327, 291710331, 291710336, 291710329, 291710337, 291710330]    -- to Fleet Street
+   291710327, 291710331, 291710336, 291710329, 291710337, 291710330,    -- to Fleet Street
+   -- the A's connection between the Fulton Street Line and the Rockaway Line: the M takes all
+   -- the Rockaway service and the A runs to Lefferts Boulevard only
+   95536909, 46340644,                                                  -- the ramp, Rockaway Line 3 and 4
+   813014285, 813014286, 360576294, 426287754, 426287755, 360576296]    -- its switches on the el
 
 def crayon : Crayon := {
   dir := "crayons/queenslink"

@@ -86,4 +86,5 @@ and its GeoJSON. New crayons are added to `lakefile.toml`, `Main.lean` and `flak
 - `queenslink` – (not the Alliance's; not in the combined overlay) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
   abandoned Rockaway Beach Branch (Metropolitan Avenue, Jamaica Avenue, Atlantic Avenue,
-  Liberty Avenue) onto the IND Rockaway Line south of the A's Liberty Avenue ramp.
+  Liberty Avenue) onto the IND Rockaway Line, taking all the Rockaway service; the A's
+  connection down from Liberty Avenue goes, and the A runs to Lefferts Boulevard only.
