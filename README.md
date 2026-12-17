@@ -120,3 +120,12 @@ plan's own lines, from the ArcGIS layers behind its story map (`tools/abb.py`), 
   Boulevard, elevated along 19th Avenue to LaGuardia's Terminals A, B and C.
 - `flushing-extension` – (in `a-better-billion`) the 7 on from its tail tracks past
   Flushing–Main Street, under Roosevelt Avenue to 149th Street and 162nd Street.
+- `southeast-queens` – (in `a-better-billion`) the Southeast Line: the E off the Archer
+  Avenue line's tail tracks onto the LIRR Atlantic Branch's right of way to Springfield
+  Boulevard, with a third track on the Montauk Branch for the LIRR trains that leave it.
+- `pelham-extension` – (in `a-better-billion`) the 6 on from Pelham Bay Park, elevated, over
+  the Northeast Corridor at Erskine Place to Bartow Avenue in Co-op City.
+- `hillside-avenue` – (in `a-better-billion`) the F on from the tail tracks east of Jamaica–179th
+  Street, under Hillside Avenue to Springfield Boulevard–Queens Village.
+- `cross-bronx-express` – (in `a-better-billion`) a new line across the north Bronx, in
+  tunnel from Broadway at Marble Hill along Fordham Road and Pelham Parkway to Co-op City South.
