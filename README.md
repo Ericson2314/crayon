@@ -98,3 +98,11 @@ plan's own lines, from the ArcGIS layers behind its story map (`tools/abb.py`), 
   connection down from Liberty Avenue goes, and the A runs to Lefferts Boulevard only.
 - `utica-avenue` – (in `a-better-billion`) the 5 train off the Eastern Parkway Line's
   express level west of Utica Avenue, under Utica Avenue to Kings Plaza.
+- `second-avenue-phase-2` – (in `a-better-billion`) the Q on from the tail tracks north of
+  96th Street, up Second Avenue and west under 125th Street to Lexington and Park Avenues.
+- `crosstown-125th-street` – (in `a-better-billion`) the Q on from Phase 2's tail tracks
+  under 125th Street to Broadway.
+- `second-avenue-phase-3` – (in `a-better-billion`) south from the 63rd Street lines under
+  Second Avenue to Houston Street, with a connection from the IND 63rd Street Line.
+- `second-avenue-phase-4` – (in `a-better-billion`) on from Houston Street under Chrystie
+  Street and the Bowery onto the Nassau Street Line south of Chambers Street.

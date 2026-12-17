@@ -82,7 +82,10 @@ def main(spec):
         towards = bearing(toXY(node), toXY(guide[min(len(guide) - 1, 1)]))
         if abs(turn(brg, towards)) > 90: brg = (brg + 180) % 360
         # the segment ahead of the node in our direction (as the fitter takes it)
-        ahead = (g[i], g[i + 1]) if (i + 1 < len(g) and abs(turn(bearing(toXY(g[i]), toXY(g[i + 1])), brg)) < 90) else ((g[i], g[i - 1]) if i > 0 else (g[i], g[i + 1]))
+        # (at the way's end node, leaving off its end: the last segment, continued)
+        ahead = (g[i], g[i + 1]) if (i + 1 < len(g) and abs(turn(bearing(toXY(g[i]), toXY(g[i + 1])), brg)) < 90) else \
+            ((g[i], g[i - 1]) if i > 0 and abs(turn(bearing(toXY(g[i]), toXY(g[i - 1])), brg)) < 90 else
+             ((g[i - 1], g[i]) if i > 0 else (g[i], g[i + 1])))
         brg = bearing(toXY(ahead[0]), toXY(ahead[1]))
         d = offsets[st.get("track", 1) - 1]; u = unit(brg)
         n = toXY(node)
