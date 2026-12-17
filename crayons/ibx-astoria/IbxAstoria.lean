@@ -6,7 +6,7 @@ and the New York Connecting Railroad's corridor to Astoria, then west to the N a
 Boulevard.
 
 It continues `ibx`, which is itself a proposal, so it starts free where that crayon ends, on its
-bearing. Laid out by `tools/plan.py` like the IBX, along the freight track (the Fremont
+bearing. Laid out by `crayon plan` like the IBX, along the freight track (the Fremont
 Secondary, then the westernmost Connecting Railroad track) shifted 7 m to its left, west of it,
 so the line stays on the IBX's side of the Fremont Secondary; then one curve west off the
 corridor and a straight to 31st Street. Within 10 m of that line. The Hell Gate line (Amtrak's

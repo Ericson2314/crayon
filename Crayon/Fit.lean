@@ -1,4 +1,5 @@
 import Crayon.Spec
+import Crayon.Way
 /-! Fit the free numbers of the design so that its ties hold: at each tie, our reference track
 runs along the named OSM way and ends exactly on its node.
 
@@ -44,23 +45,9 @@ def traceA (fr : Frame) (a : RAlignment) (els : Array Element) : Array Pt := tra
 
 -- --- ways ---
 
-/-- bearing of the way segment our tangent overlaps at `node`: for a start tie the segment we
-leave along, for an end tie the segment we arrive along (the way may kink at the node);
-oriented within 90° of travelBearing -/
+/-- the tie way's direction at `node` (`OsmData.wayDirection`) -/
 def wayDirectionAt (ctx : Ctx) (way : Nat) (node : LonLat) (travelBearing : Float) (atStart : Bool) : Float :=
-  let osm := ctx.osm; let segmentBearing := ctx.fr.segmentBearing
-  let pts := osm.wayNodes way; let i := osm.nodeIndex way node
-  let brg := if i + 1 < pts.size then segmentBearing pts[i]! pts[i + 1]! else segmentBearing pts[i - 1]! pts[i]!
-  let forward := Float.abs (turnBetween brg travelBearing) <= deg90   -- does the way run our way?
-  -- our tangent overlaps the segment behind the node (end tie) or ahead of it (start tie),
-  -- "behind/ahead" in our travel direction
-  let useNext := atStart == forward
-  let (a, b) :=
-    if useNext && i + 1 < pts.size then (pts[i]!, pts[i + 1]!)
-    else if !useNext && i > 0 then (pts[i - 1]!, pts[i]!)
-    else if i + 1 < pts.size then (pts[i]!, pts[i + 1]!) else (pts[i - 1]!, pts[i]!)
-  let brg := segmentBearing a b
-  if Float.abs (turnBetween brg travelBearing) <= deg90 then brg else fmod (brg + deg180) deg360
+  ctx.osm.wayDirection ctx.fr way node travelBearing atStart
 
 /-- the tie's track that carries a node -/
 def reference (ties : List (Nat × Tie)) : Nat × Tie :=

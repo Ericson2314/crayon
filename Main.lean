@@ -1,6 +1,8 @@
 import Crayon.Fit
 import Crayon.Export
 import Crayon.Test
+import Crayon.Plan
+import Crayon.Fetch
 import JacksonHeights
 import EmpireConnection
 import PennGrandCentral
@@ -26,7 +28,9 @@ import PelhamExtension
 import CrossBronxExpress
 import SoutheastQueens
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
-repository root (the crayon's files are under its `dir`). -/
+repository root (the crayon's files are under its `dir`). And the tools for drawing a new one:
+`crayon plan <spec.json>` (`Crayon.Plan`), `crayon fetch-osm ...` and `crayon abb ...`
+(`Crayon.Fetch`). -/
 
 /-- every crayon, by name -/
 def crayons : List (String × Crayon.Crayon) := [
@@ -56,10 +60,13 @@ def crayons : List (String × Crayon.Crayon) := [
   ("southeast-queens", SoutheastQueens.crayon)]
 
 def usage : String :=
-  s!"usage: crayon <name> fit|export|test\n  names: {", ".intercalate (crayons.map (·.1))}"
+  s!"usage: crayon <name> fit|export|test\n       crayon plan <spec.json>\n       crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]\n       crayon abb fetch|lines|guide|stations ...\n  names: {", ".intercalate (crayons.map (·.1))}"
 
 def main (args : List String) : IO UInt32 := do
   match args with
+  | ["plan", spec] => Crayon.Plan.run spec; return 0
+  | "fetch-osm" :: rest => Crayon.Fetch.fetchOsm rest; return 0
+  | "abb" :: rest => Crayon.Fetch.abb rest; return 0
   | [name, step] =>
     match crayons.find? (·.1 == name) with
     | none => IO.eprintln s!"no crayon {name}\n{usage}"; return 2

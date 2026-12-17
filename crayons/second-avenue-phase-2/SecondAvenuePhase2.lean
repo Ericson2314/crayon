@@ -7,7 +7,7 @@ west under 125th Street to a terminal at Lexington and Park Avenues (the Metro-N
 It carries on from the end of the existing tail tracks north of 96th Street (built in the
 1970s, in OSM up to 105th Street), straight up Second Avenue, turns west at 125th Street on
 a tight curve, as the MTA's design does, and runs under 125th Street past the station to tail
-tracks under Park Avenue. Laid out by `tools/plan.py` along Second Avenue and 125th Street;
+tracks under Park Avenue. Laid out by `crayon plan` along Second Avenue and 125th Street;
 the plan's drawn line swings east and loops back at the turn, which real track cannot, so the
 corner is the streets' own. The stations are the plan's.
 

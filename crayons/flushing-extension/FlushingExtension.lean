@@ -5,7 +5,7 @@ by Northern Boulevard, with stations at 149th Street and 162nd Street.
 
 It carries the 7's two outer tail tracks east of Main Street (tracks 1 and 2) straight on
 through their bumpers, under Roosevelt Avenue to 149th Street, then bends right along the
-plan's line to a terminal at 162nd Street. Laid out by `tools/plan.py` along the plan's line
+plan's line to a terminal at 162nd Street. Laid out by `crayon plan` along the plan's line
 (within 15 m of it); the stations are the plan's.
 
 Choices made without asking: side platforms of 172 m (an 11-car train of 51-ft cars, the

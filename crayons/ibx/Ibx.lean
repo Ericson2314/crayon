@@ -6,7 +6,7 @@ Avenue in Jackson Heights, nineteen stations, crossing or meeting most of the su
 passes. The freight tracks stay; the IBX runs on its own two tracks beside them, in the Bay
 Ridge Branch's open cut and on the Fremont Secondary's embankments.
 
-Laid out by `tools/plan.py` along the freight track itself (the route through the OSM tracks
+Laid out by `crayon plan` along the freight track itself (the route through the OSM tracks
 nearest the plan's line, smoothed over about 120 m) shifted 6 m to its left, west and north of
 it, where the corridor's old second track or open ground mostly is; within 8 m of that line.
 From Brooklyn Army Terminal, a station on a short spur north from the 65th Street Yard

@@ -4,7 +4,7 @@ the F from Jamaica–179th Street east under Hillside Avenue through Hollis and 
 Springfield Boulevard in Queens Village.
 
 It carries on from the end of the tail tracks east of 179th Street, in tunnel, and runs under
-Hillside Avenue to a terminal at Springfield Boulevard. Laid out by `tools/plan.py` along a
+Hillside Avenue to a terminal at Springfield Boulevard. Laid out by `crayon plan` along a
 guide of straights through the plan's four stations (within 2 m of them), which keeps the
 platforms off the curves; the plan's own line follows the avenue's bends and strays up to 20 m
 from this one, still under the avenue.

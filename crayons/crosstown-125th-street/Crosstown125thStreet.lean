@@ -7,7 +7,7 @@ and 3) and St. Nicholas Avenue (the A, B, C and D).
 It starts where `second-avenue-phase-2`'s tail tracks end under Park Avenue, on their line
 (Phase 2 is a proposal, not in OSM, so the start is free: a point and a bearing), runs
 straight under 125th Street to Morningside Avenue, bends right with the street and runs
-under it to a terminal at Broadway. Laid out by `tools/plan.py` along the plan's line; the
+under it to a terminal at Broadway. Laid out by `crayon plan` along the plan's line; the
 stations are the plan's.
 
 Choices made without asking: side platforms of 183 m (600 ft); a curve of 250 m radius at

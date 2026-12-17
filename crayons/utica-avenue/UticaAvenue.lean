@@ -6,7 +6,7 @@ It leaves the IRT Eastern Parkway Line's express tracks (3 and 4, the lower leve
 lower level begins west of Utica Avenue, curves south under the west end of the station onto
 Utica Avenue, and runs under it to a terminal at Avenue U by Kings Plaza. The plan's drawn line
 turns south inside the station; real track cannot, so the junction is moved west, where the
-express level starts. Laid out by `tools/plan.py` along the plan's line (within 9 m of it); the
+express level starts. Laid out by `crayon plan` along the plan's line (within 9 m of it); the
 stations are the plan's.
 
 Choices made without asking: side platforms of 183 m (600 ft); 150 m of tail track past

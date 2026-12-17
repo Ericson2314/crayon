@@ -9,7 +9,7 @@ It starts where `second-avenue-phase-3`'s tracks end south of Houston Street, on
 Chrystie Street, runs under it past Grand Street, bends right under the Bowery to Chatham
 Square and right again towards Chambers Street, and turns left onto the Nassau Street Line's
 tracks where they come out of Chambers Street station; the last straight and curve are solved
-by the fit onto them. Laid out by `tools/plan.py` on a simplified copy of the plan's line
+by the fit onto them. Laid out by `crayon plan` on a simplified copy of the plan's line
 (its wiggles round Chatham Square taken out).
 
 Choices made without asking: side platforms of 183 m (600 ft); curves of 300 m radius round

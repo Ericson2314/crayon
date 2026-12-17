@@ -6,7 +6,7 @@ Bartow Avenue.
 
 It carries on along the tail tracks past Pelham Bay Park, on the line's viaduct, turns north
 beside the Hutchinson River Parkway, crosses the Northeast Corridor at Erskine Place and runs
-north-west through Co-op City to a terminal at Bartow Avenue. Laid out by `tools/plan.py`
+north-west through Co-op City to a terminal at Bartow Avenue. Laid out by `crayon plan`
 along a guide of straights through the plan's two stations: the turn north is taken a little
 later and wider than the plan's line (up to 30 m east of it), so that Erskine Place's
 platforms are off the curve.

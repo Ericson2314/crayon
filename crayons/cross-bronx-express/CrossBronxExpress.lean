@@ -11,7 +11,7 @@ the Bronx Zoo to Southern Boulevard, along Pelham Parkway (the 2 at White Plains
 at Williamsbridge Road) to Eastchester Road, and north-east beside the Northeast Corridor to
 Co-op City South, the station of Metro-North's Penn Station Access there.
 
-Laid out by `tools/plan.py` along a guide of straights through the plan's stations. The plan's
+Laid out by `crayon plan` along a guide of straights through the plan's stations. The plan's
 line follows the streets' bends; this one keeps to straights between the stations and strays
 up to 50 m from it (under Pelham Parkway's wide median, where Neill Avenue's station is 50 m
 south of the plan's point). The plan has no station on the curves, but Fordham Road's jog

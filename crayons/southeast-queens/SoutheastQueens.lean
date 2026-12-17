@@ -14,12 +14,12 @@ Branch instead, on a new third track beside it. Drawn as one crayon with two ali
   E's) east of Jamaica Center, out of the tunnel onto the Atlantic Branch's embankment, and
   down it to a terminal at Springfield Boulevard. Stations 109th Avenue, Linden Boulevard,
   Baisley Boulevard, Locust Manor (the LIRR's, rebuilt) and Springfield Boulevard, all within
-  8 m of the plan's points. Laid out by `tools/plan.py` along a guide of straights through
+  8 m of the plan's points. Laid out by `crayon plan` along a guide of straights through
   them.
 - `third`, the LIRR: a third track on the west side of the Montauk Branch, from a switch off
   its eastbound track where it leaves the Main Line at Hall, around the curve over the Hillside
   yard leads, beside the branch through St. Albans, onto the Atlantic Branch's north track
-  east of the junction. Laid out by `tools/plan.py` along the branch's westernmost track
+  east of the junction. Laid out by `crayon plan` along the branch's westernmost track
   offset 4.5 m (`osm_rail.json`'s ways, not the plan's drawn line, which is that track to
   within a few metres), the last curve and straight fitted onto the tie.
 

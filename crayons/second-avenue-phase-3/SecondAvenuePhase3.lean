@@ -9,7 +9,7 @@ Street Line at 63rd Street (the bellmouth built for it), and runs dead straight 
 Avenue to Houston Street; the plan's line is within 2 m of it all the way. A connection, as
 the plan draws it, brings the IND 63rd Street Line (the F's tunnel from Queens) onto it: it
 leaves the line's tracks east of Second Avenue, turns south on a tight curve under 62nd
-Street and joins the trunk at 60th Street. Both laid out by `tools/plan.py`; the stations are
+Street and joins the trunk at 60th Street. Both laid out by `crayon plan`; the stations are
 the plan's.
 
 Choices made without asking: side platforms of 183 m (600 ft); the connection's curve at 150

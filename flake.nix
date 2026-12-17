@@ -297,6 +297,8 @@
           packages = [
             pkgs.lean4
             pkgs.jq
+            # `crayon fetch-osm` and `crayon abb` fetch with it
+            pkgs.curl
           ];
         };
       });

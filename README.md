@@ -30,6 +30,13 @@ runs one step on one crayon, from the repository root:
 - `test` (`Crayon/Test.lean`) is the smoke test: at every tie, end point on the OSM node
   (1 cm) and final slope equal to the way's (0.01°).
 
+And for drawing a new crayon: `crayon plan <spec.json>` (`Crayon/Plan.lean`) lays out an
+alignment's tangents and curves along a guide line (such as a proposal's drawn line) from a
+start tie, the same start the fit takes, and prints them for the design module; `crayon
+fetch-osm` (`Crayon/Fetch.lean`) fetches a crayon's OSM extract from Overpass; `crayon abb`
+reads A Better Billion's lines and stations. The fetching is done with `curl`, which `nix
+develop` provides.
+
 `Crayon/Design.lean` defines what a design is made of, `Spec.lean` what a crayon is
 (design, station, extras, track spacing, metre-frame origin, the tracks it removes);
 `Geometry.lean` traces alignments (Euler spirals, integrated by curvature), `Frame.lean`
@@ -88,8 +95,8 @@ over forty years, transitcosts.com/a-better-billion.html), with QueensLink one o
 `a-better-billion` overlay (`nix build .#a-better-billion`), and by phase, each with the earlier
 phases (`.#a-better-billion-ongoing`, the MTA projects it builds on, and `.#a-better-billion-1`
 to `-4`, its decades; their outputs are kept on the `overlays` branch, to link to). Its crayons are laid out along the
-plan's own lines, from the ArcGIS layers behind its story map (`tools/abb.py`), by
-`tools/plan.py`; `tools/fetch-osm.py` fetches a crayon's OSM extract.
+plan's own lines, from the ArcGIS layers behind its story map (`crayon abb`), by
+`crayon plan`; `crayon fetch-osm` fetches a crayon's OSM extract.
 
 On a local OpenRailwayMap with overlays (the `nix+overlay` deploy), through a temporary
 Cloudflare tunnel, so these links will stop working (replace the host for another instance):
