@@ -41,7 +41,7 @@ With Nix: `nix build .#<name>` renders the GeoJSON, `nix build .#<name>-link` a 
 openrailwaymap.app that carries the gzipped GeoJSON in its URL (replace the host for
 another instance), and `nix flake check` runs every crayon's smoke test. `nix build
 .#through-running` (and `.#through-running-link`) puts every crayon but `jackson-heights`
-into one overlay: the through-running proposals together (not `queenslink`). The overlay needs the
+into one overlay: the through-running proposals together. The overlay needs the
 `geojson-overlay` branch of the OpenRailwayMap-vector fork, which patches the overlay into
 the map's own tiles with the source combinators (`union`, `difference`, `geojson-layers`)
 of a MapLibre GL JS fork (its `source-combinators` branch); the GeoJSON can also be pasted
@@ -83,8 +83,16 @@ and its GeoJSON. New crayons are added to `lakefile.toml`, `Main.lean` and `flak
   Madison's tail tracks under Park Avenue South to Union Square, west under 4th Street to
   West 4th Street, under the Hudson to a station beneath Hoboken Terminal, and up onto the
   Morris & Essex tracks in the terminal approach.
-- `queenslink` – (not the Alliance's; not in the combined overlay) QueensLink: the M train
+A Better Billion (NYU Marron Institute's Transit Costs Project, 2026: twelve subway projects
+over forty years, transitcosts.com/a-better-billion.html), with QueensLink one of them, is the
+`a-better-billion` overlay (`nix build .#a-better-billion`). Its crayons are laid out along the
+plan's own lines, from the ArcGIS layers behind its story map (`tools/abb.py`), by
+`tools/plan.py`; `tools/fetch-osm.py` fetches a crayon's OSM extract.
+
+- `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
   abandoned Rockaway Beach Branch (Metropolitan Avenue, Jamaica Avenue, Atlantic Avenue,
   Liberty Avenue) onto the IND Rockaway Line, taking all the Rockaway service; the A's
   connection down from Liberty Avenue goes, and the A runs to Lefferts Boulevard only.
+- `utica-avenue` – (in `a-better-billion`) the 5 train off the Eastern Parkway Line's
+  express level west of Utica Avenue, under Utica Avenue to Kings Plaza.

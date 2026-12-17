@@ -21,7 +21,7 @@
 
       # the crayons: a directory under crayons/ each, with the design module, the OSM
       # extracts, fit.json and the output. `output` is the GeoJSON's file name; `view` the
-      # link's map view.
+      # link's map view; `group` the combined overlay it is part of, if any.
       crayons = {
         jackson-heights = {
           output = "lirr_reroute.geojson";
@@ -30,50 +30,63 @@
         empire-connection = {
           output = "empire_connection.geojson";
           view = "15.5/40.7545/-73.9965";
+          group = "through-running";
         };
         penn-grand-central = {
           output = "penn_grand_central.geojson";
           view = "14.6/40.7515/-73.983";
+          group = "through-running";
         };
         atlantic-bergen = {
           output = "atlantic_bergen.geojson";
           view = "12.3/40.715/-74.02";
+          group = "through-running";
         };
         hunter-flyover = {
           output = "hunter_flyover.geojson";
           view = "16.2/40.7142/-74.1855";
+          group = "through-running";
         };
         shell-flyover = {
           output = "shell_flyover.geojson";
           view = "16.2/40.908/-73.788";
+          group = "through-running";
         };
         queens-flyover = {
           output = "queens_flyover.geojson";
           view = "15.5/40.7245/-73.703";
+          group = "through-running";
         };
         gct-staten-island = {
           output = "gct_staten_island.geojson";
           view = "12.2/40.70/-74.02";
+          group = "through-running";
         };
         gcm-hoboken = {
           output = "gcm_hoboken.geojson";
           view = "13.4/40.738/-74.005";
+          group = "through-running";
         };
         queenslink = {
           output = "queenslink.geojson";
           view = "13.4/40.703/-73.851";
+          group = "a-better-billion";
+        };
+        utica-avenue = {
+          output = "utica_avenue.geojson";
+          view = "13.3/40.639/-73.929";
+          group = "a-better-billion";
         };
       };
 
-      # the through-running proposals together, as one overlay (`jackson-heights`, a
-      # separate idea and the tool's test case, and `queenslink`, not the Alliance's, stay out)
-      combined = {
-        name = "through-running";
-        crayons = lib.attrNames (
-          lib.filterAttrs (name: _: !lib.elem name [ "jackson-heights" "queenslink" ]) crayons
-        );
-        view = "11.2/40.71/-74.0";
+      # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
+      # through-running proposals, and A Better Billion (NYU Marron Institute) with QueensLink
+      # in it (`jackson-heights`, a separate idea and the tool's test case, is in neither)
+      groups = {
+        through-running.view = "11.2/40.71/-74.0";
+        a-better-billion.view = "11/40.74/-73.9";
       };
+      members = group: lib.attrNames (lib.filterAttrs (_: c: c.group or null == group) crayons);
 
       # the tool's source (with the crayons' design modules), without outputs and scratch
       toolSrc = lib.fileset.toSource {
@@ -136,21 +149,24 @@
               printf 'https://openrailwaymap.app/#view=${view}&overlay-base64=%s' "$packed" > $out
             '';
           perCrayonPackages = lib.concatMapAttrs perCrayon crayons;
-          # the combined overlay: the crayons' overlays merged per tile layer, their `added`
-          # features concatenated and their `removed` ones joined (without repeats, by `id`);
-          # either collection left out when empty
+          # a group's combined overlay: its crayons' overlays merged per tile layer, their
+          # `added` features concatenated and their `removed` ones joined (without repeats, by
+          # `id`); either collection left out when empty
           combinedGeojson =
-            pkgs.runCommand "${combined.name}.geojson" { nativeBuildInputs = [ pkgs.jq ]; }
-              ''
-                jq -s 'def collection($k; $fs): if $fs == [] then {} else {($k): {type: "FeatureCollection", features: $fs}} end; reduce (.[] | to_entries[]) as $l ({}; .[$l.key].added += ($l.value.added.features // []) | .[$l.key].removed += ($l.value.removed.features // [])) | map_values(collection("added"; .added) + collection("removed"; .removed | unique_by(.id)))' \
-                  ${lib.concatMapStringsSep " " (name: "${perCrayonPackages.${name}}") combined.crayons} > $out
-              '';
+            name:
+            pkgs.runCommand "${name}.geojson" { nativeBuildInputs = [ pkgs.jq ]; } ''
+              jq -s 'def collection($k; $fs): if $fs == [] then {} else {($k): {type: "FeatureCollection", features: $fs}} end; reduce (.[] | to_entries[]) as $l ({}; .[$l.key].added += ($l.value.added.features // []) | .[$l.key].removed += ($l.value.removed.features // [])) | map_values(collection("added"; .added) + collection("removed"; .removed | unique_by(.id)))' \
+                ${lib.concatMapStringsSep " " (c: "${perCrayonPackages.${c}}") (members name)} > $out
+            '';
+          perGroup = name: g: {
+            ${name} = combinedGeojson name;
+            "${name}-link" = link pkgs name g.view (combinedGeojson name);
+          };
         in
         {
           inherit crayon;
-          ${combined.name} = combinedGeojson;
-          "${combined.name}-link" = link pkgs combined.name combined.view combinedGeojson;
         }
+        // lib.concatMapAttrs perGroup groups
         // perCrayonPackages
       );
 

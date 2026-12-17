@@ -49,3 +49,7 @@ srcDir = "crayons/gcm-hoboken"
 [[lean_lib]]
 name = "QueensLink"
 srcDir = "crayons/queenslink"
+
+[[lean_lib]]
+name = "UticaAvenue"
+srcDir = "crayons/utica-avenue"
