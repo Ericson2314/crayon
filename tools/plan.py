@@ -17,6 +17,8 @@ The spec (JSON):
   tolerance   metres the simplified guide may stray from the drawn one (default 12)
   radii       the radii to try, largest first (default 3000 down to `minRadius`)
   minRadius   the tightest curve allowed (default 150, a subway's)
+  cornerRadii {"k": R}: the radius of corner k (as numbered in the output), in place of the
+              choice from `radii` (e.g. to keep a station clear of the curve)
   spiral      spiral length for curves of 600 m or more (default 60; 40 below)
   startStraight  metres of straight kept after the start, where the test measures the
               slope at the tie (default 20)
@@ -82,7 +84,8 @@ def main(spec):
         towards = bearing(toXY(node), toXY(guide[min(len(guide) - 1, 1)]))
         if abs(turn(brg, towards)) > 90: brg = (brg + 180) % 360
         # the segment ahead of the node in our direction (as the fitter takes it)
-        ahead = (g[i], g[i + 1]) if (i + 1 < len(g) and abs(turn(bearing(toXY(g[i]), toXY(g[i + 1])), brg)) < 90) else ((g[i], g[i - 1]) if i > 0 else (g[i], g[i + 1]))
+        # (at the way's last node going on past it, the last segment, continued)
+        ahead = (g[i], g[i + 1]) if (i + 1 < len(g) and abs(turn(bearing(toXY(g[i]), toXY(g[i + 1])), brg)) < 90) else ((g[i], g[i - 1]) if i > 0 and (i + 1 < len(g) or abs(turn(bearing(toXY(g[i]), toXY(g[i - 1])), brg)) < 90) else ((g[i - 1], g[i]) if i > 0 else (g[i], g[i + 1])))
         brg = bearing(toXY(ahead[0]), toXY(ahead[1]))
         d = offsets[st.get("track", 1) - 1]; u = unit(brg)
         n = toXY(node)
@@ -120,7 +123,7 @@ def main(spec):
         after = seg[k + 1] if k == len(corners) - 1 else seg[k + 1] / 2
         budget = min(before, after)
         pick = None
-        for R in radii:
+        for R in ([spec["cornerRadii"][str(k)]] if str(k) in spec.get("cornerRadii", {}) else radii):
             Ls = spec.get("spiral", 60.0) if R >= 600 else 40.0
             Ls = min(Ls, R * math.radians(abs(D)))   # no negative arc
             T = tangentDistance(R, Ls, D)
