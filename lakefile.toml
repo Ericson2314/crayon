@@ -77,3 +77,15 @@ srcDir = "crayons/ibx"
 [[lean_lib]]
 name = "IbxAstoria"
 srcDir = "crayons/ibx-astoria"
+
+[[lean_lib]]
+name = "LongIslandExpressway"
+srcDir = "crayons/long-island-expressway"
+
+[[lean_lib]]
+name = "AstoriaLaGuardia"
+srcDir = "crayons/astoria-laguardia"
+
+[[lean_lib]]
+name = "FlushingExtension"
+srcDir = "crayons/flushing-extension"

@@ -1,0 +1,3580 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T23:10:31Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 5700380,
+  "bounds": {
+    "minlat": 40.7816368,
+    "minlon": -73.9231593,
+    "maxlat": 40.7833517,
+    "maxlon": -73.9208704
+  },
+  "nodes": [
+    100655688,
+    42796491,
+    42443712
+  ],
+  "geometry": [
+    { "lat": 40.7816368, "lon": -73.9208704 },
+    { "lat": 40.7820660, "lon": -73.9214390 },
+    { "lat": 40.7833517, "lon": -73.9231593 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Hell Gate Bridge",
+    "bridge:wikidata": "Q1035131",
+    "bridge:wikipedia": "en:Hell Gate Bridge",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 5702096,
+  "bounds": {
+    "minlat": 40.7598891,
+    "minlon": -73.9046711,
+    "maxlat": 40.7628464,
+    "maxlon": -73.9040620
+  },
+  "nodes": [
+    42822061,
+    1414020928,
+    276016354,
+    1414020931,
+    276016353,
+    1414020934,
+    42822057,
+    1414020937,
+    106087212
+  ],
+  "geometry": [
+    { "lat": 40.7598891, "lon": -73.9041651 },
+    { "lat": 40.7604550, "lon": -73.9040854 },
+    { "lat": 40.7608469, "lon": -73.9040620 },
+    { "lat": 40.7611917, "lon": -73.9040732 },
+    { "lat": 40.7615360, "lon": -73.9041258 },
+    { "lat": 40.7618927, "lon": -73.9042245 },
+    { "lat": 40.7622301, "lon": -73.9043519 },
+    { "lat": 40.7625552, "lon": -73.9045027 },
+    { "lat": 40.7628464, "lon": -73.9046711 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 5703125,
+  "bounds": {
+    "minlat": 40.7833881,
+    "minlon": -73.9256916,
+    "maxlat": 40.8035318,
+    "maxlon": -73.9093389
+  },
+  "nodes": [
+    1134719418,
+    1134719276,
+    1134719700,
+    1134719552,
+    1134719609,
+    1134719483,
+    1134719520,
+    1134719324,
+    1134719189,
+    1134719732,
+    1414021047,
+    1414021045,
+    4186956261,
+    1414021043,
+    4186956266,
+    4186956269,
+    1414021041,
+    4186956275,
+    1414021039,
+    4186956278,
+    8112648290,
+    8105489761,
+    8105489760,
+    1414021037,
+    1414021035,
+    8105489759,
+    1414021033,
+    1414021031,
+    7811991083,
+    7812012688,
+    7811991078,
+    7812012687,
+    7811991082,
+    1414021029,
+    7811991077,
+    1414021027,
+    7811991074,
+    7812012685,
+    7811991076,
+    7811991080,
+    7811991084,
+    1414021025,
+    7811991079,
+    7811991073,
+    8105489758,
+    7812012686,
+    1414021024,
+    7811991081,
+    7811991075,
+    1414021022,
+    8105489757,
+    1414021020,
+    1414021018,
+    1414021016,
+    1414021014,
+    8105489756,
+    1414021012,
+    1414021010,
+    8105489755,
+    1414021008,
+    3474969458
+  ],
+  "geometry": [
+    { "lat": 40.8035318, "lon": -73.9093389 },
+    { "lat": 40.8032522, "lon": -73.9096218 },
+    { "lat": 40.8028367, "lon": -73.9100317 },
+    { "lat": 40.8026888, "lon": -73.9101854 },
+    { "lat": 40.8022805, "lon": -73.9105922 },
+    { "lat": 40.8021347, "lon": -73.9107423 },
+    { "lat": 40.8003830, "lon": -73.9125173 },
+    { "lat": 40.8001181, "lon": -73.9128241 },
+    { "lat": 40.7997359, "lon": -73.9133677 },
+    { "lat": 40.7980224, "lon": -73.9158979 },
+    { "lat": 40.7970634, "lon": -73.9173271 },
+    { "lat": 40.7965400, "lon": -73.9180849 },
+    { "lat": 40.7961800, "lon": -73.9185756 },
+    { "lat": 40.7958173, "lon": -73.9190344 },
+    { "lat": 40.7954016, "lon": -73.9195250 },
+    { "lat": 40.7951961, "lon": -73.9197571 },
+    { "lat": 40.7949892, "lon": -73.9199803 },
+    { "lat": 40.7945677, "lon": -73.9204159 },
+    { "lat": 40.7941375, "lon": -73.9208295 },
+    { "lat": 40.7931239, "lon": -73.9217684 },
+    { "lat": 40.7917911, "lon": -73.9229980 },
+    { "lat": 40.7913608, "lon": -73.9234226 },
+    { "lat": 40.7906668, "lon": -73.9240736 },
+    { "lat": 40.7905766, "lon": -73.9241583 },
+    { "lat": 40.7898985, "lon": -73.9247590 },
+    { "lat": 40.7897234, "lon": -73.9248809 },
+    { "lat": 40.7894237, "lon": -73.9250895 },
+    { "lat": 40.7890151, "lon": -73.9253229 },
+    { "lat": 40.7889086, "lon": -73.9253688 },
+    { "lat": 40.7887920, "lon": -73.9254157 },
+    { "lat": 40.7886728, "lon": -73.9254599 },
+    { "lat": 40.7885502, "lon": -73.9255016 },
+    { "lat": 40.7884458, "lon": -73.9255351 },
+    { "lat": 40.7883255, "lon": -73.9255681 },
+    { "lat": 40.7882049, "lon": -73.9255967 },
+    { "lat": 40.7880759, "lon": -73.9256236 },
+    { "lat": 40.7879660, "lon": -73.9256414 },
+    { "lat": 40.7878540, "lon": -73.9256575 },
+    { "lat": 40.7877289, "lon": -73.9256728 },
+    { "lat": 40.7876067, "lon": -73.9256822 },
+    { "lat": 40.7874843, "lon": -73.9256892 },
+    { "lat": 40.7873706, "lon": -73.9256916 },
+    { "lat": 40.7872557, "lon": -73.9256896 },
+    { "lat": 40.7871276, "lon": -73.9256822 },
+    { "lat": 40.7870697, "lon": -73.9256774 },
+    { "lat": 40.7870155, "lon": -73.9256729 },
+    { "lat": 40.7869003, "lon": -73.9256603 },
+    { "lat": 40.7867818, "lon": -73.9256445 },
+    { "lat": 40.7866539, "lon": -73.9256235 },
+    { "lat": 40.7865224, "lon": -73.9256143 },
+    { "lat": 40.7862922, "lon": -73.9255512 },
+    { "lat": 40.7860475, "lon": -73.9254749 },
+    { "lat": 40.7855690, "lon": -73.9252269 },
+    { "lat": 40.7851055, "lon": -73.9249449 },
+    { "lat": 40.7847035, "lon": -73.9246396 },
+    { "lat": 40.7844869, "lon": -73.9244349 },
+    { "lat": 40.7842882, "lon": -73.9242471 },
+    { "lat": 40.7839166, "lon": -73.9238106 },
+    { "lat": 40.7837701, "lon": -73.9236173 },
+    { "lat": 40.7836504, "lon": -73.9234611 },
+    { "lat": 40.7833881, "lon": -73.9231115 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 5703514,
+  "bounds": {
+    "minlat": 40.7681801,
+    "minlon": -73.9208704,
+    "maxlat": 40.7816368,
+    "maxlon": -73.9080167
+  },
+  "nodes": [
+    488509954,
+    106086389,
+    3778729672,
+    106086387,
+    106086386,
+    100656621,
+    100656620,
+    100656619,
+    100656618,
+    100656617,
+    100656616,
+    100655732,
+    3975877471,
+    100655688
+  ],
+  "geometry": [
+    { "lat": 40.7681801, "lon": -73.9080167 },
+    { "lat": 40.7703994, "lon": -73.9094052 },
+    { "lat": 40.7718477, "lon": -73.9102690 },
+    { "lat": 40.7725670, "lon": -73.9107218 },
+    { "lat": 40.7735798, "lon": -73.9114483 },
+    { "lat": 40.7742854, "lon": -73.9120068 },
+    { "lat": 40.7751408, "lon": -73.9127641 },
+    { "lat": 40.7759008, "lon": -73.9134971 },
+    { "lat": 40.7764340, "lon": -73.9140577 },
+    { "lat": 40.7769833, "lon": -73.9146779 },
+    { "lat": 40.7775892, "lon": -73.9154172 },
+    { "lat": 40.7812144, "lon": -73.9202696 },
+    { "lat": 40.7813956, "lon": -73.9205274 },
+    { "lat": 40.7816368, "lon": -73.9208704 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 40400861,
+  "bounds": {
+    "minlat": 40.7676390,
+    "minlon": -73.9080167,
+    "maxlat": 40.7681801,
+    "maxlon": -73.9076747
+  },
+  "nodes": [
+    1414020975,
+    488509954
+  ],
+  "geometry": [
+    { "lat": 40.7676390, "lon": -73.9076747 },
+    { "lat": 40.7681801, "lon": -73.9080167 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843274,
+  "bounds": {
+    "minlat": 40.7816213,
+    "minlon": -73.9231959,
+    "maxlat": 40.7833207,
+    "maxlon": -73.9209124
+  },
+  "nodes": [
+    1414021005,
+    1414021004,
+    1414021003
+  ],
+  "geometry": [
+    { "lat": 40.7833207, "lon": -73.9231959 },
+    { "lat": 40.7820350, "lon": -73.9214756 },
+    { "lat": 40.7816213, "lon": -73.9209124 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Hell Gate Bridge",
+    "bridge:wikidata": "Q1035131",
+    "bridge:wikipedia": "en:Hell Gate Bridge",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843276,
+  "bounds": {
+    "minlat": 40.7659711,
+    "minlon": -73.9067073,
+    "maxlat": 40.7661906,
+    "maxlon": -73.9065702
+  },
+  "nodes": [
+    1414020964,
+    1414020962
+  ],
+  "geometry": [
+    { "lat": 40.7661906, "lon": -73.9067073 },
+    { "lat": 40.7659711, "lon": -73.9065702 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843277,
+  "bounds": {
+    "minlat": 40.7674965,
+    "minlon": -73.9076438,
+    "maxlat": 40.7676846,
+    "maxlon": -73.9075246
+  },
+  "nodes": [
+    1414020976,
+    1414020973
+  ],
+  "geometry": [
+    { "lat": 40.7676846, "lon": -73.9076438 },
+    { "lat": 40.7674965, "lon": -73.9075246 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843278,
+  "bounds": {
+    "minlat": 40.7628874,
+    "minlon": -73.9047707,
+    "maxlat": 40.7630920,
+    "maxlon": -73.9046418
+  },
+  "nodes": [
+    1414020942,
+    1414020939
+  ],
+  "geometry": [
+    { "lat": 40.7630920, "lon": -73.9047707 },
+    { "lat": 40.7628874, "lon": -73.9046418 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843279,
+  "bounds": {
+    "minlat": 40.7655523,
+    "minlon": -73.9065702,
+    "maxlat": 40.7659711,
+    "maxlon": -73.9063105
+  },
+  "nodes": [
+    1414020962,
+    1414020957
+  ],
+  "geometry": [
+    { "lat": 40.7659711, "lon": -73.9065702 },
+    { "lat": 40.7655523, "lon": -73.9063105 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843280,
+  "bounds": {
+    "minlat": 40.7666444,
+    "minlon": -73.9072625,
+    "maxlat": 40.7670757,
+    "maxlon": -73.9069953
+  },
+  "nodes": [
+    1414020970,
+    1414020967
+  ],
+  "geometry": [
+    { "lat": 40.7670757, "lon": -73.9072625 },
+    { "lat": 40.7666444, "lon": -73.9069953 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843283,
+  "bounds": {
+    "minlat": 40.7651638,
+    "minlon": -73.9063105,
+    "maxlat": 40.7655523,
+    "maxlon": -73.9060679
+  },
+  "nodes": [
+    1414020957,
+    1414020955
+  ],
+  "geometry": [
+    { "lat": 40.7655523, "lon": -73.9063105 },
+    { "lat": 40.7651638, "lon": -73.9060679 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843285,
+  "bounds": {
+    "minlat": 40.7638667,
+    "minlon": -73.9056002,
+    "maxlat": 40.7644056,
+    "maxlon": -73.9052562
+  },
+  "nodes": [
+    1414020950,
+    1414020947
+  ],
+  "geometry": [
+    { "lat": 40.7644056, "lon": -73.9056002 },
+    { "lat": 40.7638667, "lon": -73.9052562 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843287,
+  "bounds": {
+    "minlat": 40.7630920,
+    "minlon": -73.9051185,
+    "maxlat": 40.7636455,
+    "maxlon": -73.9047707
+  },
+  "nodes": [
+    1414020945,
+    1414020942
+  ],
+  "geometry": [
+    { "lat": 40.7636455, "lon": -73.9051185 },
+    { "lat": 40.7630920, "lon": -73.9047707 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843288,
+  "bounds": {
+    "minlat": 40.7661906,
+    "minlon": -73.9069953,
+    "maxlat": 40.7666444,
+    "maxlon": -73.9067073
+  },
+  "nodes": [
+    1414020967,
+    1414020964
+  ],
+  "geometry": [
+    { "lat": 40.7666444, "lon": -73.9069953 },
+    { "lat": 40.7661906, "lon": -73.9067073 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843289,
+  "bounds": {
+    "minlat": 40.7646327,
+    "minlon": -73.9060679,
+    "maxlat": 40.7651638,
+    "maxlon": -73.9057376
+  },
+  "nodes": [
+    1414020955,
+    1414020953
+  ],
+  "geometry": [
+    { "lat": 40.7651638, "lon": -73.9060679 },
+    { "lat": 40.7646327, "lon": -73.9057376 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843290,
+  "bounds": {
+    "minlat": 40.7636455,
+    "minlon": -73.9052562,
+    "maxlat": 40.7638667,
+    "maxlon": -73.9051185
+  },
+  "nodes": [
+    1414020947,
+    1414020945
+  ],
+  "geometry": [
+    { "lat": 40.7638667, "lon": -73.9052562 },
+    { "lat": 40.7636455, "lon": -73.9051185 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843291,
+  "bounds": {
+    "minlat": 40.7676846,
+    "minlon": -73.9079657,
+    "maxlat": 40.7681924,
+    "maxlon": -73.9076438
+  },
+  "nodes": [
+    1414020978,
+    1414020976
+  ],
+  "geometry": [
+    { "lat": 40.7681924, "lon": -73.9079657 },
+    { "lat": 40.7676846, "lon": -73.9076438 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843292,
+  "bounds": {
+    "minlat": 40.7670757,
+    "minlon": -73.9075246,
+    "maxlat": 40.7674965,
+    "maxlon": -73.9072625
+  },
+  "nodes": [
+    1414020973,
+    1414020970
+  ],
+  "geometry": [
+    { "lat": 40.7674965, "lon": -73.9075246 },
+    { "lat": 40.7670757, "lon": -73.9072625 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843293,
+  "bounds": {
+    "minlat": 40.7644056,
+    "minlon": -73.9057376,
+    "maxlat": 40.7646327,
+    "maxlon": -73.9056002
+  },
+  "nodes": [
+    1414020953,
+    1414020950
+  ],
+  "geometry": [
+    { "lat": 40.7646327, "lon": -73.9057376 },
+    { "lat": 40.7644056, "lon": -73.9056002 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843296,
+  "bounds": {
+    "minlat": 40.7577723,
+    "minlon": -73.9046418,
+    "maxlat": 40.7628874,
+    "maxlon": -73.9014654
+  },
+  "nodes": [
+    1414020939,
+    106098236,
+    106098237,
+    106098712
+  ],
+  "geometry": [
+    { "lat": 40.7628874, "lon": -73.9046418 },
+    { "lat": 40.7612222, "lon": -73.9036202 },
+    { "lat": 40.7596378, "lon": -73.9026474 },
+    { "lat": 40.7577723, "lon": -73.9014654 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "20 mph",
+    "maxspeed:freight": "20 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 127843298,
+  "bounds": {
+    "minlat": 40.7588677,
+    "minlon": -73.9046945,
+    "maxlat": 40.7628018,
+    "maxlon": -73.9041092
+  },
+  "nodes": [
+    1414020938,
+    1414020936,
+    1414020935,
+    1414020933,
+    1414020932,
+    1414020930,
+    1414020929,
+    1414020927,
+    1414020926,
+    10624516279,
+    1414020925
+  ],
+  "geometry": [
+    { "lat": 40.7628018, "lon": -73.9046945 },
+    { "lat": 40.7625467, "lon": -73.9045511 },
+    { "lat": 40.7622179, "lon": -73.9043979 },
+    { "lat": 40.7618684, "lon": -73.9042698 },
+    { "lat": 40.7615202, "lon": -73.9041789 },
+    { "lat": 40.7611831, "lon": -73.9041264 },
+    { "lat": 40.7608393, "lon": -73.9041092 },
+    { "lat": 40.7604465, "lon": -73.9041350 },
+    { "lat": 40.7598073, "lon": -73.9042323 },
+    { "lat": 40.7594583, "lon": -73.9042854 },
+    { "lat": 40.7588677, "lon": -73.9043752 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 127843299,
+  "bounds": {
+    "minlat": 40.7681645,
+    "minlon": -73.9209124,
+    "maxlat": 40.7816213,
+    "maxlon": -73.9080587
+  },
+  "nodes": [
+    1414021003,
+    3975877468,
+    1414021001,
+    1414020997,
+    1414020995,
+    1414020994,
+    1414020992,
+    1414020990,
+    1414020988,
+    1414020986,
+    1414020984,
+    3778729674,
+    1414020979,
+    1414020977
+  ],
+  "geometry": [
+    { "lat": 40.7816213, "lon": -73.9209124 },
+    { "lat": 40.7813703, "lon": -73.9205554 },
+    { "lat": 40.7811989, "lon": -73.9203116 },
+    { "lat": 40.7775658, "lon": -73.9154433 },
+    { "lat": 40.7769605, "lon": -73.9147097 },
+    { "lat": 40.7764107, "lon": -73.9140921 },
+    { "lat": 40.7758829, "lon": -73.9135435 },
+    { "lat": 40.7751156, "lon": -73.9127978 },
+    { "lat": 40.7742699, "lon": -73.9120540 },
+    { "lat": 40.7735657, "lon": -73.9114875 },
+    { "lat": 40.7725514, "lon": -73.9107639 },
+    { "lat": 40.7718407, "lon": -73.9103188 },
+    { "lat": 40.7703839, "lon": -73.9094473 },
+    { "lat": 40.7681645, "lon": -73.9080587 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843300,
+  "bounds": {
+    "minlat": 40.7669852,
+    "minlon": -73.9075768,
+    "maxlat": 40.7674011,
+    "maxlon": -73.9073143
+  },
+  "nodes": [
+    1414020971,
+    1414020968
+  ],
+  "geometry": [
+    { "lat": 40.7674011, "lon": -73.9075768 },
+    { "lat": 40.7669852, "lon": -73.9073143 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843302,
+  "bounds": {
+    "minlat": 40.7642328,
+    "minlon": -73.9056302,
+    "maxlat": 40.7643789,
+    "maxlon": -73.9055378
+  },
+  "nodes": [
+    9765879910,
+    1414020949
+  ],
+  "geometry": [
+    { "lat": 40.7642328, "lon": -73.9055378 },
+    { "lat": 40.7643789, "lon": -73.9056302 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843303,
+  "bounds": {
+    "minlat": 40.7665334,
+    "minlon": -73.9073143,
+    "maxlat": 40.7669852,
+    "maxlon": -73.9070291
+  },
+  "nodes": [
+    1414020968,
+    1414020965
+  ],
+  "geometry": [
+    { "lat": 40.7669852, "lon": -73.9073143 },
+    { "lat": 40.7665334, "lon": -73.9070291 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843304,
+  "bounds": {
+    "minlat": 40.7630572,
+    "minlon": -73.9051522,
+    "maxlat": 40.7636154,
+    "maxlon": -73.9048018
+  },
+  "nodes": [
+    1414020941,
+    1414020944
+  ],
+  "geometry": [
+    { "lat": 40.7630572, "lon": -73.9048018 },
+    { "lat": 40.7636154, "lon": -73.9051522 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 127843305,
+  "bounds": {
+    "minlat": 40.7635867,
+    "minlon": -73.9053141,
+    "maxlat": 40.7638008,
+    "maxlon": -73.9051833
+  },
+  "nodes": [
+    1414020946,
+    1414020943
+  ],
+  "geometry": [
+    { "lat": 40.7638008, "lon": -73.9053141 },
+    { "lat": 40.7635867, "lon": -73.9051833 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 127843306,
+  "bounds": {
+    "minlat": 40.7670316,
+    "minlon": -73.9075507,
+    "maxlat": 40.7674488,
+    "maxlon": -73.9072908
+  },
+  "nodes": [
+    1414020969,
+    1414020972
+  ],
+  "geometry": [
+    { "lat": 40.7670316, "lon": -73.9072908 },
+    { "lat": 40.7674488, "lon": -73.9075507 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843307,
+  "bounds": {
+    "minlat": 40.7651684,
+    "minlon": -73.9063786,
+    "maxlat": 40.7655820,
+    "maxlon": -73.9061198
+  },
+  "nodes": [
+    1414020956,
+    1414020958
+  ],
+  "geometry": [
+    { "lat": 40.7651684, "lon": -73.9061198 },
+    { "lat": 40.7655820, "lon": -73.9063786 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843308,
+  "bounds": {
+    "minlat": 40.7636154,
+    "minlon": -73.9052829,
+    "maxlat": 40.7638296,
+    "maxlon": -73.9051522
+  },
+  "nodes": [
+    1414020944,
+    106086954
+  ],
+  "geometry": [
+    { "lat": 40.7636154, "lon": -73.9051522 },
+    { "lat": 40.7638296, "lon": -73.9052829 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 127843309,
+  "bounds": {
+    "minlat": 40.7643483,
+    "minlon": -73.9057943,
+    "maxlat": 40.7645535,
+    "maxlon": -73.9056633
+  },
+  "nodes": [
+    1414020951,
+    1414020948
+  ],
+  "geometry": [
+    { "lat": 40.7645535, "lon": -73.9057943 },
+    { "lat": 40.7643483, "lon": -73.9056633 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843311,
+  "bounds": {
+    "minlat": 40.7651189,
+    "minlon": -73.9064910,
+    "maxlat": 40.7656721,
+    "maxlon": -73.9061505
+  },
+  "nodes": [
+    1414020959,
+    1414020954
+  ],
+  "geometry": [
+    { "lat": 40.7656721, "lon": -73.9064910 },
+    { "lat": 40.7651189, "lon": -73.9061505 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843312,
+  "bounds": {
+    "minlat": 40.7661479,
+    "minlon": -73.9070149,
+    "maxlat": 40.7665951,
+    "maxlon": -73.9067323
+  },
+  "nodes": [
+    106086391,
+    1414020966
+  ],
+  "geometry": [
+    { "lat": 40.7661479, "lon": -73.9067323 },
+    { "lat": 40.7665951, "lon": -73.9070149 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843315,
+  "bounds": {
+    "minlat": 40.7642179,
+    "minlon": -73.9056633,
+    "maxlat": 40.7643483,
+    "maxlon": -73.9055802
+  },
+  "nodes": [
+    1414020948,
+    9765879911
+  ],
+  "geometry": [
+    { "lat": 40.7643483, "lon": -73.9056633 },
+    { "lat": 40.7642179, "lon": -73.9055802 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843318,
+  "bounds": {
+    "minlat": 40.7645895,
+    "minlon": -73.9061198,
+    "maxlat": 40.7651684,
+    "maxlon": -73.9057634
+  },
+  "nodes": [
+    1414020952,
+    1414020956
+  ],
+  "geometry": [
+    { "lat": 40.7645895, "lon": -73.9057634 },
+    { "lat": 40.7651684, "lon": -73.9061198 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843320,
+  "bounds": {
+    "minlat": 40.7628464,
+    "minlon": -73.9048018,
+    "maxlat": 40.7630572,
+    "maxlon": -73.9046711
+  },
+  "nodes": [
+    106087212,
+    1414020941
+  ],
+  "geometry": [
+    { "lat": 40.7628464, "lon": -73.9046711 },
+    { "lat": 40.7630572, "lon": -73.9048018 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 127843323,
+  "bounds": {
+    "minlat": 40.7655820,
+    "minlon": -73.9066015,
+    "maxlat": 40.7659369,
+    "maxlon": -73.9063786
+  },
+  "nodes": [
+    1414020958,
+    1414020961
+  ],
+  "geometry": [
+    { "lat": 40.7655820, "lon": -73.9063786 },
+    { "lat": 40.7659369, "lon": -73.9066015 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843328,
+  "bounds": {
+    "minlat": 40.7643789,
+    "minlon": -73.9057634,
+    "maxlat": 40.7645895,
+    "maxlon": -73.9056302
+  },
+  "nodes": [
+    1414020949,
+    1414020952
+  ],
+  "geometry": [
+    { "lat": 40.7643789, "lon": -73.9056302 },
+    { "lat": 40.7645895, "lon": -73.9057634 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843329,
+  "bounds": {
+    "minlat": 40.7665951,
+    "minlon": -73.9072908,
+    "maxlat": 40.7670316,
+    "maxlon": -73.9070149
+  },
+  "nodes": [
+    1414020966,
+    1414020969
+  ],
+  "geometry": [
+    { "lat": 40.7665951, "lon": -73.9070149 },
+    { "lat": 40.7670316, "lon": -73.9072908 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843330,
+  "bounds": {
+    "minlat": 40.7658965,
+    "minlon": -73.9067539,
+    "maxlat": 40.7660975,
+    "maxlon": -73.9066301
+  },
+  "nodes": [
+    1414020963,
+    1414020960
+  ],
+  "geometry": [
+    { "lat": 40.7660975, "lon": -73.9067539 },
+    { "lat": 40.7658965, "lon": -73.9066301 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843331,
+  "bounds": {
+    "minlat": 40.7674011,
+    "minlon": -73.9076980,
+    "maxlat": 40.7675932,
+    "maxlon": -73.9075768
+  },
+  "nodes": [
+    1414020974,
+    1414020971
+  ],
+  "geometry": [
+    { "lat": 40.7675932, "lon": -73.9076980 },
+    { "lat": 40.7674011, "lon": -73.9075768 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843332,
+  "bounds": {
+    "minlat": 40.7656721,
+    "minlon": -73.9066301,
+    "maxlat": 40.7658965,
+    "maxlon": -73.9064910
+  },
+  "nodes": [
+    1414020960,
+    1414020959
+  ],
+  "geometry": [
+    { "lat": 40.7658965, "lon": -73.9066301 },
+    { "lat": 40.7656721, "lon": -73.9064910 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843333,
+  "bounds": {
+    "minlat": 40.7675932,
+    "minlon": -73.9080587,
+    "maxlat": 40.7681645,
+    "maxlon": -73.9076980
+  },
+  "nodes": [
+    1414020977,
+    1414020974
+  ],
+  "geometry": [
+    { "lat": 40.7681645, "lon": -73.9080587 },
+    { "lat": 40.7675932, "lon": -73.9076980 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843334,
+  "bounds": {
+    "minlat": 40.7660975,
+    "minlon": -73.9070291,
+    "maxlat": 40.7665334,
+    "maxlon": -73.9067539
+  },
+  "nodes": [
+    1414020965,
+    1414020963
+  ],
+  "geometry": [
+    { "lat": 40.7665334, "lon": -73.9070291 },
+    { "lat": 40.7660975, "lon": -73.9067539 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843335,
+  "bounds": {
+    "minlat": 40.7659369,
+    "minlon": -73.9067323,
+    "maxlat": 40.7661479,
+    "maxlon": -73.9066015
+  },
+  "nodes": [
+    1414020961,
+    106086391
+  ],
+  "geometry": [
+    { "lat": 40.7659369, "lon": -73.9066015 },
+    { "lat": 40.7661479, "lon": -73.9067323 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843336,
+  "bounds": {
+    "minlat": 40.7628018,
+    "minlon": -73.9048330,
+    "maxlat": 40.7630284,
+    "maxlon": -73.9046945
+  },
+  "nodes": [
+    1414020940,
+    1414020938
+  ],
+  "geometry": [
+    { "lat": 40.7630284, "lon": -73.9048330 },
+    { "lat": 40.7628018, "lon": -73.9046945 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 127843337,
+  "bounds": {
+    "minlat": 40.7674488,
+    "minlon": -73.9076747,
+    "maxlat": 40.7676390,
+    "maxlon": -73.9075507
+  },
+  "nodes": [
+    1414020972,
+    1414020975
+  ],
+  "geometry": [
+    { "lat": 40.7674488, "lon": -73.9075507 },
+    { "lat": 40.7676390, "lon": -73.9076747 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 127843338,
+  "bounds": {
+    "minlat": 40.7630284,
+    "minlon": -73.9051833,
+    "maxlat": 40.7635867,
+    "maxlon": -73.9048330
+  },
+  "nodes": [
+    1414020943,
+    1414020940
+  ],
+  "geometry": [
+    { "lat": 40.7635867, "lon": -73.9051833 },
+    { "lat": 40.7630284, "lon": -73.9048330 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 127843339,
+  "bounds": {
+    "minlat": 40.7645535,
+    "minlon": -73.9061505,
+    "maxlat": 40.7651189,
+    "maxlon": -73.9057943
+  },
+  "nodes": [
+    1414020954,
+    1414020951
+  ],
+  "geometry": [
+    { "lat": 40.7651189, "lon": -73.9061505 },
+    { "lat": 40.7645535, "lon": -73.9057943 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 179916022,
+  "bounds": {
+    "minlat": 40.7577863,
+    "minlon": -73.9046025,
+    "maxlat": 40.7629012,
+    "maxlon": -73.9014262
+  },
+  "nodes": [
+    1903621813,
+    1903621818,
+    1903621802,
+    1903621825
+  ],
+  "geometry": [
+    { "lat": 40.7629012, "lon": -73.9046025 },
+    { "lat": 40.7612360, "lon": -73.9035809 },
+    { "lat": 40.7596517, "lon": -73.9026082 },
+    { "lat": 40.7577863, "lon": -73.9014262 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 220086611,
+  "bounds": {
+    "minlat": 40.7511260,
+    "minlon": -73.9345598,
+    "maxlat": 40.7731311,
+    "maxlon": -73.9143763
+  },
+  "nodes": [
+    2292087004,
+    2292087081,
+    3576470882,
+    2292087035,
+    3576470880,
+    2292087069,
+    3576470877,
+    2292087075,
+    3576470874,
+    3576470871,
+    3576429739,
+    3576429735,
+    3576429732,
+    3576429730,
+    3576429726,
+    3576353091,
+    3576353088,
+    3576077812,
+    2292087018,
+    3576077809,
+    3576077808,
+    3576026970,
+    2292087091,
+    2292087065,
+    2292087098,
+    3576026968,
+    3576026969,
+    4257818137,
+    2292087074
+  ],
+  "geometry": [
+    { "lat": 40.7511260, "lon": -73.9345598 },
+    { "lat": 40.7512719, "lon": -73.9343277 },
+    { "lat": 40.7513699, "lon": -73.9341726 },
+    { "lat": 40.7514717, "lon": -73.9340165 },
+    { "lat": 40.7515447, "lon": -73.9339193 },
+    { "lat": 40.7516203, "lon": -73.9338281 },
+    { "lat": 40.7517082, "lon": -73.9337336 },
+    { "lat": 40.7517981, "lon": -73.9336457 },
+    { "lat": 40.7519104, "lon": -73.9335485 },
+    { "lat": 40.7520831, "lon": -73.9334083 },
+    { "lat": 40.7522985, "lon": -73.9332381 },
+    { "lat": 40.7536985, "lon": -73.9321042 },
+    { "lat": 40.7545386, "lon": -73.9314222 },
+    { "lat": 40.7555830, "lon": -73.9305747 },
+    { "lat": 40.7559274, "lon": -73.9302950 },
+    { "lat": 40.7571223, "lon": -73.9293271 },
+    { "lat": 40.7595348, "lon": -73.9273711 },
+    { "lat": 40.7625225, "lon": -73.9249540 },
+    { "lat": 40.7643691, "lon": -73.9234546 },
+    { "lat": 40.7652183, "lon": -73.9227626 },
+    { "lat": 40.7660227, "lon": -73.9221095 },
+    { "lat": 40.7676220, "lon": -73.9207979 },
+    { "lat": 40.7678507, "lon": -73.9205985 },
+    { "lat": 40.7679663, "lon": -73.9204868 },
+    { "lat": 40.7680882, "lon": -73.9203620 },
+    { "lat": 40.7696334, "lon": -73.9185768 },
+    { "lat": 40.7708763, "lon": -73.9171241 },
+    { "lat": 40.7719585, "lon": -73.9158122 },
+    { "lat": 40.7731311, "lon": -73.9143763 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3-4",
+    "railway:track_ref:signals": "G3-4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 220086624,
+  "bounds": {
+    "minlat": 40.7734520,
+    "minlon": -73.9139841,
+    "maxlat": 40.7737187,
+    "maxlon": -73.9136023
+  },
+  "nodes": [
+    2292087054,
+    4257818142,
+    4257818143,
+    2292087084
+  ],
+  "geometry": [
+    { "lat": 40.7734520, "lon": -73.9139841 },
+    { "lat": 40.7735515, "lon": -73.9138374 },
+    { "lat": 40.7736458, "lon": -73.9136967 },
+    { "lat": 40.7737187, "lon": -73.9136023 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "20 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 220086625,
+  "bounds": {
+    "minlat": 40.7729752,
+    "minlon": -73.9145006,
+    "maxlat": 40.7733239,
+    "maxlon": -73.9141396
+  },
+  "nodes": [
+    2292086993,
+    4257818140,
+    4257818141,
+    2292087096
+  ],
+  "geometry": [
+    { "lat": 40.7729752, "lon": -73.9145006 },
+    { "lat": 40.7731019, "lon": -73.9143677 },
+    { "lat": 40.7732264, "lon": -73.9142461 },
+    { "lat": 40.7733239, "lon": -73.9141396 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "20 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 220086627,
+  "bounds": {
+    "minlat": 40.7728249,
+    "minlon": -73.9148184,
+    "maxlat": 40.7731311,
+    "maxlon": -73.9143763
+  },
+  "nodes": [
+    2292087074,
+    4257818139,
+    4257818138,
+    2292087117
+  ],
+  "geometry": [
+    { "lat": 40.7731311, "lon": -73.9143763 },
+    { "lat": 40.7730291, "lon": -73.9145142 },
+    { "lat": 40.7729321, "lon": -73.9146664 },
+    { "lat": 40.7728249, "lon": -73.9148184 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "20 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 340283552,
+  "bounds": {
+    "minlat": 40.7681924,
+    "minlon": -73.9208290,
+    "maxlat": 40.7816758,
+    "maxlon": -73.9079657
+  },
+  "nodes": [
+    3474969457,
+    3975877470,
+    1414021002,
+    3778716460,
+    1414020998,
+    1414020996,
+    1414020993,
+    1414020991,
+    1414020989,
+    1414020987,
+    1414020985,
+    3778729685,
+    1414020980,
+    1414020978
+  ],
+  "geometry": [
+    { "lat": 40.7816758, "lon": -73.9208290 },
+    { "lat": 40.7814206, "lon": -73.9204888 },
+    { "lat": 40.7812383, "lon": -73.9202459 },
+    { "lat": 40.7777925, "lon": -73.9156187 },
+    { "lat": 40.7776140, "lon": -73.9153920 },
+    { "lat": 40.7770136, "lon": -73.9146430 },
+    { "lat": 40.7759294, "lon": -73.9134616 },
+    { "lat": 40.7751612, "lon": -73.9127201 },
+    { "lat": 40.7743044, "lon": -73.9119679 },
+    { "lat": 40.7735919, "lon": -73.9114014 },
+    { "lat": 40.7725890, "lon": -73.9106796 },
+    { "lat": 40.7718630, "lon": -73.9102247 },
+    { "lat": 40.7704104, "lon": -73.9093514 },
+    { "lat": 40.7681924, "lon": -73.9079657 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 340283559,
+  "bounds": {
+    "minlat": 40.7816758,
+    "minlon": -73.9231115,
+    "maxlat": 40.7833881,
+    "maxlon": -73.9208290
+  },
+  "nodes": [
+    3474969458,
+    3474969457
+  ],
+  "geometry": [
+    { "lat": 40.7833881, "lon": -73.9231115 },
+    { "lat": 40.7816758, "lon": -73.9208290 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "bridge:name": "Hell Gate Bridge",
+    "bridge:wikidata": "Q1035131",
+    "bridge:wikipedia": "en:Hell Gate Bridge",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Fremont Industrial Track",
+    "note": "Yard Track Extension Oak Point Yard",
+    "operator": "CSX Transportation",
+    "operator:wikidata": "Q856783",
+    "owner": "CSX Transportation",
+    "owner:wikidata": "Q856783",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:track_class": "1",
+    "railway:track_ref": "Fremont Industrial Track",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "QVK",
+    "ref": "CSXT",
+    "reporting_marks": "CSXT",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 351781585,
+  "bounds": {
+    "minlat": 40.7734520,
+    "minlon": -73.9139841,
+    "maxlat": 40.7739666,
+    "maxlon": -73.9134207
+  },
+  "nodes": [
+    2292087054,
+    3575932495,
+    2292086987,
+    4257818144,
+    2292086999
+  ],
+  "geometry": [
+    { "lat": 40.7734520, "lon": -73.9139841 },
+    { "lat": 40.7736502, "lon": -73.9137457 },
+    { "lat": 40.7737252, "lon": -73.9136662 },
+    { "lat": 40.7738408, "lon": -73.9135558 },
+    { "lat": 40.7739666, "lon": -73.9134207 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "20 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 351865807,
+  "bounds": {
+    "minlat": 40.7506261,
+    "minlon": -73.9352420,
+    "maxlat": 40.7728249,
+    "maxlon": -73.9148184
+  },
+  "nodes": [
+    2292087117,
+    2292087067,
+    2292087106,
+    2292087051,
+    4257818136,
+    8402880589,
+    8402880590,
+    4257817848,
+    4257818120,
+    2292086984,
+    2292087043,
+    2292087120,
+    2292087068,
+    2292087100,
+    2292087055,
+    3576050575,
+    8402869801,
+    4257818062,
+    2292086989,
+    3576077813,
+    4257817852,
+    3576192663,
+    3576353089,
+    3576192667,
+    8402846372,
+    3576353092,
+    3576192672,
+    3576429729,
+    3576429733,
+    8402893657,
+    8402893658,
+    4257818066,
+    3576470872,
+    3576470873,
+    2292087046,
+    3576470878,
+    2292087003,
+    3576470881,
+    2292087049,
+    3576470883,
+    2292087116,
+    2292087047,
+    3576482676,
+    2292087095,
+    4257817862,
+    2292087061
+  ],
+  "geometry": [
+    { "lat": 40.7728249, "lon": -73.9148184 },
+    { "lat": 40.7721391, "lon": -73.9156536 },
+    { "lat": 40.7715832, "lon": -73.9163421 },
+    { "lat": 40.7712368, "lon": -73.9168245 },
+    { "lat": 40.7710562, "lon": -73.9170536 },
+    { "lat": 40.7709264, "lon": -73.9172050 },
+    { "lat": 40.7699452, "lon": -73.9183546 },
+    { "lat": 40.7696854, "lon": -73.9186464 },
+    { "lat": 40.7696126, "lon": -73.9187249 },
+    { "lat": 40.7693763, "lon": -73.9189635 },
+    { "lat": 40.7691936, "lon": -73.9191594 },
+    { "lat": 40.7681156, "lon": -73.9203929 },
+    { "lat": 40.7680080, "lon": -73.9205055 },
+    { "lat": 40.7678972, "lon": -73.9206128 },
+    { "lat": 40.7677743, "lon": -73.9207282 },
+    { "lat": 40.7675783, "lon": -73.9208998 },
+    { "lat": 40.7674625, "lon": -73.9209861 },
+    { "lat": 40.7660155, "lon": -73.9221628 },
+    { "lat": 40.7644199, "lon": -73.9234613 },
+    { "lat": 40.7625489, "lon": -73.9249821 },
+    { "lat": 40.7610708, "lon": -73.9261762 },
+    { "lat": 40.7602522, "lon": -73.9268402 },
+    { "lat": 40.7595541, "lon": -73.9274120 },
+    { "lat": 40.7580578, "lon": -73.9286217 },
+    { "lat": 40.7575010, "lon": -73.9290729 },
+    { "lat": 40.7571634, "lon": -73.9293465 },
+    { "lat": 40.7560544, "lon": -73.9302456 },
+    { "lat": 40.7557562, "lon": -73.9304868 },
+    { "lat": 40.7545717, "lon": -73.9314471 },
+    { "lat": 40.7536049, "lon": -73.9322271 },
+    { "lat": 40.7531035, "lon": -73.9326274 },
+    { "lat": 40.7521617, "lon": -73.9333985 },
+    { "lat": 40.7520364, "lon": -73.9334995 },
+    { "lat": 40.7519312, "lon": -73.9335847 },
+    { "lat": 40.7518174, "lon": -73.9336866 },
+    { "lat": 40.7517270, "lon": -73.9337771 },
+    { "lat": 40.7516305, "lon": -73.9338811 },
+    { "lat": 40.7515563, "lon": -73.9339736 },
+    { "lat": 40.7514878, "lon": -73.9340702 },
+    { "lat": 40.7513882, "lon": -73.9342217 },
+    { "lat": 40.7512912, "lon": -73.9343773 },
+    { "lat": 40.7511006, "lon": -73.9346832 },
+    { "lat": 40.7509980, "lon": -73.9348241 },
+    { "lat": 40.7508893, "lon": -73.9349602 },
+    { "lat": 40.7507586, "lon": -73.9351053 },
+    { "lat": 40.7506261, "lon": -73.9352420 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "BMT Astoria Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "G1",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 387036794,
+  "bounds": {
+    "minlat": 40.7535649,
+    "minlon": -73.9321541,
+    "maxlat": 40.7729752,
+    "maxlon": -73.9145006
+  },
+  "nodes": [
+    4257818065,
+    3576429734,
+    3576429731,
+    3576429728,
+    3576429727,
+    8402846373,
+    4257818063,
+    3576192670,
+    3576192665,
+    3576192664,
+    8402872667,
+    3576077811,
+    3576077810,
+    276069710,
+    3576077807,
+    8402869800,
+    4257818061,
+    3576050574,
+    276069711,
+    2292087022,
+    2292087078,
+    276069712,
+    3576026971,
+    2292087118,
+    2292086997,
+    4257817846,
+    3575982153,
+    2292087066,
+    2292086996,
+    2292087105,
+    2292086993
+  ],
+  "geometry": [
+    { "lat": 40.7535649, "lon": -73.9321541 },
+    { "lat": 40.7542425, "lon": -73.9316006 },
+    { "lat": 40.7545244, "lon": -73.9313766 },
+    { "lat": 40.7550677, "lon": -73.9309370 },
+    { "lat": 40.7553671, "lon": -73.9306920 },
+    { "lat": 40.7560145, "lon": -73.9301661 },
+    { "lat": 40.7574599, "lon": -73.9289977 },
+    { "lat": 40.7576034, "lon": -73.9288814 },
+    { "lat": 40.7587823, "lon": -73.9279265 },
+    { "lat": 40.7597961, "lon": -73.9271044 },
+    { "lat": 40.7610311, "lon": -73.9261053 },
+    { "lat": 40.7625131, "lon": -73.9249065 },
+    { "lat": 40.7642214, "lon": -73.9235199 },
+    { "lat": 40.7644020, "lon": -73.9233711 },
+    { "lat": 40.7656967, "lon": -73.9223120 },
+    { "lat": 40.7659742, "lon": -73.9220869 },
+    { "lat": 40.7674216, "lon": -73.9209126 },
+    { "lat": 40.7675621, "lon": -73.9207992 },
+    { "lat": 40.7677236, "lon": -73.9206571 },
+    { "lat": 40.7678434, "lon": -73.9205485 },
+    { "lat": 40.7679511, "lon": -73.9204479 },
+    { "lat": 40.7680709, "lon": -73.9203232 },
+    { "lat": 40.7691333, "lon": -73.9190960 },
+    { "lat": 40.7692989, "lon": -73.9188949 },
+    { "lat": 40.7695889, "lon": -73.9185028 },
+    { "lat": 40.7708231, "lon": -73.9170483 },
+    { "lat": 40.7709292, "lon": -73.9169242 },
+    { "lat": 40.7711021, "lon": -73.9167360 },
+    { "lat": 40.7713411, "lon": -73.9164802 },
+    { "lat": 40.7715493, "lon": -73.9162429 },
+    { "lat": 40.7729752, "lon": -73.9145006 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "BMT Astoria Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "G2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813459272,
+  "bounds": {
+    "minlat": 40.7733239,
+    "minlon": -73.9141396,
+    "maxlat": 40.7734520,
+    "maxlon": -73.9139841
+  },
+  "nodes": [
+    2292087096,
+    2292087054
+  ],
+  "geometry": [
+    { "lat": 40.7733239, "lon": -73.9141396 },
+    { "lat": 40.7734520, "lon": -73.9139841 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3-4",
+    "railway:track_ref:signals": "G3-4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813459273,
+  "bounds": {
+    "minlat": 40.7731311,
+    "minlon": -73.9143763,
+    "maxlat": 40.7733239,
+    "maxlon": -73.9141396
+  },
+  "nodes": [
+    2292087074,
+    2292087096
+  ],
+  "geometry": [
+    { "lat": 40.7731311, "lon": -73.9143763 },
+    { "lat": 40.7733239, "lon": -73.9141396 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3-4",
+    "railway:track_ref:signals": "G3-4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813459274,
+  "bounds": {
+    "minlat": 40.7728249,
+    "minlon": -73.9148184,
+    "maxlat": 40.7739666,
+    "maxlon": -73.9134207
+  },
+  "nodes": [
+    2292086999,
+    2292087117
+  ],
+  "geometry": [
+    { "lat": 40.7739666, "lon": -73.9134207 },
+    { "lat": 40.7728249, "lon": -73.9148184 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "BMT Astoria Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "G1",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813459275,
+  "bounds": {
+    "minlat": 40.7739666,
+    "minlon": -73.9134207,
+    "maxlat": 40.7756906,
+    "maxlon": -73.9113153
+  },
+  "nodes": [
+    2292086999,
+    8402880588,
+    2292087073
+  ],
+  "geometry": [
+    { "lat": 40.7739666, "lon": -73.9134207 },
+    { "lat": 40.7744517, "lon": -73.9128254 },
+    { "lat": 40.7756906, "lon": -73.9113153 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "15 mph",
+    "name": "BMT Astoria Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "G1",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813532950,
+  "bounds": {
+    "minlat": 40.7729752,
+    "minlon": -73.9145006,
+    "maxlat": 40.7737187,
+    "maxlon": -73.9136023
+  },
+  "nodes": [
+    2292086993,
+    2292087084
+  ],
+  "geometry": [
+    { "lat": 40.7729752, "lon": -73.9145006 },
+    { "lat": 40.7737187, "lon": -73.9136023 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "BMT Astoria Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "G2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813532951,
+  "bounds": {
+    "minlat": 40.7737187,
+    "minlon": -73.9136023,
+    "maxlat": 40.7756450,
+    "maxlon": -73.9112449
+  },
+  "nodes": [
+    2292087084,
+    8402880587,
+    277133388
+  ],
+  "geometry": [
+    { "lat": 40.7737187, "lon": -73.9136023 },
+    { "lat": 40.7744059, "lon": -73.9127553 },
+    { "lat": 40.7756450, "lon": -73.9112449 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "15 mph",
+    "name": "BMT Astoria Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "G2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 902161793,
+  "bounds": {
+    "minlat": 40.7638008,
+    "minlon": -73.9054078,
+    "maxlat": 40.7639477,
+    "maxlon": -73.9053141
+  },
+  "nodes": [
+    8379779558,
+    1414020946
+  ],
+  "geometry": [
+    { "lat": 40.7639477, "lon": -73.9054078 },
+    { "lat": 40.7638008, "lon": -73.9053141 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 902161794,
+  "bounds": {
+    "minlat": 40.7638296,
+    "minlon": -73.9053669,
+    "maxlat": 40.7639625,
+    "maxlon": -73.9052829
+  },
+  "nodes": [
+    106086954,
+    8379779557
+  ],
+  "geometry": [
+    { "lat": 40.7638296, "lon": -73.9052829 },
+    { "lat": 40.7639625, "lon": -73.9053669 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "25",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12000"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016758,
+  "bounds": {
+    "minlat": 40.7833207,
+    "minlon": -73.9257918,
+    "maxlat": 40.7906119,
+    "maxlon": -73.9231959
+  },
+  "nodes": [
+    1414021038,
+    1414021036,
+    1414021034,
+    1414021032,
+    1414021030,
+    1414021028,
+    1414021026,
+    1414021023,
+    1414021021,
+    1414021019,
+    1414021017,
+    1414021015,
+    1414021013,
+    1414021011,
+    1414021009,
+    1414021006,
+    1414021005
+  ],
+  "geometry": [
+    { "lat": 40.7906119, "lon": -73.9242414 },
+    { "lat": 40.7899272, "lon": -73.9248491 },
+    { "lat": 40.7894443, "lon": -73.9251813 },
+    { "lat": 40.7889841, "lon": -73.9254221 },
+    { "lat": 40.7884515, "lon": -73.9256239 },
+    { "lat": 40.7879995, "lon": -73.9257327 },
+    { "lat": 40.7874738, "lon": -73.9257918 },
+    { "lat": 40.7869874, "lon": -73.9257772 },
+    { "lat": 40.7865071, "lon": -73.9257085 },
+    { "lat": 40.7860291, "lon": -73.9255578 },
+    { "lat": 40.7855399, "lon": -73.9253164 },
+    { "lat": 40.7850728, "lon": -73.9250341 },
+    { "lat": 40.7846620, "lon": -73.9247275 },
+    { "lat": 40.7842406, "lon": -73.9243283 },
+    { "lat": 40.7838636, "lon": -73.9238887 },
+    { "lat": 40.7835997, "lon": -73.9235403 },
+    { "lat": 40.7833207, "lon": -73.9231959 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016759,
+  "bounds": {
+    "minlat": 40.7833517,
+    "minlon": -73.9257387,
+    "maxlat": 40.7905930,
+    "maxlon": -73.9231593
+  },
+  "nodes": [
+    42443712,
+    1414021007,
+    42443711,
+    100655630,
+    100655629,
+    100655628,
+    100655627,
+    42443709,
+    100655626,
+    100655625,
+    100655624,
+    100655623,
+    42443707,
+    100655622,
+    100655621,
+    100655620,
+    42443704
+  ],
+  "geometry": [
+    { "lat": 40.7833517, "lon": -73.9231593 },
+    { "lat": 40.7836291, "lon": -73.9235026 },
+    { "lat": 40.7838906, "lon": -73.9238489 },
+    { "lat": 40.7842676, "lon": -73.9242854 },
+    { "lat": 40.7846860, "lon": -73.9246826 },
+    { "lat": 40.7850880, "lon": -73.9249893 },
+    { "lat": 40.7855541, "lon": -73.9252715 },
+    { "lat": 40.7860375, "lon": -73.9255195 },
+    { "lat": 40.7865157, "lon": -73.9256627 },
+    { "lat": 40.7869929, "lon": -73.9257314 },
+    { "lat": 40.7874738, "lon": -73.9257387 },
+    { "lat": 40.7879995, "lon": -73.9256796 },
+    { "lat": 40.7884429, "lon": -73.9255741 },
+    { "lat": 40.7889658, "lon": -73.9253787 },
+    { "lat": 40.7894315, "lon": -73.9251322 },
+    { "lat": 40.7899150, "lon": -73.9248146 },
+    { "lat": 40.7905930, "lon": -73.9241980 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "3",
+    "maxspeed": "50 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1063101964,
+  "bounds": {
+    "minlat": 40.7639477,
+    "minlon": -73.9055802,
+    "maxlat": 40.7642179,
+    "maxlon": -73.9054078
+  },
+  "nodes": [
+    9765879911,
+    8379779558
+  ],
+  "geometry": [
+    { "lat": 40.7642179, "lon": -73.9055802 },
+    { "lat": 40.7639477, "lon": -73.9054078 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "note": "Dead section between ex-PRR 25Hz and NYC 60Hz (Bowery Bay Phase Break)",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:main_switch_off": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "1",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "0"
+  }
+},
+{
+  "type": "way",
+  "id": 1063101965,
+  "bounds": {
+    "minlat": 40.7639625,
+    "minlon": -73.9055378,
+    "maxlat": 40.7642328,
+    "maxlon": -73.9053669
+  },
+  "nodes": [
+    8379779557,
+    9765879910
+  ],
+  "geometry": [
+    { "lat": 40.7639625, "lon": -73.9053669 },
+    { "lat": 40.7642328, "lon": -73.9055378 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "note": "Dead section between ex-PRR 25Hz and NYC 60Hz (Bowery Bay Phase Break)",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:main_switch_off": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "3",
+    "railway:track_ref": "2",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "0"
+  }
+}
+
+  ]
+}

@@ -112,3 +112,11 @@ plan's own lines, from the ArcGIS layers behind its story map (`tools/abb.py`), 
 - `ibx-astoria` – (in `a-better-billion`) the IBX-Astoria Extension: on from Roosevelt
   Avenue up the Fremont Secondary (Northern Boulevard), in tunnel under the Hell Gate line
   to Steinway and west under Astoria Boulevard to 31st Street.
+- `long-island-expressway` – (in `a-better-billion`) the Queens Super-Express: on from the
+  63rd Street Line where it turns for Queens Boulevard, under Sunnyside Yard, beside the LIRR
+  Main Line through Woodside and Elmhurst, then under the Long Island Expressway to 188th
+  Street.
+- `astoria-laguardia` – (in `a-better-billion`) the N and W on from Astoria–Ditmars
+  Boulevard, elevated along 19th Avenue to LaGuardia's Terminals A, B and C.
+- `flushing-extension` – (in `a-better-billion`) the 7 on from its tail tracks past
+  Flushing–Main Street, under Roosevelt Avenue to 149th Street and 162nd Street.
