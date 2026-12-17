@@ -21,7 +21,8 @@
 
       # the crayons: a directory under crayons/ each, with the design module, the OSM
       # extracts, fit.json and the output. `output` is the GeoJSON's file name; `view` the
-      # link's map view; `group` the combined overlay it is part of, if any.
+      # link's map view; `group` the combined overlay it is part of, if any; `phase`, in A
+      # Better Billion, the decade it is built in (0 for the MTA's ongoing projects).
       crayons = {
         jackson-heights = {
           output = "lirr_reroute.geojson";
@@ -71,21 +72,41 @@
           output = "queenslink.geojson";
           view = "13.4/40.703/-73.851";
           group = "a-better-billion";
+          phase = 1;
         };
         utica-avenue = {
           output = "utica_avenue.geojson";
           view = "13.3/40.639/-73.929";
           group = "a-better-billion";
+          phase = 1;
         };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
       # through-running proposals, and A Better Billion (NYU Marron Institute) with QueensLink
       # in it (`jackson-heights`, a separate idea and the tool's test case, is in neither)
+      # A Better Billion also by phase: each overlay has its phase's crayons and the earlier
+      # phases' (`a-better-billion-ongoing`, `a-better-billion-1` to `-4`; the whole plan is
+      # `a-better-billion`)
       groups = {
-        through-running.view = "11.2/40.71/-74.0";
-        a-better-billion.view = "11/40.74/-73.9";
-      };
+        through-running = {
+          view = "11.2/40.71/-74.0";
+          crayons = members "through-running";
+        };
+        a-better-billion = {
+          view = "11/40.74/-73.9";
+          crayons = members "a-better-billion";
+        };
+      }
+      // lib.listToAttrs (
+        map (phase: {
+          name = "a-better-billion-${if phase == 0 then "ongoing" else toString phase}";
+          value = {
+            view = "11/40.74/-73.9";
+            crayons = lib.filter (name: crayons.${name}.phase <= phase) (members "a-better-billion");
+          };
+        }) (lib.range 0 4)
+      );
       members = group: lib.attrNames (lib.filterAttrs (_: c: c.group or null == group) crayons);
 
       # the tool's source (with the crayons' design modules), without outputs and scratch
@@ -156,7 +177,7 @@
             name:
             pkgs.runCommand "${name}.geojson" { nativeBuildInputs = [ pkgs.jq ]; } ''
               jq -s 'def collection($k; $fs): if $fs == [] then {} else {($k): {type: "FeatureCollection", features: $fs}} end; reduce (.[] | to_entries[]) as $l ({}; .[$l.key].added += ($l.value.added.features // []) | .[$l.key].removed += ($l.value.removed.features // [])) | map_values(collection("added"; .added) + collection("removed"; .removed | unique_by(.id)))' \
-                ${lib.concatMapStringsSep " " (c: "${perCrayonPackages.${c}}") (members name)} > $out
+                ${lib.concatMapStringsSep " " (c: "${perCrayonPackages.${c}}") groups.${name}.crayons} > $out
             '';
           perGroup = name: g: {
             ${name} = combinedGeojson name;
