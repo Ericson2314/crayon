@@ -30,6 +30,10 @@ runs one step on one crayon, from the repository root:
 - `test` (`Crayon/Test.lean`) is the smoke test: at every tie, end point on the OSM node
   (1 cm) and final slope equal to the way's (0.01°).
 
+`nix build .#overlays` builds every crayon's overlay and every group's, `<name>.geojson` each;
+they are kept on the `overlays` branch (copy them into its worktree and commit), so a map can
+load one by URL from raw.githubusercontent.com, and its README links to each.
+
 And for drawing a new crayon: `crayon plan <spec.json>` (`Crayon/Plan.lean`) lays out an
 alignment's tangents and curves along a guide line (such as a proposal's drawn line) from a
 start tie, the same start the fit takes, and prints them for the design module; `crayon
@@ -94,7 +98,7 @@ A Better Billion (NYU Marron Institute's Transit Costs Project, 2026: twelve sub
 over forty years, transitcosts.com/a-better-billion.html), with QueensLink one of them, is the
 `a-better-billion` overlay (`nix build .#a-better-billion`), and by phase, each with the earlier
 phases (`.#a-better-billion-ongoing`, the MTA projects it builds on, and `.#a-better-billion-1`
-to `-4`, its decades; their outputs are kept on the `overlays` branch, to link to). Its crayons are laid out along the
+to `-4`, its decades). Its crayons are laid out along the
 plan's own lines, from the ArcGIS layers behind its story map (`crayon abb`), by
 `crayon plan`; `crayon fetch-osm` fetches a crayon's OSM extract.
 

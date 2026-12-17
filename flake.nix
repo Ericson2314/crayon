@@ -261,9 +261,21 @@
             ${name} = combinedGeojson name;
             "${name}-link" = link pkgs name g.view (combinedGeojson name);
           };
+          # every crayon's overlay and every group's, `<name>.geojson` each: what the `overlays`
+          # branch holds, for maps to load by URL
+          all = pkgs.runCommand "overlays" { } (
+            "mkdir $out\n"
+            + lib.concatMapStrings (name: "cp ${perCrayonPackages.${name}} $out/${name}.geojson\n") (
+              lib.attrNames crayons
+            )
+            + lib.concatMapStrings (name: "cp ${combinedGeojson name} $out/${name}.geojson\n") (
+              lib.attrNames groups
+            )
+          );
         in
         {
           inherit crayon;
+          overlays = all;
         }
         // lib.concatMapAttrs perGroup groups
         // perCrayonPackages
