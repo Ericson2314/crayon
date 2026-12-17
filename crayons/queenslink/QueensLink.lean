@@ -74,7 +74,10 @@ def libertyAvenue : Station := {
   length := 183
   platforms := sides
   edgeGap := 1.6
-  groupedWith := [⟨-73.8437863, 40.6804488⟩]   -- the A's Rockaway Boulevard, by a passage along Liberty Avenue
+  -- the A's Rockaway Boulevard, by a passage along Liberty Avenue: the ends of its two
+  -- platforms (ways 426287764 and 426287765), which its station area is built around
+  groupedWith := [⟨-73.8426744, 40.6805804⟩, ⟨-73.8449416, 40.6801746⟩,
+                  ⟨-73.8427157, 40.6807360⟩, ⟨-73.8450844, 40.6803299⟩]
 }
 
 def atlanticAvenue : Station := {
@@ -93,7 +96,9 @@ def jamaicaAvenue : Station := {
   length := 183
   platforms := sides
   edgeGap := 1.6
-  groupedWith := [⟨-73.8442743, 40.6951942⟩]   -- the J's 104th Street
+  -- the J's 104th Street: the ends of its two platforms (ways 804714894 and 804714895)
+  groupedWith := [⟨-73.8432987, 40.6951266⟩, ⟨-73.8452882, 40.6951030⟩,
+                  ⟨-73.8433013, 40.6952721⟩, ⟨-73.8453282, 40.6952514⟩]
 }
 
 def metropolitanAvenue : Station := {
