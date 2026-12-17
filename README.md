@@ -63,7 +63,7 @@ into that map's overlay field.
 Each is a directory with its design as a Lean module (the source: alignments, ties,
 station, extras, and a `crayon` record naming the rest), the OpenStreetMap extracts it is
 fitted against (`osm_rail.json`, `osm_roads.json`: Overpass exports, ODbL), its `fit.json`,
-and its GeoJSON. New crayons are added to `lakefile.toml`, `Main.lean` and `flake.nix`.
+and its GeoJSON when exported (not committed: the outputs are on the `overlays` branch). New crayons are added to `lakefile.toml`, `Main.lean` and `flake.nix`.
 
 - `jackson-heights` – (a separate idea, and the tool's test case; not in the combined
   overlay) reroute the LIRR Main Line from Harold interlocking along the CSX

@@ -17,13 +17,18 @@ Roseville grade separations.
 
 - Design lives in `crayons/<name>/<Name>.lean`; numbers marked `.fit` are solved by
   `crayon <name> fit` into `fit.json`; `export` writes the GeoJSON; `test` checks the ties.
-  Run all three after any change and commit the outputs with the design.
+  Run all three after any change and commit the design with its `fit.json`. The GeoJSON is
+  not committed on `main` (it is ignored): `nix build .#overlays` builds every output, and
+  they are kept on the `overlays` branch (its worktree is `~/src/effective-transit-alliance/
+  crayon-overlays`), for maps to load by URL.
 - Planning a route: pick tangent points through the stops, compute tangent lengths and arcs
-  by hand (a throwaway script is fine), leave the last straight and curve `.fit`. Keep stops
-  on straights, about 125 m clear of a curve either side for a 250 m platform.
+  by hand, or along a guide line with `crayon plan <spec.json>`, leave the last straight and
+  curve `.fit`. Keep stops on straights, about 125 m clear of a curve either side for a 250 m
+  platform.
 - OSM data: `osm_rail.json` is an Overpass `out geom` export of `way["railway"~"^(rail|
-  light_rail|subway)$"]` over a bbox. Overpass needs a user agent (`-A crayon-tool/1`) and
-  retries on 429. Tracks are identified by `railway:track_ref`.
+  light_rail|subway)$"]` over a bbox (`crayon fetch-osm`, which adds disused and abandoned
+  track). Overpass needs a user agent (`-A crayon-tool/1`) and retries on 429. Tracks are
+  identified by `railway:track_ref`.
 - Level changes (`levels`) mark tunnel / surface / bridge; the map's bridge style needs
   `way_length` on the feature, which export adds.
 - New crayons are registered in `lakefile.toml`, `Main.lean`, `flake.nix` and the README.

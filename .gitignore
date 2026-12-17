@@ -2,3 +2,5 @@
 result
 lirr_reroute.link
 __pycache__/
+# a crayon's rendered GeoJSON: built by `crayon <name> export` or Nix, kept on the `overlays` branch
+crayons/*/*.geojson
