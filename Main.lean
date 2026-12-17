@@ -12,6 +12,10 @@ import GctStatenIsland
 import GcmHoboken
 import QueensLink
 import UticaAvenue
+import SecondAvenuePhase2
+import Crosstown125thStreet
+import SecondAvenuePhase3
+import SecondAvenuePhase4
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
 repository root (the crayon's files are under its `dir`). -/
 
@@ -27,7 +31,11 @@ def crayons : List (String × Crayon.Crayon) := [
   ("gct-staten-island", GctStatenIsland.crayon),
   ("gcm-hoboken", GcmHoboken.crayon),
   ("queenslink", QueensLink.crayon),
-  ("utica-avenue", UticaAvenue.crayon)]
+  ("utica-avenue", UticaAvenue.crayon),
+  ("second-avenue-phase-2", SecondAvenuePhase2.crayon),
+  ("crosstown-125th-street", Crosstown125thStreet.crayon),
+  ("second-avenue-phase-3", SecondAvenuePhase3.crayon),
+  ("second-avenue-phase-4", SecondAvenuePhase4.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test\n  names: {", ".intercalate (crayons.map (·.1))}"

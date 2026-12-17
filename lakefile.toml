@@ -53,3 +53,19 @@ srcDir = "crayons/queenslink"
 [[lean_lib]]
 name = "UticaAvenue"
 srcDir = "crayons/utica-avenue"
+
+[[lean_lib]]
+name = "SecondAvenuePhase2"
+srcDir = "crayons/second-avenue-phase-2"
+
+[[lean_lib]]
+name = "Crosstown125thStreet"
+srcDir = "crayons/crosstown-125th-street"
+
+[[lean_lib]]
+name = "SecondAvenuePhase3"
+srcDir = "crayons/second-avenue-phase-3"
+
+[[lean_lib]]
+name = "SecondAvenuePhase4"
+srcDir = "crayons/second-avenue-phase-4"
