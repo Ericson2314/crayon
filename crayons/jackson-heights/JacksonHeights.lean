@@ -106,7 +106,7 @@ def station : Station := {
     { ref := "C", outside := some 6, width := 6.0 }]
   edgeGap := 1.6
   taper := 250
-  over := some { way := 1418821475, road := "Brooklyn-Queens Expressway", tracks := 6 }
+  over := some { way := 1418821475, road := "Brooklyn–Queens Expressway", tracks := 6 }
   bendAfterDivergence := 0
   tangentMargin := 20
   -- the IBX's proposed Roosevelt Avenue station (OSM node 13788466359), below the platforms,
