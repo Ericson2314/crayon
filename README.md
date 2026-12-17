@@ -106,3 +106,9 @@ plan's own lines, from the ArcGIS layers behind its story map (`tools/abb.py`), 
   Second Avenue to Houston Street, with a connection from the IND 63rd Street Line.
 - `second-avenue-phase-4` – (in `a-better-billion`) on from Houston Street under Chrystie
   Street and the Bowery onto the Nassau Street Line south of Chambers Street.
+- `ibx` – (in `a-better-billion`) the Interborough Express, which the plan builds on: two
+  light-rail tracks beside the freight tracks of the LIRR Bay Ridge Branch and the CSX
+  Fremont Secondary, from Brooklyn Army Terminal to Roosevelt Avenue, nineteen stations.
+- `ibx-astoria` – (in `a-better-billion`) the IBX-Astoria Extension: on from Roosevelt
+  Avenue up the Fremont Secondary (Northern Boulevard), in tunnel under the Hell Gate line
+  to Steinway and west under Astoria Boulevard to 31st Street.

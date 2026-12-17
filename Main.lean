@@ -16,6 +16,8 @@ import SecondAvenuePhase2
 import Crosstown125thStreet
 import SecondAvenuePhase3
 import SecondAvenuePhase4
+import Ibx
+import IbxAstoria
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
 repository root (the crayon's files are under its `dir`). -/
 
@@ -35,7 +37,9 @@ def crayons : List (String × Crayon.Crayon) := [
   ("second-avenue-phase-2", SecondAvenuePhase2.crayon),
   ("crosstown-125th-street", Crosstown125thStreet.crayon),
   ("second-avenue-phase-3", SecondAvenuePhase3.crayon),
-  ("second-avenue-phase-4", SecondAvenuePhase4.crayon)]
+  ("second-avenue-phase-4", SecondAvenuePhase4.crayon),
+  ("ibx", Ibx.crayon),
+  ("ibx-astoria", IbxAstoria.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test\n  names: {", ".intercalate (crayons.map (·.1))}"

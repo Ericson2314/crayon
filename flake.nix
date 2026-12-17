@@ -104,6 +104,18 @@
           group = "a-better-billion";
           phase = 3;
         };
+        ibx = {
+          output = "ibx.geojson";
+          view = "12.2/40.685/-73.955";
+          group = "a-better-billion";
+          phase = 0;
+        };
+        ibx-astoria = {
+          output = "ibx_astoria.geojson";
+          view = "14.2/40.759/-73.905";
+          group = "a-better-billion";
+          phase = 4;
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
