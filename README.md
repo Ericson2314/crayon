@@ -87,7 +87,7 @@ A Better Billion (NYU Marron Institute's Transit Costs Project, 2026: twelve sub
 over forty years, transitcosts.com/a-better-billion.html), with QueensLink one of them, is the
 `a-better-billion` overlay (`nix build .#a-better-billion`), and by phase, each with the earlier
 phases (`.#a-better-billion-ongoing`, the MTA projects it builds on, and `.#a-better-billion-1`
-to `-4`, its decades; their outputs are committed in `overlays/`, to link to). Its crayons are laid out along the
+to `-4`, its decades; their outputs are kept on the `overlays` branch, to link to). Its crayons are laid out along the
 plan's own lines, from the ArcGIS layers behind its story map (`tools/abb.py`), by
 `tools/plan.py`; `tools/fetch-osm.py` fetches a crayon's OSM extract.
 
