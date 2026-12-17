@@ -77,6 +77,21 @@
           view = "13.3/40.639/-73.929";
           group = "a-better-billion";
         };
+        long-island-expressway = {
+          output = "long_island_expressway.geojson";
+          view = "12.6/40.742/-73.862";
+          group = "a-better-billion";
+        };
+        astoria-laguardia = {
+          output = "astoria_laguardia.geojson";
+          view = "13.8/40.774/-73.890";
+          group = "a-better-billion";
+        };
+        flushing-extension = {
+          output = "flushing_extension.geojson";
+          view = "14.6/40.762/-73.816";
+          group = "a-better-billion";
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
