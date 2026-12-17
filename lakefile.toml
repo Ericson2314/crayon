@@ -53,3 +53,19 @@ srcDir = "crayons/queenslink"
 [[lean_lib]]
 name = "UticaAvenue"
 srcDir = "crayons/utica-avenue"
+
+[[lean_lib]]
+name = "HillsideAvenue"
+srcDir = "crayons/hillside-avenue"
+
+[[lean_lib]]
+name = "PelhamExtension"
+srcDir = "crayons/pelham-extension"
+
+[[lean_lib]]
+name = "CrossBronxExpress"
+srcDir = "crayons/cross-bronx-express"
+
+[[lean_lib]]
+name = "SoutheastQueens"
+srcDir = "crayons/southeast-queens"

@@ -43,8 +43,10 @@ def run (c : Crayon) : IO UInt32 := do
   let g ← IO.ofExcept (Json.parse (← IO.FS.readFile (c.path c.output)))
   -- the overlay is per tile layer; the tracks are among `railway_line_high`'s added features
   let features ← IO.ofExcept (g.getObjVal? "railway_line_high" >>= (·.getObjVal? "added") >>= (·.getObjVal? "features") >>= Json.getArr?)
-  -- tracks are numbered across alignments (a connection's tracks run beside its parent's), so index
-  -- by number; a track cut at level changes comes as several features in order, joined back up here
+  -- tracks are numbered across a connection and its parent (its tracks run beside the parent's),
+  -- and from 1 in an alignment of their own, so index by alignment and number, a tie looking first
+  -- among its own alignment's; a track cut at level changes comes as several features in order,
+  -- joined back up here
   let mut tracks : List (Nat × String × Array LonLat) := []
   for f in features do
     let props := (f.getObjVal? "properties").toOption.getD Json.null
@@ -52,15 +54,15 @@ def run (c : Crayon) : IO UInt32 := do
     match props.getObjVal? "alignment" >>= Json.getStr?, props.getObjVal? "track" >>= Json.getNat? with
     | .ok owner, .ok n =>
       let coords := coordsOf ((f.getObjVal? "geometry").toOption.getD Json.null)
-      tracks := match tracks.find? (·.1 == n) with
-        | some (_, o, prev) => tracks.map fun (m, o', c) => if m == n then (m, o', c ++ coords.extract 1 coords.size) else (m, o', c)
+      tracks := match tracks.find? (fun (m, o, _) => m == n && o == owner) with
+        | some (_, o, prev) => tracks.map fun (m, o', c) => if m == n && o' == owner then (m, o', c ++ coords.extract 1 coords.size) else (m, o', c)
         | none => tracks ++ [(n, owner, coords)]
     | _, _ => continue
   let mut failures := 0
   for (name, a) in as do
     for (atStart, ties) in [(true, a.ties.start), (false, a.ties.«end»)] do
       for (n, t) in ties do
-        let (owner, coords) := match tracks.find? (·.1 == n) with
+        let (owner, coords) := match (tracks.find? fun (m, o, _) => m == n && o == name).orElse fun _ => tracks.find? (·.1 == n) with
           | some (_, o, c) => (o, c)
           | none => (name, #[])
         -- a branch's track runs beside its parent from the parent's end (or, `fromStart`, its start)

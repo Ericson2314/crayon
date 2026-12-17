@@ -7,7 +7,8 @@ through the guide's corners, from a start tie, as the `elements` of a design mod
 The spec (JSON):
   osm         the crayon's osm_rail.json
   guide       the guide: [[lon, lat], ...] in the direction of travel (e.g. a proposal's
-              drawn line), or {"geojson": path, "name": feature name, "reverse": bool}
+              drawn line), a file of them (as `abb.py guide` writes), or
+              {"geojson": path, "name": feature name, "reverse": bool}
   start       {"way": id, "node": [lon, lat], "track": n} the reference start tie, or
               {"point": [lon, lat], "bearing": deg} a free start
   tracks      tracks in the band (default 2); spacing: metres between them
@@ -17,7 +18,11 @@ The spec (JSON):
   tolerance   metres the simplified guide may stray from the drawn one (default 12)
   radii       the radii to try, largest first (default 3000 down to `minRadius`)
   minRadius   the tightest curve allowed (default 150, a subway's)
+  cornerRadii {"k": [R, ...]}: the radii to try at corner k instead (e.g. to keep a platform
+              off a curve)
   spiral      spiral length for curves of 600 m or more (default 60; 40 below)
+  stations    [[name, [lon, lat]], ...]: reports how far each is off the line and how much
+              straight it has either side
   startStraight  metres of straight kept after the start, where the test measures the
               slope at the tie (default 20)
 
@@ -56,6 +61,7 @@ def tangentDistance(R, Ls, D):
 
 def load_guide(g):
     if isinstance(g, list): return g
+    if isinstance(g, str): return json.load(open(g))   # a file of [[lon, lat], ...], as `abb.py guide` writes
     fc = json.load(open(g["geojson"]))
     for f in fc["features"]:
         if f["properties"].get("Name", "").strip() == g["name"]:
@@ -83,7 +89,9 @@ def main(spec):
         if abs(turn(brg, towards)) > 90: brg = (brg + 180) % 360
         # the segment ahead of the node in our direction (as the fitter takes it)
         ahead = (g[i], g[i + 1]) if (i + 1 < len(g) and abs(turn(bearing(toXY(g[i]), toXY(g[i + 1])), brg)) < 90) else ((g[i], g[i - 1]) if i > 0 else (g[i], g[i + 1]))
-        brg = bearing(toXY(ahead[0]), toXY(ahead[1]))
+        ab = bearing(toXY(ahead[0]), toXY(ahead[1]))
+        # at a way's end node the only segment is behind it: keep our direction along it
+        brg = ab if abs(turn(ab, brg)) <= 90 else (ab + 180) % 360
         d = offsets[st.get("track", 1) - 1]; u = unit(brg)
         n = toXY(node)
         c0 = (n[0] + d * u[1], n[1] - d * u[0])   # the centreline: the reference track shifted right by d
@@ -120,7 +128,7 @@ def main(spec):
         after = seg[k + 1] if k == len(corners) - 1 else seg[k + 1] / 2
         budget = min(before, after)
         pick = None
-        for R in radii:
+        for R in spec.get("cornerRadii", {}).get(str(k), radii):
             Ls = spec.get("spiral", 60.0) if R >= 600 else 40.0
             Ls = min(Ls, R * math.radians(abs(D)))   # no negative arc
             T = tangentDistance(R, Ls, D)
@@ -157,6 +165,23 @@ def main(spec):
                    for a, b in zip(pts, pts[1:]))
         worst = max(worst, best)
     print(f"-- the guide strays at most {worst:.0f} m from the straights; length {sum(seg):.0f} m")
+    # the stations: how far each is off the line, and how much straight it has either way
+    # (a 183 m platform needs about 110 m clear of the curves either side of its centre)
+    Ts = [0.0] + [c[3] for c in chosen]
+    for name, ll in spec.get("stations", []):
+        p = toXY(ll); best = None
+        for k, (a, b) in enumerate(zip(pts, pts[1:])):
+            L = math.dist(a, b); u = ((b[0] - a[0]) / L, (b[1] - a[1]) / L)
+            s = (p[0] - a[0]) * u[0] + (p[1] - a[1]) * u[1]
+            off = (p[0] - a[0]) * u[1] - (p[1] - a[1]) * u[0]   # positive: right of the line
+            if not -50 <= s <= L + 50: continue
+            past = 0.0 if fitEnd else spec.get("overrun", 60.0)   # the straight past a terminal
+            clear = min(s - Ts[k], L - (Ts[k + 1] if k + 1 < len(Ts) else -past) - s)
+            if best is None or abs(off) < abs(best[1]): best = (k, off, clear, s)
+        if best is None: print(f"-- station {name}: not along the line"); continue
+        k, off, clear, s = best
+        print(f"-- station {name}: on straight {k}, {off:+.0f} m off (right +), {clear:.0f} m clear of the curves"
+              + ("" if clear >= 110 else "  WARNING: platform on a curve"))
 
 if __name__ == "__main__":
     main(json.load(open(sys.argv[1])))

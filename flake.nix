@@ -77,6 +77,26 @@
           view = "13.3/40.639/-73.929";
           group = "a-better-billion";
         };
+        hillside-avenue = {
+          output = "hillside_avenue.geojson";
+          view = "14/40.722/-73.761";
+          group = "a-better-billion";
+        };
+        pelham-extension = {
+          output = "pelham_extension.geojson";
+          view = "14.6/40.860/-73.828";
+          group = "a-better-billion";
+        };
+        cross-bronx-express = {
+          output = "cross_bronx_express.geojson";
+          view = "13.2/40.863/-73.870";
+          group = "a-better-billion";
+        };
+        southeast-queens = {
+          output = "southeast_queens.geojson";
+          view = "13.6/40.688/-73.773";
+          group = "a-better-billion";
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

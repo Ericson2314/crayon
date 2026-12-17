@@ -1,0 +1,6392 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T23:11:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 127588319,
+  "bounds": {
+    "minlat": 40.7083247,
+    "minlon": -73.7714005,
+    "maxlat": 40.7087848,
+    "maxlon": -73.7700001
+  },
+  "nodes": [
+    597818161,
+    12145216541,
+    1411748346,
+    12145216536,
+    12145216537,
+    3360060373,
+    12145216538,
+    1411748351,
+    12145216539,
+    12145216540,
+    1411748357
+  ],
+  "geometry": [
+    { "lat": 40.7083247, "lon": -73.7714005 },
+    { "lat": 40.7084524, "lon": -73.7708757 },
+    { "lat": 40.7084721, "lon": -73.7707940 },
+    { "lat": 40.7084927, "lon": -73.7707139 },
+    { "lat": 40.7085135, "lon": -73.7706377 },
+    { "lat": 40.7085375, "lon": -73.7705628 },
+    { "lat": 40.7085668, "lon": -73.7704855 },
+    { "lat": 40.7085983, "lon": -73.7704119 },
+    { "lat": 40.7086320, "lon": -73.7703359 },
+    { "lat": 40.7086646, "lon": -73.7702630 },
+    { "lat": 40.7087848, "lon": -73.7700001 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588322,
+  "bounds": {
+    "minlat": 40.7155388,
+    "minlon": -73.7442212,
+    "maxlat": 40.7156950,
+    "maxlon": -73.7435596
+  },
+  "nodes": [
+    1411748433,
+    13092875655
+  ],
+  "geometry": [
+    { "lat": 40.7155388, "lon": -73.7442212 },
+    { "lat": 40.7156950, "lon": -73.7435596 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588323,
+  "bounds": {
+    "minlat": 40.7132240,
+    "minlon": -73.7538664,
+    "maxlat": 40.7133105,
+    "maxlon": -73.7535006
+  },
+  "nodes": [
+    1411748406,
+    1411748408
+  ],
+  "geometry": [
+    { "lat": 40.7132240, "lon": -73.7538664 },
+    { "lat": 40.7133105, "lon": -73.7535006 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588324,
+  "bounds": {
+    "minlat": 40.7106318,
+    "minlon": -73.7646554,
+    "maxlat": 40.7106915,
+    "maxlon": -73.7644112
+  },
+  "nodes": [
+    1411748379,
+    1411748382
+  ],
+  "geometry": [
+    { "lat": 40.7106318, "lon": -73.7646554 },
+    { "lat": 40.7106915, "lon": -73.7644112 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588326,
+  "bounds": {
+    "minlat": 40.7149246,
+    "minlon": -73.7467857,
+    "maxlat": 40.7155388,
+    "maxlon": -73.7442212
+  },
+  "nodes": [
+    1411748427,
+    1411748433
+  ],
+  "geometry": [
+    { "lat": 40.7149246, "lon": -73.7467857 },
+    { "lat": 40.7155388, "lon": -73.7442212 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588327,
+  "bounds": {
+    "minlat": 40.7122113,
+    "minlon": -73.7580898,
+    "maxlat": 40.7132240,
+    "maxlon": -73.7538664
+  },
+  "nodes": [
+    1411748396,
+    1411748406
+  ],
+  "geometry": [
+    { "lat": 40.7122113, "lon": -73.7580898 },
+    { "lat": 40.7132240, "lon": -73.7538664 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588328,
+  "bounds": {
+    "minlat": 40.7144351,
+    "minlon": -73.7488241,
+    "maxlat": 40.7148648,
+    "maxlon": -73.7470364
+  },
+  "nodes": [
+    1411748420,
+    1411748425
+  ],
+  "geometry": [
+    { "lat": 40.7144351, "lon": -73.7488241 },
+    { "lat": 40.7148648, "lon": -73.7470364 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588330,
+  "bounds": {
+    "minlat": 40.7143481,
+    "minlon": -73.7491917,
+    "maxlat": 40.7144351,
+    "maxlon": -73.7488241
+  },
+  "nodes": [
+    1411748417,
+    1411748420
+  ],
+  "geometry": [
+    { "lat": 40.7143481, "lon": -73.7491917 },
+    { "lat": 40.7144351, "lon": -73.7488241 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588331,
+  "bounds": {
+    "minlat": 40.7148648,
+    "minlon": -73.7470364,
+    "maxlat": 40.7149246,
+    "maxlon": -73.7467857
+  },
+  "nodes": [
+    1411748425,
+    1411748427
+  ],
+  "geometry": [
+    { "lat": 40.7148648, "lon": -73.7470364 },
+    { "lat": 40.7149246, "lon": -73.7467857 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588332,
+  "bounds": {
+    "minlat": 40.7121482,
+    "minlon": -73.7583508,
+    "maxlat": 40.7122113,
+    "maxlon": -73.7580898
+  },
+  "nodes": [
+    1411748394,
+    1411748396
+  ],
+  "geometry": [
+    { "lat": 40.7121482, "lon": -73.7583508 },
+    { "lat": 40.7122113, "lon": -73.7580898 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588333,
+  "bounds": {
+    "minlat": 40.7097432,
+    "minlon": -73.7683542,
+    "maxlat": 40.7106318,
+    "maxlon": -73.7646554
+  },
+  "nodes": [
+    1412695776,
+    3360067113,
+    1411748379
+  ],
+  "geometry": [
+    { "lat": 40.7097432, "lon": -73.7683542 },
+    { "lat": 40.7103014, "lon": -73.7660309 },
+    { "lat": 40.7106318, "lon": -73.7646554 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588334,
+  "bounds": {
+    "minlat": 40.7156950,
+    "minlon": -73.7435596,
+    "maxlat": 40.7171288,
+    "maxlon": -73.7376015
+  },
+  "nodes": [
+    13092875655,
+    1411748468,
+    1411748474
+  ],
+  "geometry": [
+    { "lat": 40.7156950, "lon": -73.7435596 },
+    { "lat": 40.7170290, "lon": -73.7380191 },
+    { "lat": 40.7171288, "lon": -73.7376015 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588335,
+  "bounds": {
+    "minlat": 40.7106915,
+    "minlon": -73.7644112,
+    "maxlat": 40.7121482,
+    "maxlon": -73.7583508
+  },
+  "nodes": [
+    1411748382,
+    1411748393,
+    1411748394
+  ],
+  "geometry": [
+    { "lat": 40.7106915, "lon": -73.7644112 },
+    { "lat": 40.7121068, "lon": -73.7585218 },
+    { "lat": 40.7121482, "lon": -73.7583508 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588336,
+  "bounds": {
+    "minlat": 40.7133105,
+    "minlon": -73.7535006,
+    "maxlat": 40.7143481,
+    "maxlon": -73.7491917
+  },
+  "nodes": [
+    1411748408,
+    1411748417
+  ],
+  "geometry": [
+    { "lat": 40.7133105, "lon": -73.7535006 },
+    { "lat": 40.7143481, "lon": -73.7491917 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588337,
+  "bounds": {
+    "minlat": 40.7156088,
+    "minlon": -73.7444088,
+    "maxlat": 40.7157609,
+    "maxlon": -73.7437748
+  },
+  "nodes": [
+    13092875652,
+    1411748436
+  ],
+  "geometry": [
+    { "lat": 40.7157609, "lon": -73.7437748 },
+    { "lat": 40.7156088, "lon": -73.7444088 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588338,
+  "bounds": {
+    "minlat": 40.7106619,
+    "minlon": -73.7646849,
+    "maxlat": 40.7107211,
+    "maxlon": -73.7644428
+  },
+  "nodes": [
+    1411748381,
+    1411748384
+  ],
+  "geometry": [
+    { "lat": 40.7106619, "lon": -73.7646849 },
+    { "lat": 40.7107211, "lon": -73.7644428 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588339,
+  "bounds": {
+    "minlat": 40.7132561,
+    "minlon": -73.7538795,
+    "maxlat": 40.7133438,
+    "maxlon": -73.7535168
+  },
+  "nodes": [
+    324555915,
+    1411748410
+  ],
+  "geometry": [
+    { "lat": 40.7132561, "lon": -73.7538795 },
+    { "lat": 40.7133438, "lon": -73.7535168 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588340,
+  "bounds": {
+    "minlat": 40.7143804,
+    "minlon": -73.7492045,
+    "maxlat": 40.7144708,
+    "maxlon": -73.7488309
+  },
+  "nodes": [
+    1411748418,
+    1411748422
+  ],
+  "geometry": [
+    { "lat": 40.7143804, "lon": -73.7492045 },
+    { "lat": 40.7144708, "lon": -73.7488309 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588341,
+  "bounds": {
+    "minlat": 40.7149747,
+    "minlon": -73.7470603,
+    "maxlat": 40.7150323,
+    "maxlon": -73.7468044
+  },
+  "nodes": [
+    1411748432,
+    1411748430
+  ],
+  "geometry": [
+    { "lat": 40.7150323, "lon": -73.7468044 },
+    { "lat": 40.7149747, "lon": -73.7470603 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588342,
+  "bounds": {
+    "minlat": 40.7106920,
+    "minlon": -73.7647145,
+    "maxlat": 40.7107508,
+    "maxlon": -73.7644743
+  },
+  "nodes": [
+    1411748386,
+    1411748383
+  ],
+  "geometry": [
+    { "lat": 40.7107508, "lon": -73.7644743 },
+    { "lat": 40.7106920, "lon": -73.7647145 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588344,
+  "bounds": {
+    "minlat": 40.7133277,
+    "minlon": -73.7539110,
+    "maxlat": 40.7134139,
+    "maxlon": -73.7535444
+  },
+  "nodes": [
+    1411748412,
+    1411748409
+  ],
+  "geometry": [
+    { "lat": 40.7134139, "lon": -73.7535444 },
+    { "lat": 40.7133277, "lon": -73.7539110 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588345,
+  "bounds": {
+    "minlat": 40.7144708,
+    "minlon": -73.7488309,
+    "maxlat": 40.7148993,
+    "maxlon": -73.7470456
+  },
+  "nodes": [
+    1411748422,
+    1411748426
+  ],
+  "geometry": [
+    { "lat": 40.7144708, "lon": -73.7488309 },
+    { "lat": 40.7148993, "lon": -73.7470456 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588346,
+  "bounds": {
+    "minlat": 40.7122411,
+    "minlon": -73.7581100,
+    "maxlat": 40.7132561,
+    "maxlon": -73.7538795
+  },
+  "nodes": [
+    1411748398,
+    324555915
+  ],
+  "geometry": [
+    { "lat": 40.7122411, "lon": -73.7581100 },
+    { "lat": 40.7132561, "lon": -73.7538795 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588348,
+  "bounds": {
+    "minlat": 40.7149966,
+    "minlon": -73.7467964,
+    "maxlat": 40.7155845,
+    "maxlon": -73.7443582
+  },
+  "nodes": [
+    1411748435,
+    1411748431
+  ],
+  "geometry": [
+    { "lat": 40.7155845, "lon": -73.7443582 },
+    { "lat": 40.7149966, "lon": -73.7467964 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588349,
+  "bounds": {
+    "minlat": 40.7148993,
+    "minlon": -73.7470456,
+    "maxlat": 40.7149604,
+    "maxlon": -73.7467860
+  },
+  "nodes": [
+    1411748426,
+    1411748429
+  ],
+  "geometry": [
+    { "lat": 40.7148993, "lon": -73.7470456 },
+    { "lat": 40.7149604, "lon": -73.7467860 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588350,
+  "bounds": {
+    "minlat": 40.7107508,
+    "minlon": -73.7644743,
+    "maxlat": 40.7122125,
+    "maxlon": -73.7583996
+  },
+  "nodes": [
+    1411748397,
+    1411748386
+  ],
+  "geometry": [
+    { "lat": 40.7122125, "lon": -73.7583996 },
+    { "lat": 40.7107508, "lon": -73.7644743 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588351,
+  "bounds": {
+    "minlat": 40.7122125,
+    "minlon": -73.7583996,
+    "maxlat": 40.7122753,
+    "maxlon": -73.7581284
+  },
+  "nodes": [
+    1411748400,
+    1411748397
+  ],
+  "geometry": [
+    { "lat": 40.7122753, "lon": -73.7581284 },
+    { "lat": 40.7122125, "lon": -73.7583996 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588353,
+  "bounds": {
+    "minlat": 40.7155845,
+    "minlon": -73.7443582,
+    "maxlat": 40.7157407,
+    "maxlon": -73.7437049
+  },
+  "nodes": [
+    13092875653,
+    1411748435
+  ],
+  "geometry": [
+    { "lat": 40.7157407, "lon": -73.7437049 },
+    { "lat": 40.7155845, "lon": -73.7443582 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588354,
+  "bounds": {
+    "minlat": 40.7144149,
+    "minlon": -73.7492207,
+    "maxlat": 40.7145050,
+    "maxlon": -73.7488514
+  },
+  "nodes": [
+    1411748423,
+    1411748419
+  ],
+  "geometry": [
+    { "lat": 40.7145050, "lon": -73.7488514 },
+    { "lat": 40.7144149, "lon": -73.7492207 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588355,
+  "bounds": {
+    "minlat": 40.7145364,
+    "minlon": -73.7488633,
+    "maxlat": 40.7149747,
+    "maxlon": -73.7470603
+  },
+  "nodes": [
+    1411748430,
+    1411748424
+  ],
+  "geometry": [
+    { "lat": 40.7149747, "lon": -73.7470603 },
+    { "lat": 40.7145364, "lon": -73.7488633 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588356,
+  "bounds": {
+    "minlat": 40.7123087,
+    "minlon": -73.7581512,
+    "maxlat": 40.7133277,
+    "maxlon": -73.7539110
+  },
+  "nodes": [
+    1411748409,
+    1411748402
+  ],
+  "geometry": [
+    { "lat": 40.7133277, "lon": -73.7539110 },
+    { "lat": 40.7123087, "lon": -73.7581512 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588359,
+  "bounds": {
+    "minlat": 40.7121806,
+    "minlon": -73.7583672,
+    "maxlat": 40.7122411,
+    "maxlon": -73.7581100
+  },
+  "nodes": [
+    1411748395,
+    1411748398
+  ],
+  "geometry": [
+    { "lat": 40.7121806, "lon": -73.7583672 },
+    { "lat": 40.7122411, "lon": -73.7581100 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588360,
+  "bounds": {
+    "minlat": 40.7150323,
+    "minlon": -73.7468044,
+    "maxlat": 40.7156088,
+    "maxlon": -73.7444088
+  },
+  "nodes": [
+    1411748436,
+    1411748432
+  ],
+  "geometry": [
+    { "lat": 40.7156088, "lon": -73.7444088 },
+    { "lat": 40.7150323, "lon": -73.7468044 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588361,
+  "bounds": {
+    "minlat": 40.7149353,
+    "minlon": -73.7470507,
+    "maxlat": 40.7149966,
+    "maxlon": -73.7467964
+  },
+  "nodes": [
+    1411748431,
+    1411748428
+  ],
+  "geometry": [
+    { "lat": 40.7149966, "lon": -73.7467964 },
+    { "lat": 40.7149353, "lon": -73.7470507 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588362,
+  "bounds": {
+    "minlat": 40.7107804,
+    "minlon": -73.7645059,
+    "maxlat": 40.7122425,
+    "maxlon": -73.7584214
+  },
+  "nodes": [
+    1411748399,
+    1411748387
+  ],
+  "geometry": [
+    { "lat": 40.7122425, "lon": -73.7584214 },
+    { "lat": 40.7107804, "lon": -73.7645059 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588363,
+  "bounds": {
+    "minlat": 40.7122425,
+    "minlon": -73.7584214,
+    "maxlat": 40.7123087,
+    "maxlon": -73.7581512
+  },
+  "nodes": [
+    1411748402,
+    1411748399
+  ],
+  "geometry": [
+    { "lat": 40.7123087, "lon": -73.7581512 },
+    { "lat": 40.7122425, "lon": -73.7584214 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588365,
+  "bounds": {
+    "minlat": 40.7155620,
+    "minlon": -73.7442848,
+    "maxlat": 40.7157177,
+    "maxlon": -73.7436288
+  },
+  "nodes": [
+    1411748434,
+    13092875654
+  ],
+  "geometry": [
+    { "lat": 40.7155620, "lon": -73.7442848 },
+    { "lat": 40.7157177, "lon": -73.7436288 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588366,
+  "bounds": {
+    "minlat": 40.7132924,
+    "minlon": -73.7538957,
+    "maxlat": 40.7133797,
+    "maxlon": -73.7535303
+  },
+  "nodes": [
+    1411748411,
+    1411748407
+  ],
+  "geometry": [
+    { "lat": 40.7133797, "lon": -73.7535303 },
+    { "lat": 40.7132924, "lon": -73.7538957 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588367,
+  "bounds": {
+    "minlat": 40.7144484,
+    "minlon": -73.7492326,
+    "maxlat": 40.7145364,
+    "maxlon": -73.7488633
+  },
+  "nodes": [
+    1411748424,
+    1411748421
+  ],
+  "geometry": [
+    { "lat": 40.7145364, "lon": -73.7488633 },
+    { "lat": 40.7144484, "lon": -73.7492326 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588369,
+  "bounds": {
+    "minlat": 40.7145050,
+    "minlon": -73.7488514,
+    "maxlat": 40.7149353,
+    "maxlon": -73.7470507
+  },
+  "nodes": [
+    1411748428,
+    1411748423
+  ],
+  "geometry": [
+    { "lat": 40.7149353, "lon": -73.7470507 },
+    { "lat": 40.7145050, "lon": -73.7488514 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588370,
+  "bounds": {
+    "minlat": 40.7122753,
+    "minlon": -73.7581284,
+    "maxlat": 40.7132924,
+    "maxlon": -73.7538957
+  },
+  "nodes": [
+    1411748407,
+    1411748400
+  ],
+  "geometry": [
+    { "lat": 40.7132924, "lon": -73.7538957 },
+    { "lat": 40.7122753, "lon": -73.7581284 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588372,
+  "bounds": {
+    "minlat": 40.7149604,
+    "minlon": -73.7467860,
+    "maxlat": 40.7155620,
+    "maxlon": -73.7442848
+  },
+  "nodes": [
+    1411748429,
+    1411748434
+  ],
+  "geometry": [
+    { "lat": 40.7149604, "lon": -73.7467860 },
+    { "lat": 40.7155620, "lon": -73.7442848 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588373,
+  "bounds": {
+    "minlat": 40.7107211,
+    "minlon": -73.7644428,
+    "maxlat": 40.7121806,
+    "maxlon": -73.7583672
+  },
+  "nodes": [
+    1411748384,
+    1411748395
+  ],
+  "geometry": [
+    { "lat": 40.7107211, "lon": -73.7644428 },
+    { "lat": 40.7121806, "lon": -73.7583672 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588374,
+  "bounds": {
+    "minlat": 40.7107221,
+    "minlon": -73.7647440,
+    "maxlat": 40.7107804,
+    "maxlon": -73.7645059
+  },
+  "nodes": [
+    1411748387,
+    1411748385
+  ],
+  "geometry": [
+    { "lat": 40.7107804, "lon": -73.7645059 },
+    { "lat": 40.7107221, "lon": -73.7647440 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588376,
+  "bounds": {
+    "minlat": 40.7134139,
+    "minlon": -73.7535444,
+    "maxlat": 40.7144484,
+    "maxlon": -73.7492326
+  },
+  "nodes": [
+    1411748421,
+    1411748412
+  ],
+  "geometry": [
+    { "lat": 40.7144484, "lon": -73.7492326 },
+    { "lat": 40.7134139, "lon": -73.7535444 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588377,
+  "bounds": {
+    "minlat": 40.7157407,
+    "minlon": -73.7437049,
+    "maxlat": 40.7172084,
+    "maxlon": -73.7375820
+  },
+  "nodes": [
+    1411748477,
+    13092875653
+  ],
+  "geometry": [
+    { "lat": 40.7172084, "lon": -73.7375820 },
+    { "lat": 40.7157407, "lon": -73.7437049 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588378,
+  "bounds": {
+    "minlat": 40.7133797,
+    "minlon": -73.7535303,
+    "maxlat": 40.7144149,
+    "maxlon": -73.7492207
+  },
+  "nodes": [
+    1411748419,
+    1411748411
+  ],
+  "geometry": [
+    { "lat": 40.7144149, "lon": -73.7492207 },
+    { "lat": 40.7133797, "lon": -73.7535303 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588379,
+  "bounds": {
+    "minlat": 40.7157177,
+    "minlon": -73.7436288,
+    "maxlat": 40.7171678,
+    "maxlon": -73.7375912
+  },
+  "nodes": [
+    13092875654,
+    1411748475
+  ],
+  "geometry": [
+    { "lat": 40.7157177, "lon": -73.7436288 },
+    { "lat": 40.7171678, "lon": -73.7375912 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588380,
+  "bounds": {
+    "minlat": 40.7133438,
+    "minlon": -73.7535168,
+    "maxlat": 40.7143804,
+    "maxlon": -73.7492045
+  },
+  "nodes": [
+    1411748410,
+    1411748418
+  ],
+  "geometry": [
+    { "lat": 40.7133438, "lon": -73.7535168 },
+    { "lat": 40.7143804, "lon": -73.7492045 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588381,
+  "bounds": {
+    "minlat": 40.7157609,
+    "minlon": -73.7437748,
+    "maxlat": 40.7172499,
+    "maxlon": -73.7375720
+  },
+  "nodes": [
+    1411748473,
+    13092875652
+  ],
+  "geometry": [
+    { "lat": 40.7172499, "lon": -73.7375720 },
+    { "lat": 40.7157609, "lon": -73.7437748 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588383,
+  "bounds": {
+    "minlat": 40.7097991,
+    "minlon": -73.7684306,
+    "maxlat": 40.7106920,
+    "maxlon": -73.7647145
+  },
+  "nodes": [
+    1411748383,
+    1412695778
+  ],
+  "geometry": [
+    { "lat": 40.7106920, "lon": -73.7647145 },
+    { "lat": 40.7097991, "lon": -73.7684306 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588385,
+  "bounds": {
+    "minlat": 40.7098271,
+    "minlon": -73.7684688,
+    "maxlat": 40.7107221,
+    "maxlon": -73.7647440
+  },
+  "nodes": [
+    1411748385,
+    3360067112,
+    1411748370,
+    1412695779
+  ],
+  "geometry": [
+    { "lat": 40.7107221, "lon": -73.7647440 },
+    { "lat": 40.7100984, "lon": -73.7673396 },
+    { "lat": 40.7100002, "lon": -73.7677482 },
+    { "lat": 40.7098271, "lon": -73.7684688 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588386,
+  "bounds": {
+    "minlat": 40.7097712,
+    "minlon": -73.7683924,
+    "maxlat": 40.7106619,
+    "maxlon": -73.7646849
+  },
+  "nodes": [
+    1412695777,
+    13659185598,
+    1411748381
+  ],
+  "geometry": [
+    { "lat": 40.7097712, "lon": -73.7683924 },
+    { "lat": 40.7106439, "lon": -73.7647599 },
+    { "lat": 40.7106619, "lon": -73.7646849 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588392,
+  "bounds": {
+    "minlat": 40.7156932,
+    "minlon": -73.7423909,
+    "maxlat": 40.7163715,
+    "maxlon": -73.7395389
+  },
+  "nodes": [
+    12147928341,
+    1411748450,
+    1411748437
+  ],
+  "geometry": [
+    { "lat": 40.7163715, "lon": -73.7395389 },
+    { "lat": 40.7162102, "lon": -73.7402369 },
+    { "lat": 40.7156932, "lon": -73.7423909 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "gauge": "1435",
+    "railway": "abandoned",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 127588396,
+  "bounds": {
+    "minlat": 40.7064697,
+    "minlon": -73.7813221,
+    "maxlat": 40.7088963,
+    "maxlon": -73.7701019
+  },
+  "nodes": [
+    1411748359,
+    12145216520,
+    12136943504,
+    12136943506,
+    12136943505,
+    3360060374,
+    12145216521,
+    1411748355,
+    1411748354,
+    12136943511,
+    12136943510,
+    1411748350,
+    12136943509,
+    1411748348,
+    12136943508,
+    12136943507,
+    1411748347,
+    12136943797,
+    1411748338,
+    1411748337,
+    12136943494,
+    1411748328,
+    12136943493,
+    1411748324,
+    12136943439,
+    1411748319,
+    12136943438,
+    1411748317,
+    1411748311,
+    12136943437,
+    12136943436,
+    1411748310,
+    1412695706,
+    12136943655,
+    1412695703
+  ],
+  "geometry": [
+    { "lat": 40.7088963, "lon": -73.7701019 },
+    { "lat": 40.7088367, "lon": -73.7702478 },
+    { "lat": 40.7088108, "lon": -73.7703142 },
+    { "lat": 40.7087877, "lon": -73.7703816 },
+    { "lat": 40.7087640, "lon": -73.7704564 },
+    { "lat": 40.7087481, "lon": -73.7705126 },
+    { "lat": 40.7087317, "lon": -73.7705804 },
+    { "lat": 40.7086761, "lon": -73.7707916 },
+    { "lat": 40.7086613, "lon": -73.7708547 },
+    { "lat": 40.7085607, "lon": -73.7712971 },
+    { "lat": 40.7085411, "lon": -73.7713834 },
+    { "lat": 40.7085273, "lon": -73.7714533 },
+    { "lat": 40.7085180, "lon": -73.7715216 },
+    { "lat": 40.7085015, "lon": -73.7716565 },
+    { "lat": 40.7084873, "lon": -73.7717548 },
+    { "lat": 40.7084719, "lon": -73.7718448 },
+    { "lat": 40.7084514, "lon": -73.7719406 },
+    { "lat": 40.7081902, "lon": -73.7730272 },
+    { "lat": 40.7079979, "lon": -73.7738246 },
+    { "lat": 40.7079409, "lon": -73.7740538 },
+    { "lat": 40.7076228, "lon": -73.7753908 },
+    { "lat": 40.7075933, "lon": -73.7755148 },
+    { "lat": 40.7075657, "lon": -73.7756490 },
+    { "lat": 40.7075407, "lon": -73.7757939 },
+    { "lat": 40.7074376, "lon": -73.7763220 },
+    { "lat": 40.7074241, "lon": -73.7764002 },
+    { "lat": 40.7074112, "lon": -73.7764733 },
+    { "lat": 40.7073977, "lon": -73.7765989 },
+    { "lat": 40.7072730, "lon": -73.7778950 },
+    { "lat": 40.7072653, "lon": -73.7779651 },
+    { "lat": 40.7072548, "lon": -73.7780405 },
+    { "lat": 40.7072408, "lon": -73.7781225 },
+    { "lat": 40.7066615, "lon": -73.7805181 },
+    { "lat": 40.7065660, "lon": -73.7809163 },
+    { "lat": 40.7064697, "lon": -73.7813221 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588403,
+  "bounds": {
+    "minlat": 40.7105936,
+    "minlon": -73.7646140,
+    "maxlat": 40.7106538,
+    "maxlon": -73.7643724
+  },
+  "nodes": [
+    1411748380,
+    1411748378
+  ],
+  "geometry": [
+    { "lat": 40.7106538, "lon": -73.7643724 },
+    { "lat": 40.7105936, "lon": -73.7646140 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588406,
+  "bounds": {
+    "minlat": 40.7096908,
+    "minlon": -73.7682364,
+    "maxlat": 40.7105936,
+    "maxlon": -73.7646140
+  },
+  "nodes": [
+    1411748378,
+    12145164954,
+    1411748373,
+    12145164953,
+    12145164951,
+    12145164952,
+    12145164950,
+    1411748368,
+    12145164949,
+    1411748367,
+    12145164948,
+    1411748364
+  ],
+  "geometry": [
+    { "lat": 40.7105936, "lon": -73.7646140 },
+    { "lat": 40.7104556, "lon": -73.7651397 },
+    { "lat": 40.7103805, "lon": -73.7654100 },
+    { "lat": 40.7103226, "lon": -73.7656288 },
+    { "lat": 40.7102732, "lon": -73.7658247 },
+    { "lat": 40.7102112, "lon": -73.7660885 },
+    { "lat": 40.7099634, "lon": -73.7671372 },
+    { "lat": 40.7099257, "lon": -73.7672971 },
+    { "lat": 40.7097830, "lon": -73.7679018 },
+    { "lat": 40.7097526, "lon": -73.7680340 },
+    { "lat": 40.7097217, "lon": -73.7681444 },
+    { "lat": 40.7096908, "lon": -73.7682364 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588409,
+  "bounds": {
+    "minlat": 40.7168057,
+    "minlon": -73.7387575,
+    "maxlat": 40.7170290,
+    "maxlon": -73.7380191
+  },
+  "nodes": [
+    1411748468,
+    12147928351,
+    1411748467,
+    12147928350,
+    1411748465
+  ],
+  "geometry": [
+    { "lat": 40.7170290, "lon": -73.7380191 },
+    { "lat": 40.7169636, "lon": -73.7382381 },
+    { "lat": 40.7169103, "lon": -73.7384041 },
+    { "lat": 40.7168711, "lon": -73.7385287 },
+    { "lat": 40.7168057, "lon": -73.7387575 }
+  ],
+  "tags": {
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 127588413,
+  "bounds": {
+    "minlat": 40.7106538,
+    "minlon": -73.7643724,
+    "maxlat": 40.7121068,
+    "maxlon": -73.7585218
+  },
+  "nodes": [
+    1411748393,
+    1411748391,
+    12145164955,
+    12145164956,
+    12145164957,
+    1411748389,
+    12145164958,
+    12147928328,
+    1411748380
+  ],
+  "geometry": [
+    { "lat": 40.7121068, "lon": -73.7585218 },
+    { "lat": 40.7120013, "lon": -73.7588985 },
+    { "lat": 40.7119574, "lon": -73.7590528 },
+    { "lat": 40.7119155, "lon": -73.7591895 },
+    { "lat": 40.7118733, "lon": -73.7593328 },
+    { "lat": 40.7118310, "lon": -73.7594825 },
+    { "lat": 40.7117990, "lon": -73.7596021 },
+    { "lat": 40.7117561, "lon": -73.7597736 },
+    { "lat": 40.7106538, "lon": -73.7643724 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127588415,
+  "bounds": {
+    "minlat": 40.7160188,
+    "minlon": -73.7420364,
+    "maxlat": 40.7170519,
+    "maxlon": -73.7376111
+  },
+  "nodes": [
+    1411748452,
+    1411748464,
+    1411748465,
+    1411748466,
+    12147928352,
+    1411748469
+  ],
+  "geometry": [
+    { "lat": 40.7160188, "lon": -73.7420364 },
+    { "lat": 40.7167683, "lon": -73.7389139 },
+    { "lat": 40.7168057, "lon": -73.7387575 },
+    { "lat": 40.7168870, "lon": -73.7384153 },
+    { "lat": 40.7169427, "lon": -73.7381465 },
+    { "lat": 40.7170519, "lon": -73.7376111 }
+  ],
+  "tags": {
+    "name": "Queens Freight Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 127588417,
+  "bounds": {
+    "minlat": 40.7158647,
+    "minlon": -73.7418274,
+    "maxlat": 40.7163483,
+    "maxlon": -73.7399555
+  },
+  "nodes": [
+    1411748457,
+    12147928336,
+    1411748455,
+    12147928335,
+    1411748451,
+    1411748446
+  ],
+  "geometry": [
+    { "lat": 40.7163483, "lon": -73.7399555 },
+    { "lat": 40.7163077, "lon": -73.7400684 },
+    { "lat": 40.7162710, "lon": -73.7401891 },
+    { "lat": 40.7162350, "lon": -73.7403136 },
+    { "lat": 40.7161991, "lon": -73.7404548 },
+    { "lat": 40.7158647, "lon": -73.7418274 }
+  ],
+  "tags": {
+    "name": "Queens Freight Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 127588419,
+  "bounds": {
+    "minlat": 40.7159047,
+    "minlon": -73.7419004,
+    "maxlat": 40.7165094,
+    "maxlon": -73.7395995
+  },
+  "nodes": [
+    1411748461,
+    12147928334,
+    1411748459,
+    12147928333,
+    1411748456,
+    1411748442
+  ],
+  "geometry": [
+    { "lat": 40.7165094, "lon": -73.7395995 },
+    { "lat": 40.7164265, "lon": -73.7398063 },
+    { "lat": 40.7163893, "lon": -73.7399259 },
+    { "lat": 40.7163386, "lon": -73.7401009 },
+    { "lat": 40.7162934, "lon": -73.7402766 },
+    { "lat": 40.7159047, "lon": -73.7419004 }
+  ],
+  "tags": {
+    "name": "Queens Freight Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 127588420,
+  "bounds": {
+    "minlat": 40.7159789,
+    "minlon": -73.7418459,
+    "maxlat": 40.7166514,
+    "maxlon": -73.7392819
+  },
+  "nodes": [
+    1411748463,
+    12147928332,
+    12147928331,
+    1411748462,
+    1411748460,
+    12147928330,
+    1411748458,
+    1411748444
+  ],
+  "geometry": [
+    { "lat": 40.7166514, "lon": -73.7392819 },
+    { "lat": 40.7165912, "lon": -73.7394459 },
+    { "lat": 40.7165422, "lon": -73.7395788 },
+    { "lat": 40.7164962, "lon": -73.7397284 },
+    { "lat": 40.7164530, "lon": -73.7398852 },
+    { "lat": 40.7164026, "lon": -73.7400795 },
+    { "lat": 40.7163493, "lon": -73.7402863 },
+    { "lat": 40.7159789, "lon": -73.7418459 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "gauge": "1435",
+    "name": "Queens Freight Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 127655338,
+  "bounds": {
+    "minlat": 40.7077473,
+    "minlon": -73.7746476,
+    "maxlat": 40.7085295,
+    "maxlon": -73.7711738
+  },
+  "nodes": [
+    1412402011,
+    12136943570,
+    1412402014,
+    12136943571,
+    12136943794,
+    12136943572,
+    12136943573,
+    12136943574,
+    1412402034,
+    12136943575,
+    1412402035,
+    12136943576,
+    1412402039
+  ],
+  "geometry": [
+    { "lat": 40.7077473, "lon": -73.7746476 },
+    { "lat": 40.7077964, "lon": -73.7744815 },
+    { "lat": 40.7078200, "lon": -73.7743923 },
+    { "lat": 40.7078414, "lon": -73.7742980 },
+    { "lat": 40.7081494, "lon": -73.7730169 },
+    { "lat": 40.7083907, "lon": -73.7720162 },
+    { "lat": 40.7084116, "lon": -73.7719258 },
+    { "lat": 40.7084274, "lon": -73.7718432 },
+    { "lat": 40.7084418, "lon": -73.7717530 },
+    { "lat": 40.7084546, "lon": -73.7716593 },
+    { "lat": 40.7084902, "lon": -73.7713952 },
+    { "lat": 40.7085013, "lon": -73.7713167 },
+    { "lat": 40.7085295, "lon": -73.7711738 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127655340,
+  "bounds": {
+    "minlat": 40.7081568,
+    "minlon": -73.7723837,
+    "maxlat": 40.7086531,
+    "maxlon": -73.7705925
+  },
+  "nodes": [
+    1411748353,
+    1412402037,
+    12136943590,
+    1412402029,
+    12136943589,
+    12136943588,
+    12136943587,
+    12136943792,
+    1412402026
+  ],
+  "geometry": [
+    { "lat": 40.7086531, "lon": -73.7705925 },
+    { "lat": 40.7085646, "lon": -73.7708177 },
+    { "lat": 40.7085341, "lon": -73.7708989 },
+    { "lat": 40.7085042, "lon": -73.7709884 },
+    { "lat": 40.7084736, "lon": -73.7710842 },
+    { "lat": 40.7084510, "lon": -73.7711666 },
+    { "lat": 40.7084298, "lon": -73.7712550 },
+    { "lat": 40.7081712, "lon": -73.7723242 },
+    { "lat": 40.7081568, "lon": -73.7723837 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690593,
+  "bounds": {
+    "minlat": 40.7096491,
+    "minlon": -73.7687445,
+    "maxlat": 40.7097432,
+    "maxlon": -73.7683542
+  },
+  "nodes": [
+    1412695772,
+    1412695776
+  ],
+  "geometry": [
+    { "lat": 40.7096491, "lon": -73.7687445 },
+    { "lat": 40.7097432, "lon": -73.7683542 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690596,
+  "bounds": {
+    "minlat": 40.7062480,
+    "minlon": -73.7829255,
+    "maxlat": 40.7096491,
+    "maxlon": -73.7687445
+  },
+  "nodes": [
+    1412695691,
+    3360060364,
+    7087480197,
+    1412695772
+  ],
+  "geometry": [
+    { "lat": 40.7062480, "lon": -73.7829255 },
+    { "lat": 40.7074312, "lon": -73.7779700 },
+    { "lat": 40.7082978, "lon": -73.7743574 },
+    { "lat": 40.7096491, "lon": -73.7687445 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690601,
+  "bounds": {
+    "minlat": 40.7096974,
+    "minlon": -73.7688560,
+    "maxlat": 40.7097991,
+    "maxlon": -73.7684306
+  },
+  "nodes": [
+    1412695778,
+    1412695774
+  ],
+  "geometry": [
+    { "lat": 40.7097991, "lon": -73.7684306 },
+    { "lat": 40.7096974, "lon": -73.7688560 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690607,
+  "bounds": {
+    "minlat": 40.7096728,
+    "minlon": -73.7687987,
+    "maxlat": 40.7097712,
+    "maxlon": -73.7683924
+  },
+  "nodes": [
+    1412695773,
+    1412695777
+  ],
+  "geometry": [
+    { "lat": 40.7096728, "lon": -73.7687987 },
+    { "lat": 40.7097712, "lon": -73.7683924 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690611,
+  "bounds": {
+    "minlat": 40.7097199,
+    "minlon": -73.7689102,
+    "maxlat": 40.7098271,
+    "maxlon": -73.7684688
+  },
+  "nodes": [
+    1412695779,
+    1412695775
+  ],
+  "geometry": [
+    { "lat": 40.7098271, "lon": -73.7684688 },
+    { "lat": 40.7097199, "lon": -73.7689102 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690617,
+  "bounds": {
+    "minlat": 40.7062789,
+    "minlon": -73.7829451,
+    "maxlat": 40.7096728,
+    "maxlon": -73.7687987
+  },
+  "nodes": [
+    1412695692,
+    12136919403,
+    1412695773
+  ],
+  "geometry": [
+    { "lat": 40.7062789, "lon": -73.7829451 },
+    { "lat": 40.7074606, "lon": -73.7779993 },
+    { "lat": 40.7096728, "lon": -73.7687987 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690618,
+  "bounds": {
+    "minlat": 40.7063456,
+    "minlon": -73.7829852,
+    "maxlat": 40.7097199,
+    "maxlon": -73.7689102
+  },
+  "nodes": [
+    1412695775,
+    7087480196,
+    1412695698
+  ],
+  "geometry": [
+    { "lat": 40.7097199, "lon": -73.7689102 },
+    { "lat": 40.7075338, "lon": -73.7780067 },
+    { "lat": 40.7063456, "lon": -73.7829852 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690619,
+  "bounds": {
+    "minlat": 40.7063110,
+    "minlon": -73.7829697,
+    "maxlat": 40.7096974,
+    "maxlon": -73.7688560
+  },
+  "nodes": [
+    1412695774,
+    12136919402,
+    1412695695
+  ],
+  "geometry": [
+    { "lat": 40.7096974, "lon": -73.7688560 },
+    { "lat": 40.7075007, "lon": -73.7779958 },
+    { "lat": 40.7063110, "lon": -73.7829697 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "mixed",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Nassau, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690644,
+  "bounds": {
+    "minlat": 40.7073636,
+    "minlon": -73.7777905,
+    "maxlat": 40.7093173,
+    "maxlon": -73.7695295
+  },
+  "nodes": [
+    1412695762,
+    12136943450,
+    12136943449,
+    3360060376,
+    12136943448,
+    12136943447,
+    1412695754,
+    12136943801,
+    12136943446,
+    1412695728,
+    12136943445,
+    12136943444,
+    1412695723,
+    12136943443,
+    1412695719,
+    12136943442,
+    12136943441,
+    12136943440,
+    1412695713
+  ],
+  "geometry": [
+    { "lat": 40.7093173, "lon": -73.7695295 },
+    { "lat": 40.7092472, "lon": -73.7697519 },
+    { "lat": 40.7092004, "lon": -73.7698784 },
+    { "lat": 40.7091712, "lon": -73.7699598 },
+    { "lat": 40.7091421, "lon": -73.7700451 },
+    { "lat": 40.7091182, "lon": -73.7701230 },
+    { "lat": 40.7090941, "lon": -73.7702129 },
+    { "lat": 40.7084009, "lon": -73.7730992 },
+    { "lat": 40.7076372, "lon": -73.7762793 },
+    { "lat": 40.7076121, "lon": -73.7763896 },
+    { "lat": 40.7075849, "lon": -73.7765043 },
+    { "lat": 40.7075632, "lon": -73.7766071 },
+    { "lat": 40.7075421, "lon": -73.7767153 },
+    { "lat": 40.7075245, "lon": -73.7768087 },
+    { "lat": 40.7075080, "lon": -73.7769084 },
+    { "lat": 40.7074441, "lon": -73.7773122 },
+    { "lat": 40.7074229, "lon": -73.7774509 },
+    { "lat": 40.7074045, "lon": -73.7775668 },
+    { "lat": 40.7073636, "lon": -73.7777905 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690645,
+  "bounds": {
+    "minlat": 40.7074229,
+    "minlon": -73.7769566,
+    "maxlat": 40.7086613,
+    "maxlon": -73.7708547
+  },
+  "nodes": [
+    1411748354,
+    12136943500,
+    1412695739,
+    1412695738,
+    12136943499,
+    12136943498,
+    1412695737,
+    12136943798,
+    1412695735,
+    1412695733,
+    1412695726,
+    1412695722,
+    1412695718,
+    1412695715
+  ],
+  "geometry": [
+    { "lat": 40.7086613, "lon": -73.7708547 },
+    { "lat": 40.7086296, "lon": -73.7710513 },
+    { "lat": 40.7086130, "lon": -73.7711727 },
+    { "lat": 40.7085468, "lon": -73.7716623 },
+    { "lat": 40.7085297, "lon": -73.7717640 },
+    { "lat": 40.7085104, "lon": -73.7718672 },
+    { "lat": 40.7084883, "lon": -73.7719657 },
+    { "lat": 40.7082309, "lon": -73.7730374 },
+    { "lat": 40.7082080, "lon": -73.7731341 },
+    { "lat": 40.7081266, "lon": -73.7734623 },
+    { "lat": 40.7075552, "lon": -73.7758774 },
+    { "lat": 40.7075166, "lon": -73.7761067 },
+    { "lat": 40.7074759, "lon": -73.7763776 },
+    { "lat": 40.7074229, "lon": -73.7769566 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690646,
+  "bounds": {
+    "minlat": 40.7074229,
+    "minlon": -73.7769566,
+    "maxlat": 40.7091444,
+    "maxlon": -73.7697237
+  },
+  "nodes": [
+    1412695755,
+    12136943492,
+    1412695747,
+    12136943491,
+    1412695743,
+    12136943490,
+    12136943489,
+    12136943799,
+    1412695732,
+    12136943488,
+    12136943487,
+    12136943486,
+    3360060351,
+    12136943485,
+    1412695724,
+    1412695720,
+    12136943471,
+    12136943470,
+    1412695715
+  ],
+  "geometry": [
+    { "lat": 40.7091444, "lon": -73.7697237 },
+    { "lat": 40.7090388, "lon": -73.7699871 },
+    { "lat": 40.7090039, "lon": -73.7700846 },
+    { "lat": 40.7089754, "lon": -73.7701652 },
+    { "lat": 40.7089406, "lon": -73.7702788 },
+    { "lat": 40.7089131, "lon": -73.7703878 },
+    { "lat": 40.7088835, "lon": -73.7704983 },
+    { "lat": 40.7082715, "lon": -73.7730475 },
+    { "lat": 40.7079957, "lon": -73.7741700 },
+    { "lat": 40.7077121, "lon": -73.7753746 },
+    { "lat": 40.7076813, "lon": -73.7755038 },
+    { "lat": 40.7076516, "lon": -73.7756361 },
+    { "lat": 40.7076230, "lon": -73.7757686 },
+    { "lat": 40.7075985, "lon": -73.7758967 },
+    { "lat": 40.7075722, "lon": -73.7760350 },
+    { "lat": 40.7074703, "lon": -73.7765780 },
+    { "lat": 40.7074635, "lon": -73.7766607 },
+    { "lat": 40.7074456, "lon": -73.7767687 },
+    { "lat": 40.7074229, "lon": -73.7769566 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690665,
+  "bounds": {
+    "minlat": 40.7074703,
+    "minlon": -73.7765780,
+    "maxlat": 40.7093625,
+    "maxlon": -73.7692713
+  },
+  "nodes": [
+    1412695765,
+    12136943482,
+    12136943481,
+    1412695758,
+    12136943480,
+    12136943479,
+    1412695751,
+    12136943478,
+    1412695745,
+    12136943477,
+    1412695742,
+    12136943800,
+    12136943476,
+    12136943475,
+    12136943474,
+    12136943473,
+    12136943472,
+    1412695720
+  ],
+  "geometry": [
+    { "lat": 40.7093625, "lon": -73.7692713 },
+    { "lat": 40.7093043, "lon": -73.7694344 },
+    { "lat": 40.7092567, "lon": -73.7695585 },
+    { "lat": 40.7092443, "lon": -73.7695836 },
+    { "lat": 40.7091297, "lon": -73.7698803 },
+    { "lat": 40.7090964, "lon": -73.7699645 },
+    { "lat": 40.7090624, "lon": -73.7700507 },
+    { "lat": 40.7090310, "lon": -73.7701419 },
+    { "lat": 40.7090045, "lon": -73.7702352 },
+    { "lat": 40.7089756, "lon": -73.7703467 },
+    { "lat": 40.7089435, "lon": -73.7704742 },
+    { "lat": 40.7083216, "lon": -73.7730661 },
+    { "lat": 40.7076487, "lon": -73.7758706 },
+    { "lat": 40.7076119, "lon": -73.7760207 },
+    { "lat": 40.7075830, "lon": -73.7761384 },
+    { "lat": 40.7075481, "lon": -73.7762797 },
+    { "lat": 40.7075148, "lon": -73.7764064 },
+    { "lat": 40.7074703, "lon": -73.7765780 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690667,
+  "bounds": {
+    "minlat": 40.7074881,
+    "minlon": -73.7772721,
+    "maxlat": 40.7093173,
+    "maxlon": -73.7695295
+  },
+  "nodes": [
+    1412695762,
+    12136943458,
+    1412695757,
+    12136943457,
+    12136943802,
+    1412695730,
+    12136943456,
+    12136943455,
+    1412695727,
+    1412695721
+  ],
+  "geometry": [
+    { "lat": 40.7093173, "lon": -73.7695295 },
+    { "lat": 40.7092125, "lon": -73.7699167 },
+    { "lat": 40.7091822, "lon": -73.7700312 },
+    { "lat": 40.7091487, "lon": -73.7701635 },
+    { "lat": 40.7084402, "lon": -73.7731156 },
+    { "lat": 40.7076390, "lon": -73.7764537 },
+    { "lat": 40.7076148, "lon": -73.7765584 },
+    { "lat": 40.7075901, "lon": -73.7766751 },
+    { "lat": 40.7075682, "lon": -73.7767975 },
+    { "lat": 40.7074881, "lon": -73.7772721 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127690668,
+  "bounds": {
+    "minlat": 40.7073712,
+    "minlon": -73.7774425,
+    "maxlat": 40.7092443,
+    "maxlon": -73.7695836
+  },
+  "nodes": [
+    1412695758,
+    12136943468,
+    12136943467,
+    12136943466,
+    1412695753,
+    12136943465,
+    12136943464,
+    12136943803,
+    12136943463,
+    1412695725,
+    12136943462,
+    12136943461,
+    13659185599,
+    12136943460,
+    1412695716,
+    12136943469,
+    12136943459,
+    1412695714
+  ],
+  "geometry": [
+    { "lat": 40.7092443, "lon": -73.7695836 },
+    { "lat": 40.7091862, "lon": -73.7697559 },
+    { "lat": 40.7091571, "lon": -73.7698493 },
+    { "lat": 40.7091270, "lon": -73.7699512 },
+    { "lat": 40.7090961, "lon": -73.7700658 },
+    { "lat": 40.7090555, "lon": -73.7702159 },
+    { "lat": 40.7090156, "lon": -73.7703716 },
+    { "lat": 40.7083623, "lon": -73.7730831 },
+    { "lat": 40.7076030, "lon": -73.7762340 },
+    { "lat": 40.7075625, "lon": -73.7764077 },
+    { "lat": 40.7075311, "lon": -73.7765498 },
+    { "lat": 40.7075000, "lon": -73.7767008 },
+    { "lat": 40.7074825, "lon": -73.7767892 },
+    { "lat": 40.7074649, "lon": -73.7768775 },
+    { "lat": 40.7074374, "lon": -73.7770351 },
+    { "lat": 40.7074274, "lon": -73.7770937 },
+    { "lat": 40.7074102, "lon": -73.7771947 },
+    { "lat": 40.7073712, "lon": -73.7774425 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 248594818,
+  "bounds": {
+    "minlat": 40.7054839,
+    "minlon": -73.7756184,
+    "maxlat": 40.7095604,
+    "maxlon": -73.7685955
+  },
+  "nodes": [
+    1411748267,
+    12145238630,
+    12145238629,
+    12145238628,
+    12145238627,
+    1411748277,
+    12145238626,
+    12145238625,
+    1411748284,
+    12145238624,
+    1411748290,
+    12145238623,
+    12145238622,
+    1411748295,
+    12145238621,
+    3360060382,
+    12145238620,
+    1411748298,
+    12145238619,
+    12145238618,
+    12145238617,
+    12145238616,
+    1411748303,
+    12145238615,
+    1411748309,
+    12145238614,
+    12145238613,
+    1411748318,
+    12145238612,
+    12145238611,
+    1411748326,
+    12145238610,
+    1411748332,
+    12145238609,
+    12145238608,
+    12145238607,
+    1411748335,
+    12145238606,
+    12145238605,
+    1411748336,
+    1411748342,
+    12145216546,
+    12145216545,
+    1411748345,
+    12145216544,
+    12145216543,
+    1411748349,
+    12145216542,
+    1411748352,
+    1411748357,
+    12145216535,
+    12145216534,
+    12145216533,
+    12145216532,
+    1411748360,
+    12145216531,
+    12145216530,
+    1411748361
+  ],
+  "geometry": [
+    { "lat": 40.7054839, "lon": -73.7756079 },
+    { "lat": 40.7055507, "lon": -73.7756153 },
+    { "lat": 40.7056115, "lon": -73.7756184 },
+    { "lat": 40.7056814, "lon": -73.7756159 },
+    { "lat": 40.7057483, "lon": -73.7756099 },
+    { "lat": 40.7058181, "lon": -73.7755983 },
+    { "lat": 40.7058798, "lon": -73.7755851 },
+    { "lat": 40.7059431, "lon": -73.7755683 },
+    { "lat": 40.7060063, "lon": -73.7755457 },
+    { "lat": 40.7060645, "lon": -73.7755206 },
+    { "lat": 40.7061201, "lon": -73.7754938 },
+    { "lat": 40.7061715, "lon": -73.7754676 },
+    { "lat": 40.7062225, "lon": -73.7754355 },
+    { "lat": 40.7062796, "lon": -73.7753966 },
+    { "lat": 40.7063340, "lon": -73.7753550 },
+    { "lat": 40.7064004, "lon": -73.7752832 },
+    { "lat": 40.7064902, "lon": -73.7752260 },
+    { "lat": 40.7065560, "lon": -73.7751687 },
+    { "lat": 40.7066237, "lon": -73.7751087 },
+    { "lat": 40.7066885, "lon": -73.7750455 },
+    { "lat": 40.7067570, "lon": -73.7749725 },
+    { "lat": 40.7068343, "lon": -73.7748864 },
+    { "lat": 40.7069043, "lon": -73.7748057 },
+    { "lat": 40.7071320, "lon": -73.7745368 },
+    { "lat": 40.7072119, "lon": -73.7744430 },
+    { "lat": 40.7072770, "lon": -73.7743619 },
+    { "lat": 40.7073392, "lon": -73.7742765 },
+    { "lat": 40.7074052, "lon": -73.7741820 },
+    { "lat": 40.7074637, "lon": -73.7740880 },
+    { "lat": 40.7075249, "lon": -73.7739785 },
+    { "lat": 40.7075946, "lon": -73.7738457 },
+    { "lat": 40.7076508, "lon": -73.7737238 },
+    { "lat": 40.7077045, "lon": -73.7735895 },
+    { "lat": 40.7077460, "lon": -73.7734802 },
+    { "lat": 40.7077865, "lon": -73.7733656 },
+    { "lat": 40.7078287, "lon": -73.7732431 },
+    { "lat": 40.7078653, "lon": -73.7731209 },
+    { "lat": 40.7078940, "lon": -73.7730164 },
+    { "lat": 40.7079255, "lon": -73.7728936 },
+    { "lat": 40.7079623, "lon": -73.7727426 },
+    { "lat": 40.7084056, "lon": -73.7708727 },
+    { "lat": 40.7084295, "lon": -73.7707766 },
+    { "lat": 40.7084563, "lon": -73.7706861 },
+    { "lat": 40.7084798, "lon": -73.7706146 },
+    { "lat": 40.7085008, "lon": -73.7705570 },
+    { "lat": 40.7085248, "lon": -73.7704971 },
+    { "lat": 40.7085593, "lon": -73.7704230 },
+    { "lat": 40.7085934, "lon": -73.7703557 },
+    { "lat": 40.7086332, "lon": -73.7702820 },
+    { "lat": 40.7087848, "lon": -73.7700001 },
+    { "lat": 40.7092100, "lon": -73.7692721 },
+    { "lat": 40.7092648, "lon": -73.7691749 },
+    { "lat": 40.7093434, "lon": -73.7690397 },
+    { "lat": 40.7093863, "lon": -73.7689638 },
+    { "lat": 40.7094241, "lon": -73.7688937 },
+    { "lat": 40.7094596, "lon": -73.7688245 },
+    { "lat": 40.7094958, "lon": -73.7687473 },
+    { "lat": 40.7095604, "lon": -73.7685955 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed:freight": "10 mph",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "freight",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 248594819,
+  "bounds": {
+    "minlat": 40.7061652,
+    "minlon": -73.7828666,
+    "maxlat": 40.7095798,
+    "maxlon": -73.7686202
+  },
+  "nodes": [
+    1412695770,
+    12136919420,
+    12136919419,
+    1412695769,
+    1412695767,
+    12136919418,
+    12136919417,
+    12136919416,
+    1412695763,
+    7087272778,
+    3360060362,
+    12136919415,
+    12136919414,
+    12136919413,
+    1412695697,
+    12136919412,
+    1412695690,
+    1412695688
+  ],
+  "geometry": [
+    { "lat": 40.7095798, "lon": -73.7686202 },
+    { "lat": 40.7095474, "lon": -73.7687523 },
+    { "lat": 40.7095206, "lon": -73.7688695 },
+    { "lat": 40.7094968, "lon": -73.7689823 },
+    { "lat": 40.7094315, "lon": -73.7692890 },
+    { "lat": 40.7093896, "lon": -73.7694925 },
+    { "lat": 40.7093633, "lon": -73.7696166 },
+    { "lat": 40.7093324, "lon": -73.7697527 },
+    { "lat": 40.7092978, "lon": -73.7698980 },
+    { "lat": 40.7070645, "lon": -73.7791771 },
+    { "lat": 40.7065014, "lon": -73.7815490 },
+    { "lat": 40.7064670, "lon": -73.7816908 },
+    { "lat": 40.7064303, "lon": -73.7818383 },
+    { "lat": 40.7063908, "lon": -73.7819862 },
+    { "lat": 40.7063412, "lon": -73.7821647 },
+    { "lat": 40.7063021, "lon": -73.7823165 },
+    { "lat": 40.7062261, "lon": -73.7826221 },
+    { "lat": 40.7061652, "lon": -73.7828666 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 333452348,
+  "bounds": {
+    "minlat": 40.7086761,
+    "minlon": -73.7707916,
+    "maxlat": 40.7093625,
+    "maxlon": -73.7692713
+  },
+  "nodes": [
+    1412695765,
+    3360060348,
+    1412695760,
+    1412695755,
+    12136943503,
+    1412695741,
+    12136943502,
+    1412695740,
+    12145216523,
+    12136943501,
+    12145216522,
+    1411748355
+  ],
+  "geometry": [
+    { "lat": 40.7093625, "lon": -73.7692713 },
+    { "lat": 40.7092847, "lon": -73.7694399 },
+    { "lat": 40.7092319, "lon": -73.7695472 },
+    { "lat": 40.7091444, "lon": -73.7697237 },
+    { "lat": 40.7088767, "lon": -73.7702799 },
+    { "lat": 40.7088366, "lon": -73.7703575 },
+    { "lat": 40.7088092, "lon": -73.7704124 },
+    { "lat": 40.7087837, "lon": -73.7704713 },
+    { "lat": 40.7087586, "lon": -73.7705353 },
+    { "lat": 40.7087360, "lon": -73.7706046 },
+    { "lat": 40.7087162, "lon": -73.7706697 },
+    { "lat": 40.7086761, "lon": -73.7707916 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 333452349,
+  "bounds": {
+    "minlat": 40.7064697,
+    "minlon": -73.7813221,
+    "maxlat": 40.7094315,
+    "maxlon": -73.7692890
+  },
+  "nodes": [
+    1412695703,
+    12136919424,
+    12136919425,
+    12136943656,
+    1412695705,
+    3360060360,
+    12136919426,
+    1412695707,
+    1412695709,
+    7087272777,
+    1412695710,
+    1412695713,
+    1412695721,
+    12136943451,
+    12136943452,
+    1412695756,
+    12136943453,
+    1412695761,
+    12136943454,
+    1412695764,
+    1412695767
+  ],
+  "geometry": [
+    { "lat": 40.7064697, "lon": -73.7813221 },
+    { "lat": 40.7065087, "lon": -73.7811878 },
+    { "lat": 40.7065392, "lon": -73.7810838 },
+    { "lat": 40.7065806, "lon": -73.7809590 },
+    { "lat": 40.7066126, "lon": -73.7808622 },
+    { "lat": 40.7066396, "lon": -73.7807753 },
+    { "lat": 40.7066600, "lon": -73.7807019 },
+    { "lat": 40.7066814, "lon": -73.7806217 },
+    { "lat": 40.7067044, "lon": -73.7805229 },
+    { "lat": 40.7072050, "lon": -73.7784431 },
+    { "lat": 40.7072782, "lon": -73.7781425 },
+    { "lat": 40.7073636, "lon": -73.7777905 },
+    { "lat": 40.7074881, "lon": -73.7772721 },
+    { "lat": 40.7076014, "lon": -73.7767916 },
+    { "lat": 40.7076600, "lon": -73.7765471 },
+    { "lat": 40.7091721, "lon": -73.7702396 },
+    { "lat": 40.7092183, "lon": -73.7700527 },
+    { "lat": 40.7092745, "lon": -73.7698454 },
+    { "lat": 40.7093270, "lon": -73.7696633 },
+    { "lat": 40.7093743, "lon": -73.7695076 },
+    { "lat": 40.7094315, "lon": -73.7692890 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 333765219,
+  "bounds": {
+    "minlat": 40.7043316,
+    "minlon": -73.8147870,
+    "maxlat": 40.7124334,
+    "maxlon": -73.7848340
+  },
+  "nodes": [
+    7654134371,
+    7495699326,
+    592002046,
+    3407802006,
+    592002064,
+    592002055,
+    3407802003,
+    3407802002,
+    3407802001,
+    3407802004,
+    592002092,
+    3407802005,
+    3407802000,
+    592002101,
+    8419601823,
+    8419571613,
+    8419571615,
+    3407802007,
+    7647526873,
+    7647526872,
+    3407802008,
+    7647540618,
+    8419596265,
+    8419596266,
+    8419596249,
+    7654134375,
+    8419596271,
+    8419596270,
+    7647540624,
+    7647540614,
+    7495699331,
+    7647526871
+  ],
+  "geometry": [
+    { "lat": 40.7124334, "lon": -73.7848340 },
+    { "lat": 40.7123568, "lon": -73.7851545 },
+    { "lat": 40.7123060, "lon": -73.7853813 },
+    { "lat": 40.7122595, "lon": -73.7856136 },
+    { "lat": 40.7122204, "lon": -73.7858633 },
+    { "lat": 40.7121881, "lon": -73.7861402 },
+    { "lat": 40.7121050, "lon": -73.7869509 },
+    { "lat": 40.7119932, "lon": -73.7882384 },
+    { "lat": 40.7119628, "lon": -73.7885630 },
+    { "lat": 40.7118901, "lon": -73.7891844 },
+    { "lat": 40.7118530, "lon": -73.7894476 },
+    { "lat": 40.7117263, "lon": -73.7900940 },
+    { "lat": 40.7116175, "lon": -73.7905265 },
+    { "lat": 40.7114919, "lon": -73.7909332 },
+    { "lat": 40.7109775, "lon": -73.7923688 },
+    { "lat": 40.7109193, "lon": -73.7925310 },
+    { "lat": 40.7108682, "lon": -73.7926737 },
+    { "lat": 40.7108170, "lon": -73.7928165 },
+    { "lat": 40.7106840, "lon": -73.7931653 },
+    { "lat": 40.7100620, "lon": -73.7946401 },
+    { "lat": 40.7099771, "lon": -73.7949019 },
+    { "lat": 40.7082571, "lon": -73.8009557 },
+    { "lat": 40.7080387, "lon": -73.8017248 },
+    { "lat": 40.7080089, "lon": -73.8018298 },
+    { "lat": 40.7078462, "lon": -73.8024028 },
+    { "lat": 40.7072647, "lon": -73.8044515 },
+    { "lat": 40.7072201, "lon": -73.8046079 },
+    { "lat": 40.7071679, "lon": -73.8047913 },
+    { "lat": 40.7069111, "lon": -73.8056932 },
+    { "lat": 40.7065457, "lon": -73.8069790 },
+    { "lat": 40.7056597, "lon": -73.8100975 },
+    { "lat": 40.7043316, "lon": -73.8147870 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 758835933,
+  "bounds": {
+    "minlat": 40.7079338,
+    "minlon": -73.7730305,
+    "maxlat": 40.7083247,
+    "maxlon": -73.7714005
+  },
+  "nodes": [
+    597818160,
+    597818161
+  ],
+  "geometry": [
+    { "lat": 40.7079338, "lon": -73.7730305 },
+    { "lat": 40.7083247, "lon": -73.7714005 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 758835934,
+  "bounds": {
+    "minlat": 40.7093173,
+    "minlon": -73.7695295,
+    "maxlat": 40.7094796,
+    "maxlon": -73.7689578
+  },
+  "nodes": [
+    1412695768,
+    1412695766,
+    1412695762
+  ],
+  "geometry": [
+    { "lat": 40.7094796, "lon": -73.7689578 },
+    { "lat": 40.7093632, "lon": -73.7693680 },
+    { "lat": 40.7093173, "lon": -73.7695295 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 758835935,
+  "bounds": {
+    "minlat": 40.7093625,
+    "minlon": -73.7692713,
+    "maxlat": 40.7094796,
+    "maxlon": -73.7689578
+  },
+  "nodes": [
+    1412695768,
+    12136943484,
+    12136943483,
+    1412695765
+  ],
+  "geometry": [
+    { "lat": 40.7094796, "lon": -73.7689578 },
+    { "lat": 40.7094403, "lon": -73.7690719 },
+    { "lat": 40.7094014, "lon": -73.7691791 },
+    { "lat": 40.7093625, "lon": -73.7692713 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 758835936,
+  "bounds": {
+    "minlat": 40.7094796,
+    "minlon": -73.7689578,
+    "maxlat": 40.7095798,
+    "maxlon": -73.7686202
+  },
+  "nodes": [
+    1412695770,
+    1412695768
+  ],
+  "geometry": [
+    { "lat": 40.7095798, "lon": -73.7686202 },
+    { "lat": 40.7094796, "lon": -73.7689578 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 758835937,
+  "bounds": {
+    "minlat": 40.7095604,
+    "minlon": -73.7685955,
+    "maxlat": 40.7095721,
+    "maxlon": -73.7685793
+  },
+  "nodes": [
+    1411748361,
+    1411748362
+  ],
+  "geometry": [
+    { "lat": 40.7095604, "lon": -73.7685955 },
+    { "lat": 40.7095721, "lon": -73.7685793 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "usage": "branch",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 758835938,
+  "bounds": {
+    "minlat": 40.7095798,
+    "minlon": -73.7686202,
+    "maxlat": 40.7095864,
+    "maxlon": -73.7686018
+  },
+  "nodes": [
+    1412695771,
+    1412695770
+  ],
+  "geometry": [
+    { "lat": 40.7095864, "lon": -73.7686018 },
+    { "lat": 40.7095798, "lon": -73.7686202 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "railway": "rail",
+    "railway:traffic_mode": "freight",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 758835939,
+  "bounds": {
+    "minlat": 40.7095864,
+    "minlon": -73.7686018,
+    "maxlat": 40.7096908,
+    "maxlon": -73.7682364
+  },
+  "nodes": [
+    1411748364,
+    1412695771
+  ],
+  "geometry": [
+    { "lat": 40.7096908, "lon": -73.7682364 },
+    { "lat": 40.7095864, "lon": -73.7686018 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 758835940,
+  "bounds": {
+    "minlat": 40.7095721,
+    "minlon": -73.7685793,
+    "maxlat": 40.7096908,
+    "maxlon": -73.7682364
+  },
+  "nodes": [
+    1411748364,
+    12145216512,
+    12145216513,
+    1411748362
+  ],
+  "geometry": [
+    { "lat": 40.7096908, "lon": -73.7682364 },
+    { "lat": 40.7096283, "lon": -73.7684304 },
+    { "lat": 40.7096004, "lon": -73.7685075 },
+    { "lat": 40.7095721, "lon": -73.7685793 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 758835942,
+  "bounds": {
+    "minlat": 40.7083247,
+    "minlon": -73.7714005,
+    "maxlat": 40.7095604,
+    "maxlon": -73.7685955
+  },
+  "nodes": [
+    597818161,
+    12145216529,
+    12145216528,
+    12145216527,
+    1411748341,
+    12145216526,
+    12145216525,
+    597818162,
+    1411748353,
+    1411748356,
+    1411748359,
+    12145216518,
+    12145216519,
+    12145216517,
+    12136943591,
+    597818164,
+    12136943592,
+    12136943593,
+    12145216516,
+    12145216515,
+    12136943594,
+    12145216514,
+    1411748361
+  ],
+  "geometry": [
+    { "lat": 40.7083247, "lon": -73.7714005 },
+    { "lat": 40.7083462, "lon": -73.7713212 },
+    { "lat": 40.7083697, "lon": -73.7712456 },
+    { "lat": 40.7083930, "lon": -73.7711727 },
+    { "lat": 40.7084197, "lon": -73.7710997 },
+    { "lat": 40.7084437, "lon": -73.7710383 },
+    { "lat": 40.7084681, "lon": -73.7709842 },
+    { "lat": 40.7084979, "lon": -73.7709217 },
+    { "lat": 40.7086531, "lon": -73.7705925 },
+    { "lat": 40.7087746, "lon": -73.7703460 },
+    { "lat": 40.7088963, "lon": -73.7701019 },
+    { "lat": 40.7089201, "lon": -73.7700614 },
+    { "lat": 40.7089522, "lon": -73.7699957 },
+    { "lat": 40.7092014, "lon": -73.7694857 },
+    { "lat": 40.7092388, "lon": -73.7694076 },
+    { "lat": 40.7092801, "lon": -73.7693217 },
+    { "lat": 40.7093154, "lon": -73.7692397 },
+    { "lat": 40.7093452, "lon": -73.7691634 },
+    { "lat": 40.7093887, "lon": -73.7690534 },
+    { "lat": 40.7094354, "lon": -73.7689339 },
+    { "lat": 40.7094716, "lon": -73.7688397 },
+    { "lat": 40.7095053, "lon": -73.7687507 },
+    { "lat": 40.7095604, "lon": -73.7685955 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 759455991,
+  "bounds": {
+    "minlat": 40.7166514,
+    "minlon": -73.7392819,
+    "maxlat": 40.7167683,
+    "maxlon": -73.7389139
+  },
+  "nodes": [
+    1411748464,
+    12147928340,
+    12147928339,
+    1411748463
+  ],
+  "geometry": [
+    { "lat": 40.7167683, "lon": -73.7389139 },
+    { "lat": 40.7167027, "lon": -73.7391316 },
+    { "lat": 40.7166606, "lon": -73.7392534 },
+    { "lat": 40.7166514, "lon": -73.7392819 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "gauge": "1435",
+    "name": "Queens Freight Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "rail",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 801778983,
+  "bounds": {
+    "minlat": 40.7082318,
+    "minlon": -73.7724148,
+    "maxlat": 40.7087746,
+    "maxlon": -73.7703460
+  },
+  "nodes": [
+    1412402027,
+    12136943793,
+    1412402039,
+    12145216524,
+    1412402040,
+    1412402042,
+    12136943577,
+    12136943578,
+    12136943579,
+    1411748356
+  ],
+  "geometry": [
+    { "lat": 40.7082318, "lon": -73.7724148 },
+    { "lat": 40.7082462, "lon": -73.7723553 },
+    { "lat": 40.7085295, "lon": -73.7711738 },
+    { "lat": 40.7086184, "lon": -73.7708056 },
+    { "lat": 40.7086321, "lon": -73.7707471 },
+    { "lat": 40.7086465, "lon": -73.7706928 },
+    { "lat": 40.7086674, "lon": -73.7706246 },
+    { "lat": 40.7086847, "lon": -73.7705716 },
+    { "lat": 40.7087123, "lon": -73.7704991 },
+    { "lat": 40.7087746, "lon": -73.7703460 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 801778984,
+  "bounds": {
+    "minlat": 40.7079028,
+    "minlon": -73.7737720,
+    "maxlat": 40.7082318,
+    "maxlon": -73.7724148
+  },
+  "nodes": [
+    1412402024,
+    1412402027
+  ],
+  "geometry": [
+    { "lat": 40.7079028, "lon": -73.7737720 },
+    { "lat": 40.7082318, "lon": -73.7724148 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Hillside Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:traffic_mode": "mixed",
+    "reporting_marks": "LI",
+    "service": "yard",
+    "tunnel": "building_passage",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 818900541,
+  "bounds": {
+    "minlat": 40.7133197,
+    "minlon": -73.7809824,
+    "maxlat": 40.7139913,
+    "maxlon": -73.7781718
+  },
+  "nodes": [
+    7647540585,
+    7647540601
+  ],
+  "geometry": [
+    { "lat": 40.7133197, "lon": -73.7809824 },
+    { "lat": 40.7139913, "lon": -73.7781718 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "D4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900542,
+  "bounds": {
+    "minlat": 40.7133043,
+    "minlon": -73.7810470,
+    "maxlat": 40.7133197,
+    "maxlon": -73.7809824
+  },
+  "nodes": [
+    7647540587,
+    7647540585
+  ],
+  "geometry": [
+    { "lat": 40.7133043, "lon": -73.7810470 },
+    { "lat": 40.7133197, "lon": -73.7809824 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "D4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900543,
+  "bounds": {
+    "minlat": 40.7133522,
+    "minlon": -73.7809942,
+    "maxlat": 40.7140239,
+    "maxlon": -73.7781854
+  },
+  "nodes": [
+    7647540586,
+    7647540603
+  ],
+  "geometry": [
+    { "lat": 40.7133522, "lon": -73.7809942 },
+    { "lat": 40.7140239, "lon": -73.7781854 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900544,
+  "bounds": {
+    "minlat": 40.7133362,
+    "minlon": -73.7810610,
+    "maxlat": 40.7133522,
+    "maxlon": -73.7809942
+  },
+  "nodes": [
+    7647540588,
+    7647540586
+  ],
+  "geometry": [
+    { "lat": 40.7133362, "lon": -73.7810610 },
+    { "lat": 40.7133522, "lon": -73.7809942 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900545,
+  "bounds": {
+    "minlat": 40.7133522,
+    "minlon": -73.7809942,
+    "maxlat": 40.7140566,
+    "maxlon": -73.7781990
+  },
+  "nodes": [
+    7647540586,
+    7647506884,
+    7647540604
+  ],
+  "geometry": [
+    { "lat": 40.7133522, "lon": -73.7809942 },
+    { "lat": 40.7134830, "lon": -73.7805995 },
+    { "lat": 40.7140566, "lon": -73.7781990 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "5",
+    "railway:track_ref:signals": "D5",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900546,
+  "bounds": {
+    "minlat": 40.7136406,
+    "minlon": -73.7794866,
+    "maxlat": 40.7139579,
+    "maxlon": -73.7781583
+  },
+  "nodes": [
+    7647540589,
+    7647531055
+  ],
+  "geometry": [
+    { "lat": 40.7136406, "lon": -73.7794866 },
+    { "lat": 40.7139579, "lon": -73.7781583 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D2",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900547,
+  "bounds": {
+    "minlat": 40.7135601,
+    "minlon": -73.7799738,
+    "maxlat": 40.7139906,
+    "maxlon": -73.7781719
+  },
+  "nodes": [
+    7647540590,
+    7647526836
+  ],
+  "geometry": [
+    { "lat": 40.7135601, "lon": -73.7799738 },
+    { "lat": 40.7139906, "lon": -73.7781719 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "8",
+    "railway:track_ref:signals": "D8",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900548,
+  "bounds": {
+    "minlat": 40.7136701,
+    "minlon": -73.7797375,
+    "maxlat": 40.7140233,
+    "maxlon": -73.7781855
+  },
+  "nodes": [
+    7647540592,
+    592002104
+  ],
+  "geometry": [
+    { "lat": 40.7136701, "lon": -73.7797375 },
+    { "lat": 40.7140233, "lon": -73.7781855 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "7",
+    "railway:track_ref:signals": "D7",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900549,
+  "bounds": {
+    "minlat": 40.7137380,
+    "minlon": -73.7795295,
+    "maxlat": 40.7140559,
+    "maxlon": -73.7781991
+  },
+  "nodes": [
+    7647540591,
+    7647536183
+  ],
+  "geometry": [
+    { "lat": 40.7137380, "lon": -73.7795295 },
+    { "lat": 40.7140559, "lon": -73.7781991 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "D1",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900550,
+  "bounds": {
+    "minlat": 40.7135601,
+    "minlon": -73.7799738,
+    "maxlat": 40.7136406,
+    "maxlon": -73.7794866
+  },
+  "nodes": [
+    7647540590,
+    7647540589
+  ],
+  "geometry": [
+    { "lat": 40.7135601, "lon": -73.7799738 },
+    { "lat": 40.7136406, "lon": -73.7794866 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900551,
+  "bounds": {
+    "minlat": 40.7136701,
+    "minlon": -73.7797375,
+    "maxlat": 40.7137380,
+    "maxlon": -73.7795295
+  },
+  "nodes": [
+    7647540592,
+    7647540591
+  ],
+  "geometry": [
+    { "lat": 40.7136701, "lon": -73.7797375 },
+    { "lat": 40.7137380, "lon": -73.7795295 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900552,
+  "bounds": {
+    "minlat": 40.7135458,
+    "minlon": -73.7800335,
+    "maxlat": 40.7135601,
+    "maxlon": -73.7799738
+  },
+  "nodes": [
+    7647540594,
+    7647540590
+  ],
+  "geometry": [
+    { "lat": 40.7135458, "lon": -73.7800335 },
+    { "lat": 40.7135601, "lon": -73.7799738 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "8",
+    "railway:track_ref:signals": "D8",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900553,
+  "bounds": {
+    "minlat": 40.7135783,
+    "minlon": -73.7800478,
+    "maxlat": 40.7136701,
+    "maxlon": -73.7797375
+  },
+  "nodes": [
+    7647540593,
+    7647540592
+  ],
+  "geometry": [
+    { "lat": 40.7135783, "lon": -73.7800478 },
+    { "lat": 40.7136701, "lon": -73.7797375 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "7",
+    "railway:track_ref:signals": "D7",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900554,
+  "bounds": {
+    "minlat": 40.7134429,
+    "minlon": -73.7806144,
+    "maxlat": 40.7135783,
+    "maxlon": -73.7800478
+  },
+  "nodes": [
+    7647540597,
+    7647540593
+  ],
+  "geometry": [
+    { "lat": 40.7134429, "lon": -73.7806144 },
+    { "lat": 40.7135783, "lon": -73.7800478 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "7",
+    "railway:track_ref:signals": "D7",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900555,
+  "bounds": {
+    "minlat": 40.7134103,
+    "minlon": -73.7806007,
+    "maxlat": 40.7135458,
+    "maxlon": -73.7800335
+  },
+  "nodes": [
+    7647540596,
+    7647540594
+  ],
+  "geometry": [
+    { "lat": 40.7134103, "lon": -73.7806007 },
+    { "lat": 40.7135458, "lon": -73.7800335 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "8",
+    "railway:track_ref:signals": "D8",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900556,
+  "bounds": {
+    "minlat": 40.7134103,
+    "minlon": -73.7806007,
+    "maxlat": 40.7135783,
+    "maxlon": -73.7800478
+  },
+  "nodes": [
+    7647540596,
+    7647540595,
+    7647540593
+  ],
+  "geometry": [
+    { "lat": 40.7134103, "lon": -73.7806007 },
+    { "lat": 40.7134943, "lon": -73.7803241 },
+    { "lat": 40.7135783, "lon": -73.7800478 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900557,
+  "bounds": {
+    "minlat": 40.7134429,
+    "minlon": -73.7806144,
+    "maxlat": 40.7135458,
+    "maxlon": -73.7800335
+  },
+  "nodes": [
+    7647540597,
+    7647540595,
+    7647540594
+  ],
+  "geometry": [
+    { "lat": 40.7134429, "lon": -73.7806144 },
+    { "lat": 40.7134943, "lon": -73.7803241 },
+    { "lat": 40.7135458, "lon": -73.7800335 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900558,
+  "bounds": {
+    "minlat": 40.7132512,
+    "minlon": -73.7817175,
+    "maxlat": 40.7133541,
+    "maxlon": -73.7811364
+  },
+  "nodes": [
+    7647540608,
+    7647540612
+  ],
+  "geometry": [
+    { "lat": 40.7133541, "lon": -73.7811364 },
+    { "lat": 40.7132512, "lon": -73.7817175 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "D1",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900559,
+  "bounds": {
+    "minlat": 40.7130873,
+    "minlon": -73.7816404,
+    "maxlat": 40.7132566,
+    "maxlon": -73.7810935
+  },
+  "nodes": [
+    7647540611,
+    7647540607
+  ],
+  "geometry": [
+    { "lat": 40.7130873, "lon": -73.7816404 },
+    { "lat": 40.7132566, "lon": -73.7810935 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D2",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900560,
+  "bounds": {
+    "minlat": 40.7133197,
+    "minlon": -73.7809824,
+    "maxlat": 40.7139586,
+    "maxlon": -73.7781582
+  },
+  "nodes": [
+    7647540585,
+    7647506883,
+    7647540600
+  ],
+  "geometry": [
+    { "lat": 40.7133197, "lon": -73.7809824 },
+    { "lat": 40.7133851, "lon": -73.7805584 },
+    { "lat": 40.7139586, "lon": -73.7781582 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "6",
+    "railway:track_ref:signals": "D6",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900561,
+  "bounds": {
+    "minlat": 40.7132898,
+    "minlon": -73.7811077,
+    "maxlat": 40.7133043,
+    "maxlon": -73.7810470
+  },
+  "nodes": [
+    7647540602,
+    7647540587
+  ],
+  "geometry": [
+    { "lat": 40.7132898, "lon": -73.7811077 },
+    { "lat": 40.7133043, "lon": -73.7810470 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "D4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900562,
+  "bounds": {
+    "minlat": 40.7133216,
+    "minlon": -73.7811221,
+    "maxlat": 40.7133362,
+    "maxlon": -73.7810610
+  },
+  "nodes": [
+    7647540606,
+    7647540588
+  ],
+  "geometry": [
+    { "lat": 40.7133216, "lon": -73.7811221 },
+    { "lat": 40.7133362, "lon": -73.7810610 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900563,
+  "bounds": {
+    "minlat": 40.7132566,
+    "minlon": -73.7810935,
+    "maxlat": 40.7134103,
+    "maxlon": -73.7806007
+  },
+  "nodes": [
+    7647540607,
+    7647540596
+  ],
+  "geometry": [
+    { "lat": 40.7132566, "lon": -73.7810935 },
+    { "lat": 40.7134103, "lon": -73.7806007 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "8",
+    "railway:track_ref:signals": "D8",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900564,
+  "bounds": {
+    "minlat": 40.7133541,
+    "minlon": -73.7811364,
+    "maxlat": 40.7134429,
+    "maxlon": -73.7806144
+  },
+  "nodes": [
+    7647540608,
+    7647540597
+  ],
+  "geometry": [
+    { "lat": 40.7133541, "lon": -73.7811364 },
+    { "lat": 40.7134429, "lon": -73.7806144 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "7",
+    "railway:track_ref:signals": "D7",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900565,
+  "bounds": {
+    "minlat": 40.7133541,
+    "minlon": -73.7811364,
+    "maxlat": 40.7137380,
+    "maxlon": -73.7795295
+  },
+  "nodes": [
+    7647540608,
+    7647540598,
+    7647540591
+  ],
+  "geometry": [
+    { "lat": 40.7133541, "lon": -73.7811364 },
+    { "lat": 40.7134755, "lon": -73.7806282 },
+    { "lat": 40.7137380, "lon": -73.7795295 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "D1",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900566,
+  "bounds": {
+    "minlat": 40.7131859,
+    "minlon": -73.7816875,
+    "maxlat": 40.7133216,
+    "maxlon": -73.7811221
+  },
+  "nodes": [
+    7647540610,
+    7647540606
+  ],
+  "geometry": [
+    { "lat": 40.7131859, "lon": -73.7816875 },
+    { "lat": 40.7133216, "lon": -73.7811221 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900567,
+  "bounds": {
+    "minlat": 40.7131537,
+    "minlon": -73.7816721,
+    "maxlat": 40.7132898,
+    "maxlon": -73.7811077
+  },
+  "nodes": [
+    7647540609,
+    7647540602
+  ],
+  "geometry": [
+    { "lat": 40.7131537, "lon": -73.7816721 },
+    { "lat": 40.7132898, "lon": -73.7811077 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "D4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900568,
+  "bounds": {
+    "minlat": 40.7132566,
+    "minlon": -73.7810935,
+    "maxlat": 40.7136406,
+    "maxlon": -73.7794866
+  },
+  "nodes": [
+    7647540607,
+    7647540599,
+    7647540589
+  ],
+  "geometry": [
+    { "lat": 40.7132566, "lon": -73.7810935 },
+    { "lat": 40.7133777, "lon": -73.7805869 },
+    { "lat": 40.7136406, "lon": -73.7794866 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D2",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900569,
+  "bounds": {
+    "minlat": 40.7131859,
+    "minlon": -73.7816875,
+    "maxlat": 40.7132898,
+    "maxlon": -73.7811077
+  },
+  "nodes": [
+    7647540610,
+    7647540605,
+    7647540602
+  ],
+  "geometry": [
+    { "lat": 40.7131859, "lon": -73.7816875 },
+    { "lat": 40.7132375, "lon": -73.7813974 },
+    { "lat": 40.7132898, "lon": -73.7811077 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818900570,
+  "bounds": {
+    "minlat": 40.7131537,
+    "minlon": -73.7816721,
+    "maxlat": 40.7133216,
+    "maxlon": -73.7811221
+  },
+  "nodes": [
+    7647540609,
+    7647540605,
+    7647540606
+  ],
+  "geometry": [
+    { "lat": 40.7131537, "lon": -73.7816721 },
+    { "lat": 40.7132375, "lon": -73.7813974 },
+    { "lat": 40.7133216, "lon": -73.7811221 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818901073,
+  "bounds": {
+    "minlat": 40.7042658,
+    "minlon": -73.8147612,
+    "maxlat": 40.7128328,
+    "maxlon": -73.7827039
+  },
+  "nodes": [
+    7647531056,
+    8419634775,
+    7654134365,
+    7647540616,
+    7647540626,
+    8419596255,
+    7654134373,
+    7647540628,
+    8419596262,
+    7647540620,
+    7647530995,
+    7647530994,
+    8419598377,
+    8419598378,
+    7647531984,
+    8419601819,
+    8419601817,
+    7647531983,
+    7647531982,
+    7647531981,
+    7647531980,
+    7647531979,
+    7647531978,
+    7647531977,
+    7647531976,
+    7647531975,
+    7647531974,
+    7647531973,
+    7647531972,
+    7647531971,
+    8419588959,
+    7654134370
+  ],
+  "geometry": [
+    { "lat": 40.7042658, "lon": -73.8147612 },
+    { "lat": 40.7051572, "lon": -73.8116127 },
+    { "lat": 40.7057430, "lon": -73.8095468 },
+    { "lat": 40.7064820, "lon": -73.8069459 },
+    { "lat": 40.7068148, "lon": -73.8056425 },
+    { "lat": 40.7071669, "lon": -73.8044033 },
+    { "lat": 40.7077495, "lon": -73.8023531 },
+    { "lat": 40.7078058, "lon": -73.8021549 },
+    { "lat": 40.7078702, "lon": -73.8019501 },
+    { "lat": 40.7081928, "lon": -73.8009245 },
+    { "lat": 40.7099137, "lon": -73.7948675 },
+    { "lat": 40.7100008, "lon": -73.7945995 },
+    { "lat": 40.7106231, "lon": -73.7931239 },
+    { "lat": 40.7107550, "lon": -73.7927778 },
+    { "lat": 40.7107906, "lon": -73.7926786 },
+    { "lat": 40.7108052, "lon": -73.7926377 },
+    { "lat": 40.7108569, "lon": -73.7924935 },
+    { "lat": 40.7114292, "lon": -73.7908967 },
+    { "lat": 40.7115534, "lon": -73.7904947 },
+    { "lat": 40.7116606, "lon": -73.7900682 },
+    { "lat": 40.7117861, "lon": -73.7894281 },
+    { "lat": 40.7118226, "lon": -73.7891693 },
+    { "lat": 40.7118949, "lon": -73.7885506 },
+    { "lat": 40.7119252, "lon": -73.7882277 },
+    { "lat": 40.7120371, "lon": -73.7869388 },
+    { "lat": 40.7121203, "lon": -73.7861267 },
+    { "lat": 40.7121660, "lon": -73.7856895 },
+    { "lat": 40.7121923, "lon": -73.7854695 },
+    { "lat": 40.7122266, "lon": -73.7852710 },
+    { "lat": 40.7122578, "lon": -73.7851093 },
+    { "lat": 40.7123341, "lon": -73.7847900 },
+    { "lat": 40.7128328, "lon": -73.7827039 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818901096,
+  "bounds": {
+    "minlat": 40.7043644,
+    "minlon": -73.8147998,
+    "maxlat": 40.7124997,
+    "maxlon": -73.7848611
+  },
+  "nodes": [
+    7654134369,
+    7647522544,
+    7647522545,
+    7647522546,
+    7647522547,
+    7647522548,
+    7647522549,
+    7647522550,
+    7647522551,
+    7647522552,
+    7647522553,
+    7647522554,
+    7647522555,
+    7647522556,
+    7810348666,
+    8419571614,
+    8419571612,
+    8419598374,
+    7647522557,
+    7647522558,
+    7849626871,
+    7647522559,
+    7647522560,
+    7647540619,
+    8419596250,
+    7654134376,
+    8419596269,
+    8419596272,
+    7647540625,
+    7647540615,
+    8419634771,
+    7654134366,
+    7647536184
+  ],
+  "geometry": [
+    { "lat": 40.7124997, "lon": -73.7848611 },
+    { "lat": 40.7124226, "lon": -73.7851828 },
+    { "lat": 40.7123371, "lon": -73.7855391 },
+    { "lat": 40.7123012, "lon": -73.7857151 },
+    { "lat": 40.7122685, "lon": -73.7858879 },
+    { "lat": 40.7122320, "lon": -73.7861527 },
+    { "lat": 40.7121390, "lon": -73.7869570 },
+    { "lat": 40.7120272, "lon": -73.7882438 },
+    { "lat": 40.7119967, "lon": -73.7885692 },
+    { "lat": 40.7119239, "lon": -73.7891920 },
+    { "lat": 40.7118865, "lon": -73.7894573 },
+    { "lat": 40.7117591, "lon": -73.7901069 },
+    { "lat": 40.7116496, "lon": -73.7905424 },
+    { "lat": 40.7115232, "lon": -73.7909514 },
+    { "lat": 40.7113747, "lon": -73.7913657 },
+    { "lat": 40.7109490, "lon": -73.7925536 },
+    { "lat": 40.7108995, "lon": -73.7926916 },
+    { "lat": 40.7108828, "lon": -73.7927383 },
+    { "lat": 40.7108477, "lon": -73.7928363 },
+    { "lat": 40.7107143, "lon": -73.7931864 },
+    { "lat": 40.7105247, "lon": -73.7936356 },
+    { "lat": 40.7100926, "lon": -73.7946605 },
+    { "lat": 40.7100088, "lon": -73.7949192 },
+    { "lat": 40.7082892, "lon": -73.8009714 },
+    { "lat": 40.7079126, "lon": -73.8024356 },
+    { "lat": 40.7073307, "lon": -73.8044839 },
+    { "lat": 40.7072866, "lon": -73.8046391 },
+    { "lat": 40.7072334, "lon": -73.8048236 },
+    { "lat": 40.7069774, "lon": -73.8057264 },
+    { "lat": 40.7065776, "lon": -73.8069956 },
+    { "lat": 40.7058382, "lon": -73.8095980 },
+    { "lat": 40.7052533, "lon": -73.8116612 },
+    { "lat": 40.7043644, "lon": -73.8147998 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "D1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818901119,
+  "bounds": {
+    "minlat": 40.7042987,
+    "minlon": -73.8147741,
+    "maxlat": 40.7128998,
+    "maxlon": -73.7827325
+  },
+  "nodes": [
+    7647526837,
+    7647524565,
+    7647540613,
+    7647540623,
+    8419596256,
+    7654134374,
+    7647540621,
+    8419596261,
+    8419596264,
+    8419596267,
+    7647540617,
+    7647524564,
+    7647524563,
+    7647524562,
+    7647524561,
+    8419571616,
+    8419601818,
+    8419601824,
+    7647524560,
+    7647524559,
+    7647524558,
+    7647524557,
+    7647524556,
+    7647542313,
+    7647542312,
+    7647542311,
+    7810328448,
+    7647542310,
+    7647542309,
+    7647542308,
+    7647542307,
+    7647542306,
+    8419588958,
+    7654134372
+  ],
+  "geometry": [
+    { "lat": 40.7042987, "lon": -73.8147741 },
+    { "lat": 40.7056276, "lon": -73.8100816 },
+    { "lat": 40.7065139, "lon": -73.8069625 },
+    { "lat": 40.7068792, "lon": -73.8056765 },
+    { "lat": 40.7072320, "lon": -73.8044353 },
+    { "lat": 40.7078142, "lon": -73.8023868 },
+    { "lat": 40.7078704, "lon": -73.8021881 },
+    { "lat": 40.7079295, "lon": -73.8019802 },
+    { "lat": 40.7079768, "lon": -73.8018134 },
+    { "lat": 40.7080057, "lon": -73.8017119 },
+    { "lat": 40.7082249, "lon": -73.8009401 },
+    { "lat": 40.7099454, "lon": -73.7948847 },
+    { "lat": 40.7100314, "lon": -73.7946198 },
+    { "lat": 40.7106538, "lon": -73.7931441 },
+    { "lat": 40.7107862, "lon": -73.7927967 },
+    { "lat": 40.7108357, "lon": -73.7926586 },
+    { "lat": 40.7108878, "lon": -73.7925131 },
+    { "lat": 40.7109875, "lon": -73.7922350 },
+    { "lat": 40.7114605, "lon": -73.7909149 },
+    { "lat": 40.7115855, "lon": -73.7905106 },
+    { "lat": 40.7116934, "lon": -73.7900811 },
+    { "lat": 40.7118196, "lon": -73.7894378 },
+    { "lat": 40.7118564, "lon": -73.7891769 },
+    { "lat": 40.7119289, "lon": -73.7885568 },
+    { "lat": 40.7119592, "lon": -73.7882331 },
+    { "lat": 40.7120711, "lon": -73.7869449 },
+    { "lat": 40.7120748, "lon": -73.7869090 },
+    { "lat": 40.7121542, "lon": -73.7861335 },
+    { "lat": 40.7121866, "lon": -73.7858562 },
+    { "lat": 40.7122259, "lon": -73.7856046 },
+    { "lat": 40.7122729, "lon": -73.7853698 },
+    { "lat": 40.7123241, "lon": -73.7851413 },
+    { "lat": 40.7124009, "lon": -73.7848198 },
+    { "lat": 40.7128998, "lon": -73.7827325 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "D4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 821683802,
+  "bounds": {
+    "minlat": 40.7128328,
+    "minlon": -73.7827039,
+    "maxlat": 40.7130873,
+    "maxlon": -73.7816404
+  },
+  "nodes": [
+    7654134370,
+    7647540611
+  ],
+  "geometry": [
+    { "lat": 40.7128328, "lon": -73.7827039 },
+    { "lat": 40.7130873, "lon": -73.7816404 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 821683803,
+  "bounds": {
+    "minlat": 40.7128998,
+    "minlon": -73.7827325,
+    "maxlat": 40.7131537,
+    "maxlon": -73.7816721
+  },
+  "nodes": [
+    7654134372,
+    7647540609
+  ],
+  "geometry": [
+    { "lat": 40.7128998, "lon": -73.7827325 },
+    { "lat": 40.7131537, "lon": -73.7816721 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "D4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 821683804,
+  "bounds": {
+    "minlat": 40.7124334,
+    "minlon": -73.7848340,
+    "maxlat": 40.7131859,
+    "maxlon": -73.7816875
+  },
+  "nodes": [
+    7647540610,
+    8419588951,
+    7654134371
+  ],
+  "geometry": [
+    { "lat": 40.7131859, "lon": -73.7816875 },
+    { "lat": 40.7129325, "lon": -73.7827462 },
+    { "lat": 40.7124334, "lon": -73.7848340 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 821683805,
+  "bounds": {
+    "minlat": 40.7124997,
+    "minlon": -73.7848611,
+    "maxlat": 40.7132512,
+    "maxlon": -73.7817175
+  },
+  "nodes": [
+    7647540612,
+    8419588952,
+    7654134369
+  ],
+  "geometry": [
+    { "lat": 40.7132512, "lon": -73.7817175 },
+    { "lat": 40.7129992, "lon": -73.7827731 },
+    { "lat": 40.7124997, "lon": -73.7848611 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "D1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1312450847,
+  "bounds": {
+    "minlat": 40.7162102,
+    "minlon": -73.7402369,
+    "maxlat": 40.7166514,
+    "maxlon": -73.7392819
+  },
+  "nodes": [
+    1411748463,
+    12147928338,
+    1411748461,
+    12147928337,
+    1411748457,
+    1411748450
+  ],
+  "geometry": [
+    { "lat": 40.7166514, "lon": -73.7392819 },
+    { "lat": 40.7165501, "lon": -73.7395152 },
+    { "lat": 40.7165094, "lon": -73.7395995 },
+    { "lat": 40.7164117, "lon": -73.7398119 },
+    { "lat": 40.7163483, "lon": -73.7399555 },
+    { "lat": 40.7162102, "lon": -73.7402369 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "gauge": "1435",
+    "name": "Queens Freight Yard",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "rail",
+    "service": "yard"
+  }
+}
+
+  ]
+}
