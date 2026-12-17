@@ -96,3 +96,9 @@ plan's own lines, from the ArcGIS layers behind its story map (`tools/abb.py`), 
   connection down from Liberty Avenue goes, and the A runs to Lefferts Boulevard only.
 - `utica-avenue` – (in `a-better-billion`) the 5 train off the Eastern Parkway Line's
   express level west of Utica Avenue, under Utica Avenue to Kings Plaza.
+- `ibx` – (in `a-better-billion`) the Interborough Express, which the plan builds on: two
+  light-rail tracks beside the freight tracks of the LIRR Bay Ridge Branch and the CSX
+  Fremont Secondary, from Brooklyn Army Terminal to Roosevelt Avenue, nineteen stations.
+- `ibx-astoria` – (in `a-better-billion`) the IBX-Astoria Extension: on from Roosevelt
+  Avenue up the Fremont Secondary (Northern Boulevard), in tunnel under the Hell Gate line
+  to Steinway and west under Astoria Boulevard to 31st Street.

@@ -77,6 +77,16 @@
           view = "13.3/40.639/-73.929";
           group = "a-better-billion";
         };
+        ibx = {
+          output = "ibx.geojson";
+          view = "12.2/40.685/-73.955";
+          group = "a-better-billion";
+        };
+        ibx-astoria = {
+          output = "ibx_astoria.geojson";
+          view = "14.2/40.759/-73.905";
+          group = "a-better-billion";
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
