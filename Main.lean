@@ -78,6 +78,16 @@ import StreetcarFlatbushAvenue
 import StreetcarFlushingAvenue
 import StreetcarBayRidge86thStreet
 import StreetcarRedHook
+import StreetcarUnionTurnpike
+import StreetcarQueensBoulevard
+import StreetcarJunctionBoulevard
+import StreetcarCollegePoint
+import StreetcarMainStreet
+import StreetcarKissenaBoulevard
+import StreetcarLeffertsBoulevard
+import StreetcarSutphinBoulevard
+import StreetcarMerrickBoulevard
+import StreetcarRosedale
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
 repository root (the crayon's files are under its `dir`). And the tools for drawing a new one:
 `crayon plan <spec.json>` (`Crayon.Plan`), `crayon fetch-osm ...` and `crayon abb ...`
@@ -159,7 +169,17 @@ def crayons : List (String × Crayon.Crayon) := [
   ("streetcar-webster-avenue", StreetcarWebsterAvenue.crayon),
   ("streetcar-gun-hill-road", StreetcarGunHillRoad.crayon),
   ("streetcar-fordham-pelham", StreetcarFordhamPelham.crayon),
-  ("streetcar-tremont-avenue", StreetcarTremontAvenue.crayon)]
+  ("streetcar-tremont-avenue", StreetcarTremontAvenue.crayon),
+  ("streetcar-union-turnpike", StreetcarUnionTurnpike.crayon),
+  ("streetcar-queens-boulevard", StreetcarQueensBoulevard.crayon),
+  ("streetcar-junction-boulevard", StreetcarJunctionBoulevard.crayon),
+  ("streetcar-college-point", StreetcarCollegePoint.crayon),
+  ("streetcar-main-street", StreetcarMainStreet.crayon),
+  ("streetcar-kissena-boulevard", StreetcarKissenaBoulevard.crayon),
+  ("streetcar-lefferts-boulevard", StreetcarLeffertsBoulevard.crayon),
+  ("streetcar-sutphin-boulevard", StreetcarSutphinBoulevard.crayon),
+  ("streetcar-merrick-boulevard", StreetcarMerrickBoulevard.crayon),
+  ("streetcar-rosedale", StreetcarRosedale.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test|fetch-platforms\n       crayon plan <spec.json>\n       crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]\n       crayon abb fetch|lines|guide|stations ...\n  names: {", ".intercalate (crayons.map (·.1))}"

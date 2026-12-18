@@ -413,6 +413,56 @@
           view = "12.6/40.845/-73.86";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-union-turnpike = {
+          output = "streetcar_union_turnpike.geojson";
+          view = "13.3/40.7337/-73.7650";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-queens-boulevard = {
+          output = "streetcar_queens_boulevard.geojson";
+          view = "13.2/40.7278/-73.8756";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-junction-boulevard = {
+          output = "streetcar_junction_boulevard.geojson";
+          view = "13.8/40.7392/-73.8665";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-college-point = {
+          output = "streetcar_college_point.geojson";
+          view = "14.3/40.7580/-73.8472";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-main-street = {
+          output = "streetcar_main_street.geojson";
+          view = "13.6/40.7477/-73.8241";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-kissena-boulevard = {
+          output = "streetcar_kissena_boulevard.geojson";
+          view = "14.1/40.7310/-73.8150";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-lefferts-boulevard = {
+          output = "streetcar_lefferts_boulevard.geojson";
+          view = "14.2/40.6879/-73.8260";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-sutphin-boulevard = {
+          output = "streetcar_sutphin_boulevard.geojson";
+          view = "14.0/40.6759/-73.7944";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-merrick-boulevard = {
+          output = "streetcar_merrick_boulevard.geojson";
+          view = "14.1/40.6897/-73.7656";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-rosedale = {
+          output = "streetcar_rosedale.geojson";
+          view = "14.0/40.6809/-73.7618";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

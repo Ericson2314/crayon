@@ -254,6 +254,28 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
     Whitlock Avenue.
   - `streetcar-149th-street` – from 145th Street over its bridge along 149th Street.
   - `streetcar-kingsbridge-road` – Kingsbridge Road from Marble Hill to Fordham Road.
+  - `streetcar-union-turnpike` – Union Turnpike from Kew Gardens to Lakeville Road at the
+    city line.
+  - `streetcar-queens-boulevard` – the Queensboro Bridge streetcar on from Queens Plaza, under
+    the 7 and down Queens Boulevard to Briarwood and along Hillside Avenue to Sutphin
+    Boulevard, Jamaica.
+  - `streetcar-junction-boulevard` – from LaGuardia Airport down 94th Street and Junction
+    Boulevard to Queens Boulevard, and down Woodhaven Boulevard to Forest Park.
+  - `streetcar-college-point` – from College Point down College Point Boulevard to
+    Flushing–Main Street, and across Flushing Meadows along the Horace Harding Expressway to
+    Junction Boulevard.
+  - `streetcar-main-street` – the Bronx–Whitestone Bridge streetcar on from the bridge's
+    Queens end into Flushing, and down Main Street to Queens Boulevard at Briarwood.
+  - `streetcar-kissena-boulevard` – from Flushing–Main Street down Kissena and Parsons
+    Boulevards to Jamaica Center.
+  - `streetcar-lefferts-boulevard` – from Kew Gardens–Union Turnpike down Lefferts Boulevard to
+    the AirTrain's Lefferts Boulevard station at JFK.
+  - `streetcar-sutphin-boulevard` – from Hillside Avenue down Sutphin Boulevard past Jamaica
+    station, through South Jamaica and along the JFK Expressway to JFK's Terminals 5 and 7.
+  - `streetcar-merrick-boulevard` – from Jamaica Center down Merrick Boulevard through St.
+    Albans and Springfield Gardens to Laurelton at the city line.
+  - `streetcar-rosedale` – from Jamaica Center down Guy R. Brewer Boulevard and along 147th
+    Avenue through Rosedale to the Green Acres Mall.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

@@ -309,3 +309,43 @@ srcDir = "crayons/streetcar-149th-street"
 [[lean_lib]]
 name = "StreetcarKingsbridgeRoad"
 srcDir = "crayons/streetcar-kingsbridge-road"
+
+[[lean_lib]]
+name = "StreetcarUnionTurnpike"
+srcDir = "crayons/streetcar-union-turnpike"
+
+[[lean_lib]]
+name = "StreetcarQueensBoulevard"
+srcDir = "crayons/streetcar-queens-boulevard"
+
+[[lean_lib]]
+name = "StreetcarJunctionBoulevard"
+srcDir = "crayons/streetcar-junction-boulevard"
+
+[[lean_lib]]
+name = "StreetcarCollegePoint"
+srcDir = "crayons/streetcar-college-point"
+
+[[lean_lib]]
+name = "StreetcarMainStreet"
+srcDir = "crayons/streetcar-main-street"
+
+[[lean_lib]]
+name = "StreetcarKissenaBoulevard"
+srcDir = "crayons/streetcar-kissena-boulevard"
+
+[[lean_lib]]
+name = "StreetcarLeffertsBoulevard"
+srcDir = "crayons/streetcar-lefferts-boulevard"
+
+[[lean_lib]]
+name = "StreetcarSutphinBoulevard"
+srcDir = "crayons/streetcar-sutphin-boulevard"
+
+[[lean_lib]]
+name = "StreetcarMerrickBoulevard"
+srcDir = "crayons/streetcar-merrick-boulevard"
+
+[[lean_lib]]
+name = "StreetcarRosedale"
+srcDir = "crayons/streetcar-rosedale"

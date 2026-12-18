@@ -1,0 +1,5389 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T08:56:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 5703115,
+  "bounds": {
+    "minlat": 40.7085108,
+    "minlon": -73.8562707,
+    "maxlat": 40.7096952,
+    "maxlon": -73.8548746
+  },
+  "nodes": [
+    597688928,
+    597688929,
+    597688930
+  ],
+  "geometry": [
+    { "lat": 40.7085108, "lon": -73.8548746 },
+    { "lat": 40.7090771, "lon": -73.8556270 },
+    { "lat": 40.7096952, "lon": -73.8562707 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "end_date": "1962-06-08",
+    "railway": "abandoned",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Long Island Railroad"
+  }
+},
+{
+  "type": "way",
+  "id": 5703143,
+  "bounds": {
+    "minlat": 40.7268136,
+    "minlon": -73.8712697,
+    "maxlat": 40.7292521,
+    "maxlon": -73.8646158
+  },
+  "nodes": [
+    42797758,
+    42797759,
+    1398627768
+  ],
+  "geometry": [
+    { "lat": 40.7292521, "lon": -73.8712697 },
+    { "lat": 40.7283445, "lon": -73.8688044 },
+    { "lat": 40.7268136, "lon": -73.8646158 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 46728993,
+  "bounds": {
+    "minlat": 40.7305949,
+    "minlon": -73.8753389,
+    "maxlat": 40.7307410,
+    "maxlon": -73.8749398
+  },
+  "nodes": [
+    597363626,
+    597363628
+  ],
+  "geometry": [
+    { "lat": 40.7307410, "lon": -73.8753389 },
+    { "lat": 40.7305949, "lon": -73.8749398 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 46728994,
+  "bounds": {
+    "minlat": 40.7294036,
+    "minlon": -73.8749398,
+    "maxlat": 40.7305949,
+    "maxlon": -73.8716831
+  },
+  "nodes": [
+    597363628,
+    597818043
+  ],
+  "geometry": [
+    { "lat": 40.7305949, "lon": -73.8749398 },
+    { "lat": 40.7294036, "lon": -73.8716831 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 46769700,
+  "bounds": {
+    "minlat": 40.7068240,
+    "minlon": -73.8747041,
+    "maxlat": 40.7077810,
+    "maxlon": -73.8529531
+  },
+  "nodes": [
+    597688924,
+    2993330830,
+    2993330937,
+    2993330832,
+    2993330800,
+    42841143,
+    2993330793,
+    2993330782,
+    2993330737,
+    2993330778,
+    42841139,
+    2993330707,
+    2993330574,
+    2993330913,
+    2993330872,
+    42841131,
+    2993330941,
+    10613338074,
+    597688923,
+    10613338079,
+    2993330614,
+    42841127,
+    42841123,
+    42841120,
+    277955619,
+    2993330815,
+    2993330826,
+    2993330572,
+    2993330557,
+    277955618,
+    2993330668,
+    277955617,
+    1413813008,
+    597688922,
+    597688921,
+    42839861
+  ],
+  "geometry": [
+    { "lat": 40.7068240, "lon": -73.8747041 },
+    { "lat": 40.7068608, "lon": -73.8741496 },
+    { "lat": 40.7068867, "lon": -73.8737478 },
+    { "lat": 40.7069404, "lon": -73.8728914 },
+    { "lat": 40.7069938, "lon": -73.8720893 },
+    { "lat": 40.7070317, "lon": -73.8714861 },
+    { "lat": 40.7070503, "lon": -73.8710825 },
+    { "lat": 40.7070808, "lon": -73.8697877 },
+    { "lat": 40.7070888, "lon": -73.8692165 },
+    { "lat": 40.7070994, "lon": -73.8685857 },
+    { "lat": 40.7071114, "lon": -73.8678654 },
+    { "lat": 40.7071245, "lon": -73.8671633 },
+    { "lat": 40.7071505, "lon": -73.8652564 },
+    { "lat": 40.7071751, "lon": -73.8637475 },
+    { "lat": 40.7071882, "lon": -73.8631962 },
+    { "lat": 40.7072017, "lon": -73.8629147 },
+    { "lat": 40.7072246, "lon": -73.8625494 },
+    { "lat": 40.7072490, "lon": -73.8622615 },
+    { "lat": 40.7072544, "lon": -73.8621722 },
+    { "lat": 40.7072640, "lon": -73.8620751 },
+    { "lat": 40.7072925, "lon": -73.8617039 },
+    { "lat": 40.7074495, "lon": -73.8598551 },
+    { "lat": 40.7075318, "lon": -73.8588118 },
+    { "lat": 40.7076388, "lon": -73.8575500 },
+    { "lat": 40.7077051, "lon": -73.8568202 },
+    { "lat": 40.7077510, "lon": -73.8562051 },
+    { "lat": 40.7077748, "lon": -73.8557872 },
+    { "lat": 40.7077810, "lon": -73.8554863 },
+    { "lat": 40.7077744, "lon": -73.8552044 },
+    { "lat": 40.7077550, "lon": -73.8548774 },
+    { "lat": 40.7077313, "lon": -73.8545493 },
+    { "lat": 40.7076985, "lon": -73.8542790 },
+    { "lat": 40.7076621, "lon": -73.8540677 },
+    { "lat": 40.7075916, "lon": -73.8537125 },
+    { "lat": 40.7075193, "lon": -73.8533558 },
+    { "lat": 40.7074291, "lon": -73.8529531 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "15 mph",
+    "maxspeed:freight": "15 mph",
+    "name": "NYAR Secondary 2",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 46769729,
+  "bounds": {
+    "minlat": 40.7063070,
+    "minlon": -73.8996360,
+    "maxlat": 40.7124830,
+    "maxlon": -73.8751049
+  },
+  "nodes": [
+    42840572,
+    597694823,
+    12134774284,
+    12134774283,
+    12134774282,
+    2993330650,
+    12134774281,
+    12134774280,
+    2993330749,
+    2993330593,
+    2993330704,
+    2993330921,
+    2993330892,
+    1413812901,
+    12133994684,
+    2993330594,
+    12133994683,
+    2993330693,
+    12133994682,
+    12133994681,
+    42794408,
+    12133994680,
+    2993330547,
+    12133994679,
+    1413812838,
+    12133994678,
+    1413812813,
+    12133994677,
+    597688942,
+    12133994676,
+    12133994675,
+    1413812774,
+    2993330797,
+    12133994674,
+    42841161,
+    12133994673,
+    2993330833,
+    2993330847,
+    12133994672,
+    2993330905,
+    2993330813,
+    12133994671,
+    1413812764,
+    1413812814,
+    2993330560,
+    2993330856,
+    2993330700,
+    597688941,
+    42841152,
+    42841150,
+    2993330567,
+    42841146
+  ],
+  "geometry": [
+    { "lat": 40.7124830, "lon": -73.8996360 },
+    { "lat": 40.7123236, "lon": -73.8992631 },
+    { "lat": 40.7116178, "lon": -73.8976120 },
+    { "lat": 40.7115259, "lon": -73.8974008 },
+    { "lat": 40.7114313, "lon": -73.8971831 },
+    { "lat": 40.7113356, "lon": -73.8969706 },
+    { "lat": 40.7112386, "lon": -73.8967600 },
+    { "lat": 40.7111419, "lon": -73.8965478 },
+    { "lat": 40.7110437, "lon": -73.8963295 },
+    { "lat": 40.7109441, "lon": -73.8961039 },
+    { "lat": 40.7106371, "lon": -73.8953907 },
+    { "lat": 40.7098200, "lon": -73.8934681 },
+    { "lat": 40.7089293, "lon": -73.8913816 },
+    { "lat": 40.7070009, "lon": -73.8869059 },
+    { "lat": 40.7069349, "lon": -73.8867530 },
+    { "lat": 40.7068698, "lon": -73.8865874 },
+    { "lat": 40.7068188, "lon": -73.8864568 },
+    { "lat": 40.7067700, "lon": -73.8863210 },
+    { "lat": 40.7067245, "lon": -73.8861904 },
+    { "lat": 40.7066795, "lon": -73.8860577 },
+    { "lat": 40.7066356, "lon": -73.8859135 },
+    { "lat": 40.7065956, "lon": -73.8857777 },
+    { "lat": 40.7065575, "lon": -73.8856413 },
+    { "lat": 40.7065263, "lon": -73.8855190 },
+    { "lat": 40.7064943, "lon": -73.8853775 },
+    { "lat": 40.7064677, "lon": -73.8852572 },
+    { "lat": 40.7064402, "lon": -73.8851202 },
+    { "lat": 40.7064169, "lon": -73.8849937 },
+    { "lat": 40.7063963, "lon": -73.8848593 },
+    { "lat": 40.7063801, "lon": -73.8847412 },
+    { "lat": 40.7063655, "lon": -73.8846285 },
+    { "lat": 40.7063504, "lon": -73.8845005 },
+    { "lat": 40.7063388, "lon": -73.8843774 },
+    { "lat": 40.7063269, "lon": -73.8842370 },
+    { "lat": 40.7063178, "lon": -73.8840961 },
+    { "lat": 40.7063127, "lon": -73.8839741 },
+    { "lat": 40.7063088, "lon": -73.8838563 },
+    { "lat": 40.7063070, "lon": -73.8837242 },
+    { "lat": 40.7063072, "lon": -73.8835814 },
+    { "lat": 40.7063091, "lon": -73.8834238 },
+    { "lat": 40.7063132, "lon": -73.8832679 },
+    { "lat": 40.7063175, "lon": -73.8831291 },
+    { "lat": 40.7063239, "lon": -73.8829943 },
+    { "lat": 40.7064838, "lon": -73.8803382 },
+    { "lat": 40.7065022, "lon": -73.8800601 },
+    { "lat": 40.7065823, "lon": -73.8787286 },
+    { "lat": 40.7066047, "lon": -73.8783509 },
+    { "lat": 40.7066110, "lon": -73.8782359 },
+    { "lat": 40.7066639, "lon": -73.8773152 },
+    { "lat": 40.7067233, "lon": -73.8764034 },
+    { "lat": 40.7067656, "lon": -73.8756694 },
+    { "lat": 40.7068036, "lon": -73.8751049 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "15 mph",
+    "maxspeed:freight": "15 mph",
+    "name": "NYAR Secondary 2",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 46769732,
+  "bounds": {
+    "minlat": 40.7068036,
+    "minlon": -73.8751049,
+    "maxlat": 40.7068240,
+    "maxlon": -73.8747041
+  },
+  "nodes": [
+    42841146,
+    597688924
+  ],
+  "geometry": [
+    { "lat": 40.7068036, "lon": -73.8751049 },
+    { "lat": 40.7068240, "lon": -73.8747041 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "15 mph",
+    "maxspeed:freight": "15 mph",
+    "name": "NYAR Secondary 2",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 46785699,
+  "bounds": {
+    "minlat": 40.7292521,
+    "minlon": -73.8716831,
+    "maxlat": 40.7294036,
+    "maxlon": -73.8712697
+  },
+  "nodes": [
+    597818043,
+    42797758
+  ],
+  "geometry": [
+    { "lat": 40.7294036, "lon": -73.8716831 },
+    { "lat": 40.7292521, "lon": -73.8712697 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175612,
+  "bounds": {
+    "minlat": 40.7480458,
+    "minlon": -73.8572173,
+    "maxlat": 40.7488364,
+    "maxlon": -73.8545428
+  },
+  "nodes": [
+    42937180,
+    623813200
+  ],
+  "geometry": [
+    { "lat": 40.7488364, "lon": -73.8545428 },
+    { "lat": 40.7480458, "lon": -73.8572173 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175613,
+  "bounds": {
+    "minlat": 40.7465007,
+    "minlon": -73.8623918,
+    "maxlat": 40.7471018,
+    "maxlon": -73.8603901
+  },
+  "nodes": [
+    42937175,
+    623813197
+  ],
+  "geometry": [
+    { "lat": 40.7471018, "lon": -73.8603901 },
+    { "lat": 40.7465007, "lon": -73.8623918 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175614,
+  "bounds": {
+    "minlat": 40.7448860,
+    "minlon": -73.8677575,
+    "maxlat": 40.7459335,
+    "maxlon": -73.8642968
+  },
+  "nodes": [
+    42937168,
+    623813195
+  ],
+  "geometry": [
+    { "lat": 40.7459335, "lon": -73.8642968 },
+    { "lat": 40.7448860, "lon": -73.8677575 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175615,
+  "bounds": {
+    "minlat": 40.7448117,
+    "minlon": -73.8680013,
+    "maxlat": 40.7448860,
+    "maxlon": -73.8677575
+  },
+  "nodes": [
+    623813195,
+    42937165
+  ],
+  "geometry": [
+    { "lat": 40.7448860, "lon": -73.8677575 },
+    { "lat": 40.7448117, "lon": -73.8680013 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175617,
+  "bounds": {
+    "minlat": 40.7464392,
+    "minlon": -73.8626037,
+    "maxlat": 40.7465007,
+    "maxlon": -73.8623918
+  },
+  "nodes": [
+    623813197,
+    42937172
+  ],
+  "geometry": [
+    { "lat": 40.7465007, "lon": -73.8623918 },
+    { "lat": 40.7464392, "lon": -73.8626037 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175618,
+  "bounds": {
+    "minlat": 40.7459335,
+    "minlon": -73.8642968,
+    "maxlat": 40.7460463,
+    "maxlon": -73.8639225
+  },
+  "nodes": [
+    623813196,
+    13571301753,
+    42937168
+  ],
+  "geometry": [
+    { "lat": 40.7460463, "lon": -73.8639225 },
+    { "lat": 40.7460135, "lon": -73.8640315 },
+    { "lat": 40.7459335, "lon": -73.8642968 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175619,
+  "bounds": {
+    "minlat": 40.7460463,
+    "minlon": -73.8639225,
+    "maxlat": 40.7464392,
+    "maxlon": -73.8626037
+  },
+  "nodes": [
+    42937172,
+    623813196
+  ],
+  "geometry": [
+    { "lat": 40.7464392, "lon": -73.8626037 },
+    { "lat": 40.7460463, "lon": -73.8639225 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175620,
+  "bounds": {
+    "minlat": 40.7479640,
+    "minlon": -73.8574924,
+    "maxlat": 40.7480458,
+    "maxlon": -73.8572173
+  },
+  "nodes": [
+    623813200,
+    623813199
+  ],
+  "geometry": [
+    { "lat": 40.7480458, "lon": -73.8572173 },
+    { "lat": 40.7479640, "lon": -73.8574924 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175621,
+  "bounds": {
+    "minlat": 40.7471018,
+    "minlon": -73.8603901,
+    "maxlat": 40.7471648,
+    "maxlon": -73.8601769
+  },
+  "nodes": [
+    623813198,
+    42937175
+  ],
+  "geometry": [
+    { "lat": 40.7471648, "lon": -73.8601769 },
+    { "lat": 40.7471018, "lon": -73.8603901 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175622,
+  "bounds": {
+    "minlat": 40.7471648,
+    "minlon": -73.8601769,
+    "maxlat": 40.7479640,
+    "maxlon": -73.8574924
+  },
+  "nodes": [
+    623813199,
+    623813198
+  ],
+  "geometry": [
+    { "lat": 40.7479640, "lon": -73.8574924 },
+    { "lat": 40.7471648, "lon": -73.8601769 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175624,
+  "bounds": {
+    "minlat": 40.7488364,
+    "minlon": -73.8545428,
+    "maxlat": 40.7488995,
+    "maxlon": -73.8543302
+  },
+  "nodes": [
+    3263868980,
+    42937180
+  ],
+  "geometry": [
+    { "lat": 40.7488995, "lon": -73.8543302 },
+    { "lat": 40.7488364, "lon": -73.8545428 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 126079616,
+  "bounds": {
+    "minlat": 40.7267358,
+    "minlon": -73.8646158,
+    "maxlat": 40.7268136,
+    "maxlon": -73.8644021
+  },
+  "nodes": [
+    1398627768,
+    1398627730
+  ],
+  "geometry": [
+    { "lat": 40.7268136, "lon": -73.8646158 },
+    { "lat": 40.7267358, "lon": -73.8644021 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 126079620,
+  "bounds": {
+    "minlat": 40.7224612,
+    "minlon": -73.8644021,
+    "maxlat": 40.7267358,
+    "maxlon": -73.8527350
+  },
+  "nodes": [
+    1398627730,
+    42841104,
+    277956263,
+    42841098,
+    2547945628,
+    42841092,
+    42840769,
+    2547945615,
+    2547945607,
+    42842908,
+    1398625101
+  ],
+  "geometry": [
+    { "lat": 40.7267358, "lon": -73.8644021 },
+    { "lat": 40.7265864, "lon": -73.8639945 },
+    { "lat": 40.7262529, "lon": -73.8630791 },
+    { "lat": 40.7259096, "lon": -73.8621335 },
+    { "lat": 40.7257111, "lon": -73.8615948 },
+    { "lat": 40.7251205, "lon": -73.8599814 },
+    { "lat": 40.7249006, "lon": -73.8593853 },
+    { "lat": 40.7246816, "lon": -73.8587803 },
+    { "lat": 40.7243497, "lon": -73.8578853 },
+    { "lat": 40.7237237, "lon": -73.8561829 },
+    { "lat": 40.7224612, "lon": -73.8527350 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 127808262,
+  "bounds": {
+    "minlat": 40.7068682,
+    "minlon": -73.8746493,
+    "maxlat": 40.7078140,
+    "maxlon": -73.8528717
+  },
+  "nodes": [
+    1413812989,
+    1413812995,
+    1413813005,
+    1413813012,
+    2993330881,
+    1413813024,
+    2993330858,
+    2993330679,
+    1413813027,
+    1413813029,
+    1413813016,
+    2993330889,
+    1413813006,
+    1413812991,
+    1413812988,
+    2993330579,
+    10613338078,
+    1413812953,
+    10613338073,
+    2993330630,
+    1413812938,
+    2993330685,
+    2993330660,
+    2993330731,
+    1413812932,
+    2993330621,
+    2993330725,
+    2993330589,
+    2993330556,
+    1413812926,
+    2993330879,
+    2993330882,
+    2993330618,
+    4474163939,
+    2993330588,
+    1413812897
+  ],
+  "geometry": [
+    { "lat": 40.7074557, "lon": -73.8528717 },
+    { "lat": 40.7075328, "lon": -73.8532353 },
+    { "lat": 40.7076499, "lon": -73.8537962 },
+    { "lat": 40.7077146, "lon": -73.8541626 },
+    { "lat": 40.7077499, "lon": -73.8544280 },
+    { "lat": 40.7077804, "lon": -73.8547258 },
+    { "lat": 40.7077984, "lon": -73.8550187 },
+    { "lat": 40.7078104, "lon": -73.8553189 },
+    { "lat": 40.7078140, "lon": -73.8555613 },
+    { "lat": 40.7078064, "lon": -73.8558257 },
+    { "lat": 40.7077946, "lon": -73.8560918 },
+    { "lat": 40.7077256, "lon": -73.8569445 },
+    { "lat": 40.7075972, "lon": -73.8585374 },
+    { "lat": 40.7075075, "lon": -73.8595784 },
+    { "lat": 40.7074124, "lon": -73.8607378 },
+    { "lat": 40.7073270, "lon": -73.8616990 },
+    { "lat": 40.7072946, "lon": -73.8620973 },
+    { "lat": 40.7072864, "lon": -73.8621980 },
+    { "lat": 40.7072798, "lon": -73.8622876 },
+    { "lat": 40.7072534, "lon": -73.8626473 },
+    { "lat": 40.7072364, "lon": -73.8629317 },
+    { "lat": 40.7072175, "lon": -73.8633401 },
+    { "lat": 40.7071986, "lon": -73.8644297 },
+    { "lat": 40.7071660, "lon": -73.8666309 },
+    { "lat": 40.7071443, "lon": -73.8679635 },
+    { "lat": 40.7071221, "lon": -73.8689455 },
+    { "lat": 40.7071161, "lon": -73.8697127 },
+    { "lat": 40.7070947, "lon": -73.8706396 },
+    { "lat": 40.7070831, "lon": -73.8711688 },
+    { "lat": 40.7070646, "lon": -73.8714865 },
+    { "lat": 40.7070317, "lon": -73.8720906 },
+    { "lat": 40.7069898, "lon": -73.8727222 },
+    { "lat": 40.7069426, "lon": -73.8734706 },
+    { "lat": 40.7069277, "lon": -73.8737006 },
+    { "lat": 40.7069024, "lon": -73.8740916 },
+    { "lat": 40.7068682, "lon": -73.8746493 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "name": "NYAR Secondary 1",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 127808265,
+  "bounds": {
+    "minlat": 40.7063400,
+    "minlon": -73.8995441,
+    "maxlat": 40.7124778,
+    "maxlon": -73.8750250
+  },
+  "nodes": [
+    1413812895,
+    1413812878,
+    1413812865,
+    1413812854,
+    2993330551,
+    2993330656,
+    2993330645,
+    12134774262,
+    12134774263,
+    12134774264,
+    1413812771,
+    12134774265,
+    3324555173,
+    1413812773,
+    12134774266,
+    12134774267,
+    2993330895,
+    12134774268,
+    1413812779,
+    1413812793,
+    12134774269,
+    12134774270,
+    1413812822,
+    12134774271,
+    3324555183,
+    12134774272,
+    2993330850,
+    12134774273,
+    1413812844,
+    12134774274,
+    1413812876,
+    12134774275,
+    12134774276,
+    3324555182,
+    12134774277,
+    2993330625,
+    12134774278,
+    12134774279,
+    3324555181,
+    2993330784,
+    3324555180,
+    12134774285,
+    2993330673,
+    12134774286,
+    12134774287,
+    12134774288,
+    2993330929,
+    12134774289,
+    2993330820,
+    13061060968,
+    1413813132
+  ],
+  "geometry": [
+    { "lat": 40.7068451, "lon": -73.8750250 },
+    { "lat": 40.7067453, "lon": -73.8766328 },
+    { "lat": 40.7066941, "lon": -73.8774606 },
+    { "lat": 40.7066408, "lon": -73.8782695 },
+    { "lat": 40.7066355, "lon": -73.8783617 },
+    { "lat": 40.7066006, "lon": -73.8788984 },
+    { "lat": 40.7065752, "lon": -73.8794613 },
+    { "lat": 40.7063825, "lon": -73.8825805 },
+    { "lat": 40.7063696, "lon": -73.8828049 },
+    { "lat": 40.7063588, "lon": -73.8830199 },
+    { "lat": 40.7063512, "lon": -73.8831937 },
+    { "lat": 40.7063448, "lon": -73.8834022 },
+    { "lat": 40.7063400, "lon": -73.8836702 },
+    { "lat": 40.7063436, "lon": -73.8838377 },
+    { "lat": 40.7063478, "lon": -73.8839626 },
+    { "lat": 40.7063554, "lon": -73.8841099 },
+    { "lat": 40.7063637, "lon": -73.8842441 },
+    { "lat": 40.7063747, "lon": -73.8843892 },
+    { "lat": 40.7063886, "lon": -73.8845307 },
+    { "lat": 40.7064022, "lon": -73.8846448 },
+    { "lat": 40.7064201, "lon": -73.8847750 },
+    { "lat": 40.7064366, "lon": -73.8848832 },
+    { "lat": 40.7064525, "lon": -73.8849849 },
+    { "lat": 40.7064754, "lon": -73.8851133 },
+    { "lat": 40.7064982, "lon": -73.8852299 },
+    { "lat": 40.7065227, "lon": -73.8853419 },
+    { "lat": 40.7065481, "lon": -73.8854495 },
+    { "lat": 40.7065810, "lon": -73.8855837 },
+    { "lat": 40.7066157, "lon": -73.8857163 },
+    { "lat": 40.7066621, "lon": -73.8858778 },
+    { "lat": 40.7067112, "lon": -73.8860361 },
+    { "lat": 40.7067624, "lon": -73.8861871 },
+    { "lat": 40.7068093, "lon": -73.8863222 },
+    { "lat": 40.7068563, "lon": -73.8864514 },
+    { "lat": 40.7069206, "lon": -73.8866120 },
+    { "lat": 40.7069907, "lon": -73.8867824 },
+    { "lat": 40.7070402, "lon": -73.8869023 },
+    { "lat": 40.7071100, "lon": -73.8870657 },
+    { "lat": 40.7079709, "lon": -73.8890586 },
+    { "lat": 40.7100869, "lon": -73.8939929 },
+    { "lat": 40.7106740, "lon": -73.8953743 },
+    { "lat": 40.7109884, "lon": -73.8961113 },
+    { "lat": 40.7110826, "lon": -73.8963233 },
+    { "lat": 40.7111794, "lon": -73.8965401 },
+    { "lat": 40.7112702, "lon": -73.8967382 },
+    { "lat": 40.7113748, "lon": -73.8969689 },
+    { "lat": 40.7114655, "lon": -73.8971715 },
+    { "lat": 40.7115628, "lon": -73.8973944 },
+    { "lat": 40.7116568, "lon": -73.8976102 },
+    { "lat": 40.7124408, "lon": -73.8994569 },
+    { "lat": 40.7124778, "lon": -73.8995441 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "NYAR Secondary 1",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 127808270,
+  "bounds": {
+    "minlat": 40.7068451,
+    "minlon": -73.8750250,
+    "maxlat": 40.7068682,
+    "maxlon": -73.8746493
+  },
+  "nodes": [
+    1413812897,
+    1413812895
+  ],
+  "geometry": [
+    { "lat": 40.7068682, "lon": -73.8746493 },
+    { "lat": 40.7068451, "lon": -73.8750250 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "NYAR Secondary 1",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "reporting_marks": "NYA",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 247950545,
+  "bounds": {
+    "minlat": 40.7267678,
+    "minlon": -73.8645948,
+    "maxlat": 40.7268462,
+    "maxlon": -73.8643824
+  },
+  "nodes": [
+    2547945650,
+    2547945657
+  ],
+  "geometry": [
+    { "lat": 40.7267678, "lon": -73.8643824 },
+    { "lat": 40.7268462, "lon": -73.8645948 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950546,
+  "bounds": {
+    "minlat": 40.7315233,
+    "minlon": -73.8776862,
+    "maxlat": 40.7315997,
+    "maxlon": -73.8774758
+  },
+  "nodes": [
+    2547945755,
+    2547945746
+  ],
+  "geometry": [
+    { "lat": 40.7315997, "lon": -73.8776862 },
+    { "lat": 40.7315233, "lon": -73.8774758 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950548,
+  "bounds": {
+    "minlat": 40.7314968,
+    "minlon": -73.8777222,
+    "maxlat": 40.7315728,
+    "maxlon": -73.8775115
+  },
+  "nodes": [
+    2547945754,
+    2547945742
+  ],
+  "geometry": [
+    { "lat": 40.7315728, "lon": -73.8777222 },
+    { "lat": 40.7314968, "lon": -73.8775115 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950550,
+  "bounds": {
+    "minlat": 40.7293390,
+    "minlon": -73.8717072,
+    "maxlat": 40.7294908,
+    "maxlon": -73.8712926
+  },
+  "nodes": [
+    2547945696,
+    2547945703
+  ],
+  "geometry": [
+    { "lat": 40.7293390, "lon": -73.8712926 },
+    { "lat": 40.7294908, "lon": -73.8717072 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950551,
+  "bounds": {
+    "minlat": 40.7307410,
+    "minlon": -73.8774758,
+    "maxlat": 40.7315233,
+    "maxlon": -73.8753389
+  },
+  "nodes": [
+    2547945746,
+    597363626
+  ],
+  "geometry": [
+    { "lat": 40.7315233, "lon": -73.8774758 },
+    { "lat": 40.7307410, "lon": -73.8753389 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950553,
+  "bounds": {
+    "minlat": 40.7306309,
+    "minlon": -73.8752188,
+    "maxlat": 40.7307762,
+    "maxlon": -73.8748212
+  },
+  "nodes": [
+    2547945721,
+    2547945728
+  ],
+  "geometry": [
+    { "lat": 40.7306309, "lon": -73.8748212 },
+    { "lat": 40.7307762, "lon": -73.8752188 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950554,
+  "bounds": {
+    "minlat": 40.7315765,
+    "minlon": -73.8776146,
+    "maxlat": 40.7316531,
+    "maxlon": -73.8774041
+  },
+  "nodes": [
+    2547945751,
+    2547945762
+  ],
+  "geometry": [
+    { "lat": 40.7315765, "lon": -73.8774041 },
+    { "lat": 40.7316531, "lon": -73.8776146 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950555,
+  "bounds": {
+    "minlat": 40.7267038,
+    "minlon": -73.8646369,
+    "maxlat": 40.7267823,
+    "maxlon": -73.8644219
+  },
+  "nodes": [
+    2547945651,
+    2547945647
+  ],
+  "geometry": [
+    { "lat": 40.7267823, "lon": -73.8646369 },
+    { "lat": 40.7267038, "lon": -73.8644219 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950556,
+  "bounds": {
+    "minlat": 40.7305770,
+    "minlon": -73.8753988,
+    "maxlat": 40.7307234,
+    "maxlon": -73.8749988
+  },
+  "nodes": [
+    2547945724,
+    2547945716
+  ],
+  "geometry": [
+    { "lat": 40.7307234, "lon": -73.8753988 },
+    { "lat": 40.7305770, "lon": -73.8749988 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950559,
+  "bounds": {
+    "minlat": 40.7267998,
+    "minlon": -73.8645743,
+    "maxlat": 40.7268778,
+    "maxlon": -73.8643626
+  },
+  "nodes": [
+    2547945654,
+    2547945661
+  ],
+  "geometry": [
+    { "lat": 40.7267998, "lon": -73.8643626 },
+    { "lat": 40.7268778, "lon": -73.8645743 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950560,
+  "bounds": {
+    "minlat": 40.7292946,
+    "minlon": -73.8716948,
+    "maxlat": 40.7294463,
+    "maxlon": -73.8712809
+  },
+  "nodes": [
+    2547945695,
+    2547945699
+  ],
+  "geometry": [
+    { "lat": 40.7292946, "lon": -73.8712809 },
+    { "lat": 40.7294463, "lon": -73.8716948 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950561,
+  "bounds": {
+    "minlat": 40.7292081,
+    "minlon": -73.8716709,
+    "maxlat": 40.7293596,
+    "maxlon": -73.8712581
+  },
+  "nodes": [
+    2547945698,
+    2547945693
+  ],
+  "geometry": [
+    { "lat": 40.7293596, "lon": -73.8716709 },
+    { "lat": 40.7292081, "lon": -73.8712581 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950562,
+  "bounds": {
+    "minlat": 40.7306127,
+    "minlon": -73.8752802,
+    "maxlat": 40.7307582,
+    "maxlon": -73.8748809
+  },
+  "nodes": [
+    2547945719,
+    2547945726
+  ],
+  "geometry": [
+    { "lat": 40.7306127, "lon": -73.8748809 },
+    { "lat": 40.7307582, "lon": -73.8752802 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950563,
+  "bounds": {
+    "minlat": 40.7315493,
+    "minlon": -73.8776510,
+    "maxlat": 40.7316259,
+    "maxlon": -73.8774407
+  },
+  "nodes": [
+    2547945749,
+    2547945758
+  ],
+  "geometry": [
+    { "lat": 40.7315493, "lon": -73.8774407 },
+    { "lat": 40.7316259, "lon": -73.8776510 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950569,
+  "bounds": {
+    "minlat": 40.7315997,
+    "minlon": -73.8871089,
+    "maxlat": 40.7352387,
+    "maxlon": -73.8776862
+  },
+  "nodes": [
+    8372022222,
+    276231737,
+    276315321,
+    3266349340,
+    2547945797,
+    3266349339,
+    42840123,
+    2547945755
+  ],
+  "geometry": [
+    { "lat": 40.7352387, "lon": -73.8871089 },
+    { "lat": 40.7350400, "lon": -73.8866170 },
+    { "lat": 40.7338905, "lon": -73.8839027 },
+    { "lat": 40.7333646, "lon": -73.8825154 },
+    { "lat": 40.7329294, "lon": -73.8813265 },
+    { "lat": 40.7326376, "lon": -73.8805256 },
+    { "lat": 40.7320377, "lon": -73.8788846 },
+    { "lat": 40.7315997, "lon": -73.8776862 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950574,
+  "bounds": {
+    "minlat": 40.7316259,
+    "minlon": -73.8870918,
+    "maxlat": 40.7352620,
+    "maxlon": -73.8776510
+  },
+  "nodes": [
+    2547945758,
+    2547945772,
+    2547945793,
+    2547945801,
+    2547945808,
+    2547945817,
+    8372022221
+  ],
+  "geometry": [
+    { "lat": 40.7316259, "lon": -73.8776510 },
+    { "lat": 40.7320671, "lon": -73.8788569 },
+    { "lat": 40.7326721, "lon": -73.8805017 },
+    { "lat": 40.7329587, "lon": -73.8812988 },
+    { "lat": 40.7333984, "lon": -73.8824957 },
+    { "lat": 40.7339226, "lon": -73.8838730 },
+    { "lat": 40.7352620, "lon": -73.8870918 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950577,
+  "bounds": {
+    "minlat": 40.7316531,
+    "minlon": -73.8870706,
+    "maxlat": 40.7352931,
+    "maxlon": -73.8776146
+  },
+  "nodes": [
+    2547945762,
+    2547945774,
+    2547945795,
+    2547945804,
+    2547945811,
+    2547945819,
+    8372022220
+  ],
+  "geometry": [
+    { "lat": 40.7316531, "lon": -73.8776146 },
+    { "lat": 40.7320964, "lon": -73.8788293 },
+    { "lat": 40.7327067, "lon": -73.8804778 },
+    { "lat": 40.7329881, "lon": -73.8812712 },
+    { "lat": 40.7334322, "lon": -73.8824761 },
+    { "lat": 40.7339548, "lon": -73.8838432 },
+    { "lat": 40.7352931, "lon": -73.8870706 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950584,
+  "bounds": {
+    "minlat": 40.7315728,
+    "minlon": -73.8871331,
+    "maxlat": 40.7351993,
+    "maxlon": -73.8777222
+  },
+  "nodes": [
+    8372022223,
+    2547945816,
+    2547945806,
+    2547945800,
+    2547945790,
+    2547945769,
+    2547945754
+  ],
+  "geometry": [
+    { "lat": 40.7351993, "lon": -73.8871331 },
+    { "lat": 40.7338583, "lon": -73.8839325 },
+    { "lat": 40.7333309, "lon": -73.8825350 },
+    { "lat": 40.7329001, "lon": -73.8813541 },
+    { "lat": 40.7326030, "lon": -73.8805495 },
+    { "lat": 40.7320084, "lon": -73.8789122 },
+    { "lat": 40.7315728, "lon": -73.8777222 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950585,
+  "bounds": {
+    "minlat": 40.7224792,
+    "minlon": -73.8643824,
+    "maxlat": 40.7267678,
+    "maxlon": -73.8526790
+  },
+  "nodes": [
+    2547945582,
+    2547945597,
+    2547945601,
+    2547945606,
+    2547945612,
+    2547945618,
+    2547945623,
+    2547945630,
+    2547945635,
+    2547945642,
+    2547945650
+  ],
+  "geometry": [
+    { "lat": 40.7224792, "lon": -73.8526790 },
+    { "lat": 40.7237581, "lon": -73.8561636 },
+    { "lat": 40.7241023, "lon": -73.8570954 },
+    { "lat": 40.7243494, "lon": -73.8577694 },
+    { "lat": 40.7246346, "lon": -73.8585389 },
+    { "lat": 40.7250308, "lon": -73.8596312 },
+    { "lat": 40.7254460, "lon": -73.8607690 },
+    { "lat": 40.7257302, "lon": -73.8615339 },
+    { "lat": 40.7260326, "lon": -73.8623605 },
+    { "lat": 40.7264745, "lon": -73.8635703 },
+    { "lat": 40.7267678, "lon": -73.8643824 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950586,
+  "bounds": {
+    "minlat": 40.7224431,
+    "minlon": -73.8644219,
+    "maxlat": 40.7267038,
+    "maxlon": -73.8527911
+  },
+  "nodes": [
+    2547945647,
+    2547945640,
+    2547945633,
+    2547945626,
+    2547945622,
+    2547945617,
+    2547945610,
+    2547945604,
+    2547945600,
+    2547945595,
+    2547945579
+  ],
+  "geometry": [
+    { "lat": 40.7267038, "lon": -73.8644219 },
+    { "lat": 40.7264035, "lon": -73.8636034 },
+    { "lat": 40.7259615, "lon": -73.8623936 },
+    { "lat": 40.7256592, "lon": -73.8615670 },
+    { "lat": 40.7253749, "lon": -73.8608020 },
+    { "lat": 40.7249598, "lon": -73.8596643 },
+    { "lat": 40.7245635, "lon": -73.8585720 },
+    { "lat": 40.7242784, "lon": -73.8578025 },
+    { "lat": 40.7240312, "lon": -73.8571285 },
+    { "lat": 40.7236892, "lon": -73.8562021 },
+    { "lat": 40.7224431, "lon": -73.8527911 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950588,
+  "bounds": {
+    "minlat": 40.7224973,
+    "minlon": -73.8643626,
+    "maxlat": 40.7267998,
+    "maxlon": -73.8526229
+  },
+  "nodes": [
+    2547945583,
+    2547945598,
+    2547945603,
+    2547945609,
+    2547945614,
+    2547945620,
+    2547945625,
+    2547945631,
+    2547945638,
+    2547945645,
+    2547945654
+  ],
+  "geometry": [
+    { "lat": 40.7224973, "lon": -73.8526229 },
+    { "lat": 40.7237926, "lon": -73.8561444 },
+    { "lat": 40.7241347, "lon": -73.8570708 },
+    { "lat": 40.7243818, "lon": -73.8577448 },
+    { "lat": 40.7246669, "lon": -73.8585143 },
+    { "lat": 40.7250632, "lon": -73.8596066 },
+    { "lat": 40.7254784, "lon": -73.8607444 },
+    { "lat": 40.7257626, "lon": -73.8615093 },
+    { "lat": 40.7260650, "lon": -73.8623359 },
+    { "lat": 40.7265069, "lon": -73.8635457 },
+    { "lat": 40.7267998, "lon": -73.8643626 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950610,
+  "bounds": {
+    "minlat": 40.7294463,
+    "minlon": -73.8748809,
+    "maxlat": 40.7306127,
+    "maxlon": -73.8716948
+  },
+  "nodes": [
+    2547945699,
+    2547945719
+  ],
+  "geometry": [
+    { "lat": 40.7294463, "lon": -73.8716948 },
+    { "lat": 40.7306127, "lon": -73.8748809 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950612,
+  "bounds": {
+    "minlat": 40.7307762,
+    "minlon": -73.8774041,
+    "maxlat": 40.7315765,
+    "maxlon": -73.8752188
+  },
+  "nodes": [
+    2547945728,
+    2547945744,
+    2547945751
+  ],
+  "geometry": [
+    { "lat": 40.7307762, "lon": -73.8752188 },
+    { "lat": 40.7315092, "lon": -73.8772223 },
+    { "lat": 40.7315765, "lon": -73.8774041 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950615,
+  "bounds": {
+    "minlat": 40.7294908,
+    "minlon": -73.8748212,
+    "maxlat": 40.7306309,
+    "maxlon": -73.8717072
+  },
+  "nodes": [
+    2547945703,
+    2547945721
+  ],
+  "geometry": [
+    { "lat": 40.7294908, "lon": -73.8717072 },
+    { "lat": 40.7306309, "lon": -73.8748212 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950617,
+  "bounds": {
+    "minlat": 40.7307582,
+    "minlon": -73.8774407,
+    "maxlat": 40.7315493,
+    "maxlon": -73.8752802
+  },
+  "nodes": [
+    2547945726,
+    2547945739,
+    2547945749
+  ],
+  "geometry": [
+    { "lat": 40.7307582, "lon": -73.8752802 },
+    { "lat": 40.7314751, "lon": -73.8772380 },
+    { "lat": 40.7315493, "lon": -73.8774407 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950619,
+  "bounds": {
+    "minlat": 40.7293596,
+    "minlon": -73.8749988,
+    "maxlat": 40.7305770,
+    "maxlon": -73.8716709
+  },
+  "nodes": [
+    2547945716,
+    2547945698
+  ],
+  "geometry": [
+    { "lat": 40.7305770, "lon": -73.8749988 },
+    { "lat": 40.7293596, "lon": -73.8716709 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950620,
+  "bounds": {
+    "minlat": 40.7307234,
+    "minlon": -73.8775115,
+    "maxlat": 40.7314968,
+    "maxlon": -73.8753988
+  },
+  "nodes": [
+    2547945742,
+    2547945737,
+    2547945724
+  ],
+  "geometry": [
+    { "lat": 40.7314968, "lon": -73.8775115 },
+    { "lat": 40.7314056, "lon": -73.8772707 },
+    { "lat": 40.7307234, "lon": -73.8753988 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950625,
+  "bounds": {
+    "minlat": 40.7267823,
+    "minlon": -73.8712581,
+    "maxlat": 40.7292081,
+    "maxlon": -73.8646369
+  },
+  "nodes": [
+    2547945693,
+    2547945681,
+    2547945651
+  ],
+  "geometry": [
+    { "lat": 40.7292081, "lon": -73.8712581 },
+    { "lat": 40.7283102, "lon": -73.8688243 },
+    { "lat": 40.7267823, "lon": -73.8646369 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950628,
+  "bounds": {
+    "minlat": 40.7268778,
+    "minlon": -73.8712926,
+    "maxlat": 40.7293390,
+    "maxlon": -73.8645743
+  },
+  "nodes": [
+    2547945661,
+    2547945686,
+    2547945696
+  ],
+  "geometry": [
+    { "lat": 40.7268778, "lon": -73.8645743 },
+    { "lat": 40.7284130, "lon": -73.8687645 },
+    { "lat": 40.7293390, "lon": -73.8712926 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 247950629,
+  "bounds": {
+    "minlat": 40.7268462,
+    "minlon": -73.8712809,
+    "maxlat": 40.7292946,
+    "maxlon": -73.8645948
+  },
+  "nodes": [
+    2547945657,
+    2547945684,
+    2547945695
+  ],
+  "geometry": [
+    { "lat": 40.7268462, "lon": -73.8645948 },
+    { "lat": 40.7283788, "lon": -73.8687844 },
+    { "lat": 40.7292946, "lon": -73.8712809 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "80 mph",
+    "maxspeed:freight": "45 mph",
+    "name": "Main Line",
+    "network": "Long Island Rail Road",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "passenger_lines": "4",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "ref": "MLN",
+    "reporting_marks": "LI",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 291710325,
+  "bounds": {
+    "minlat": 40.7115967,
+    "minlon": -73.8578279,
+    "maxlat": 40.7161717,
+    "maxlon": -73.8572897
+  },
+  "nodes": [
+    2951857120,
+    12177810077
+  ],
+  "geometry": [
+    { "lat": 40.7161717, "lon": -73.8578279 },
+    { "lat": 40.7115967, "lon": -73.8572897 }
+  ],
+  "tags": {
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710326,
+  "bounds": {
+    "minlat": 40.7113071,
+    "minlon": -73.8572897,
+    "maxlat": 40.7115967,
+    "maxlon": -73.8572518
+  },
+  "nodes": [
+    2951857110,
+    12177810077
+  ],
+  "geometry": [
+    { "lat": 40.7113071, "lon": -73.8572518 },
+    { "lat": 40.7115967, "lon": -73.8572897 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710327,
+  "bounds": {
+    "minlat": 40.7161290,
+    "minlon": -73.8579136,
+    "maxlat": 40.7164711,
+    "maxlon": -73.8578735
+  },
+  "nodes": [
+    2951857122,
+    2951857108
+  ],
+  "geometry": [
+    { "lat": 40.7161290, "lon": -73.8578735 },
+    { "lat": 40.7164711, "lon": -73.8579136 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710328,
+  "bounds": {
+    "minlat": 40.7116038,
+    "minlon": -73.8578735,
+    "maxlat": 40.7161290,
+    "maxlon": -73.8573376
+  },
+  "nodes": [
+    2951857114,
+    2951857122
+  ],
+  "geometry": [
+    { "lat": 40.7116038, "lon": -73.8573376 },
+    { "lat": 40.7161290, "lon": -73.8578735 }
+  ],
+  "tags": {
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710329,
+  "bounds": {
+    "minlat": 40.7165220,
+    "minlon": -73.8582544,
+    "maxlat": 40.7195301,
+    "maxlon": -73.8578799
+  },
+  "nodes": [
+    3324555227,
+    3324555226
+  ],
+  "geometry": [
+    { "lat": 40.7165220, "lon": -73.8578799 },
+    { "lat": 40.7195301, "lon": -73.8582544 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710330,
+  "bounds": {
+    "minlat": 40.7195301,
+    "minlon": -73.8582758,
+    "maxlat": 40.7196907,
+    "maxlon": -73.8582544
+  },
+  "nodes": [
+    2951857123,
+    3324555226
+  ],
+  "geometry": [
+    { "lat": 40.7196907, "lon": -73.8582758 },
+    { "lat": 40.7195301, "lon": -73.8582544 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710331,
+  "bounds": {
+    "minlat": 40.7161717,
+    "minlon": -73.8578799,
+    "maxlat": 40.7165220,
+    "maxlon": -73.8578279
+  },
+  "nodes": [
+    2951857120,
+    3324555227
+  ],
+  "geometry": [
+    { "lat": 40.7161717, "lon": -73.8578279 },
+    { "lat": 40.7165220, "lon": -73.8578799 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710332,
+  "bounds": {
+    "minlat": 40.7113145,
+    "minlon": -73.8573376,
+    "maxlat": 40.7116038,
+    "maxlon": -73.8573032
+  },
+  "nodes": [
+    2951857107,
+    2951857114
+  ],
+  "geometry": [
+    { "lat": 40.7113145, "lon": -73.8573032 },
+    { "lat": 40.7116038, "lon": -73.8573376 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710333,
+  "bounds": {
+    "minlat": 40.7078637,
+    "minlon": -73.8572518,
+    "maxlat": 40.7113071,
+    "maxlon": -73.8567388
+  },
+  "nodes": [
+    12177810068,
+    12177810070,
+    12177810071,
+    12177810072,
+    12177810073,
+    2951857112,
+    12177810074,
+    12177810076,
+    2951857110
+  ],
+  "geometry": [
+    { "lat": 40.7078637, "lon": -73.8567388 },
+    { "lat": 40.7080269, "lon": -73.8567920 },
+    { "lat": 40.7081643, "lon": -73.8568304 },
+    { "lat": 40.7083058, "lon": -73.8568626 },
+    { "lat": 40.7084297, "lon": -73.8568867 },
+    { "lat": 40.7085644, "lon": -73.8569137 },
+    { "lat": 40.7087065, "lon": -73.8569357 },
+    { "lat": 40.7088637, "lon": -73.8569546 },
+    { "lat": 40.7113071, "lon": -73.8572518 }
+  ],
+  "tags": {
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710336,
+  "bounds": {
+    "minlat": 40.7164711,
+    "minlon": -73.8582946,
+    "maxlat": 40.7195240,
+    "maxlon": -73.8579136
+  },
+  "nodes": [
+    2951857108,
+    2951857121
+  ],
+  "geometry": [
+    { "lat": 40.7164711, "lon": -73.8579136 },
+    { "lat": 40.7195240, "lon": -73.8582946 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710337,
+  "bounds": {
+    "minlat": 40.7195240,
+    "minlon": -73.8583161,
+    "maxlat": 40.7196846,
+    "maxlon": -73.8582946
+  },
+  "nodes": [
+    2951857333,
+    2951857121
+  ],
+  "geometry": [
+    { "lat": 40.7196846, "lon": -73.8583161 },
+    { "lat": 40.7195240, "lon": -73.8582946 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710789,
+  "bounds": {
+    "minlat": 40.7196907,
+    "minlon": -73.8583755,
+    "maxlat": 40.7203168,
+    "maxlon": -73.8582758
+  },
+  "nodes": [
+    2951857123,
+    2951881107
+  ],
+  "geometry": [
+    { "lat": 40.7196907, "lon": -73.8582758 },
+    { "lat": 40.7203168, "lon": -73.8583755 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710790,
+  "bounds": {
+    "minlat": 40.7266718,
+    "minlon": -73.8646486,
+    "maxlat": 40.7267465,
+    "maxlon": -73.8644416
+  },
+  "nodes": [
+    2951881114,
+    2951881116
+  ],
+  "geometry": [
+    { "lat": 40.7266718, "lon": -73.8644416 },
+    { "lat": 40.7267465, "lon": -73.8646486 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "bridge": "yes",
+    "end_date": "1962-06-08",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 291710792,
+  "bounds": {
+    "minlat": 40.7268318,
+    "minlon": -73.8645475,
+    "maxlat": 40.7269078,
+    "maxlon": -73.8643429
+  },
+  "nodes": [
+    2951881103,
+    2951881112
+  ],
+  "geometry": [
+    { "lat": 40.7268318, "lon": -73.8643429 },
+    { "lat": 40.7269078, "lon": -73.8645475 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "bridge": "yes",
+    "end_date": "1962-06-08",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 291710793,
+  "bounds": {
+    "minlat": 40.7252260,
+    "minlon": -73.8643429,
+    "maxlat": 40.7268318,
+    "maxlon": -73.8598850
+  },
+  "nodes": [
+    2951881128,
+    2951881115,
+    2951882639,
+    2951881124,
+    2951881132,
+    2951881119,
+    2951881123,
+    2951881108,
+    2951881122,
+    2951881102,
+    2951882641,
+    2951882637,
+    2951882634,
+    2951881103
+  ],
+  "geometry": [
+    { "lat": 40.7252260, "lon": -73.8598850 },
+    { "lat": 40.7253907, "lon": -73.8600701 },
+    { "lat": 40.7255919, "lon": -73.8603196 },
+    { "lat": 40.7258175, "lon": -73.8607219 },
+    { "lat": 40.7259977, "lon": -73.8610974 },
+    { "lat": 40.7261420, "lon": -73.8614354 },
+    { "lat": 40.7263257, "lon": -73.8619503 },
+    { "lat": 40.7264348, "lon": -73.8623580 },
+    { "lat": 40.7265127, "lon": -73.8628301 },
+    { "lat": 40.7265572, "lon": -73.8631533 },
+    { "lat": 40.7265754, "lon": -73.8634235 },
+    { "lat": 40.7265998, "lon": -73.8636483 },
+    { "lat": 40.7266380, "lon": -73.8638145 },
+    { "lat": 40.7268318, "lon": -73.8643429 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "end_date": "1962-06-08",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 291710794,
+  "bounds": {
+    "minlat": 40.7196846,
+    "minlon": -73.8584199,
+    "maxlat": 40.7203056,
+    "maxlon": -73.8583161
+  },
+  "nodes": [
+    2951881101,
+    2951857333
+  ],
+  "geometry": [
+    { "lat": 40.7203056, "lon": -73.8584199 },
+    { "lat": 40.7196846, "lon": -73.8583161 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710795,
+  "bounds": {
+    "minlat": 40.7203168,
+    "minlon": -73.8595418,
+    "maxlat": 40.7248357,
+    "maxlon": -73.8583755
+  },
+  "nodes": [
+    2951881107,
+    2995297061,
+    3324555254,
+    2951881118,
+    2951881131,
+    2951881121,
+    2951882635,
+    2951881104,
+    2951882636,
+    2951881129,
+    2951881127
+  ],
+  "geometry": [
+    { "lat": 40.7203168, "lon": -73.8583755 },
+    { "lat": 40.7211084, "lon": -73.8584821 },
+    { "lat": 40.7215765, "lon": -73.8585910 },
+    { "lat": 40.7216735, "lon": -73.8586136 },
+    { "lat": 40.7222684, "lon": -73.8586815 },
+    { "lat": 40.7227438, "lon": -73.8587436 },
+    { "lat": 40.7232778, "lon": -73.8588383 },
+    { "lat": 40.7236628, "lon": -73.8589454 },
+    { "lat": 40.7240016, "lon": -73.8590723 },
+    { "lat": 40.7244915, "lon": -73.8593164 },
+    { "lat": 40.7248357, "lon": -73.8595418 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 291710796,
+  "bounds": {
+    "minlat": 40.7248357,
+    "minlon": -73.8598850,
+    "maxlat": 40.7252260,
+    "maxlon": -73.8595418
+  },
+  "nodes": [
+    2951881127,
+    2951881128
+  ],
+  "geometry": [
+    { "lat": 40.7248357, "lon": -73.8595418 },
+    { "lat": 40.7252260, "lon": -73.8598850 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "end_date": "1962-06-08",
+    "layer": "-1",
+    "railway": "abandoned",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 291710798,
+  "bounds": {
+    "minlat": 40.7226652,
+    "minlon": -73.8644416,
+    "maxlat": 40.7266718,
+    "maxlon": -73.8588208
+  },
+  "nodes": [
+    2951881114,
+    2951881125,
+    2951881117,
+    2951881105,
+    2951881106,
+    2951882638,
+    2951881120,
+    2951881126,
+    2951881130,
+    2951882633,
+    2951881109,
+    2951881110,
+    2951881111
+  ],
+  "geometry": [
+    { "lat": 40.7266718, "lon": -73.8644416 },
+    { "lat": 40.7259489, "lon": -73.8624895 },
+    { "lat": 40.7255086, "lon": -73.8613066 },
+    { "lat": 40.7253886, "lon": -73.8610357 },
+    { "lat": 40.7252565, "lon": -73.8607836 },
+    { "lat": 40.7250593, "lon": -73.8604698 },
+    { "lat": 40.7248561, "lon": -73.8601962 },
+    { "lat": 40.7246406, "lon": -73.8599548 },
+    { "lat": 40.7244305, "lon": -73.8597429 },
+    { "lat": 40.7238841, "lon": -73.8592982 },
+    { "lat": 40.7234243, "lon": -73.8590270 },
+    { "lat": 40.7230893, "lon": -73.8589167 },
+    { "lat": 40.7226652, "lon": -73.8588208 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "end_date": "1962-06-08",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 295768246,
+  "bounds": {
+    "minlat": 40.7203056,
+    "minlon": -73.8588208,
+    "maxlat": 40.7226652,
+    "maxlon": -73.8584199
+  },
+  "nodes": [
+    2951881111,
+    2951881113,
+    2995295223,
+    2951882640,
+    2995297045,
+    2951881101
+  ],
+  "geometry": [
+    { "lat": 40.7226652, "lon": -73.8588208 },
+    { "lat": 40.7221418, "lon": -73.8587137 },
+    { "lat": 40.7216814, "lon": -73.8586594 },
+    { "lat": 40.7211264, "lon": -73.8585423 },
+    { "lat": 40.7206733, "lon": -73.8584763 },
+    { "lat": 40.7203056, "lon": -73.8584199 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "electrified": "rail",
+    "end_date": "1962-06-08",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 319903729,
+  "bounds": {
+    "minlat": 40.7447742,
+    "minlon": -73.8679816,
+    "maxlat": 40.7448484,
+    "maxlon": -73.8677379
+  },
+  "nodes": [
+    3263868968,
+    3263868969
+  ],
+  "geometry": [
+    { "lat": 40.7447742, "lon": -73.8679816 },
+    { "lat": 40.7448484, "lon": -73.8677379 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903730,
+  "bounds": {
+    "minlat": 40.7471271,
+    "minlon": -73.8601576,
+    "maxlat": 40.7479264,
+    "maxlon": -73.8574729
+  },
+  "nodes": [
+    3263868975,
+    3263868976
+  ],
+  "geometry": [
+    { "lat": 40.7471271, "lon": -73.8601576 },
+    { "lat": 40.7479264, "lon": -73.8574729 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903735,
+  "bounds": {
+    "minlat": 40.7448484,
+    "minlon": -73.8677379,
+    "maxlat": 40.7458817,
+    "maxlon": -73.8643157
+  },
+  "nodes": [
+    3263868969,
+    3263868970
+  ],
+  "geometry": [
+    { "lat": 40.7448484, "lon": -73.8677379 },
+    { "lat": 40.7458817, "lon": -73.8643157 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903736,
+  "bounds": {
+    "minlat": 40.7479264,
+    "minlon": -73.8574729,
+    "maxlat": 40.7480081,
+    "maxlon": -73.8571978
+  },
+  "nodes": [
+    3263868976,
+    3263868977
+  ],
+  "geometry": [
+    { "lat": 40.7479264, "lon": -73.8574729 },
+    { "lat": 40.7480081, "lon": -73.8571978 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903742,
+  "bounds": {
+    "minlat": 40.7458817,
+    "minlon": -73.8643157,
+    "maxlat": 40.7460017,
+    "maxlon": -73.8639269
+  },
+  "nodes": [
+    3263868970,
+    3263868971
+  ],
+  "geometry": [
+    { "lat": 40.7458817, "lon": -73.8643157 },
+    { "lat": 40.7460017, "lon": -73.8639269 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903743,
+  "bounds": {
+    "minlat": 40.7464015,
+    "minlon": -73.8625845,
+    "maxlat": 40.7464631,
+    "maxlon": -73.8623725
+  },
+  "nodes": [
+    3263868972,
+    3263868973
+  ],
+  "geometry": [
+    { "lat": 40.7464015, "lon": -73.8625845 },
+    { "lat": 40.7464631, "lon": -73.8623725 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903744,
+  "bounds": {
+    "minlat": 40.7480081,
+    "minlon": -73.8571978,
+    "maxlat": 40.7488022,
+    "maxlon": -73.8545253
+  },
+  "nodes": [
+    3263868977,
+    3263868978
+  ],
+  "geometry": [
+    { "lat": 40.7480081, "lon": -73.8571978 },
+    { "lat": 40.7488022, "lon": -73.8545253 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903746,
+  "bounds": {
+    "minlat": 40.7460017,
+    "minlon": -73.8639269,
+    "maxlat": 40.7464015,
+    "maxlon": -73.8625845
+  },
+  "nodes": [
+    3263868971,
+    13571301754,
+    3263868972
+  ],
+  "geometry": [
+    { "lat": 40.7460017, "lon": -73.8639269 },
+    { "lat": 40.7463853, "lon": -73.8626390 },
+    { "lat": 40.7464015, "lon": -73.8625845 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903747,
+  "bounds": {
+    "minlat": 40.7464631,
+    "minlon": -73.8623725,
+    "maxlat": 40.7470642,
+    "maxlon": -73.8603706
+  },
+  "nodes": [
+    3263868973,
+    3263868974
+  ],
+  "geometry": [
+    { "lat": 40.7464631, "lon": -73.8623725 },
+    { "lat": 40.7470642, "lon": -73.8603706 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903749,
+  "bounds": {
+    "minlat": 40.7488022,
+    "minlon": -73.8545253,
+    "maxlat": 40.7488670,
+    "maxlon": -73.8543136
+  },
+  "nodes": [
+    3263868978,
+    3263868979
+  ],
+  "geometry": [
+    { "lat": 40.7488022, "lon": -73.8545253 },
+    { "lat": 40.7488670, "lon": -73.8543136 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903752,
+  "bounds": {
+    "minlat": 40.7470642,
+    "minlon": -73.8603706,
+    "maxlat": 40.7471271,
+    "maxlon": -73.8601576
+  },
+  "nodes": [
+    3263868974,
+    3263868975
+  ],
+  "geometry": [
+    { "lat": 40.7470642, "lon": -73.8603706 },
+    { "lat": 40.7471271, "lon": -73.8601576 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 319903757,
+  "bounds": {
+    "minlat": 40.7412132,
+    "minlon": -73.8799252,
+    "maxlat": 40.7447742,
+    "maxlon": -73.8679816
+  },
+  "nodes": [
+    3263867159,
+    3263867160,
+    3263868962,
+    3263868966,
+    3263868967,
+    3263868968
+  ],
+  "geometry": [
+    { "lat": 40.7412132, "lon": -73.8799252 },
+    { "lat": 40.7417601, "lon": -73.8780863 },
+    { "lat": 40.7418139, "lon": -73.8779096 },
+    { "lat": 40.7419655, "lon": -73.8773974 },
+    { "lat": 40.7430173, "lon": -73.8738743 },
+    { "lat": 40.7447742, "lon": -73.8679816 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 321469971,
+  "bounds": {
+    "minlat": 40.7517859,
+    "minlon": -73.8552389,
+    "maxlat": 40.7518628,
+    "maxlon": -73.8548365
+  },
+  "nodes": [
+    3282111905,
+    3282111906,
+    3282111910
+  ],
+  "geometry": [
+    { "lat": 40.7517859, "lon": -73.8552389 },
+    { "lat": 40.7518222, "lon": -73.8550489 },
+    { "lat": 40.7518628, "lon": -73.8548365 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321469975,
+  "bounds": {
+    "minlat": 40.7511489,
+    "minlon": -73.8573673,
+    "maxlat": 40.7517859,
+    "maxlon": -73.8552389
+  },
+  "nodes": [
+    3282111905,
+    3282111901,
+    3282111898
+  ],
+  "geometry": [
+    { "lat": 40.7517859, "lon": -73.8552389 },
+    { "lat": 40.7514725, "lon": -73.8562901 },
+    { "lat": 40.7511489, "lon": -73.8573673 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "MB",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321469976,
+  "bounds": {
+    "minlat": 40.7517510,
+    "minlon": -73.8552125,
+    "maxlat": 40.7519012,
+    "maxlon": -73.8548559
+  },
+  "nodes": [
+    3282111904,
+    3282111906,
+    3282111918
+  ],
+  "geometry": [
+    { "lat": 40.7517510, "lon": -73.8552125 },
+    { "lat": 40.7518222, "lon": -73.8550489 },
+    { "lat": 40.7519012, "lon": -73.8548559 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321469997,
+  "bounds": {
+    "minlat": 40.7505841,
+    "minlon": -73.8591338,
+    "maxlat": 40.7517510,
+    "maxlon": -73.8552125
+  },
+  "nodes": [
+    3282111886,
+    3282111887,
+    3282111897,
+    3282111900,
+    3282111904
+  ],
+  "geometry": [
+    { "lat": 40.7505841, "lon": -73.8591338 },
+    { "lat": 40.7506700, "lon": -73.8588454 },
+    { "lat": 40.7511408, "lon": -73.8572585 },
+    { "lat": 40.7514272, "lon": -73.8563024 },
+    { "lat": 40.7517510, "lon": -73.8552125 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "MA",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321470015,
+  "bounds": {
+    "minlat": 40.7517510,
+    "minlon": -73.8552125,
+    "maxlat": 40.7520427,
+    "maxlon": -73.8542330
+  },
+  "nodes": [
+    3282111904,
+    3282111910,
+    3282111950
+  ],
+  "geometry": [
+    { "lat": 40.7517510, "lon": -73.8552125 },
+    { "lat": 40.7518628, "lon": -73.8548365 },
+    { "lat": 40.7520427, "lon": -73.8542330 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "MA",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321470023,
+  "bounds": {
+    "minlat": 40.7506227,
+    "minlon": -73.8591441,
+    "maxlat": 40.7535275,
+    "maxlon": -73.8494047
+  },
+  "nodes": [
+    2292628102,
+    3282111892,
+    592001457,
+    280989675,
+    592218449,
+    11735666578,
+    592001467,
+    7598626232
+  ],
+  "geometry": [
+    { "lat": 40.7506227, "lon": -73.8591441 },
+    { "lat": 40.7510440, "lon": -73.8577247 },
+    { "lat": 40.7514744, "lon": -73.8562902 },
+    { "lat": 40.7517866, "lon": -73.8552393 },
+    { "lat": 40.7527226, "lon": -73.8521075 },
+    { "lat": 40.7527856, "lon": -73.8518933 },
+    { "lat": 40.7529491, "lon": -73.8513373 },
+    { "lat": 40.7535275, "lon": -73.8494047 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "3",
+    "level": "3",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 550180185,
+  "bounds": {
+    "minlat": 40.7063793,
+    "minlon": -73.8606367,
+    "maxlat": 40.7073778,
+    "maxlon": -73.8563246
+  },
+  "nodes": [
+    12177781196,
+    5314134607,
+    12177781195,
+    5314134609,
+    6881763611,
+    5314134610,
+    5314134593,
+    5314134590,
+    5314134591,
+    5314134601,
+    12177822987
+  ],
+  "geometry": [
+    { "lat": 40.7073778, "lon": -73.8606367 },
+    { "lat": 40.7073724, "lon": -73.8602476 },
+    { "lat": 40.7073541, "lon": -73.8598787 },
+    { "lat": 40.7073194, "lon": -73.8594314 },
+    { "lat": 40.7072343, "lon": -73.8587170 },
+    { "lat": 40.7072299, "lon": -73.8586804 },
+    { "lat": 40.7070959, "lon": -73.8580852 },
+    { "lat": 40.7069453, "lon": -73.8576021 },
+    { "lat": 40.7067055, "lon": -73.8569694 },
+    { "lat": 40.7064934, "lon": -73.8565389 },
+    { "lat": 40.7063793, "lon": -73.8563246 }
+  ],
+  "tags": {
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 813466497,
+  "bounds": {
+    "minlat": 40.7517859,
+    "minlon": -73.8552389,
+    "maxlat": 40.7520775,
+    "maxlon": -73.8542544
+  },
+  "nodes": [
+    3282111965,
+    3282111918,
+    3282111905
+  ],
+  "geometry": [
+    { "lat": 40.7520775, "lon": -73.8542544 },
+    { "lat": 40.7519012, "lon": -73.8548559 },
+    { "lat": 40.7517859, "lon": -73.8552389 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "MB",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813466506,
+  "bounds": {
+    "minlat": 40.7471081,
+    "minlon": -73.8893311,
+    "maxlat": 40.7521124,
+    "maxlon": -73.8542758
+  },
+  "nodes": [
+    3282111974,
+    8392733265,
+    4254162537,
+    3282111893,
+    3282111889,
+    592001452,
+    592001439,
+    3282111885,
+    592001428,
+    3282111883,
+    2292627947,
+    3282111880,
+    2292628075,
+    592001406,
+    2292627995,
+    4254162536,
+    2292628071,
+    592001417,
+    2292628069,
+    2292627977,
+    2292627874,
+    2292627950,
+    4254159319,
+    592001391,
+    4254160673,
+    2292627852,
+    2292627859,
+    2292627851,
+    2513992362,
+    592001371,
+    4254162548,
+    2292627955,
+    592001247,
+    8392538448,
+    4254162547,
+    2292627948,
+    3282109759
+  ],
+  "geometry": [
+    { "lat": 40.7521124, "lon": -73.8542758 },
+    { "lat": 40.7520623, "lon": -73.8544419 },
+    { "lat": 40.7515004, "lon": -73.8563252 },
+    { "lat": 40.7510888, "lon": -73.8577085 },
+    { "lat": 40.7508533, "lon": -73.8584936 },
+    { "lat": 40.7506462, "lon": -73.8591919 },
+    { "lat": 40.7503029, "lon": -73.8603556 },
+    { "lat": 40.7502387, "lon": -73.8605744 },
+    { "lat": 40.7501890, "lon": -73.8607733 },
+    { "lat": 40.7501461, "lon": -73.8609558 },
+    { "lat": 40.7501055, "lon": -73.8611369 },
+    { "lat": 40.7500782, "lon": -73.8612963 },
+    { "lat": 40.7500458, "lon": -73.8614812 },
+    { "lat": 40.7500154, "lon": -73.8616847 },
+    { "lat": 40.7499703, "lon": -73.8620892 },
+    { "lat": 40.7498030, "lon": -73.8636901 },
+    { "lat": 40.7497194, "lon": -73.8644644 },
+    { "lat": 40.7496016, "lon": -73.8656013 },
+    { "lat": 40.7494049, "lon": -73.8674935 },
+    { "lat": 40.7493707, "lon": -73.8680307 },
+    { "lat": 40.7493520, "lon": -73.8682834 },
+    { "lat": 40.7493220, "lon": -73.8685845 },
+    { "lat": 40.7491087, "lon": -73.8705778 },
+    { "lat": 40.7490663, "lon": -73.8709136 },
+    { "lat": 40.7490328, "lon": -73.8711026 },
+    { "lat": 40.7489973, "lon": -73.8713786 },
+    { "lat": 40.7488682, "lon": -73.8725777 },
+    { "lat": 40.7487402, "lon": -73.8738052 },
+    { "lat": 40.7485834, "lon": -73.8753052 },
+    { "lat": 40.7485450, "lon": -73.8756758 },
+    { "lat": 40.7483314, "lon": -73.8776965 },
+    { "lat": 40.7481376, "lon": -73.8795474 },
+    { "lat": 40.7478367, "lon": -73.8824043 },
+    { "lat": 40.7477965, "lon": -73.8827888 },
+    { "lat": 40.7475901, "lon": -73.8847643 },
+    { "lat": 40.7472436, "lon": -73.8880576 },
+    { "lat": 40.7471081, "lon": -73.8893311 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "C4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813466508,
+  "bounds": {
+    "minlat": 40.7469544,
+    "minlon": -73.8901205,
+    "maxlat": 40.7520078,
+    "maxlon": -73.8542116
+  },
+  "nodes": [
+    3282109757,
+    2292627883,
+    2292628118,
+    8392538447,
+    2292628031,
+    2292628098,
+    8392733262,
+    2292627945,
+    2292627850,
+    2292628136,
+    8392733263,
+    2292627928,
+    2292627969,
+    2292627968,
+    2292627884,
+    2292627934,
+    2292627914,
+    2292627876,
+    2292627976,
+    8392733264,
+    2292628013,
+    2292627903,
+    3282111876,
+    2292627862,
+    3282111879,
+    2292627898,
+    3282111882,
+    2292627966,
+    2292627986,
+    3282111888,
+    3282111895,
+    3282111899,
+    3282111903,
+    8931429638,
+    3282111942
+  ],
+  "geometry": [
+    { "lat": 40.7469544, "lon": -73.8901205 },
+    { "lat": 40.7469900, "lon": -73.8898114 },
+    { "lat": 40.7471774, "lon": -73.8880366 },
+    { "lat": 40.7475181, "lon": -73.8847661 },
+    { "lat": 40.7477283, "lon": -73.8827704 },
+    { "lat": 40.7480690, "lon": -73.8795297 },
+    { "lat": 40.7482598, "lon": -73.8776784 },
+    { "lat": 40.7484737, "lon": -73.8756706 },
+    { "lat": 40.7486741, "lon": -73.8737790 },
+    { "lat": 40.7488008, "lon": -73.8725587 },
+    { "lat": 40.7489001, "lon": -73.8716042 },
+    { "lat": 40.7489233, "lon": -73.8713616 },
+    { "lat": 40.7489441, "lon": -73.8710595 },
+    { "lat": 40.7489778, "lon": -73.8705594 },
+    { "lat": 40.7491866, "lon": -73.8685671 },
+    { "lat": 40.7492319, "lon": -73.8681690 },
+    { "lat": 40.7493335, "lon": -73.8674757 },
+    { "lat": 40.7495323, "lon": -73.8655848 },
+    { "lat": 40.7496532, "lon": -73.8644312 },
+    { "lat": 40.7497324, "lon": -73.8636776 },
+    { "lat": 40.7499445, "lon": -73.8616608 },
+    { "lat": 40.7499660, "lon": -73.8614389 },
+    { "lat": 40.7499853, "lon": -73.8612930 },
+    { "lat": 40.7500086, "lon": -73.8611425 },
+    { "lat": 40.7500484, "lon": -73.8609268 },
+    { "lat": 40.7500891, "lon": -73.8607249 },
+    { "lat": 40.7501433, "lon": -73.8605106 },
+    { "lat": 40.7502104, "lon": -73.8602558 },
+    { "lat": 40.7505414, "lon": -73.8590948 },
+    { "lat": 40.7507366, "lon": -73.8584481 },
+    { "lat": 40.7511030, "lon": -73.8572237 },
+    { "lat": 40.7513923, "lon": -73.8562861 },
+    { "lat": 40.7519557, "lon": -73.8543905 },
+    { "lat": 40.7519840, "lon": -73.8542935 },
+    { "lat": 40.7520078, "lon": -73.8542116 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "C3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813466509,
+  "bounds": {
+    "minlat": 40.7471484,
+    "minlon": -73.8886133,
+    "maxlat": 40.7506227,
+    "maxlon": -73.8591441
+  },
+  "nodes": [
+    3282109760,
+    2292627965,
+    2292627900,
+    2292627877,
+    2292627846,
+    2292628027,
+    2292628110,
+    2292627925,
+    2292628104,
+    2292628058,
+    2292628120,
+    2292628108,
+    2292628003,
+    2292627921,
+    2292628039,
+    2292627958,
+    2292628116,
+    2292628146,
+    2292627858,
+    2292628094,
+    2292627866,
+    2292627848,
+    2292628061,
+    3282111877,
+    2292628131,
+    3282111881,
+    2292627863,
+    3282111884,
+    2292628087,
+    2292628102
+  ],
+  "geometry": [
+    { "lat": 40.7471484, "lon": -73.8886133 },
+    { "lat": 40.7472105, "lon": -73.8880471 },
+    { "lat": 40.7476177, "lon": -73.8841546 },
+    { "lat": 40.7478018, "lon": -73.8823985 },
+    { "lat": 40.7481018, "lon": -73.8795382 },
+    { "lat": 40.7483896, "lon": -73.8767875 },
+    { "lat": 40.7484648, "lon": -73.8760770 },
+    { "lat": 40.7485486, "lon": -73.8752949 },
+    { "lat": 40.7487071, "lon": -73.8737921 },
+    { "lat": 40.7488355, "lon": -73.8725684 },
+    { "lat": 40.7489645, "lon": -73.8713553 },
+    { "lat": 40.7490106, "lon": -73.8709136 },
+    { "lat": 40.7490449, "lon": -73.8705676 },
+    { "lat": 40.7492553, "lon": -73.8685768 },
+    { "lat": 40.7492967, "lon": -73.8681899 },
+    { "lat": 40.7493497, "lon": -73.8676295 },
+    { "lat": 40.7493998, "lon": -73.8671514 },
+    { "lat": 40.7495720, "lon": -73.8655670 },
+    { "lat": 40.7496869, "lon": -73.8644429 },
+    { "lat": 40.7498615, "lon": -73.8627728 },
+    { "lat": 40.7499357, "lon": -73.8620605 },
+    { "lat": 40.7499724, "lon": -73.8617395 },
+    { "lat": 40.7500123, "lon": -73.8614492 },
+    { "lat": 40.7500418, "lon": -73.8612897 },
+    { "lat": 40.7500863, "lon": -73.8610565 },
+    { "lat": 40.7501238, "lon": -73.8608865 },
+    { "lat": 40.7501698, "lon": -73.8606972 },
+    { "lat": 40.7502253, "lon": -73.8604774 },
+    { "lat": 40.7502985, "lon": -73.8602310 },
+    { "lat": 40.7506227, "lon": -73.8591441 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "45 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818901045,
+  "bounds": {
+    "minlat": 40.7211525,
+    "minlon": -73.8851929,
+    "maxlat": 40.7439729,
+    "maxlon": -73.8435285
+  },
+  "nodes": [
+    7647522541,
+    7647531051,
+    8421737643,
+    7647531050,
+    8421737653,
+    8421737659,
+    8421737660,
+    7647531045,
+    8421737661,
+    7647522540,
+    7647531044,
+    7647531043,
+    7647531042,
+    7647522539,
+    8421695880,
+    8421695868,
+    8421695869,
+    7647531040,
+    7647531039,
+    7647531038,
+    7647531037,
+    7647531036,
+    7647531035,
+    7647531034,
+    7647531033,
+    7647522537,
+    8421715693,
+    8421715698,
+    8421715704,
+    7647531032,
+    7647531031,
+    7647531030,
+    7647522535,
+    7647522534,
+    7647531029,
+    7647531028,
+    7647522533,
+    5118519104,
+    8421705941,
+    7647531027,
+    8421703674,
+    8421703680,
+    8421703681,
+    8421703682,
+    7647531025,
+    7647531024,
+    7647531023,
+    7647531022,
+    7647522531,
+    7647522530,
+    7647531021,
+    7647531020,
+    7647531019,
+    7647531018,
+    7647531017,
+    7647531016,
+    7647522529,
+    7647523400,
+    7647523399,
+    7647523398,
+    10164215616,
+    10164217519,
+    8421642290,
+    7647523406
+  ],
+  "geometry": [
+    { "lat": 40.7439729, "lon": -73.8851929 },
+    { "lat": 40.7438916, "lon": -73.8850122 },
+    { "lat": 40.7429045, "lon": -73.8829772 },
+    { "lat": 40.7428167, "lon": -73.8827962 },
+    { "lat": 40.7422705, "lon": -73.8817159 },
+    { "lat": 40.7421887, "lon": -73.8815715 },
+    { "lat": 40.7420984, "lon": -73.8814369 },
+    { "lat": 40.7419272, "lon": -73.8812009 },
+    { "lat": 40.7418151, "lon": -73.8810464 },
+    { "lat": 40.7409496, "lon": -73.8798833 },
+    { "lat": 40.7406583, "lon": -73.8795213 },
+    { "lat": 40.7403427, "lon": -73.8792013 },
+    { "lat": 40.7400044, "lon": -73.8789245 },
+    { "lat": 40.7396455, "lon": -73.8786926 },
+    { "lat": 40.7380800, "lon": -73.8778124 },
+    { "lat": 40.7372030, "lon": -73.8773193 },
+    { "lat": 40.7369011, "lon": -73.8771496 },
+    { "lat": 40.7365354, "lon": -73.8769545 },
+    { "lat": 40.7361919, "lon": -73.8766911 },
+    { "lat": 40.7358694, "lon": -73.8763889 },
+    { "lat": 40.7355690, "lon": -73.8760494 },
+    { "lat": 40.7352932, "lon": -73.8756753 },
+    { "lat": 40.7350443, "lon": -73.8752697 },
+    { "lat": 40.7348242, "lon": -73.8748359 },
+    { "lat": 40.7346350, "lon": -73.8743776 },
+    { "lat": 40.7344787, "lon": -73.8739008 },
+    { "lat": 40.7335763, "lon": -73.8708491 },
+    { "lat": 40.7333416, "lon": -73.8700555 },
+    { "lat": 40.7330946, "lon": -73.8693283 },
+    { "lat": 40.7329025, "lon": -73.8688500 },
+    { "lat": 40.7328113, "lon": -73.8686231 },
+    { "lat": 40.7324936, "lon": -73.8679455 },
+    { "lat": 40.7321421, "lon": -73.8672964 },
+    { "lat": 40.7315050, "lon": -73.8662212 },
+    { "lat": 40.7314029, "lon": -73.8660247 },
+    { "lat": 40.7313129, "lon": -73.8658171 },
+    { "lat": 40.7312373, "lon": -73.8656041 },
+    { "lat": 40.7308365, "lon": -73.8645045 },
+    { "lat": 40.7301430, "lon": -73.8625668 },
+    { "lat": 40.7294256, "lon": -73.8605909 },
+    { "lat": 40.7268946, "lon": -73.8536613 },
+    { "lat": 40.7265736, "lon": -73.8527823 },
+    { "lat": 40.7263925, "lon": -73.8523609 },
+    { "lat": 40.7261874, "lon": -73.8519606 },
+    { "lat": 40.7260800, "lon": -73.8517825 },
+    { "lat": 40.7259586, "lon": -73.8515814 },
+    { "lat": 40.7257086, "lon": -73.8512278 },
+    { "lat": 40.7254384, "lon": -73.8509011 },
+    { "lat": 40.7251492, "lon": -73.8506027 },
+    { "lat": 40.7248255, "lon": -73.8503065 },
+    { "lat": 40.7245152, "lon": -73.8500038 },
+    { "lat": 40.7242202, "lon": -73.8496729 },
+    { "lat": 40.7239430, "lon": -73.8493163 },
+    { "lat": 40.7236847, "lon": -73.8489357 },
+    { "lat": 40.7234467, "lon": -73.8485329 },
+    { "lat": 40.7232299, "lon": -73.8481096 },
+    { "lat": 40.7230367, "lon": -73.8476707 },
+    { "lat": 40.7228192, "lon": -73.8471827 },
+    { "lat": 40.7225732, "lon": -73.8467195 },
+    { "lat": 40.7223562, "lon": -73.8462324 },
+    { "lat": 40.7221294, "lon": -73.8457233 },
+    { "lat": 40.7220648, "lon": -73.8455783 },
+    { "lat": 40.7220064, "lon": -73.8454472 },
+    { "lat": 40.7211525, "lon": -73.8435285 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818901105,
+  "bounds": {
+    "minlat": 40.7221505,
+    "minlon": -73.8851250,
+    "maxlat": 40.7440617,
+    "maxlon": -73.8453250
+  },
+  "nodes": [
+    7647523417,
+    10164215612,
+    10164215615,
+    7647523413,
+    7647523414,
+    7647523415,
+    7647542290,
+    7647522582,
+    7647522583,
+    7647522584,
+    7647542185,
+    7647542186,
+    7647542187,
+    7647542291,
+    7647542292,
+    7647542188,
+    7647536150,
+    7647536151,
+    8421703669,
+    7647536152,
+    7647536153,
+    8421703679,
+    7647542293,
+    8421705947,
+    7647536154,
+    7647542294,
+    7647536155,
+    7647536156,
+    7647542295,
+    7647542296,
+    7647536157,
+    7647536158,
+    8421715688,
+    7647536159,
+    8421715699,
+    7647542297,
+    7647542298,
+    7647536160,
+    7647536161,
+    7647536162,
+    7647536163,
+    7647536164,
+    7647536165,
+    7647536166,
+    7647536167,
+    7647542299,
+    8421695874,
+    7647536168,
+    7647542300,
+    7833577405,
+    7647536169,
+    8228271945,
+    7647536170,
+    7647536171,
+    7647542301,
+    7647536172,
+    8421737664,
+    7647536173,
+    7647536174,
+    8421737652,
+    8421737658,
+    7647536177,
+    7647536178,
+    7647536179
+  ],
+  "geometry": [
+    { "lat": 40.7221505, "lon": -73.8453250 },
+    { "lat": 40.7222098, "lon": -73.8454581 },
+    { "lat": 40.7222652, "lon": -73.8455824 },
+    { "lat": 40.7225031, "lon": -73.8461164 },
+    { "lat": 40.7227204, "lon": -73.8466041 },
+    { "lat": 40.7229078, "lon": -73.8471138 },
+    { "lat": 40.7231254, "lon": -73.8476023 },
+    { "lat": 40.7233170, "lon": -73.8480375 },
+    { "lat": 40.7235299, "lon": -73.8484532 },
+    { "lat": 40.7237636, "lon": -73.8488488 },
+    { "lat": 40.7240172, "lon": -73.8492225 },
+    { "lat": 40.7242894, "lon": -73.8495726 },
+    { "lat": 40.7245791, "lon": -73.8498975 },
+    { "lat": 40.7248853, "lon": -73.8501963 },
+    { "lat": 40.7252101, "lon": -73.8504936 },
+    { "lat": 40.7255049, "lon": -73.8507976 },
+    { "lat": 40.7257810, "lon": -73.8511315 },
+    { "lat": 40.7260365, "lon": -73.8514928 },
+    { "lat": 40.7261590, "lon": -73.8516957 },
+    { "lat": 40.7262698, "lon": -73.8518793 },
+    { "lat": 40.7264795, "lon": -73.8522887 },
+    { "lat": 40.7266638, "lon": -73.8527173 },
+    { "lat": 40.7269854, "lon": -73.8535977 },
+    { "lat": 40.7295172, "lon": -73.8605296 },
+    { "lat": 40.7302342, "lon": -73.8625045 },
+    { "lat": 40.7313301, "lon": -73.8655463 },
+    { "lat": 40.7314041, "lon": -73.8657546 },
+    { "lat": 40.7314899, "lon": -73.8659526 },
+    { "lat": 40.7315879, "lon": -73.8661410 },
+    { "lat": 40.7322244, "lon": -73.8672152 },
+    { "lat": 40.7325791, "lon": -73.8678704 },
+    { "lat": 40.7329004, "lon": -73.8685556 },
+    { "lat": 40.7329922, "lon": -73.8687838 },
+    { "lat": 40.7331866, "lon": -73.8692674 },
+    { "lat": 40.7334359, "lon": -73.8700015 },
+    { "lat": 40.7336709, "lon": -73.8707962 },
+    { "lat": 40.7345737, "lon": -73.8738492 },
+    { "lat": 40.7347274, "lon": -73.8743181 },
+    { "lat": 40.7349122, "lon": -73.8747656 },
+    { "lat": 40.7351270, "lon": -73.8751891 },
+    { "lat": 40.7353701, "lon": -73.8755852 },
+    { "lat": 40.7356394, "lon": -73.8759504 },
+    { "lat": 40.7359327, "lon": -73.8762820 },
+    { "lat": 40.7362475, "lon": -73.8765770 },
+    { "lat": 40.7365806, "lon": -73.8768324 },
+    { "lat": 40.7369397, "lon": -73.8770240 },
+    { "lat": 40.7372414, "lon": -73.8771937 },
+    { "lat": 40.7381183, "lon": -73.8776867 },
+    { "lat": 40.7396882, "lon": -73.8785693 },
+    { "lat": 40.7399135, "lon": -73.8787148 },
+    { "lat": 40.7400542, "lon": -73.8788057 },
+    { "lat": 40.7403121, "lon": -73.8790168 },
+    { "lat": 40.7404011, "lon": -73.8790897 },
+    { "lat": 40.7407249, "lon": -73.8794180 },
+    { "lat": 40.7410214, "lon": -73.8797864 },
+    { "lat": 40.7418893, "lon": -73.8809528 },
+    { "lat": 40.7419993, "lon": -73.8811044 },
+    { "lat": 40.7421734, "lon": -73.8813443 },
+    { "lat": 40.7422678, "lon": -73.8814850 },
+    { "lat": 40.7423535, "lon": -73.8816358 },
+    { "lat": 40.7429017, "lon": -73.8827201 },
+    { "lat": 40.7429903, "lon": -73.8829027 },
+    { "lat": 40.7439791, "lon": -73.8849411 },
+    { "lat": 40.7440617, "lon": -73.8851250 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "D1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818901130,
+  "bounds": {
+    "minlat": 40.7212105,
+    "minlon": -73.8851702,
+    "maxlat": 40.7440025,
+    "maxlon": -73.8434804
+  },
+  "nodes": [
+    7647526818,
+    7647526817,
+    7647526816,
+    7647526814,
+    7647526813,
+    7647543419,
+    7647543418,
+    7647526857,
+    7647543417,
+    7647543416,
+    7647543415,
+    7647526856,
+    7647543414,
+    7647526855,
+    7647543413,
+    7647543412,
+    7647543411,
+    7647543410,
+    7647543409,
+    7647543408,
+    7647543407,
+    7647543406,
+    7647526854,
+    7647526853,
+    7647543405,
+    7647543404,
+    7647543403,
+    7647526852,
+    7647526851,
+    7647543402,
+    7647543401,
+    7647526850,
+    7647543400,
+    7647526849,
+    7647543399,
+    7647543398,
+    7647543397,
+    7647543396,
+    7647543395,
+    7647526848,
+    7647526847,
+    7647543394,
+    7647543393,
+    7647543392,
+    7647543391,
+    7647543390,
+    7647543389,
+    7647526846,
+    7647523449,
+    7647523447,
+    7647523445,
+    10164217520,
+    10164217518,
+    10164217517,
+    8421642289,
+    7647526845
+  ],
+  "geometry": [
+    { "lat": 40.7440025, "lon": -73.8851702 },
+    { "lat": 40.7439208, "lon": -73.8849885 },
+    { "lat": 40.7428452, "lon": -73.8827711 },
+    { "lat": 40.7422980, "lon": -73.8816888 },
+    { "lat": 40.7422147, "lon": -73.8815421 },
+    { "lat": 40.7421231, "lon": -73.8814055 },
+    { "lat": 40.7418402, "lon": -73.8810157 },
+    { "lat": 40.7409735, "lon": -73.8798509 },
+    { "lat": 40.7406805, "lon": -73.8794869 },
+    { "lat": 40.7403622, "lon": -73.8791641 },
+    { "lat": 40.7400210, "lon": -73.8788848 },
+    { "lat": 40.7396597, "lon": -73.8786515 },
+    { "lat": 40.7372154, "lon": -73.8772772 },
+    { "lat": 40.7369135, "lon": -73.8771074 },
+    { "lat": 40.7365505, "lon": -73.8769138 },
+    { "lat": 40.7362105, "lon": -73.8766530 },
+    { "lat": 40.7358905, "lon": -73.8763532 },
+    { "lat": 40.7355925, "lon": -73.8760164 },
+    { "lat": 40.7353188, "lon": -73.8756452 },
+    { "lat": 40.7350719, "lon": -73.8752428 },
+    { "lat": 40.7348536, "lon": -73.8748125 },
+    { "lat": 40.7346658, "lon": -73.8743578 },
+    { "lat": 40.7345104, "lon": -73.8738836 },
+    { "lat": 40.7333730, "lon": -73.8700373 },
+    { "lat": 40.7331250, "lon": -73.8693071 },
+    { "lat": 40.7328410, "lon": -73.8686006 },
+    { "lat": 40.7325221, "lon": -73.8679205 },
+    { "lat": 40.7321695, "lon": -73.8672693 },
+    { "lat": 40.7315327, "lon": -73.8661944 },
+    { "lat": 40.7314319, "lon": -73.8660006 },
+    { "lat": 40.7313433, "lon": -73.8657963 },
+    { "lat": 40.7312682, "lon": -73.8655848 },
+    { "lat": 40.7298638, "lon": -73.8616865 },
+    { "lat": 40.7266036, "lon": -73.8527602 },
+    { "lat": 40.7264213, "lon": -73.8523364 },
+    { "lat": 40.7262146, "lon": -73.8519328 },
+    { "lat": 40.7259846, "lon": -73.8515518 },
+    { "lat": 40.7257328, "lon": -73.8511957 },
+    { "lat": 40.7254606, "lon": -73.8508666 },
+    { "lat": 40.7251695, "lon": -73.8505663 },
+    { "lat": 40.7248454, "lon": -73.8502697 },
+    { "lat": 40.7245365, "lon": -73.8499684 },
+    { "lat": 40.7242433, "lon": -73.8496395 },
+    { "lat": 40.7239677, "lon": -73.8492850 },
+    { "lat": 40.7237110, "lon": -73.8489067 },
+    { "lat": 40.7234744, "lon": -73.8485063 },
+    { "lat": 40.7232590, "lon": -73.8480856 },
+    { "lat": 40.7230663, "lon": -73.8476479 },
+    { "lat": 40.7228488, "lon": -73.8471598 },
+    { "lat": 40.7226321, "lon": -73.8466734 },
+    { "lat": 40.7224150, "lon": -73.8461861 },
+    { "lat": 40.7222806, "lon": -73.8458845 },
+    { "lat": 40.7222011, "lon": -73.8457059 },
+    { "lat": 40.7221210, "lon": -73.8455261 },
+    { "lat": 40.7220638, "lon": -73.8453978 },
+    { "lat": 40.7212105, "lon": -73.8434804 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "D4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 818901156,
+  "bounds": {
+    "minlat": 40.7220935,
+    "minlon": -73.8851476,
+    "maxlat": 40.7440321,
+    "maxlon": -73.8453732
+  },
+  "nodes": [
+    3442299107,
+    10164215614,
+    10164215613,
+    10164217522,
+    7647523444,
+    7647523446,
+    7647523448,
+    7647542315,
+    7647542314,
+    592000999,
+    592000967,
+    7647542316,
+    592000978,
+    7647542317,
+    7647542318,
+    592000889,
+    7647542319,
+    592000886,
+    7647542320,
+    592000875,
+    3442364781,
+    6381144374,
+    5329772407,
+    592000957,
+    7647542322,
+    7647542321,
+    592000961,
+    7647542323,
+    592000897,
+    592000907,
+    592000918,
+    592000928,
+    3485653921,
+    592000585,
+    592000563,
+    7647542324,
+    7647542327,
+    7647542325,
+    592000571,
+    7647542326,
+    592000537,
+    592000551,
+    1012078588,
+    592001328,
+    5482267358,
+    592001340,
+    7647542329,
+    7647542328,
+    7725622857,
+    3485849337,
+    7647542331,
+    7647542330,
+    3485849338,
+    592001313,
+    7647542333,
+    7601056673
+  ],
+  "geometry": [
+    { "lat": 40.7220935, "lon": -73.8453732 },
+    { "lat": 40.7221649, "lon": -73.8455339 },
+    { "lat": 40.7222132, "lon": -73.8456426 },
+    { "lat": 40.7223098, "lon": -73.8458600 },
+    { "lat": 40.7224443, "lon": -73.8461627 },
+    { "lat": 40.7226615, "lon": -73.8466502 },
+    { "lat": 40.7228783, "lon": -73.8471368 },
+    { "lat": 40.7230959, "lon": -73.8476251 },
+    { "lat": 40.7232880, "lon": -73.8480615 },
+    { "lat": 40.7235021, "lon": -73.8484797 },
+    { "lat": 40.7237373, "lon": -73.8488778 },
+    { "lat": 40.7239925, "lon": -73.8492538 },
+    { "lat": 40.7242664, "lon": -73.8496061 },
+    { "lat": 40.7245578, "lon": -73.8499330 },
+    { "lat": 40.7248654, "lon": -73.8502330 },
+    { "lat": 40.7251898, "lon": -73.8505299 },
+    { "lat": 40.7254827, "lon": -73.8508321 },
+    { "lat": 40.7257569, "lon": -73.8511636 },
+    { "lat": 40.7260105, "lon": -73.8515223 },
+    { "lat": 40.7262422, "lon": -73.8519061 },
+    { "lat": 40.7264504, "lon": -73.8523125 },
+    { "lat": 40.7266339, "lon": -73.8527392 },
+    { "lat": 40.7298946, "lon": -73.8616670 },
+    { "lat": 40.7312992, "lon": -73.8655655 },
+    { "lat": 40.7313737, "lon": -73.8657754 },
+    { "lat": 40.7314609, "lon": -73.8659766 },
+    { "lat": 40.7315603, "lon": -73.8661677 },
+    { "lat": 40.7321969, "lon": -73.8672423 },
+    { "lat": 40.7325506, "lon": -73.8678954 },
+    { "lat": 40.7328707, "lon": -73.8685781 },
+    { "lat": 40.7331558, "lon": -73.8692873 },
+    { "lat": 40.7334046, "lon": -73.8700198 },
+    { "lat": 40.7345421, "lon": -73.8738664 },
+    { "lat": 40.7346966, "lon": -73.8743380 },
+    { "lat": 40.7348829, "lon": -73.8747891 },
+    { "lat": 40.7350994, "lon": -73.8752160 },
+    { "lat": 40.7353444, "lon": -73.8756152 },
+    { "lat": 40.7356159, "lon": -73.8759834 },
+    { "lat": 40.7359116, "lon": -73.8763176 },
+    { "lat": 40.7362290, "lon": -73.8766150 },
+    { "lat": 40.7365656, "lon": -73.8768731 },
+    { "lat": 40.7369266, "lon": -73.8770657 },
+    { "lat": 40.7372288, "lon": -73.8772356 },
+    { "lat": 40.7396739, "lon": -73.8786104 },
+    { "lat": 40.7400376, "lon": -73.8788453 },
+    { "lat": 40.7403817, "lon": -73.8791269 },
+    { "lat": 40.7407027, "lon": -73.8794524 },
+    { "lat": 40.7409975, "lon": -73.8798187 },
+    { "lat": 40.7417910, "lon": -73.8808852 },
+    { "lat": 40.7418647, "lon": -73.8809842 },
+    { "lat": 40.7421482, "lon": -73.8813749 },
+    { "lat": 40.7422413, "lon": -73.8815136 },
+    { "lat": 40.7423260, "lon": -73.8816628 },
+    { "lat": 40.7428737, "lon": -73.8827460 },
+    { "lat": 40.7439499, "lon": -73.8849648 },
+    { "lat": 40.7440321, "lon": -73.8851476 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "50 mph",
+    "name": "IND Queens Boulevard Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 827506838,
+  "bounds": {
+    "minlat": 40.7412409,
+    "minlon": -73.8799615,
+    "maxlat": 40.7448117,
+    "maxlon": -73.8680013
+  },
+  "nodes": [
+    42937165,
+    7814166944,
+    7814257191,
+    13571301752,
+    42937142
+  ],
+  "geometry": [
+    { "lat": 40.7448117, "lon": -73.8680013 },
+    { "lat": 40.7430495, "lon": -73.8738927 },
+    { "lat": 40.7417884, "lon": -73.8781210 },
+    { "lat": 40.7412696, "lon": -73.8798650 },
+    { "lat": 40.7412409, "lon": -73.8799615 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 1315641491,
+  "bounds": {
+    "minlat": 40.7064917,
+    "minlon": -73.8567388,
+    "maxlat": 40.7078637,
+    "maxlon": -73.8559683
+  },
+  "nodes": [
+    12177810068,
+    12177827756,
+    12177827757,
+    12177827758,
+    12177827759,
+    12177827760,
+    12177827761,
+    12177827762,
+    12177827764,
+    12177827763
+  ],
+  "geometry": [
+    { "lat": 40.7078637, "lon": -73.8567388 },
+    { "lat": 40.7076660, "lon": -73.8566641 },
+    { "lat": 40.7074917, "lon": -73.8565908 },
+    { "lat": 40.7073507, "lon": -73.8565276 },
+    { "lat": 40.7071656, "lon": -73.8564414 },
+    { "lat": 40.7070023, "lon": -73.8563533 },
+    { "lat": 40.7068568, "lon": -73.8562625 },
+    { "lat": 40.7067236, "lon": -73.8561694 },
+    { "lat": 40.7066089, "lon": -73.8560774 },
+    { "lat": 40.7064917, "lon": -73.8559683 }
+  ],
+  "tags": {
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 1315641492,
+  "bounds": {
+    "minlat": 40.7063497,
+    "minlon": -73.8559683,
+    "maxlat": 40.7064917,
+    "maxlon": -73.8558368
+  },
+  "nodes": [
+    12177827763,
+    12177827765
+  ],
+  "geometry": [
+    { "lat": 40.7064917, "lon": -73.8559683 },
+    { "lat": 40.7063497, "lon": -73.8558368 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "layer": "1",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 1315642238,
+  "bounds": {
+    "minlat": 40.7051790,
+    "minlon": -73.8561215,
+    "maxlat": 40.7062601,
+    "maxlon": -73.8547591
+  },
+  "nodes": [
+    11163225313,
+    5314134587,
+    12177822988,
+    12177822989,
+    12177822990,
+    12177822991,
+    5314134596,
+    12177826491,
+    5314134588
+  ],
+  "geometry": [
+    { "lat": 40.7062601, "lon": -73.8561215 },
+    { "lat": 40.7061714, "lon": -73.8559784 },
+    { "lat": 40.7060775, "lon": -73.8558448 },
+    { "lat": 40.7059670, "lon": -73.8556941 },
+    { "lat": 40.7058194, "lon": -73.8555014 },
+    { "lat": 40.7056244, "lon": -73.8552686 },
+    { "lat": 40.7054647, "lon": -73.8550773 },
+    { "lat": 40.7053406, "lon": -73.8549341 },
+    { "lat": 40.7051790, "lon": -73.8547591 }
+  ],
+  "tags": {
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 1315642239,
+  "bounds": {
+    "minlat": 40.7062601,
+    "minlon": -73.8563246,
+    "maxlat": 40.7063793,
+    "maxlon": -73.8561215
+  },
+  "nodes": [
+    12177822987,
+    11163225313
+  ],
+  "geometry": [
+    { "lat": 40.7063793, "lon": -73.8563246 },
+    { "lat": 40.7062601, "lon": -73.8561215 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 1315642949,
+  "bounds": {
+    "minlat": 40.7049268,
+    "minlon": -73.8558368,
+    "maxlat": 40.7063497,
+    "maxlon": -73.8544988
+  },
+  "nodes": [
+    12177827765,
+    12177822993,
+    12177822994,
+    12177822995,
+    12177822998,
+    12177822992
+  ],
+  "geometry": [
+    { "lat": 40.7063497, "lon": -73.8558368 },
+    { "lat": 40.7051969, "lon": -73.8547243 },
+    { "lat": 40.7051024, "lon": -73.8546385 },
+    { "lat": 40.7050394, "lon": -73.8545852 },
+    { "lat": 40.7049891, "lon": -73.8545439 },
+    { "lat": 40.7049268, "lon": -73.8544988 }
+  ],
+  "tags": {
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 1315642953,
+  "bounds": {
+    "minlat": 40.7045390,
+    "minlon": -73.8544988,
+    "maxlat": 40.7049268,
+    "maxlon": -73.8541845
+  },
+  "nodes": [
+    12177822992,
+    12177822999
+  ],
+  "geometry": [
+    { "lat": 40.7049268, "lon": -73.8544988 },
+    { "lat": 40.7045390, "lon": -73.8541845 }
+  ],
+  "tags": {
+    "end_date": "1962-06-08",
+    "gauge": "1435",
+    "railway": "disused"
+  }
+}
+
+  ]
+}
