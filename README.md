@@ -111,6 +111,13 @@ Cloudflare tunnel, so these links will stop working (replace the host for anothe
 - [`a-better-billion-3`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fa-better-billion-3.geojson#view=11/40.7209/-73.9731): through the third decade (+ Second Avenue Phases 3 and 4, Southeast Queens, the Pelham extension)
 - [`a-better-billion-4`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fa-better-billion-4.geojson#view=11/40.7209/-73.9731): the whole plan (+ the IBX–Astoria extension, Hillside Avenue, the Cross Bronx Express)
 
+Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023: four new trunk
+lines, the IBX, about two dozen subway extensions in the city and New Jersey, regional
+through-running tunnels and 278 km of streetcars) is the `assume-normal-costs` overlay. A crayon
+can be in several groups (`groups` in `flake.nix`), so the lines his plan shares with the others
+(Second Avenue Phase 2 and the 125th Street crosstown, QueensLink, Hillside Avenue, the IBX, the
+regional through-running crayons) are drawn once.
+
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
   abandoned Rockaway Beach Branch (Metropolitan Avenue, Jamaica Avenue, Atlantic Avenue,

@@ -21,7 +21,7 @@
 
       # the crayons: a directory under crayons/ each, with the design module, the OSM
       # extracts, fit.json and the output. `output` is the GeoJSON's file name; `view` the
-      # link's map view; `group` the combined overlay it is part of, if any; `phase`, in A
+      # link's map view; `groups` the combined overlays it is part of; `phase`, in A
       # Better Billion, the decade it is built in (0 for the MTA's ongoing projects).
       crayons = {
         jackson-heights = {
@@ -31,131 +31,131 @@
         empire-connection = {
           output = "empire_connection.geojson";
           view = "15.5/40.7545/-73.9965";
-          group = "through-running";
+          groups = [ "through-running" "assume-normal-costs" ];
         };
         penn-grand-central = {
           output = "penn_grand_central.geojson";
           view = "14.6/40.7515/-73.983";
-          group = "through-running";
+          groups = [ "through-running" "assume-normal-costs" ];
         };
         atlantic-bergen = {
           output = "atlantic_bergen.geojson";
           view = "12.3/40.715/-74.02";
-          group = "through-running";
+          groups = [ "through-running" "assume-normal-costs" ];
         };
         hunter-flyover = {
           output = "hunter_flyover.geojson";
           view = "16.2/40.7142/-74.1855";
-          group = "through-running";
+          groups = [ "through-running" ];
         };
         shell-flyover = {
           output = "shell_flyover.geojson";
           view = "16.2/40.908/-73.788";
-          group = "through-running";
+          groups = [ "through-running" ];
         };
         queens-flyover = {
           output = "queens_flyover.geojson";
           view = "15.5/40.7245/-73.703";
-          group = "through-running";
+          groups = [ "through-running" ];
         };
         gct-staten-island = {
           output = "gct_staten_island.geojson";
           view = "12.2/40.70/-74.02";
-          group = "through-running";
+          groups = [ "through-running" "assume-normal-costs" ];
         };
         gcm-hoboken = {
           output = "gcm_hoboken.geojson";
           view = "13.4/40.738/-74.005";
-          group = "through-running";
+          groups = [ "through-running" "assume-normal-costs" ];
         };
         queenslink = {
           output = "queenslink.geojson";
           view = "13.4/40.703/-73.851";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" "assume-normal-costs" ];
           phase = 1;
         };
         utica-avenue = {
           output = "utica_avenue.geojson";
           view = "13.3/40.639/-73.929";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 1;
         };
         second-avenue-phase-2 = {
           output = "second_avenue_phase_2.geojson";
           view = "14.2/40.797/-73.938";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" "assume-normal-costs" ];
           phase = 0;
         };
         crosstown-125th-street = {
           output = "crosstown_125th_street.geojson";
           view = "14.6/40.810/-73.948";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" "assume-normal-costs" ];
           phase = 1;
         };
         second-avenue-phase-3 = {
           output = "second_avenue_phase_3.geojson";
           view = "13.6/40.744/-73.976";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 3;
         };
         second-avenue-phase-4 = {
           output = "second_avenue_phase_4.geojson";
           view = "14.6/40.716/-73.998";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 3;
         };
         ibx = {
           output = "ibx.geojson";
           view = "12.2/40.685/-73.955";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" "assume-normal-costs" ];
           phase = 0;
         };
         ibx-astoria = {
           output = "ibx_astoria.geojson";
           view = "14.2/40.759/-73.905";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 4;
         };
         long-island-expressway = {
           output = "long_island_expressway.geojson";
           view = "12.6/40.742/-73.862";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 2;
         };
         astoria-laguardia = {
           output = "astoria_laguardia.geojson";
           view = "13.8/40.774/-73.890";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 2;
         };
         flushing-extension = {
           output = "flushing_extension.geojson";
           view = "14.6/40.762/-73.816";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 2;
         };
         hillside-avenue = {
           output = "hillside_avenue.geojson";
           view = "14/40.722/-73.761";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" "assume-normal-costs" ];
           phase = 4;
         };
         pelham-extension = {
           output = "pelham_extension.geojson";
           view = "14.6/40.860/-73.828";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 3;
         };
         cross-bronx-express = {
           output = "cross_bronx_express.geojson";
           view = "13.2/40.863/-73.870";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 4;
         };
         southeast-queens = {
           output = "southeast_queens.geojson";
           view = "13.6/40.688/-73.773";
-          group = "a-better-billion";
+          groups = [ "a-better-billion" ];
           phase = 3;
         };
       };
@@ -175,6 +175,11 @@
           view = "11/40.74/-73.9";
           crayons = members "a-better-billion";
         };
+        # Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023)
+        assume-normal-costs = {
+          view = "10.5/40.75/-73.95";
+          crayons = members "assume-normal-costs";
+        };
       }
       // lib.listToAttrs (
         map (phase: {
@@ -185,7 +190,7 @@
           };
         }) (lib.range 0 4)
       );
-      members = group: lib.attrNames (lib.filterAttrs (_: c: c.group or null == group) crayons);
+      members = group: lib.attrNames (lib.filterAttrs (_: c: lib.elem group (c.groups or [ ])) crayons);
 
       # the tool's source (with the crayons' design modules), without outputs and scratch
       toolSrc = lib.fileset.toSource {
