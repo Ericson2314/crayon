@@ -333,6 +333,11 @@
           view = "14.2/40.6879/-73.8260";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-sutphin-boulevard = {
+          output = "streetcar_sutphin_boulevard.geojson";
+          view = "14.0/40.6759/-73.7944";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

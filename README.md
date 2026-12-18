@@ -215,6 +215,8 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
     Boulevards to Jamaica Center.
   - `streetcar-lefferts-boulevard` – from Kew Gardens–Union Turnpike down Lefferts Boulevard to
     the AirTrain's Lefferts Boulevard station at JFK.
+  - `streetcar-sutphin-boulevard` – from Hillside Avenue down Sutphin Boulevard past Jamaica
+    station, through South Jamaica and along the JFK Expressway to JFK's Terminals 5 and 7.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
