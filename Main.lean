@@ -88,6 +88,7 @@ import StreetcarLeffertsBoulevard
 import StreetcarSutphinBoulevard
 import StreetcarMerrickBoulevard
 import StreetcarRosedale
+import TenaflyNyack
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
 repository root (the crayon's files are under its `dir`). And the tools for drawing a new one:
 `crayon plan <spec.json>` (`Crayon.Plan`), `crayon fetch-osm ...` and `crayon abb ...`
@@ -179,7 +180,8 @@ def crayons : List (String × Crayon.Crayon) := [
   ("streetcar-lefferts-boulevard", StreetcarLeffertsBoulevard.crayon),
   ("streetcar-sutphin-boulevard", StreetcarSutphinBoulevard.crayon),
   ("streetcar-merrick-boulevard", StreetcarMerrickBoulevard.crayon),
-  ("streetcar-rosedale", StreetcarRosedale.crayon)]
+  ("streetcar-rosedale", StreetcarRosedale.crayon),
+  ("tenafly-nyack", TenaflyNyack.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test|fetch-platforms\n       crayon plan <spec.json>\n       crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]\n       crayon abb fetch|lines|guide|stations ...\n  names: {", ".intercalate (crayons.map (·.1))}"

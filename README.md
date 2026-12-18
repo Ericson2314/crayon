@@ -331,3 +331,8 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
 - `tottenville-perth-amboy` – (in `seven-perth-amboy-flushing`) the Staten Island Railway on from
   Tottenville over the Arthur Kill on a lift bridge, and under Smith Street to a terminal at NJ
   Transit's Perth Amboy station on the North Jersey Coast Line.
+- `tenafly-nyack` – commuter rail back on the Erie's Northern Branch: on from the Northern
+  Branch track at Tenafly up the old right of way through Cresskill, Demarest, Closter, Norwood
+  and Northvale, over the state line to Tappan and Sparkill, and along the old Nyack line
+  through Piermont and Grand View to Nyack (an idea Alon Levy mentions in passing in "The
+  Northern Branch Extension is a Waste", Pedestrian Observations, 2016).

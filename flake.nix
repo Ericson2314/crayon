@@ -463,6 +463,10 @@
           view = "14.0/40.6809/-73.7618";
           groups = [ "assume-normal-costs" ];
         };
+        tenafly-nyack = {
+          output = "tenafly_nyack.geojson";
+          view = "12/41.00/-73.94";
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
