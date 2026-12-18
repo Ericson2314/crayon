@@ -1,0 +1,34 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:07:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 8421898393,
+  "lat": 40.7393793,
+  "lon": -74.0014854,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 8421898396,
+  "lat": 40.7393119,
+  "lon": -74.0015335,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "switch"
+  }
+}
+
+  ]
+}

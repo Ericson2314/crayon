@@ -162,3 +162,7 @@ In `assume-normal-costs` only:
 - `seven-hoboken` – the 7 on from its tail tracks under 11th Avenue to 24th Street (shared
   with the L), under the Hudson to Hoboken (14th Street, 4th Street) and onto PATH at Hoboken
   Terminal.
+- `l-secaucus` – the L on from its tail tracks under 14th Street, north to 24th Street
+  (beside the 7), under the Hudson to Hoboken's 14th Street, through the Palisades under
+  Union City (Palisade Avenue, Summit Avenue) and elevated from Tonnelle Avenue across the
+  Meadowlands to Secaucus Junction.

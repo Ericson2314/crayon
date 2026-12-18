@@ -163,6 +163,11 @@
           view = "14/40.748/-74.016";
           groups = [ "assume-normal-costs" ];
         };
+        l-secaucus = {
+          output = "l_secaucus.geojson";
+          view = "13.4/40.752/-74.035";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
