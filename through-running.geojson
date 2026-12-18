@@ -99681,5 +99681,31 @@
         }
       ]
     }
+  },
+  "points_of_interest": {
+    "removed": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "id": "node-5492236477",
+          "properties": null,
+          "geometry": null
+        }
+      ]
+    }
+  },
+  "railway_signals": {
+    "removed": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "id": 5492236477,
+          "properties": null,
+          "geometry": null
+        }
+      ]
+    }
   }
 }
