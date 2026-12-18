@@ -11,6 +11,10 @@ name = "JacksonHeights"
 srcDir = "crayons/jackson-heights"
 
 [[lean_lib]]
+name = "BallparkBayonne"
+srcDir = "crayons/ballpark-bayonne"
+
+[[lean_lib]]
 name = "EmpireConnection"
 srcDir = "crayons/empire-connection"
 

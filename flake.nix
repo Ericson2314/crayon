@@ -28,6 +28,10 @@
           output = "lirr_reroute.geojson";
           view = "13/40.745/-73.9";
         };
+        ballpark-bayonne = {
+          output = "ballpark_bayonne.geojson";
+          view = "14/40.650/-74.103";
+        };
         empire-connection = {
           output = "empire_connection.geojson";
           view = "15.5/40.7545/-73.9965";
