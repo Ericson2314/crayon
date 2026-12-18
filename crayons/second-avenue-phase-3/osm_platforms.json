@@ -1,0 +1,170 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T23:54:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 906965066,
+  "bounds": {
+    "minlat": 40.7325476,
+    "minlon": -73.9868648,
+    "maxlat": 40.7332379,
+    "maxlon": -73.9852860
+  },
+  "nodes": [
+    8421890920,
+    8421890917,
+    8421886013,
+    8421886015,
+    8421890920
+  ],
+  "geometry": [
+    { "lat": 40.7332101, "lon": -73.9868648 },
+    { "lat": 40.7332379, "lon": -73.9868425 },
+    { "lat": 40.7325769, "lon": -73.9852860 },
+    { "lat": 40.7325476, "lon": -73.9853080 },
+    { "lat": 40.7332101, "lon": -73.9868648 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "3rd Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906965067,
+  "bounds": {
+    "minlat": 40.7324584,
+    "minlon": -73.9869367,
+    "maxlat": 40.7331486,
+    "maxlon": -73.9853520
+  },
+  "nodes": [
+    8421890921,
+    8421890919,
+    8421886014,
+    8421886016,
+    8421890921
+  ],
+  "geometry": [
+    { "lat": 40.7331486, "lon": -73.9869147 },
+    { "lat": 40.7331200, "lon": -73.9869367 },
+    { "lat": 40.7324584, "lon": -73.9853738 },
+    { "lat": 40.7324875, "lon": -73.9853520 },
+    { "lat": 40.7331486, "lon": -73.9869147 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "3rd Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907929300,
+  "bounds": {
+    "minlat": 40.7230916,
+    "minlon": -73.9910566,
+    "maxlat": 40.7237560,
+    "maxlon": -73.9889915
+  },
+  "nodes": [
+    8430511701,
+    8430511702,
+    8430511691,
+    8430511690,
+    8430511701
+  ],
+  "geometry": [
+    { "lat": 40.7237560, "lon": -73.9910373 },
+    { "lat": 40.7237149, "lon": -73.9910566 },
+    { "lat": 40.7230916, "lon": -73.9890140 },
+    { "lat": 40.7231320, "lon": -73.9889915 },
+    { "lat": 40.7237560, "lon": -73.9910373 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "2nd Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907929301,
+  "bounds": {
+    "minlat": 40.7229888,
+    "minlon": -73.9911097,
+    "maxlat": 40.7236571,
+    "maxlon": -73.9890455
+  },
+  "nodes": [
+    8430511692,
+    8430511693,
+    8430511699,
+    8430511700,
+    8430511692
+  ],
+  "geometry": [
+    { "lat": 40.7230340, "lon": -73.9890455 },
+    { "lat": 40.7229888, "lon": -73.9890697 },
+    { "lat": 40.7236126, "lon": -73.9911097 },
+    { "lat": 40.7236571, "lon": -73.9910856 },
+    { "lat": 40.7230340, "lon": -73.9890455 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "2nd Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+}
+
+  ]
+}

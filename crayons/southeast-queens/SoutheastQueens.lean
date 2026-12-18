@@ -57,6 +57,7 @@ def line : Alignment := {
 }
 
 def third : Alignment := {
+  kind := some .rail   -- an LIRR track, in a subway crayon
   heading := some 73   -- east, off the Montauk Branch's eastbound track at Hall
   tracks := 1
   ties := {
@@ -140,6 +141,8 @@ def crayon : Crayon := {
   output := "southeast_queens.geojson"
   alignments := [("line", line), ("third", third)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 4.6   -- tail tracks 1A and 2A at the tie, as mapped
   origin := ⟨-73.7974742, 40.6999427⟩   -- the subway's start tie node

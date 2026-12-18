@@ -15,6 +15,11 @@ its own way -/
 inductive Level | tunnel | surface | bridge
 deriving Repr, Inhabited, DecidableEq
 
+/-- what kind of railway a line is, which is how the map styles its tracks and stations:
+main-line rail (the default), a subway, or light rail -/
+inductive Kind | rail | subway | lightRail
+deriving Repr, Inhabited, DecidableEq
+
 /-- a design number that the fit solves, or one that is chosen -/
 inductive Fittable
   | fit
@@ -84,6 +89,8 @@ structure Alignment where
   order along the alignment, the tracks are at that level; before the first they are at the
   crayon's `level` -/
   levels : List (LonLat × Level) := []
+  /-- the kind of railway, if not the crayon's -/
+  kind : Option Kind := none
 deriving Repr, Inhabited
 
 /-- a platform: a side platform `outside` a track, or an island `between` two -/

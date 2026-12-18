@@ -57,6 +57,8 @@ def crayon : Crayon := {
   output := "utica_avenue.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 3.5   -- express tracks 3 and 4 at the tie, as mapped
   origin := ⟨-73.9342001, 40.6689550⟩   -- the start tie node

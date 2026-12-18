@@ -165,6 +165,8 @@ def crayon : Crayon := {
   output := "ibx.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .lightRail
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 4.0
   origin := ⟨-74.02288, 40.64555⟩   -- the start

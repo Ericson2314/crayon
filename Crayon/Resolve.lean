@@ -26,6 +26,7 @@ structure RAlignment where
   divergesFrom : Option RDivergence
   elements : List Element
   levels : List (LonLat × Level)
+  kind : Option Kind
 deriving Repr, Inhabited
 
 abbrev Alignments := List (String × RAlignment)
@@ -78,7 +79,7 @@ def resolve (design : List (String × Alignment)) (fit : Json) : Alignments :=
       alignment := dv.alignment, near := dv.near, tracks := dv.tracks, side := dv.side, reverse := dv.reverse, fromStart := dv.fromStart
       chainage := match dv.chainage with | .val x => x | .fit => (jf f "at").getD (-1.0) }   -- -1: not yet fitted
     let elements := d.elements.zipIdx.map fun (de, i) => resolveElement de (fes.getD i Json.null)
-    (name, { start, bearing, heading := d.heading, tracks := d.tracks, ties := d.ties, divergesFrom := div, elements, levels := d.levels })
+    (name, { start, bearing, heading := d.heading, tracks := d.tracks, ties := d.ties, divergesFrom := div, elements, levels := d.levels, kind := d.kind })
 
 def loadAlignments (design : List (String × Alignment)) (fitFile : System.FilePath) : IO Alignments := do
   let fit ← if ← fitFile.pathExists then

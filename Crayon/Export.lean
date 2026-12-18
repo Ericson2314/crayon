@@ -399,11 +399,25 @@ def applyTails (ctx : Ctx) (as : Alignments) (t : Traced) : IO Traced := do
 def coord (fr : Frame) (p : XY) : J := let ll := fr.toLonLat p; J.arr [J.float ll.lon 8, J.float ll.lat 8]
 def coordLL (p : LonLat) : J := J.arr [J.float p.lon 8, J.float p.lat 8]
 
+/-- an alignment's kind: its own, or the crayon's -/
+def kindOf (ctx : Ctx) (as : Alignments) (name : String) : Kind :=
+  ((as.find? (·.1 == name)).bind (·.2.kind)).getD ctx.c.kind
+
+/-- how the map tells the kinds apart: a track's `feature` and `usage` (a subway has none),
+and a station's `station` -/
+def _root_.Crayon.Kind.track : Kind → List (String × J)
+  | .rail => [("feature", .str "rail"), ("usage", .str "main")]
+  | .subway => [("feature", .str "subway")]
+  | .lightRail => [("feature", .str "light_rail"), ("usage", .str "main")]
+def _root_.Crayon.Kind.station : Kind → String
+  | .rail => "train"
+  | .subway => "subway"
+  | .lightRail => "light_rail"
+
 /-- the properties the `railway_line_high` style keys on, for a new track. Drawn as built: the
 style's "proposed" is a dotted line. -/
-def proposedTrack (level : Level) : List (String × J) :=
-  [("feature", .str "rail"), ("state", .str "present"),
-   ("usage", .str "main"), ("highspeed", .bool false), ("crayon", .str "track")] ++
+def proposedTrack (kind : Kind) (level : Level) : List (String × J) :=
+  kind.track ++ [("state", .str "present"), ("highspeed", .bool false), ("crayon", .str "track")] ++
   (match level with
    | .tunnel => [("tunnel", .bool true)]
    | .bridge => [("bridge", .bool true)]
@@ -448,14 +462,14 @@ def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
     acc ++ (levelPieces ctx as t name line).map fun (piece, level) =>
       -- the style's bridge layers cull short ways by `way_length` at low zoom, so every piece says how long it is
-      feature "railway_line_high" (proposedTrack level ++ [("alignment", .str name), ("track", J.nat n), ("way_length", J.float (lineLength piece) 1)])
+      feature "railway_line_high" (proposedTrack (kindOf ctx as name) level ++ [("alignment", .str name), ("track", J.nat n), ("way_length", J.float (lineLength piece) 1)])
         (lineString ((thin piece).map (coord ctx.fr)))) []) []
 
 /-- a tie way that is removed whole (it runs on into the replaced stretch) has its kept part
 redrawn: from the track's end point along the way away from the alignment -/
 def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (removed : List Nat) : List Feature := Id.run do
   let toXY := ctx.fr.toXY; let osm := ctx.osm
-  let mut kept : List (String × Line) := []
+  let mut kept : List (String × String × Line) := []   -- (alignment, label, line)
   for (name, a) in as do
     for (atStart, ties) in [(true, a.ties.start), (false, a.ties.«end»)] do
     for (n, tie) in ties do
@@ -473,10 +487,10 @@ def keptFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (removed : List Nat)
       | a0 :: _ =>
         let seq := if a0 > 0 && a0.toFloat >= wpts.size.toFloat / 2.0 then wpts.extract a0 wpts.size
                    else (wpts.extract 0 ((ahead.foldl max 0) + 1)).reverse
-        kept := kept ++ [(s!"{name} track {n}: the existing track beyond the tie", #[p0] ++ seq)]
-  return kept.zipIdx.map fun ((label, line), k) =>
-    feature "railway_line_high" [("feature", .str "rail"), ("state", .str "present"), ("usage", .str "main"),
-             ("highspeed", .bool false), ("crayon", .str "kept"), ("track", .str s!"kept-{k + 1}"), ("name", .str label)]
+        kept := kept ++ [(name, s!"{name} track {n}: the existing track beyond the tie", #[p0] ++ seq)]
+  return kept.zipIdx.map fun ((name, label, line), k) =>
+    feature "railway_line_high" ((kindOf ctx as name).track ++ [("state", .str "present"),
+             ("highspeed", .bool false), ("crayon", .str "kept"), ("track", .str s!"kept-{k + 1}"), ("name", .str label)])
       (lineString (line.toList.map (coord ctx.fr)))
 
 /-- loose fix-up pieces in the existing throat -/
@@ -500,7 +514,7 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List Feature) := do
           base := base.push ⟨bx + (bx - ax) / d * kk.toFloat * STEP, bY + (bY - ay) / d * kk.toFloat * STEP⟩
       | none => pure ()
       let line ← tail ctx as base toNode toWay 40.0 (if atNode || after.isSome then some 1 else none)
-      out := out ++ [feature "railway_line_high" (proposedTrack ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
+      out := out ++ [feature "railway_line_high" (proposedTrack ctx.c.kind ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (line.toList.map (coord ctx.fr)))]
     | .along name ways between =>
       let mut chain := chainWays ctx ways
       match between with
@@ -509,7 +523,7 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List Feature) := do
         let j := argmin chain fun c => dist (toXY c) (toXY q)
         chain := if i <= j then chain.extract i (j + 1) else (chain.extract j (i + 1)).reverse
       | none => pure ()
-      out := out ++ [feature "railway_line_high" (proposedTrack ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
+      out := out ++ [feature "railway_line_high" (proposedTrack ctx.c.kind ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
   return out
 
 /-- a platform beside an existing way: `length` metres of it about the node nearest `centre`,
@@ -571,6 +585,20 @@ def bufferConvex (hull : List XY) (r : Float) (step : Float := 10.0) : List XY :
       out := out ++ [⟨v.x + r * Float.cos a, v.y + r * Float.sin a⟩]
   return out
 
+/-- how far a point is from the segment a–b -/
+def segmentDistance (p a b : XY) : Float :=
+  let dx := b.x - a.x; let dy := b.y - a.y; let L2 := dx * dx + dy * dy
+  let t := if L2 <= 1e-12 then f0 else max f0 (min f1 (((p.x - a.x) * dx + (p.y - a.y) * dy) / L2))
+  hypot (a.x + t * dx - p.x) (a.y + t * dy - p.y)
+
+/-- the existing platforms (their outlines or lines), from `osm_platforms.json` if the crayon
+has one -/
+def existingPlatforms (ctx : Ctx) : IO (Array (Array LonLat)) := do
+  let path := ctx.c.path "osm_platforms.json"
+  unless ← path.pathExists do return #[]
+  let osm ← loadOsm path
+  return osm.order.map fun id => (osm.way id).geometry
+
 /-- the platforms, and the station area (the map's blob: as the map draws a station, 50 m around
 the convex hull of its platforms), and the stop area outline around it and the stations it is an
 interchange with (20 m around the convex hull of their areas, as the map draws a stop area group,
@@ -615,13 +643,21 @@ def stationFeatures (ctx : Ctx) (as : Alignments) (shifts : Shifts) (t : Traced)
     else platformPoints
   let area := bufferConvex (convexHull members) 50.0
   let ring := area.map coord
-  let props : List (String × J) := [("feature", .str "station"), ("station", .str "train"), ("state", .str "present"), ("name", .str station.name),
+  let props : List (String × J) := [("feature", .str "station"), ("station", .str (kindOf ctx as station.on).station), ("state", .str "present"), ("name", .str station.name),
                                     ("label", .str station.name), ("localized_name", .str station.name), ("station_size", .str "normal"), ("crayon", .str "station")]
   out := out ++ [feature "standard_railway_grouped_stations" props (polygon (ring ++ [ring.head!])),
                  feature "standard_railway_text_stations" props
                    (J.obj [("type", .str "Point"), ("coordinates", coord ppts[i]!.xy)])]
-  unless station.groupedWith.isEmpty do
-    let others := station.groupedWith.flatMap fun p => circle (toXY p) 50.0
+  -- the existing platforms near enough to be a transfer (their stations' areas are the map's
+  -- blob around their platforms, so their points stand in for them as `groupedWith`'s do)
+  let platforms ← existingPlatforms ctx
+  let near := toXY station.near
+  let transfers := if ctx.c.transferRadius <= 0.0 then [] else
+    platforms.toList.filter fun pl => (List.range (pl.size - 1)).any fun k =>
+      segmentDistance near (toXY pl[k]!) (toXY pl[k + 1]!) <= ctx.c.transferRadius
+  let points := station.groupedWith ++ transfers.flatMap (·.toList)
+  unless points.isEmpty do
+    let others := points.flatMap fun p => circle (toXY p) 50.0
     let group := (bufferConvex (convexHull (area ++ others)) 20.0).map coord
     out := out ++ [feature "standard_railway_grouped_station_areas"
                            [("feature", .str "station_area_group"), ("crayon", .str "station")]

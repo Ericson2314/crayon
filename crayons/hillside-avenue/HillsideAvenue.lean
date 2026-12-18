@@ -52,6 +52,8 @@ def crayon : Crayon := {
   output := "hillside_avenue.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 3.7
   origin := ⟨-73.7781719, 40.7139906⟩   -- the start tie node

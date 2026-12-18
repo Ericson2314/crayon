@@ -1,0 +1,629 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T00:00:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 180345279,
+  "bounds": {
+    "minlat": 40.8746443,
+    "minlon": -73.9128860,
+    "maxlat": 40.8750002,
+    "maxlon": -73.9117795
+  },
+  "nodes": [
+    1907818578,
+    7606818919,
+    7606818917,
+    2024095774,
+    7606818920,
+    7606818918,
+    1907818578
+  ],
+  "geometry": [
+    { "lat": 40.8746554, "lon": -73.9117883 },
+    { "lat": 40.8746720, "lon": -73.9117795 },
+    { "lat": 40.8748267, "lon": -73.9122809 },
+    { "lat": 40.8750002, "lon": -73.9128700 },
+    { "lat": 40.8749682, "lon": -73.9128860 },
+    { "lat": 40.8746443, "lon": -73.9117942 },
+    { "lat": 40.8746554, "lon": -73.9117883 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "no",
+    "height": "4'",
+    "level": "-1",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "tactile_paving": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 326119859,
+  "bounds": {
+    "minlat": 40.8741600,
+    "minlon": -73.9105551,
+    "maxlat": 40.8751408,
+    "maxlon": -73.9091766
+  },
+  "nodes": [
+    3327370926,
+    4248093278,
+    9377187350,
+    4248093281,
+    4248093283,
+    4248093286,
+    4248093288,
+    3327370942,
+    3327370938,
+    3327370935,
+    3327370929,
+    3966664783,
+    3327370926
+  ],
+  "geometry": [
+    { "lat": 40.8741600, "lon": -73.9105186 },
+    { "lat": 40.8741856, "lon": -73.9105551 },
+    { "lat": 40.8743262, "lon": -73.9103500 },
+    { "lat": 40.8745263, "lon": -73.9100582 },
+    { "lat": 40.8745927, "lon": -73.9099348 },
+    { "lat": 40.8749725, "lon": -73.9094098 },
+    { "lat": 40.8751408, "lon": -73.9091959 },
+    { "lat": 40.8751281, "lon": -73.9091766 },
+    { "lat": 40.8748439, "lon": -73.9095415 },
+    { "lat": 40.8746421, "lon": -73.9098244 },
+    { "lat": 40.8743625, "lon": -73.9102373 },
+    { "lat": 40.8742157, "lon": -73.9104425 },
+    { "lat": 40.8741600, "lon": -73.9105186 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "Downtown",
+    "layer": "2",
+    "level": "2",
+    "name": "Marble Hill-225th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 326119860,
+  "bounds": {
+    "minlat": 40.8740701,
+    "minlon": -73.9104277,
+    "maxlat": 40.8750625,
+    "maxlon": -73.9090675
+  },
+  "nodes": [
+    3327370924,
+    4248093277,
+    9377187354,
+    4248093279,
+    4248093280,
+    4248093282,
+    4248093284,
+    4248093285,
+    4248093287,
+    3327370941,
+    3327370937,
+    3327370933,
+    3327370928,
+    3966664782,
+    3327370924
+  ],
+  "geometry": [
+    { "lat": 40.8740936, "lon": -73.9104277 },
+    { "lat": 40.8740701, "lon": -73.9103945 },
+    { "lat": 40.8742950, "lon": -73.9100744 },
+    { "lat": 40.8744042, "lon": -73.9099191 },
+    { "lat": 40.8744864, "lon": -73.9098299 },
+    { "lat": 40.8745274, "lon": -73.9097762 },
+    { "lat": 40.8746354, "lon": -73.9096160 },
+    { "lat": 40.8748590, "lon": -73.9093176 },
+    { "lat": 40.8750502, "lon": -73.9090675 },
+    { "lat": 40.8750625, "lon": -73.9090893 },
+    { "lat": 40.8747724, "lon": -73.9094655 },
+    { "lat": 40.8745726, "lon": -73.9097458 },
+    { "lat": 40.8743014, "lon": -73.9101377 },
+    { "lat": 40.8741575, "lon": -73.9103439 },
+    { "lat": 40.8740936, "lon": -73.9104277 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "242nd Street",
+    "layer": "2",
+    "level": "2",
+    "name": "Marble Hill-225th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 326136536,
+  "bounds": {
+    "minlat": 40.8565320,
+    "minlon": -73.8675725,
+    "maxlat": 40.8579442,
+    "maxlon": -73.8674801
+  },
+  "nodes": [
+    3327514213,
+    4248886637,
+    4248886639,
+    3327514215,
+    3327514213
+  ],
+  "geometry": [
+    { "lat": 40.8565323, "lon": -73.8675725 },
+    { "lat": 40.8565320, "lon": -73.8675232 },
+    { "lat": 40.8579442, "lon": -73.8674801 },
+    { "lat": 40.8579441, "lon": -73.8675263 },
+    { "lat": 40.8565323, "lon": -73.8675725 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "Wakefield",
+    "layer": "2",
+    "level": "2",
+    "name": "Pelham Parkway",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 326136540,
+  "bounds": {
+    "minlat": 40.8565355,
+    "minlon": -73.8677544,
+    "maxlat": 40.8579482,
+    "maxlon": -73.8676627
+  },
+  "nodes": [
+    3327514216,
+    3327514214,
+    4248886638,
+    4248886640,
+    3327514216
+  ],
+  "geometry": [
+    { "lat": 40.8579482, "lon": -73.8676627 },
+    { "lat": 40.8565362, "lon": -73.8677022 },
+    { "lat": 40.8565355, "lon": -73.8677544 },
+    { "lat": 40.8579477, "lon": -73.8677135 },
+    { "lat": 40.8579482, "lon": -73.8676627 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "Manhattan",
+    "layer": "2",
+    "level": "2",
+    "name": "Pelham Parkway",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 425510343,
+  "bounds": {
+    "minlat": 40.8671238,
+    "minlon": -73.8975982,
+    "maxlat": 40.8683596,
+    "maxlon": -73.8966339
+  },
+  "nodes": [
+    4248093300,
+    4248093299,
+    4248093297,
+    4248093295,
+    4248093291,
+    4248093292,
+    4248093300
+  ],
+  "geometry": [
+    { "lat": 40.8683596, "lon": -73.8966527 },
+    { "lat": 40.8683527, "lon": -73.8966339 },
+    { "lat": 40.8682216, "lon": -73.8967073 },
+    { "lat": 40.8680508, "lon": -73.8968451 },
+    { "lat": 40.8671238, "lon": -73.8975593 },
+    { "lat": 40.8671466, "lon": -73.8975982 },
+    { "lat": 40.8683596, "lon": -73.8966527 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Woodlawn",
+    "layer": "2",
+    "level": "2",
+    "name": "Kingsbridge Road",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source:geometry": "bing",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 425510344,
+  "bounds": {
+    "minlat": 40.8671631,
+    "minlon": -73.8977655,
+    "maxlat": 40.8684222,
+    "maxlon": -73.8967583
+  },
+  "nodes": [
+    4248093301,
+    4248093302,
+    4248093298,
+    4248093296,
+    4248093294,
+    4248093293,
+    4248093301
+  ],
+  "geometry": [
+    { "lat": 40.8684090, "lon": -73.8967583 },
+    { "lat": 40.8684222, "lon": -73.8967932 },
+    { "lat": 40.8683081, "lon": -73.8968904 },
+    { "lat": 40.8681114, "lon": -73.8970413 },
+    { "lat": 40.8671793, "lon": -73.8977655 },
+    { "lat": 40.8671631, "lon": -73.8977246 },
+    { "lat": 40.8684090, "lon": -73.8967583 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Manhattan",
+    "layer": "2",
+    "level": "2",
+    "name": "Kingsbridge Road",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source:geometry": "bing",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 425627248,
+  "bounds": {
+    "minlat": 40.8584964,
+    "minlon": -73.8557222,
+    "maxlat": 40.8596920,
+    "maxlon": -73.8546661
+  },
+  "nodes": [
+    4249107893,
+    4249107894,
+    4249106988,
+    4249106982,
+    4249106981,
+    4249106987,
+    4249107893
+  ],
+  "geometry": [
+    { "lat": 40.8596714, "lon": -73.8546661 },
+    { "lat": 40.8596920, "lon": -73.8547123 },
+    { "lat": 40.8587284, "lon": -73.8555358 },
+    { "lat": 40.8585238, "lon": -73.8557222 },
+    { "lat": 40.8584964, "lon": -73.8556739 },
+    { "lat": 40.8587061, "lon": -73.8554897 },
+    { "lat": 40.8596714, "lon": -73.8546661 }
+  ],
+  "tags": {
+    "area": "yes",
+    "destination": "Eastchester",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Pelham Parkway",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "note": "position estimated",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source:geometry": "bing",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 425627249,
+  "bounds": {
+    "minlat": 40.8585510,
+    "minlon": -73.8558491,
+    "maxlat": 40.8597441,
+    "maxlon": -73.8547900
+  },
+  "nodes": [
+    4249107896,
+    4249107897,
+    4249107892,
+    4249106984,
+    4249106983,
+    4249107891,
+    4249107896
+  ],
+  "geometry": [
+    { "lat": 40.8597236, "lon": -73.8547900 },
+    { "lat": 40.8597441, "lon": -73.8548362 },
+    { "lat": 40.8587866, "lon": -73.8556550 },
+    { "lat": 40.8585784, "lon": -73.8558491 },
+    { "lat": 40.8585510, "lon": -73.8558008 },
+    { "lat": 40.8587642, "lon": -73.8556088 },
+    { "lat": 40.8597236, "lon": -73.8547900 }
+  ],
+  "tags": {
+    "area": "yes",
+    "destination": "Manhattan",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Pelham Parkway",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "note": "position estimated",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source:geometry": "bing",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 534880703,
+  "bounds": {
+    "minlat": 40.8611076,
+    "minlon": -73.8909431,
+    "maxlat": 40.8625086,
+    "maxlon": -73.8898205
+  },
+  "nodes": [
+    5186224656,
+    11257293114,
+    5186224657,
+    3356742772,
+    3356742771,
+    3356742773,
+    3356742770,
+    3356742721,
+    5186224658,
+    5186224659,
+    5186224660,
+    5186224661,
+    5186224656
+  ],
+  "geometry": [
+    { "lat": 40.8611076, "lon": -73.8909237 },
+    { "lat": 40.8611162, "lon": -73.8909431 },
+    { "lat": 40.8616154, "lon": -73.8905770 },
+    { "lat": 40.8617039, "lon": -73.8905097 },
+    { "lat": 40.8619385, "lon": -73.8903321 },
+    { "lat": 40.8620836, "lon": -73.8902121 },
+    { "lat": 40.8622286, "lon": -73.8900914 },
+    { "lat": 40.8625086, "lon": -73.8898507 },
+    { "lat": 40.8624923, "lon": -73.8898205 },
+    { "lat": 40.8622194, "lon": -73.8900653 },
+    { "lat": 40.8619212, "lon": -73.8903060 },
+    { "lat": 40.8616874, "lon": -73.8904931 },
+    { "lat": 40.8611076, "lon": -73.8909237 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "height": "4'",
+    "lit": "yes",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 534880704,
+  "bounds": {
+    "minlat": 40.8610396,
+    "minlon": -73.8907510,
+    "maxlat": 40.8626749,
+    "maxlon": -73.8894128
+  },
+  "nodes": [
+    5186224675,
+    5186224681,
+    5186224682,
+    5186224683,
+    11257293116,
+    5186224676,
+    11257293115,
+    5186224677,
+    2885444029,
+    5186224678,
+    5186224679,
+    5186224680,
+    5186224675
+  ],
+  "geometry": [
+    { "lat": 40.8626627, "lon": -73.8894128 },
+    { "lat": 40.8626749, "lon": -73.8894333 },
+    { "lat": 40.8624021, "lon": -73.8896881 },
+    { "lat": 40.8622207, "lon": -73.8898456 },
+    { "lat": 40.8615329, "lon": -73.8903860 },
+    { "lat": 40.8610459, "lon": -73.8907510 },
+    { "lat": 40.8610396, "lon": -73.8907336 },
+    { "lat": 40.8615050, "lon": -73.8903873 },
+    { "lat": 40.8616222, "lon": -73.8902910 },
+    { "lat": 40.8619025, "lon": -73.8900713 },
+    { "lat": 40.8622240, "lon": -73.8897997 },
+    { "lat": 40.8624304, "lon": -73.8896307 },
+    { "lat": 40.8626627, "lon": -73.8894128 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "height": "4'",
+    "lit": "yes",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 675572570,
+  "bounds": {
+    "minlat": 40.8663645,
+    "minlon": -73.8941579,
+    "maxlat": 40.8679137,
+    "maxlon": -73.8929175
+  },
+  "nodes": [
+    6326617589,
+    6326617593,
+    6326617592,
+    6326617588,
+    6326617589
+  ],
+  "geometry": [
+    { "lat": 40.8663645, "lon": -73.8940979 },
+    { "lat": 40.8663910, "lon": -73.8941579 },
+    { "lat": 40.8679137, "lon": -73.8929774 },
+    { "lat": 40.8678872, "lon": -73.8929175 },
+    { "lat": 40.8663645, "lon": -73.8940979 }
+  ],
+  "tags": {
+    "area": "yes",
+    "destination": "Bedford Park Boulevard & 205th Street",
+    "gtfs:stop_id": "D04N",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Kingsbridge Road",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 675572571,
+  "bounds": {
+    "minlat": 40.8664061,
+    "minlon": -73.8942516,
+    "maxlat": 40.8679553,
+    "maxlon": -73.8930113
+  },
+  "nodes": [
+    6326617595,
+    6326617594,
+    6326617590,
+    6326617591,
+    6326617595
+  ],
+  "geometry": [
+    { "lat": 40.8664061, "lon": -73.8941917 },
+    { "lat": 40.8679287, "lon": -73.8930113 },
+    { "lat": 40.8679553, "lon": -73.8930712 },
+    { "lat": 40.8664326, "lon": -73.8942516 },
+    { "lat": 40.8664061, "lon": -73.8941917 }
+  ],
+  "tags": {
+    "area": "yes",
+    "destination": "Manhattan",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Kingsbridge Road",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

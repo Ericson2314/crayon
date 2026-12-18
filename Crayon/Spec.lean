@@ -28,6 +28,12 @@ structure Crayon where
   origin : LonLat
   /-- the map view of the link, `zoom/lat/lon` -/
   view : String
+  /-- metres: a station is grouped (the stop area outline drawn around both) with the existing
+  platforms that come this near it, from the crayon's `osm_platforms.json` (`crayon <name>
+  fetch-platforms`); 0 for none -/
+  transferRadius : Float := 0.0
+  /-- the kind of railway its lines are (an alignment's `kind` overrides it) -/
+  kind : Kind := .rail
   /-- the level the new tracks start at (an alignment's `levels` change it along the way) -/
   level : Level := .surface
   /-- the existing tracks the overlay removes (the OSM data, the frame, the resolved alignments) -/

@@ -1,0 +1,350 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T23:55:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 426103086,
+  "bounds": {
+    "minlat": 40.8149474,
+    "minlon": -73.9589328,
+    "maxlat": 40.8161911,
+    "maxlon": -73.9580143
+  },
+  "nodes": [
+    4254161526,
+    4254161527,
+    4254161523,
+    4254161521,
+    4254161518,
+    4254161515,
+    4254162138,
+    4254161526
+  ],
+  "geometry": [
+    { "lat": 40.8161840, "lon": -73.9580143 },
+    { "lat": 40.8161911, "lon": -73.9580333 },
+    { "lat": 40.8160517, "lon": -73.9581611 },
+    { "lat": 40.8154260, "lon": -73.9586143 },
+    { "lat": 40.8152687, "lon": -73.9587062 },
+    { "lat": 40.8149565, "lon": -73.9589328 },
+    { "lat": 40.8149474, "lon": -73.9589104 },
+    { "lat": 40.8161840, "lon": -73.9580143 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "destination": "Downtown",
+    "layer": "2",
+    "level": "2",
+    "lit": "yes",
+    "name": "125th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "source:geometry": "bing",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 426103087,
+  "bounds": {
+    "minlat": 40.8148953,
+    "minlon": -73.9588064,
+    "maxlat": 40.8161368,
+    "maxlon": -73.9578826
+  },
+  "nodes": [
+    4254161525,
+    4254162137,
+    4254162136,
+    4254161517,
+    4254161519,
+    4254161520,
+    4254161522,
+    4254161524,
+    4254161525
+  ],
+  "geometry": [
+    { "lat": 40.8161368, "lon": -73.9579062 },
+    { "lat": 40.8149055, "lon": -73.9588064 },
+    { "lat": 40.8148953, "lon": -73.9587833 },
+    { "lat": 40.8151935, "lon": -73.9585682 },
+    { "lat": 40.8152814, "lon": -73.9584955 },
+    { "lat": 40.8153502, "lon": -73.9584328 },
+    { "lat": 40.8159829, "lon": -73.9579760 },
+    { "lat": 40.8161283, "lon": -73.9578826 },
+    { "lat": 40.8161368, "lon": -73.9579062 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "destination": "Uptown & The Bronx",
+    "layer": "2",
+    "level": "2",
+    "lit": "yes",
+    "name": "125th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "source:geometry": "bing",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 685770066,
+  "bounds": {
+    "minlat": 40.8103085,
+    "minlon": -73.9530150,
+    "maxlat": 40.8118372,
+    "maxlon": -73.9517753
+  },
+  "nodes": [
+    6427120383,
+    6427120381,
+    6427120380,
+    6427120379,
+    6427120378,
+    6427120377,
+    6427120376,
+    6427120375,
+    6427120374,
+    6427120373,
+    6427120382,
+    6427120493,
+    6427120384,
+    6427120485,
+    6427120486,
+    6427120487,
+    6427120488,
+    6427120489,
+    6427120490,
+    6427120491,
+    6427120492,
+    6427120494,
+    6427120383
+  ],
+  "geometry": [
+    { "lat": 40.8118372, "lon": -73.9518174 },
+    { "lat": 40.8117233, "lon": -73.9519245 },
+    { "lat": 40.8116239, "lon": -73.9520201 },
+    { "lat": 40.8114559, "lon": -73.9521801 },
+    { "lat": 40.8113246, "lon": -73.9522953 },
+    { "lat": 40.8112492, "lon": -73.9523603 },
+    { "lat": 40.8111380, "lon": -73.9524428 },
+    { "lat": 40.8109227, "lon": -73.9525957 },
+    { "lat": 40.8106427, "lon": -73.9528015 },
+    { "lat": 40.8104546, "lon": -73.9529268 },
+    { "lat": 40.8103266, "lon": -73.9530150 },
+    { "lat": 40.8103085, "lon": -73.9529693 },
+    { "lat": 40.8104367, "lon": -73.9528809 },
+    { "lat": 40.8106244, "lon": -73.9527559 },
+    { "lat": 40.8109039, "lon": -73.9525504 },
+    { "lat": 40.8111192, "lon": -73.9523975 },
+    { "lat": 40.8112290, "lon": -73.9523162 },
+    { "lat": 40.8113031, "lon": -73.9522522 },
+    { "lat": 40.8114337, "lon": -73.9521377 },
+    { "lat": 40.8115953, "lon": -73.9519837 },
+    { "lat": 40.8117072, "lon": -73.9518763 },
+    { "lat": 40.8118145, "lon": -73.9517753 },
+    { "lat": 40.8118372, "lon": -73.9518174 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "no",
+    "destination": "Downtown & Brooklyn",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "125th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 685770067,
+  "bounds": {
+    "minlat": 40.8102601,
+    "minlon": -73.9528912,
+    "maxlat": 40.8117765,
+    "maxlon": -73.9516627
+  },
+  "nodes": [
+    6427120516,
+    6427120526,
+    6427120525,
+    6427120524,
+    6427120523,
+    6427120522,
+    6427120521,
+    6427120520,
+    6427120519,
+    6427120518,
+    6427120517,
+    6427120527,
+    6427120515,
+    6427120506,
+    6427120507,
+    6427120508,
+    6427120509,
+    6427120510,
+    6427120511,
+    6427120512,
+    6427120513,
+    6427120514,
+    6427120516
+  ],
+  "geometry": [
+    { "lat": 40.8117539, "lon": -73.9516627 },
+    { "lat": 40.8117765, "lon": -73.9517046 },
+    { "lat": 40.8116801, "lon": -73.9517953 },
+    { "lat": 40.8115473, "lon": -73.9519226 },
+    { "lat": 40.8113963, "lon": -73.9520664 },
+    { "lat": 40.8112670, "lon": -73.9521798 },
+    { "lat": 40.8111950, "lon": -73.9522419 },
+    { "lat": 40.8110876, "lon": -73.9523215 },
+    { "lat": 40.8108724, "lon": -73.9524743 },
+    { "lat": 40.8105937, "lon": -73.9526793 },
+    { "lat": 40.8104068, "lon": -73.9528037 },
+    { "lat": 40.8102798, "lon": -73.9528912 },
+    { "lat": 40.8102601, "lon": -73.9528467 },
+    { "lat": 40.8103890, "lon": -73.9527579 },
+    { "lat": 40.8105754, "lon": -73.9526337 },
+    { "lat": 40.8108537, "lon": -73.9524291 },
+    { "lat": 40.8110688, "lon": -73.9522763 },
+    { "lat": 40.8111747, "lon": -73.9521978 },
+    { "lat": 40.8112456, "lon": -73.9521367 },
+    { "lat": 40.8113741, "lon": -73.9520240 },
+    { "lat": 40.8115187, "lon": -73.9518862 },
+    { "lat": 40.8116639, "lon": -73.9517472 },
+    { "lat": 40.8117539, "lon": -73.9516627 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "no",
+    "destination": "Uptown & The Bronx",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "125th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906967721,
+  "bounds": {
+    "minlat": 40.8071514,
+    "minlon": -73.9459393,
+    "maxlat": 40.8083957,
+    "maxlon": -73.9450056
+  },
+  "nodes": [
+    8421869610,
+    8421869603,
+    8421869601,
+    8421869607,
+    8421869610
+  ],
+  "geometry": [
+    { "lat": 40.8071631, "lon": -73.9459393 },
+    { "lat": 40.8071514, "lon": -73.9459099 },
+    { "lat": 40.8083832, "lon": -73.9450056 },
+    { "lat": 40.8083957, "lon": -73.9450347 },
+    { "lat": 40.8071631, "lon": -73.9459393 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "135th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906967722,
+  "bounds": {
+    "minlat": 40.8071900,
+    "minlon": -73.9460351,
+    "maxlat": 40.8084362,
+    "maxlon": -73.9451015
+  },
+  "nodes": [
+    8421869608,
+    8421869606,
+    8421869604,
+    8421869609,
+    8421869608
+  ],
+  "geometry": [
+    { "lat": 40.8084240, "lon": -73.9451015 },
+    { "lat": 40.8084362, "lon": -73.9451304 },
+    { "lat": 40.8072020, "lon": -73.9460351 },
+    { "lat": 40.8071900, "lon": -73.9460058 },
+    { "lat": 40.8084240, "lon": -73.9451015 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "125th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+}
+
+  ]
+}

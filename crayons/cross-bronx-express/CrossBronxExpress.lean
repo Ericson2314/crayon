@@ -74,6 +74,8 @@ def crayon : Crayon := {
   output := "cross_bronx_express.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 3.7
   origin := ⟨-73.91124788524212, 40.875122022745245⟩   -- the start

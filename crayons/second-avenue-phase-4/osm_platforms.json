@@ -1,0 +1,137 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T23:54:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 905667275,
+  "bounds": {
+    "minlat": 40.7200622,
+    "minlon": -73.9950394,
+    "maxlat": 40.7207305,
+    "maxlon": -73.9930259
+  },
+  "nodes": [
+    8410579476,
+    8410579471,
+    8410579472,
+    8410579474,
+    8410579473,
+    8410579475,
+    8410579476
+  ],
+  "geometry": [
+    { "lat": 40.7200929, "lon": -73.9930259 },
+    { "lat": 40.7200622, "lon": -73.9930429 },
+    { "lat": 40.7204038, "lon": -73.9941628 },
+    { "lat": 40.7207005, "lon": -73.9950394 },
+    { "lat": 40.7207305, "lon": -73.9950218 },
+    { "lat": 40.7204339, "lon": -73.9941452 },
+    { "lat": 40.7200929, "lon": -73.9930259 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "gtfs:stop_id": "M19N",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Bowery (J,Z)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907932319,
+  "bounds": {
+    "minlat": 40.7175725,
+    "minlon": -73.9942214,
+    "maxlat": 40.7191503,
+    "maxlon": -73.9933758
+  },
+  "nodes": [
+    8430544965,
+    8430544958,
+    8430544957,
+    8430544962,
+    8430544965
+  ],
+  "geometry": [
+    { "lat": 40.7175725, "lon": -73.9941807 },
+    { "lat": 40.7175844, "lon": -73.9942214 },
+    { "lat": 40.7191503, "lon": -73.9934166 },
+    { "lat": 40.7191389, "lon": -73.9933758 },
+    { "lat": 40.7175725, "lon": -73.9941807 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Grand Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907932320,
+  "bounds": {
+    "minlat": 40.7175388,
+    "minlon": -73.9941046,
+    "maxlat": 40.7191178,
+    "maxlon": -73.9932582
+  },
+  "nodes": [
+    8430544961,
+    8430544960,
+    8430544964,
+    8430544966,
+    8430544961
+  ],
+  "geometry": [
+    { "lat": 40.7191178, "lon": -73.9932989 },
+    { "lat": 40.7191066, "lon": -73.9932582 },
+    { "lat": 40.7175388, "lon": -73.9940641 },
+    { "lat": 40.7175503, "lon": -73.9941046 },
+    { "lat": 40.7191178, "lon": -73.9932989 }
+  ],
+  "tags": {
+    "area": "yes",
+    "gtfs:stop_id": "D22N",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Grand Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+}
+
+  ]
+}

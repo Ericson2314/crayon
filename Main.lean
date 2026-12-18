@@ -60,7 +60,7 @@ def crayons : List (String × Crayon.Crayon) := [
   ("southeast-queens", SoutheastQueens.crayon)]
 
 def usage : String :=
-  s!"usage: crayon <name> fit|export|test\n       crayon plan <spec.json>\n       crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]\n       crayon abb fetch|lines|guide|stations ...\n  names: {", ".intercalate (crayons.map (·.1))}"
+  s!"usage: crayon <name> fit|export|test|fetch-platforms\n       crayon plan <spec.json>\n       crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]\n       crayon abb fetch|lines|guide|stations ...\n  names: {", ".intercalate (crayons.map (·.1))}"
 
 def main (args : List String) : IO UInt32 := do
   match args with
@@ -75,5 +75,6 @@ def main (args : List String) : IO UInt32 := do
       | "fit" => Crayon.Fit.run c; return 0
       | "export" => Crayon.Export.run c; return 0
       | "test" => Crayon.Test.run c
+      | "fetch-platforms" => Crayon.Fetch.fetchPlatforms c; return 0
       | _ => IO.eprintln usage; return 2
   | _ => IO.eprintln usage; return 2

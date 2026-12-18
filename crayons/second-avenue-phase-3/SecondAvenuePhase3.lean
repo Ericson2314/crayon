@@ -69,6 +69,8 @@ def crayon : Crayon := {
   output := "second_avenue_phase_3.geojson"
   alignments := [("line", line), ("connection", connection)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 3.9   -- Phase 1's, as mapped
   origin := ⟨-73.9614595, 40.764618⟩   -- the start tie node

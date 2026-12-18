@@ -1,0 +1,67 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T00:01:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 293470649,
+  "bounds": {
+    "minlat": 40.6744182,
+    "minlon": -73.7659730,
+    "maxlat": 40.6756443,
+    "maxlon": -73.7640087
+  },
+  "nodes": [
+    2970721116,
+    2970721333,
+    2970721367,
+    2970721334,
+    2970721097,
+    2970721339,
+    2970721355,
+    2970721369,
+    2970721361,
+    2970721129,
+    2970721348,
+    2970721114,
+    2970721350,
+    2970721116
+  ],
+  "geometry": [
+    { "lat": 40.6746393, "lon": -73.7643386 },
+    { "lat": 40.6744400, "lon": -73.7640087 },
+    { "lat": 40.6744340, "lon": -73.7640181 },
+    { "lat": 40.6744182, "lon": -73.7640429 },
+    { "lat": 40.6746210, "lon": -73.7643636 },
+    { "lat": 40.6747225, "lon": -73.7645320 },
+    { "lat": 40.6753513, "lon": -73.7655411 },
+    { "lat": 40.6754510, "lon": -73.7657038 },
+    { "lat": 40.6756260, "lon": -73.7659730 },
+    { "lat": 40.6756443, "lon": -73.7659479 },
+    { "lat": 40.6754734, "lon": -73.7656716 },
+    { "lat": 40.6753757, "lon": -73.7655107 },
+    { "lat": 40.6747451, "lon": -73.7645058 },
+    { "lat": 40.6746393, "lon": -73.7643386 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "lit": "yes",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "B",
+    "surface": "concrete",
+    "train": "yes",
+    "wheelchair": "no"
+  }
+}
+
+  ]
+}

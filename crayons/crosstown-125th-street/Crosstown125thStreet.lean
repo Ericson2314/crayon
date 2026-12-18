@@ -44,6 +44,8 @@ def crayon : Crayon := {
   output := "crosstown_125th_street.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 3.8   -- as Phase 2's
   origin := ⟨-73.9405729, 40.8056987⟩   -- the start

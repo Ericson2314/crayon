@@ -1,5 +1,6 @@
 import Lean.Data.Json
 import Crayon.Basic
+import Crayon.Spec
 /-! Fetching the data crayons are drawn from, over HTTP with `curl` (Lean has no HTTP client
 of its own):
 
@@ -68,6 +69,19 @@ where
     let dlat := margin / 111320.0; let dlon := margin / (111320.0 * Float.cos (radians lat))
     let lats := pts.toList.map (·.lat); let lons := pts.toList.map (·.lon)
     return (out, fmin lats 0.0 - dlat, fmin lons 0.0 - dlon, fmax lats 0.0 + dlat, fmax lons 0.0 + dlon)
+
+/-- `crayon <name> fetch-platforms`: the existing railway platforms within the crayon's
+`transferRadius` (or 200 m) of its stations, into its `osm_platforms.json`, for the transfer
+outlines -/
+def fetchPlatforms (c : Crayon) : IO Unit := do
+  let r := if c.transferRadius > 0.0 then c.transferRadius else 200.0
+  let arounds := c.stations.map fun s => s!"(around:{fixed r 0},{fixed s.near.lat 7},{fixed s.near.lon 7})"
+  let q := "[out:json][timeout:300];(" ++ String.join (arounds.map fun a =>
+      s!"way[\"railway\"=\"platform\"]{a};way[\"public_transport\"=\"platform\"][~\"^(train|subway|light_rail)$\"~\"yes\"]{a};") ++ ");out geom;"
+  let body ← overpass q
+  IO.FS.writeFile (c.path "osm_platforms.json") body
+  let count := ((Json.parse body).toOption.bind fun j => (j.getObjVal? "elements" >>= Json.getArr?).toOption).map (·.size)
+  IO.println s!"{c.path "osm_platforms.json"}: {count.getD 0} platforms"
 
 -- --- A Better Billion ---
 

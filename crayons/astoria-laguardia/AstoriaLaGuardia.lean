@@ -58,6 +58,8 @@ def crayon : Crayon := {
   output := "astoria_laguardia.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 7.80   -- Astoria Line tracks 1 and 2 at the tie, as mapped
   origin := ⟨-73.9113153, 40.7756906⟩   -- the start tie node

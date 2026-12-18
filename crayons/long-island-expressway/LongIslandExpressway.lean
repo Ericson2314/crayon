@@ -87,6 +87,8 @@ def crayon : Crayon := {
   output := "long_island_expressway.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 4.53   -- 63rd Street Line tracks 1 and 2 at the tie, as mapped
   origin := ⟨-73.9366383, 40.7509458⟩   -- the start tie node

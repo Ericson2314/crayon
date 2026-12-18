@@ -229,12 +229,21 @@
             name: c:
             let
               dir = ./crayons + "/${name}";
-              geojson = pkgs.runCommand "${name}-${c.output}" { } ''
-                mkdir -p crayons/${name}
-                cp ${dir}/fit.json ${dir}/osm_rail.json crayons/${name}/
-                ${crayon}/bin/crayon ${name} export
-                cp crayons/${name}/${c.output} $out
-              '';
+              platforms = dir + "/osm_platforms.json";
+              geojson = pkgs.runCommand "${name}-${c.output}" { } (
+                ''
+                  mkdir -p crayons/${name}
+                  cp ${dir}/fit.json ${dir}/osm_rail.json crayons/${name}/
+                ''
+                # the existing platforms its stations are grouped with, if it has them
+                + lib.optionalString (builtins.pathExists platforms) ''
+                  cp ${dir}/osm_platforms.json crayons/${name}/
+                ''
+                + ''
+                  ${crayon}/bin/crayon ${name} export
+                  cp crayons/${name}/${c.output} $out
+                ''
+              );
             in
             {
               ${name} = geojson;

@@ -1,0 +1,108 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T00:03:41Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 426480938,
+  "bounds": {
+    "minlat": 40.7695914,
+    "minlon": -73.9185736,
+    "maxlat": 40.7708695,
+    "maxlon": -73.9170611
+  },
+  "nodes": [
+    4257818133,
+    4257818121,
+    4257818119,
+    4257818123,
+    4257818125,
+    4257818127,
+    4257818131,
+    4257818133
+  ],
+  "geometry": [
+    { "lat": 40.7708695, "lon": -73.9171101 },
+    { "lat": 40.7696166, "lon": -73.9185736 },
+    { "lat": 40.7695914, "lon": -73.9185308 },
+    { "lat": 40.7696562, "lon": -73.9184466 },
+    { "lat": 40.7697615, "lon": -73.9183219 },
+    { "lat": 40.7699702, "lon": -73.9180771 },
+    { "lat": 40.7708364, "lon": -73.9170611 },
+    { "lat": 40.7708695, "lon": -73.9171101 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Astoria",
+    "gtfs:stop_id": "R03N",
+    "layer": "2",
+    "level": "2",
+    "name": "Astoria Boulevard",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 426480939,
+  "bounds": {
+    "minlat": 40.7696333,
+    "minlon": -73.9186433,
+    "maxlat": 40.7709227,
+    "maxlon": -73.9171344
+  },
+  "nodes": [
+    4257818124,
+    4257818122,
+    4257818134,
+    4257818135,
+    4257818130,
+    4257818129,
+    4257818128,
+    4257818126,
+    4257818124
+  ],
+  "geometry": [
+    { "lat": 40.7696647, "lon": -73.9186433 },
+    { "lat": 40.7696333, "lon": -73.9185992 },
+    { "lat": 40.7708903, "lon": -73.9171344 },
+    { "lat": 40.7709227, "lon": -73.9171826 },
+    { "lat": 40.7708085, "lon": -73.9173158 },
+    { "lat": 40.7701454, "lon": -73.9180946 },
+    { "lat": 40.7700046, "lon": -73.9182616 },
+    { "lat": 40.7698110, "lon": -73.9184858 },
+    { "lat": 40.7696647, "lon": -73.9186433 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Manhattan",
+    "gtfs:stop_id": "R03S",
+    "layer": "2",
+    "level": "2",
+    "name": "Astoria Boulevard",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

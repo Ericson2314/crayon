@@ -50,6 +50,8 @@ def crayon : Crayon := {
   output := "flushing_extension.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 12.71   -- tail tracks 1 and 2 at the tie, as mapped
   origin := ⟨-73.8290629, 40.759782⟩   -- the start tie node

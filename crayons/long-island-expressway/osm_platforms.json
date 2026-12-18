@@ -1,0 +1,212 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T23:55:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 426103092,
+  "bounds": {
+    "minlat": 40.7430727,
+    "minlon": -73.9195053,
+    "maxlat": 40.7433313,
+    "maxlon": -73.9173646
+  },
+  "nodes": [
+    4254157088,
+    4254161589,
+    4254157086,
+    4254157087,
+    4636542657,
+    4254157081,
+    4254157080,
+    4254157088
+  ],
+  "geometry": [
+    { "lat": 40.7433150, "lon": -73.9195053 },
+    { "lat": 40.7433313, "lon": -73.9195030 },
+    { "lat": 40.7432820, "lon": -73.9190785 },
+    { "lat": 40.7432957, "lon": -73.9190758 },
+    { "lat": 40.7432497, "lon": -73.9186812 },
+    { "lat": 40.7430961, "lon": -73.9173646 },
+    { "lat": 40.7430727, "lon": -73.9173686 },
+    { "lat": 40.7433150, "lon": -73.9195053 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Manhattan",
+    "layer": "2",
+    "level": "2",
+    "name": "46th Street-Bliss Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "source:geometry": "bing",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 426103093,
+  "bounds": {
+    "minlat": 40.7429431,
+    "minlon": -73.9195264,
+    "maxlat": 40.7432157,
+    "maxlon": -73.9173854
+  },
+  "nodes": [
+    4254157085,
+    4254157084,
+    4254157083,
+    4254157082,
+    4636542656,
+    4636542658,
+    4254157078,
+    4254157079,
+    4254157085
+  ],
+  "geometry": [
+    { "lat": 40.7432157, "lon": -73.9195234 },
+    { "lat": 40.7431999, "lon": -73.9195264 },
+    { "lat": 40.7431514, "lon": -73.9191023 },
+    { "lat": 40.7431392, "lon": -73.9191037 },
+    { "lat": 40.7431008, "lon": -73.9187689 },
+    { "lat": 40.7430941, "lon": -73.9187108 },
+    { "lat": 40.7429431, "lon": -73.9173914 },
+    { "lat": 40.7429683, "lon": -73.9173854 },
+    { "lat": 40.7432157, "lon": -73.9195234 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Flushing",
+    "layer": "2",
+    "level": "2",
+    "name": "46th Street-Bliss Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "source:geometry": "bing",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 906948412,
+  "bounds": {
+    "minlat": 40.7330045,
+    "minlon": -73.8707893,
+    "maxlat": 40.7337146,
+    "maxlon": -73.8687551
+  },
+  "nodes": [
+    8421715696,
+    8421715697,
+    8421715701,
+    8421715692,
+    8421715707,
+    8421715708,
+    8421715691,
+    8421715700,
+    8421715696
+  ],
+  "geometry": [
+    { "lat": 40.7337146, "lon": -73.8707729 },
+    { "lat": 40.7336838, "lon": -73.8707893 },
+    { "lat": 40.7334485, "lon": -73.8699939 },
+    { "lat": 40.7331990, "lon": -73.8692590 },
+    { "lat": 40.7330045, "lon": -73.8687752 },
+    { "lat": 40.7330344, "lon": -73.8687551 },
+    { "lat": 40.7332288, "lon": -73.8692396 },
+    { "lat": 40.7334788, "lon": -73.8699768 },
+    { "lat": 40.7337146, "lon": -73.8707729 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "departures_board": "realtime",
+    "gtfs:stop_id": "G11S",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Woodhaven Boulevard (M,R)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906948413,
+  "bounds": {
+    "minlat": 40.7328615,
+    "minlon": -73.8708715,
+    "maxlat": 40.7335635,
+    "maxlon": -73.8688589
+  },
+  "nodes": [
+    8421715695,
+    8421715694,
+    8421715702,
+    8421715689,
+    8421715705,
+    8421715706,
+    8421715690,
+    8421715703,
+    8421715695
+  ],
+  "geometry": [
+    { "lat": 40.7335635, "lon": -73.8708559 },
+    { "lat": 40.7335324, "lon": -73.8708715 },
+    { "lat": 40.7332989, "lon": -73.8700812 },
+    { "lat": 40.7330532, "lon": -73.8693568 },
+    { "lat": 40.7328615, "lon": -73.8688812 },
+    { "lat": 40.7328903, "lon": -73.8688589 },
+    { "lat": 40.7330818, "lon": -73.8693352 },
+    { "lat": 40.7333292, "lon": -73.8700634 },
+    { "lat": 40.7335635, "lon": -73.8708559 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "departures_board": "realtime",
+    "gtfs:stop_id": "G11N",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Woodhaven Boulevard (M,R)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

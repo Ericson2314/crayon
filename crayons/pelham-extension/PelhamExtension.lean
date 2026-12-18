@@ -55,6 +55,8 @@ def crayon : Crayon := {
   output := "pelham_extension.geojson"
   alignments := [("line", line)]
   main := "line"
+  kind := .subway
+  transferRadius := 200   -- grouped with the existing stations whose platforms come this near
   stations
   trackSpacing := 7.9   -- tail tracks 2 and 3 at the tie, as mapped
   origin := ⟨-73.8287369, 40.8522255⟩   -- the start tie node
