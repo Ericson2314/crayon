@@ -56,6 +56,12 @@ def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat :=
   [46109424, 1029412514, 1021569499, 1021569500, 46481749, 1029412515,
    800136742, 800136743, 1453783716, 1453783717, 572230545]
 
+/-- 10C's buffer stop (OSM node 5492236477), on the tie node at its west end: the track runs
+on now. The map draws it twice, as a point of interest and as a signal. -/
+def bufferStop : List (String × List TileId) := [
+  ("points_of_interest", [.str "node-5492236477"]),
+  ("railway_signals", [.num 5492236477])]
+
 def crayon : Crayon := {
   dir := "crayons/empire-connection"
   output := "empire_connection.geojson"
@@ -66,6 +72,7 @@ def crayon : Crayon := {
   view := "15.5/40.7545/-73.9965"
   level := .tunnel
   replaced
+  removesAlso := bufferStop
 }
 
 end EmpireConnection
