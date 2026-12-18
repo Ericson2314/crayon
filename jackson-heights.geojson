@@ -7,8 +7,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "lirr-main",
@@ -4229,8 +4229,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "lirr-main",
@@ -8451,8 +8451,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "lirr-main",
@@ -12613,8 +12613,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "lirr-main",
@@ -16779,8 +16779,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "lirr-pw",
@@ -20141,8 +20141,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "lirr-pw",
@@ -23499,8 +23499,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "kept",
       "track": "kept-1",
@@ -23524,8 +23524,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "kept",
       "track": "kept-2",
@@ -23549,8 +23549,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "kept",
       "track": "kept-3",
@@ -23574,8 +23574,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "kept",
       "track": "kept-4",
@@ -23599,8 +23599,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "kept",
       "track": "kept-5",
@@ -23624,8 +23624,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "kept",
       "track": "kept-6",
@@ -23649,8 +23649,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "track": "extra-1",
@@ -24482,8 +24482,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "track": "extra-2",

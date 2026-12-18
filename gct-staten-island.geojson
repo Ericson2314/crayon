@@ -7,8 +7,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -14662,8 +14662,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,

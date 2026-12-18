@@ -6,9 +6,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -3633,9 +3632,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -13267,7 +13265,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "188th Street–Hollis",
       "label": "188th Street–Hollis",
@@ -13475,7 +13473,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Francis Lewis Boulevard–Holliswood",
       "label": "Francis Lewis Boulevard–Holliswood",
@@ -13683,7 +13681,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "214th Street",
       "label": "214th Street",
@@ -13891,7 +13889,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Springfield Boulevard–Queens Village",
       "label": "Springfield Boulevard–Queens Village",
@@ -14106,7 +14104,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "188th Street–Hollis",
       "label": "188th Street–Hollis",
@@ -14126,7 +14124,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Francis Lewis Boulevard–Holliswood",
       "label": "Francis Lewis Boulevard–Holliswood",
@@ -14146,7 +14144,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "214th Street",
       "label": "214th Street",
@@ -14166,7 +14164,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Springfield Boulevard–Queens Village",
       "label": "Springfield Boulevard–Queens Village",

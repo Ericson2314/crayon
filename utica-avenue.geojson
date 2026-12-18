@@ -6,9 +6,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -7045,9 +7044,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -26083,7 +26081,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Empire Boulevard",
       "label": "Empire Boulevard",
@@ -27003,7 +27001,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Clarkson Avenue",
       "label": "Clarkson Avenue",
@@ -27203,7 +27201,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Church Avenue",
       "label": "Church Avenue",
@@ -27403,7 +27401,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Clarendon Road",
       "label": "Clarendon Road",
@@ -27603,7 +27601,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Kings Highway–Utica Avenue",
       "label": "Kings Highway–Utica Avenue",
@@ -27803,7 +27801,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Flatlands Avenue",
       "label": "Flatlands Avenue",
@@ -28011,7 +28009,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Avenue N",
       "label": "Avenue N",
@@ -28219,7 +28217,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Kings Plaza–Avenue U",
       "label": "Kings Plaza–Avenue U",
@@ -28442,7 +28440,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Empire Boulevard",
       "label": "Empire Boulevard",
@@ -28462,7 +28460,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Clarkson Avenue",
       "label": "Clarkson Avenue",
@@ -28482,7 +28480,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Church Avenue",
       "label": "Church Avenue",
@@ -28502,7 +28500,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Clarendon Road",
       "label": "Clarendon Road",
@@ -28522,7 +28520,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Kings Highway–Utica Avenue",
       "label": "Kings Highway–Utica Avenue",
@@ -28542,7 +28540,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Flatlands Avenue",
       "label": "Flatlands Avenue",
@@ -28562,7 +28560,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Avenue N",
       "label": "Avenue N",
@@ -28582,7 +28580,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Kings Plaza–Avenue U",
       "label": "Kings Plaza–Avenue U",

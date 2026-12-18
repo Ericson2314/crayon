@@ -7,8 +7,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "flyover",
@@ -305,8 +305,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -1228,8 +1228,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "flyover",

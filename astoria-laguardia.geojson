@@ -6,9 +6,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -4885,9 +4884,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -13524,7 +13522,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "19th Avenue–Steinway Street",
       "label": "19th Avenue–Steinway Street",
@@ -13724,7 +13722,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Hazen Street",
       "label": "Hazen Street",
@@ -13924,7 +13922,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "LGA Terminal A",
       "label": "LGA Terminal A",
@@ -14124,7 +14122,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Terminal B",
       "label": "Terminal B",
@@ -14332,7 +14330,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Terminal C",
       "label": "Terminal C",
@@ -14531,7 +14529,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "19th Avenue–Steinway Street",
       "label": "19th Avenue–Steinway Street",
@@ -14551,7 +14549,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Hazen Street",
       "label": "Hazen Street",
@@ -14571,7 +14569,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "LGA Terminal A",
       "label": "LGA Terminal A",
@@ -14591,7 +14589,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Terminal B",
       "label": "Terminal B",
@@ -14611,7 +14609,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Terminal C",
       "label": "Terminal C",

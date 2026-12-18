@@ -6,9 +6,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -2281,9 +2280,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -7183,7 +7181,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Erskine Place",
       "label": "Erskine Place",
@@ -7391,7 +7389,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Bartow Avenue",
       "label": "Bartow Avenue",
@@ -7606,7 +7604,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Erskine Place",
       "label": "Erskine Place",
@@ -7626,7 +7624,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Bartow Avenue",
       "label": "Bartow Avenue",

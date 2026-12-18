@@ -6,9 +6,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "alignment": "line",
@@ -240,9 +239,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -1595,9 +1593,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "alignment": "line",
@@ -1973,9 +1970,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -2296,9 +2292,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "alignment": "line",
@@ -3646,9 +3641,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -3901,9 +3895,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "alignment": "line",
@@ -4135,9 +4128,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -6694,9 +6686,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "alignment": "line",
@@ -6928,9 +6919,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -8283,9 +8273,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "alignment": "line",
@@ -8661,9 +8650,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -8984,9 +8972,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "alignment": "line",
@@ -10334,9 +10321,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "bridge": true,
@@ -10589,9 +10575,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "alignment": "line",
@@ -10823,9 +10808,8 @@
     {
      "type": "Feature",
      "properties": {
-      "feature": "rail",
+      "feature": "subway",
       "state": "present",
-      "usage": "main",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -21809,7 +21793,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Liberty Avenue–Rockaway Boulevard",
       "label": "Liberty Avenue–Rockaway Boulevard",
@@ -22021,7 +22005,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Atlantic Avenue–Woodhaven",
       "label": "Atlantic Avenue–Woodhaven",
@@ -22229,7 +22213,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Jamaica Avenue–104th Street",
       "label": "Jamaica Avenue–104th Street",
@@ -22429,7 +22413,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Metropolitan Avenue–Parkside",
       "label": "Metropolitan Avenue–Parkside",
@@ -22636,7 +22620,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Liberty Avenue–Rockaway Boulevard",
       "label": "Liberty Avenue–Rockaway Boulevard",
@@ -22656,7 +22640,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Atlantic Avenue–Woodhaven",
       "label": "Atlantic Avenue–Woodhaven",
@@ -22676,7 +22660,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Jamaica Avenue–104th Street",
       "label": "Jamaica Avenue–104th Street",
@@ -22696,7 +22680,7 @@
      "type": "Feature",
      "properties": {
       "feature": "station",
-      "station": "train",
+      "station": "subway",
       "state": "present",
       "name": "Metropolitan Avenue–Parkside",
       "label": "Metropolitan Avenue–Parkside",
@@ -22850,168 +22834,268 @@
          40.67996321
         ],
         [
-         -73.84251024,
-         40.67996453
+         -73.84251287,
+         40.67996401
         ],
         [
-         -73.84241052,
-         40.67998479
+         -73.83857547,
+         40.68072751
         ],
         [
-         -73.84239081,
-         40.6799895
+         -73.83857284,
+         40.68072803
         ],
         [
-         -73.84237172,
-         40.6799955
+         -73.83847312,
+         40.68074829
         ],
         [
-         -73.84227816,
-         40.68002859
+         -73.83847138,
+         40.68074865
         ],
         [
-         -73.8422758,
-         40.68002944
+         -73.83828898,
+         40.68078685
         ],
         [
-         -73.83994003,
-         40.68087936
+         -73.83828346,
+         40.68078806
         ],
         [
-         -73.83991138,
-         40.68089172
+         -73.83811516,
+         40.68082666
         ],
         [
-         -73.83983398,
-         40.68093073
+         -73.83810234,
+         40.68082991
         ],
         [
-         -73.83980473,
-         40.68094813
+         -73.83783674,
+         40.68090361
         ],
         [
-         -73.83973633,
-         40.68099585
+         -73.83782909,
+         40.68090585
         ],
         [
-         -73.83971103,
-         40.68101651
+         -73.83757099,
+         40.68098525
         ],
         [
-         -73.83965332,
-         40.68107175
+         -73.83757021,
+         40.68098549
         ],
         [
-         -73.83963259,
-         40.68109515
+         -73.83733951,
+         40.68105719
         ],
         [
-         -73.83958698,
-         40.68115656
+         -73.83732922,
+         40.6810606
         ],
         [
-         -73.83957134,
-         40.68118214
+         -73.83723566,
+         40.68109369
         ],
         [
-         -73.83953896,
-         40.6812482
+         -73.83723238,
+         40.68109487
         ],
         [
-         -73.83952878,
-         40.68127532
+         -73.83693528,
+         40.68120417
         ],
         [
-         -73.83951043,
-         40.68134441
+         -73.83692327,
+         40.68120892
         ],
         [
-         -73.83950597,
-         40.6813724
+         -73.83663227,
+         40.68133202
         ],
         [
-         -73.83950209,
-         40.68144282
+         -73.83662876,
+         40.68133353
         ],
         [
-         -73.83950346,
-         40.68147099
+         -73.83646586,
+         40.68140523
         ],
         [
-         -73.83951416,
-         40.681541
+         -73.83646145,
+         40.68140722
         ],
         [
-         -73.83952133,
-         40.68156867
+         -73.83631525,
+         40.68147482
         ],
         [
-         -73.83954633,
-         40.68163655
+         -73.83630706,
+         40.68147879
         ],
         [
-         -73.83955204,
-         40.68164997
+         -73.83608916,
+         40.68158909
         ],
         [
-         -73.84028471,
-         40.6831675
+         -73.8360848,
+         40.68159135
         ],
         [
-         -73.84029265,
-         40.68318197
+         -73.83600023,
+         40.68163626
         ],
         [
-         -73.84033646,
-         40.68325286
+         -73.83598383,
+         40.6816458
         ],
         [
-         -73.84035718,
-         40.68327995
+         -73.8359686,
+         40.68165639
         ],
         [
-         -73.84041655,
-         40.683344
+         -73.8358956,
+         40.68171175
         ],
         [
-         -73.84044316,
-         40.68336795
+         -73.83586905,
+         40.68173574
         ],
         [
-         -73.8405163,
-         40.68342321
+         -73.83580984,
+         40.68179987
         ],
         [
-         -73.84053156,
-         40.68343377
+         -73.83578919,
+         40.68182699
         ],
         [
-         -73.84054798,
-         40.68344329
+         -73.83574556,
+         40.68189795
         ],
         [
-         -73.84063266,
-         40.68348807
+         -73.83573766,
+         40.68191243
         ],
         [
-         -73.84066846,
-         40.68350368
+         -73.83573144,
+         40.68192738
         ],
         [
-         -73.84076211,
-         40.68353663
+         -73.83570472,
+         40.682003
         ],
         [
-         -73.84078122,
-         40.6835426
+         -73.83569755,
+         40.68203385
         ],
         [
-         -73.84080094,
-         40.68354729
+         -73.83568855,
+         40.68211184
         ],
         [
-         -73.84090071,
-         40.6835674
+         -73.83568765,
+         40.6821275
+        ],
+        [
+         -73.83568855,
+         40.68214316
+        ],
+        [
+         -73.83569755,
+         40.68222115
+        ],
+        [
+         -73.83570472,
+         40.682252
+        ],
+        [
+         -73.83573144,
+         40.68232762
+        ],
+        [
+         -73.83573766,
+         40.68234257
+        ],
+        [
+         -73.83574556,
+         40.68235705
+        ],
+        [
+         -73.83578919,
+         40.68242801
+        ],
+        [
+         -73.83579611,
+         40.68243837
+        ],
+        [
+         -73.83587951,
+         40.68255387
+        ],
+        [
+         -73.83589324,
+         40.68257063
+        ],
+        [
+         -73.83595245,
+         40.68263476
+        ],
+        [
+         -73.83596754,
+         40.68264942
+        ],
+        [
+         -73.83599304,
+         40.68267172
+        ],
+        [
+         -73.8360045,
+         40.68268105
+        ],
+        [
+         -73.8360775,
+         40.68273641
+        ],
+        [
+         -73.83609273,
+         40.682747
+        ],
+        [
+         -73.83610913,
+         40.68275654
+        ],
+        [
+         -73.8361937,
+         40.68280145
+        ],
+        [
+         -73.83622946,
+         40.68281711
+        ],
+        [
+         -73.83632302,
+         40.6828502
+        ],
+        [
+         -73.83634211,
+         40.6828562
+        ],
+        [
+         -73.83636182,
+         40.68286091
+        ],
+        [
+         -73.83646154,
+         40.68288117
+        ],
+        [
+         -73.83647554,
+         40.68288367
+        ],
+        [
+         -73.84091427,
+         40.68356982
         ],
         [
          -73.84094139,
@@ -23360,8 +23444,16 @@
          40.69512903
         ],
         [
+         -73.84247177,
+         40.69525263
+        ],
+        [
+         -73.84247177,
+         40.69525269
+        ],
+        [
          -73.84247217,
-         40.69527453
+         40.69527459
         ],
         [
          -73.84247305,
@@ -23452,12 +23544,20 @@
          40.69590023
         ],
         [
-         -73.84330449,
-         40.6959009
+         -73.84330403,
+         40.69590091
         ],
         [
-         -73.84533139,
-         40.6958802
+         -73.84508823,
+         40.69588531
+        ],
+        [
+         -73.84509206,
+         40.69588525
+        ],
+        [
+         -73.84533476,
+         40.69588015
         ],
         [
          -73.84534885,

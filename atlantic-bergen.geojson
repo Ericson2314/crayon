@@ -7,8 +7,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -8622,8 +8622,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "link",
@@ -10764,8 +10764,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -19379,8 +19379,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "alignment": "link",
@@ -21521,8 +21521,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "kept",
       "track": "kept-1",
@@ -21558,8 +21558,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "kept",
       "track": "kept-2",
@@ -21591,8 +21591,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -23097,8 +23097,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
@@ -23131,8 +23131,8 @@
      "type": "Feature",
      "properties": {
       "feature": "rail",
-      "state": "present",
       "usage": "main",
+      "state": "present",
       "highspeed": false,
       "crayon": "track",
       "tunnel": true,
