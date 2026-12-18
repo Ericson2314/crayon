@@ -409,10 +409,12 @@ def _root_.Crayon.Kind.track : Kind → List (String × J)
   | .rail => [("feature", .str "rail"), ("usage", .str "main")]
   | .subway => [("feature", .str "subway")]
   | .lightRail => [("feature", .str "light_rail"), ("usage", .str "main")]
+  | .tram => [("feature", .str "tram")]
 def _root_.Crayon.Kind.station : Kind → String
   | .rail => "train"
   | .subway => "subway"
   | .lightRail => "light_rail"
+  | .tram => "tram"
 
 /-- the properties the `railway_line_high` style keys on, for a new track. Drawn as built: the
 style's "proposed" is a dotted line. -/

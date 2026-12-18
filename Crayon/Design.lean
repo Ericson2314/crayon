@@ -16,8 +16,8 @@ inductive Level | tunnel | surface | bridge
 deriving Repr, Inhabited, DecidableEq
 
 /-- what kind of railway a line is, which is how the map styles its tracks and stations:
-main-line rail (the default), a subway, or light rail -/
-inductive Kind | rail | subway | lightRail
+main-line rail (the default), a subway, light rail, or a tram (streetcar) -/
+inductive Kind | rail | subway | lightRail | tram
 deriving Repr, Inhabited, DecidableEq
 
 /-- a design number that the fit solves, or one that is chosen -/
