@@ -178,6 +178,11 @@
           view = "12/40.89/-74.05";
           groups = [ "assume-normal-costs" ];
         };
+        bergenline = {
+          output = "bergenline.geojson";
+          view = "12.4/40.78/-74.02";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

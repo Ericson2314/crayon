@@ -172,3 +172,5 @@ In `assume-normal-costs` only:
 - `gwb-route-4` – the C on from 168th Street up the 174th Street yard tracks, across the
   George Washington Bridge and elevated up Route 4 (Fort Lee, Englewood, Teaneck, Paramus,
   Saddle Brook, Elmwood Park) and Broadway to Paterson station.
+- `bergenline` – a subway from Fort Lee under Anderson and Bergenline Avenues and Summit
+  Avenue through Union City and Journal Square to Liberty State Park.
