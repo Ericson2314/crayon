@@ -6,9 +6,10 @@ of its own):
 
 - `crayon fetch-osm <out.json> <south> <west> <north> <east>`, or `crayon fetch-osm
   <out.json> --around <guide.json> [margin metres, default 400]`: a crayon's OSM extract from
-  Overpass, the railway ways in a bounding box (rail, light rail, subway, and disused and
-  abandoned track, for the snapshots of what an overlay removes) as the raw Overpass JSON
-  (`out geom`); `--around` takes a guide line's bounding box grown by the margin.
+  Overpass, the railway ways in a bounding box (rail, light rail, subway; disused and
+  abandoned track; and lines under construction or proposed: the snapshots of what an overlay
+  removes) as the raw Overpass JSON (`out geom`); `--around` takes a guide line's bounding box
+  grown by the margin.
 - `crayon abb fetch <dir>`: A Better Billion (NYU Marron Institute's Transit Costs Project,
   transitcosts.com/a-better-billion.html), its lines and stations, from the ArcGIS layers
   behind the report's story map, as GeoJSON (WGS84) in `<dir>`.
@@ -56,7 +57,7 @@ def fetchOsm (args : List String) : IO Unit := do
         | some v => pure v | none => throw (IO.userError s!"not a number: {x}")
       pure (out, ← f s, ← f w, ← f n, ← f e)
     | _ => throw (IO.userError "usage: crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]")
-  let q := s!"[out:json][timeout:300];way[\"railway\"~\"^(rail|light_rail|subway|disused|abandoned)$\"]({fixed s 5},{fixed w 5},{fixed n 5},{fixed e 5});out geom;"
+  let q := s!"[out:json][timeout:300];way[\"railway\"~\"^(rail|light_rail|subway|disused|abandoned|construction|proposed)$\"]({fixed s 5},{fixed w 5},{fixed n 5},{fixed e 5});out geom;"
   let body ← overpass q
   IO.FS.writeFile out body
   let count := ((Json.parse body).toOption.bind fun j => (j.getObjVal? "elements" >>= Json.getArr?).toOption).map (·.size)

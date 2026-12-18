@@ -26,9 +26,9 @@ Roseville grade separations.
   curve `.fit`. Keep stops on straights, about 125 m clear of a curve either side for a 250 m
   platform.
 - OSM data: `osm_rail.json` is an Overpass `out geom` export of `way["railway"~"^(rail|
-  light_rail|subway)$"]` over a bbox (`crayon fetch-osm`, which adds disused and abandoned
-  track). Overpass needs a user agent (`-A crayon-tool/1`) and retries on 429. Tracks are
-  identified by `railway:track_ref`.
+  light_rail|subway)$"]` over a bbox (`crayon fetch-osm`, which adds disused, abandoned,
+  construction and proposed lines). Overpass needs a user agent (`-A crayon-tool/1`) and
+  retries on 429. Tracks are identified by `railway:track_ref`.
 - Level changes (`levels`) mark tunnel / surface / bridge; the map's bridge style needs
   `way_length` on the feature, which export adds.
 - New crayons are registered in `lakefile.toml`, `Main.lean`, `flake.nix` and the README.
