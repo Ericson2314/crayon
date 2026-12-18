@@ -114,7 +114,7 @@ Cloudflare tunnel, so these links will stop working (replace the host for anothe
 Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023: four new trunk
 lines, the IBX, about two dozen subway extensions in the city and New Jersey, regional
 through-running tunnels and 278 km of streetcars) is the `assume-normal-costs` overlay. A crayon
-can be in several groups (`groups` in `flake.nix`), so the lines his plan shares with the others
+can be in several groups (`groups` in `flake.nix`), so the lines their plan shares with the others
 (Second Avenue Phase 2 and the 125th Street crosstown, QueensLink, Hillside Avenue, the IBX, the
 regional through-running crayons) are drawn once.
 
@@ -122,6 +122,9 @@ regional through-running crayons) are drawn once.
   trunk's New York part: from Port Imperial under the Hudson, under 50th Street, the East
   River and 44th Drive to Queens Plaza, then along Northern Boulevard (elevated past Citi Field
   and over Flushing Creek) to the LIRR's Broadway station.
+- `seven-whitestone` – (in `assume-normal-costs`) the 7 on from its tail tracks east of
+  Flushing–Main Street, north under Flushing and through the old Flushing Airport in a trench,
+  then east under 14th Avenue to Whitestone at 154th Street.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

@@ -163,6 +163,11 @@
           view = "12.4/40.760/-73.905";
           groups = [ "assume-normal-costs" ];
         };
+        seven-whitestone = {
+          output = "seven_whitestone.geojson";
+          view = "14/40.775/-73.828";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
