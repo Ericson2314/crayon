@@ -158,6 +158,11 @@
           groups = [ "a-better-billion" ];
           phase = 3;
         };
+        northern-boulevard-50th = {
+          output = "northern_boulevard_50th.geojson";
+          view = "12.4/40.760/-73.905";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

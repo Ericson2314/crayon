@@ -118,6 +118,11 @@ can be in several groups (`groups` in `flake.nix`), so the lines his plan shares
 (Second Avenue Phase 2 and the 125th Street crosstown, QueensLink, Hillside Avenue, the IBX, the
 regional through-running crayons) are drawn once.
 
+- `northern-boulevard-50th` – (in `assume-normal-costs`) the Northern Boulevard–50th Street
+  trunk's New York part: from Port Imperial under the Hudson, under 50th Street, the East
+  River and 44th Drive to Queens Plaza, then along Northern Boulevard (elevated past Citi Field
+  and over Flushing Creek) to the LIRR's Broadway station.
+
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
   abandoned Rockaway Beach Branch (Metropolitan Avenue, Jamaica Avenue, Atlantic Avenue,
