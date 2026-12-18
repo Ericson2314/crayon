@@ -556,12 +556,71 @@ def endedBufferStops (ctx : Ctx) (as : Alignments) (t : Traced) (replaced : List
   ((nodes.filter fun nd => nd.tags.contains ("railway", "buffer_stop") && gone nd).map (·.id)).eraseDups.flatMap fun id =>
     [("points_of_interest", .str s!"node-{id}"), ("railway_signals", .num id)]
 
+-- --- track speeds ---
+
+/-- the top speed of a kind of line, km/h, on straight track -/
+def _root_.Crayon.Kind.topSpeed : Kind → Float
+  | .rail => 160.0
+  | .subway => 90.0
+  | .lightRail => 90.0
+  | .tram => 70.0
+
+/-- the speed a curve of radius `R` metres allows, km/h: v = √(R (E + I) / 11.8) with cant E
+150 mm and cant deficiency I 100 mm, the usual rule for standard gauge -/
+def curveSpeed (R : Float) : Float := Float.sqrt (R * 250.0 / 11.8)
+
+/-- the radius of the circle through three points (infinite if they are in line) -/
+def circumradius (a b c : XY) : Float :=
+  let ab := dist a b; let bc := dist b c; let ca := dist c a
+  let cross := Float.abs ((b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x))
+  if cross < 1e-9 then 1e9 else ab * bc * ca / (2.0 * cross)
+
+/-- a track's speed at each of its points, km/h, rounded down to 5: its kind's top speed, or
+the curve speed at that point (from the circle through the points 20 m either side) -/
+def pointSpeeds (top : Float) (line : Line) : Array Float :=
+  let k := 10   -- points either side: 20 m at the traced 2 m step
+  (List.range line.size).toArray.map fun i =>
+    let lo := if i >= k then i - k else 0
+    let hi := min (line.size - 1) (i + k)
+    let v := if lo == i || hi == i then top else min top (curveSpeed (circumradius line[lo]! line[i]! line[hi]!))
+    Float.floor (v / 5.0) * 5.0
+
+/-- a piece of track split where its speed changes: each run of one speed, runs under 40 m
+merged into the slower neighbour, so the map's speed colours don't flicker -/
+def speedPieces (top : Float) (line : Line) : List (Line × Float) := Id.run do
+  if line.size < 2 then return [(line, top)]
+  let v := pointSpeeds top line
+  -- runs of equal speed: (start index, end index, speed)
+  let mut runs : Array (Nat × Nat × Float) := #[]
+  for i in [0:line.size] do
+    match runs.back? with
+    | some (s, _, sp) => if sp == v[i]! then runs := runs.pop.push (s, i, sp) else runs := runs.push (i - 1, i, v[i]!)
+    | none => runs := runs.push (0, 0, v[i]!)
+  -- merge the short runs into the slower of their neighbours, until none is short
+  let len (r : Nat × Nat × Float) : Float := lineLength (line.extract r.1 (r.2.1 + 1))
+  let mut changed := true
+  while changed && runs.size > 1 do
+    changed := false
+    for j in [0:runs.size] do
+      let r := runs[j]!
+      if len r < 40.0 then
+        let into := if j == 0 then 1 else if j + 1 == runs.size then j - 1
+          else if runs[j - 1]!.2.2 <= runs[j + 1]!.2.2 then j - 1 else j + 1
+        let o := runs[into]!
+        let merged := (min r.1 o.1, max r.2.1 o.2.1, min r.2.2 o.2.2)
+        runs := (runs.set! into merged).eraseIdx! j
+        changed := true
+        break
+  return runs.toList.map fun (s, e, sp) => (line.extract s (e + 1), sp)
+
 def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
-    acc ++ (levelPieces ctx as t name line).map fun (piece, level) =>
+    acc ++ (levelPieces ctx as t name line).flatMap fun (piece, level) =>
+      (speedPieces (kindOf ctx as name).topSpeed piece).map fun (sp, speed) =>
       -- the style's bridge layers cull short ways by `way_length` at low zoom, so every piece says how long it is
-      feature "railway_line_high" (proposedTrack (kindOf ctx as name) level ++ [("alignment", .str name), ("track", J.nat n), ("way_length", J.float (lineLength piece) 1)])
-        (lineString ((thin piece).map (coord ctx.fr)))) []) []
+      feature "railway_line_high" (proposedTrack (kindOf ctx as name) level ++ [("alignment", .str name), ("track", J.nat n),
+          ("maxspeed", J.float speed 0), ("way_length", J.float (lineLength sp) 1)])
+        (lineString ((thin sp).map (coord ctx.fr)))) []) []
 
 /-- a tie way that is removed whole (it runs on into the replaced stretch) has its kept part
 redrawn: from the track's end point along the way away from the alignment -/
