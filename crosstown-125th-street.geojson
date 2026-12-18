@@ -4112,6 +4112,119 @@
      }
     }
    ]
+  },
+  "removed": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "id": 814296536,
+     "properties": {
+      "alt_name": "Q West",
+      "check_date": "2026-04-30",
+      "fixme": "routing approximate, subject to change",
+      "gauge": "1435",
+      "layer": "-5",
+      "level": "-5",
+      "name": "125th Street Subway",
+      "proposed": "subway",
+      "proposed:electrified": "rail",
+      "proposed:frequency": "0",
+      "proposed:railway": "subway",
+      "proposed:voltage": "625",
+      "railway": "proposed",
+      "short_name": "125 St Subway",
+      "tunnel": "yes"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.956814,
+        40.8225281
+       ],
+       [
+        -73.960167,
+        40.8181415
+       ],
+       [
+        -73.9602036,
+        40.8180341
+       ],
+       [
+        -73.9601764,
+        40.8178963
+       ],
+       [
+        -73.9601273,
+        40.8177929
+       ],
+       [
+        -73.954709,
+        40.8117514
+       ],
+       [
+        -73.9466291,
+        40.8082824
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "id": 817371313,
+     "properties": {
+      "alt_name": "Q West",
+      "check_date": "2026-04-30",
+      "fixme": "routing approximate, subject to change",
+      "gauge": "1435",
+      "layer": "-5",
+      "level": "-5",
+      "name": "125th Street Subway",
+      "proposed": "subway",
+      "proposed:electrified": "rail",
+      "proposed:frequency": "0",
+      "proposed:railway": "subway",
+      "proposed:voltage": "625",
+      "railway": "proposed",
+      "short_name": "125 St Subway",
+      "tunnel": "yes"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.9569183,
+        40.8225758
+       ],
+       [
+        -73.9602645,
+        40.8181731
+       ],
+       [
+        -73.9603073,
+        40.8180399
+       ],
+       [
+        -73.9602996,
+        40.8178983
+       ],
+       [
+        -73.9602328,
+        40.8177553
+       ],
+       [
+        -73.9547833,
+        40.8116881
+       ],
+       [
+        -73.9466584,
+        40.808238
+       ]
+      ]
+     }
+    }
+   ]
   }
  },
  "points_of_interest": {
