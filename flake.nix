@@ -308,6 +308,11 @@
           view = "15/40.7062/-73.9968";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-14th-street = {
+          output = "streetcar_14th_street.geojson";
+          view = "14/40.731/-73.990";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

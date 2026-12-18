@@ -200,6 +200,8 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
   - `streetcar-brooklyn-bridge` – the elevated trunk over the Brooklyn Bridge, from a terminal
     on the Manhattan ramp by Park Row to the foot of the Brooklyn ramps, where the Brooklyn
     branches part.
+  - `streetcar-14th-street` – from Tenth Avenue along 14th Street and down Avenue D to a
+    terminal loop by Columbia Street, Delancey Street and Baruch Drive on the Lower East Side.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
