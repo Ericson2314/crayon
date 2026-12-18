@@ -1,0 +1,219 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:19:12Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 426480941,
+  "bounds": {
+    "minlat": 40.7744086,
+    "minlon": -73.9128152,
+    "maxlat": 40.7756431,
+    "maxlon": -73.9113035
+  },
+  "nodes": [
+    4257818060,
+    4257818059,
+    4257818145,
+    4257818058,
+    4257818060
+  ],
+  "geometry": [
+    { "lat": 40.7756431, "lon": -73.9113492 },
+    { "lat": 40.7756112, "lon": -73.9113035 },
+    { "lat": 40.7744086, "lon": -73.9127695 },
+    { "lat": 40.7744406, "lon": -73.9128152 },
+    { "lat": 40.7756431, "lon": -73.9113492 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "destination": "Manhattan",
+    "gtfs:stop_id": "R01N;R01S",
+    "layer": "2",
+    "level": "2",
+    "lit": "yes",
+    "name": "Astoria-Ditmars Boulevard",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 760062785,
+  "bounds": {
+    "minlat": 40.8252567,
+    "minlon": -73.9160354,
+    "maxlat": 40.8255829,
+    "maxlon": -73.9155291
+  },
+  "nodes": [
+    7100222044,
+    7100222043
+  ],
+  "geometry": [
+    { "lat": 40.8255829, "lon": -73.9155291 },
+    { "lat": 40.8252567, "lon": -73.9160354 }
+  ],
+  "tags": {
+    "height": "4'",
+    "layer": "-1",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 760062786,
+  "bounds": {
+    "minlat": 40.8257182,
+    "minlon": -73.9150333,
+    "maxlat": 40.8260444,
+    "maxlon": -73.9145270
+  },
+  "nodes": [
+    7100222046,
+    7100222045
+  ],
+  "geometry": [
+    { "lat": 40.8260444, "lon": -73.9145270 },
+    { "lat": 40.8257182, "lon": -73.9150333 }
+  ],
+  "tags": {
+    "height": "4'",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 905260133,
+  "bounds": {
+    "minlat": 40.8080599,
+    "minlon": -73.9078297,
+    "maxlat": 40.8094212,
+    "maxlon": -73.9073085
+  },
+  "nodes": [
+    8406817656,
+    8406817657,
+    8406817658,
+    8406817659,
+    8406817656
+  ],
+  "geometry": [
+    { "lat": 40.8080684, "lon": -73.9078297 },
+    { "lat": 40.8094212, "lon": -73.9073599 },
+    { "lat": 40.8094112, "lon": -73.9073085 },
+    { "lat": 40.8080599, "lon": -73.9077842 },
+    { "lat": 40.8080684, "lon": -73.9078297 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "East 143rd Street–Saint Mary's Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 905260134,
+  "bounds": {
+    "minlat": 40.8080908,
+    "minlon": -73.9079848,
+    "maxlat": 40.8094495,
+    "maxlon": -73.9074785
+  },
+  "nodes": [
+    8406817662,
+    8406817661,
+    8406817663,
+    8406817664,
+    8406817662
+  ],
+  "geometry": [
+    { "lat": 40.8080908, "lon": -73.9079476 },
+    { "lat": 40.8094424, "lon": -73.9074785 },
+    { "lat": 40.8094495, "lon": -73.9075175 },
+    { "lat": 40.8081009, "lon": -73.9079848 },
+    { "lat": 40.8080908, "lon": -73.9079476 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "East 143rd Street–Saint Mary's Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1000805576,
+  "bounds": {
+    "minlat": 40.8252486,
+    "minlon": -73.9160287,
+    "maxlat": 40.8255748,
+    "maxlon": -73.9155224
+  },
+  "nodes": [
+    9238059931,
+    9238059930
+  ],
+  "geometry": [
+    { "lat": 40.8255748, "lon": -73.9155224 },
+    { "lat": 40.8252486, "lon": -73.9160287 }
+  ],
+  "tags": {
+    "height": "4'",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes"
+  }
+}
+
+  ]
+}

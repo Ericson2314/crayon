@@ -178,6 +178,11 @@
           view = "14/40.870/-73.827";
           groups = [ "assume-normal-costs" ];
         };
+        ibx-bronx = {
+          output = "ibx_bronx.geojson";
+          view = "12.8/40.788/-73.912";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

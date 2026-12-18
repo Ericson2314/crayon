@@ -168,3 +168,6 @@ In `assume-normal-costs` only:
   and 5 at Gun Hill Road.
 - `six-dyre` – the 6 on from Pelham Bay Park, elevated beside the Hutchinson River Parkway
   and up Co-op City Boulevard, then in tunnel to Eastchester–Dyre Avenue on the 5.
+- `ibx-bronx` – the IBX on from Roosevelt Avenue up the freight corridor to Astoria, over the
+  Hell Gate Bridge on the freight track's side, and up the abandoned Port Morris Connection to
+  Melrose and 161st Street–Grand Concourse.
