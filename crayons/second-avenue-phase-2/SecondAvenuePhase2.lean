@@ -5,16 +5,18 @@ west under 125th Street to a terminal at Lexington and Park Avenues (the Metro-N
 4, 5 and 6).
 
 It carries on from the end of the existing tail tracks north of 96th Street (built in the
-1970s, in OSM up to 105th Street), straight up Second Avenue, turns west at 125th Street on
-a tight curve, as the MTA's design does, and runs under 125th Street past the station to tail
-tracks under Park Avenue. Laid out by `crayon plan` along Second Avenue and 125th Street;
-the plan's drawn line swings east and loops back at the turn, which real track cannot, so the
-corner is the streets' own. The stations are the plan's.
+1970s, in OSM up to 105th Street), up Second Avenue, turns west at 125th Street, and runs under
+125th Street past the station to tail tracks under Park Avenue. OSM maps Phase 2 as under
+construction (`railway=construction`, `construction:railway=subway`), both tracks, and its
+stations; the line is drawn over the mapped tracks, within 4 m of their centreline, and the
+overlay removes them. The mapped tracks jog a little east before the corner and turn on a
+curve of about 155 m; so does the drawing. They run on west under 125th Street to Malcolm X
+Boulevard, where OSM's proposed 125th Street subway carries on; the drawing stops at Park
+Avenue, where `crosstown-125th-street` carries on, so the overlay alone removes that stretch
+without drawing it. The stations are where OSM has them.
 
-Choices made without asking: side platforms of 183 m (600 ft); 106th Street centred 120 m
-north of the existing tail tracks' end (the plan's point is 87 m from it, which would put the
-platform over the old tunnel's end); 125th Street's tail tracks run to Park Avenue, where
-`crosstown-125th-street` carries on west. -/
+Choices made without asking: side platforms of 183 m (600 ft); 125th Street's tail tracks run
+to Park Avenue. -/
 namespace SecondAvenuePhase2
 open Crayon
 
@@ -28,9 +30,11 @@ def line : Alignment := {
       (2, { way := 814296537, reportOnly := true })]                       -- track 1 beside it
   }
   elements := [
-    .tangent 1458.169,         -- up Second Avenue: 106th and 116th Streets
-    .curve 160 40 210.418,     -- left, under 125th Street
-    .tangent 495.065]          -- 125th Street, and the tail tracks to Park Avenue
+    .tangent 1294.327,         -- up Second Avenue: 106th and 116th Streets
+    .curve (-500) 40 30.948,   -- right, a little east, as mapped
+    .tangent 35.948,
+    .curve 155 47 218.570,     -- left, under 125th Street
+    .tangent 513.150]          -- 125th Street, and the tail tracks to Park Avenue
 }
 
 /-- two side platforms -/
@@ -42,9 +46,9 @@ def station (name : String) (near : LonLat) : Station :=
   { name, on := "line", near, length := 183, platforms := sides, edgeGap := 1.6 }
 
 def stations : List Station := [
-  station "106th Street" ⟨-73.942340, 40.790790⟩,
-  station "116th Street" ⟨-73.937783, 40.797015⟩,
-  station "125th Street" ⟨-73.937934, 40.804577⟩]
+  station "106th Street" ⟨-73.9416884, 40.7916496⟩,
+  station "116th Street" ⟨-73.9373316, 40.7976124⟩,
+  station "125th Street" ⟨-73.9381813, 40.8046941⟩]
 
 def crayon : Crayon := {
   dir := "crayons/second-avenue-phase-2"
@@ -58,7 +62,10 @@ def crayon : Crayon := {
   origin := ⟨-73.9429752, 40.7898539⟩   -- the start tie node
   view := "14.2/40.797/-73.938"
   level := .tunnel
-  replaced := fun _ _ _ => []
+  -- Phase 2 as OSM maps it, `railway=construction`, both tracks: on from the tail tracks, up
+  -- Second Avenue, round the corner and along 125th Street (on to Malcolm X Boulevard)
+  replaced := fun _ _ _ => [1563942870, 1563942871, 817371314, 46340127, 1563942872, 1563942873,
+    1507096429, 1507096430]
 }
 
 end SecondAvenuePhase2

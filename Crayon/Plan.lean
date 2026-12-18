@@ -175,7 +175,8 @@ def run (specPath : String) : IO Unit := do
       | some r => (num? r).toList
       | none => radii
     let pick (R : Float) : Chosen :=
-      let Ls := min (if R >= 600.0 then spiralLong else 40.0) (R * radians (Float.abs D))   -- no negative arc
+      -- whole metres, as printed, so the printed curves turn by D exactly; no negative arc
+      let Ls := Float.floor (min (if R >= 600.0 then spiralLong else 40.0) (R * radians (Float.abs D)))
       ⟨R, Ls, tangentDistance R Ls D⟩
     match tries.find? fun R => (pick R).T <= budget with
     | some R => chosen := chosen.push (pick R)

@@ -52,7 +52,8 @@ def crayon : Crayon := {
   origin := ⟨-73.9405729, 40.8056987⟩   -- the start
   view := "14.6/40.810/-73.948"
   level := .tunnel
-  replaced := fun _ _ _ => []
+  -- OSM's proposed "125th Street Subway", which this draws
+  replaced := fun _ _ _ => [814296536, 817371313]
 }
 
 end Crosstown125thStreet

@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.4 2390de5a",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-17T23:09:35Z",
+    "timestamp_osm_base": "2026-12-18T02:34:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -466,61 +466,6 @@
     "tiger:cfcc": "B11",
     "tiger:county": "Hudson, NJ",
     "tiger:reviewed": "no"
-  }
-},
-{
-  "type": "way",
-  "id": 11630316,
-  "bounds": {
-    "minlat": 40.7348085,
-    "minlon": -74.0387359,
-    "maxlat": 40.7352823,
-    "maxlon": -74.0323216
-  },
-  "nodes": [
-    2240574996,
-    2240574993,
-    2240574988,
-    2240574990,
-    2240574987,
-    2240574984,
-    2240574981,
-    4424982990,
-    2240574991,
-    2240575022,
-    4424982995,
-    3481688361
-  ],
-  "geometry": [
-    { "lat": 40.7348448, "lon": -74.0323216 },
-    { "lat": 40.7348407, "lon": -74.0327078 },
-    { "lat": 40.7348221, "lon": -74.0341190 },
-    { "lat": 40.7348234, "lon": -74.0343177 },
-    { "lat": 40.7348187, "lon": -74.0347145 },
-    { "lat": 40.7348106, "lon": -74.0353148 },
-    { "lat": 40.7348085, "lon": -74.0358068 },
-    { "lat": 40.7348183, "lon": -74.0361435 },
-    { "lat": 40.7348375, "lon": -74.0364449 },
-    { "lat": 40.7348676, "lon": -74.0366836 },
-    { "lat": 40.7349470, "lon": -74.0371151 },
-    { "lat": 40.7352823, "lon": -74.0387359 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "3",
-    "railway:traffic_mode": "passenger",
-    "reporting_marks": "NJTR",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no",
-    "usage": "main",
-    "voltage": "25000"
   }
 },
 {
@@ -1403,51 +1348,6 @@
     "railway:traffic_mode": "passenger",
     "start_date": "1915-08-09",
     "voltage": "600"
-  }
-},
-{
-  "type": "way",
-  "id": 26827568,
-  "bounds": {
-    "minlat": 40.7346933,
-    "minlon": -74.0363692,
-    "maxlat": 40.7347326,
-    "maxlon": -74.0314431
-  },
-  "nodes": [
-    66331479,
-    7070408327,
-    4424982989,
-    4424982988,
-    2240574944,
-    2240574947,
-    4425020301,
-    2240574952
-  ],
-  "geometry": [
-    { "lat": 40.7347009, "lon": -74.0363692 },
-    { "lat": 40.7346933, "lon": -74.0361102 },
-    { "lat": 40.7346975, "lon": -74.0357783 },
-    { "lat": 40.7347067, "lon": -74.0347749 },
-    { "lat": 40.7347249, "lon": -74.0334608 },
-    { "lat": 40.7347288, "lon": -74.0329818 },
-    { "lat": 40.7347288, "lon": -74.0327263 },
-    { "lat": 40.7347326, "lon": -74.0314431 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "note": "Lead track for yard. Possibly also a through track?",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "A",
-    "railway:traffic_mode": "passenger",
-    "reporting_marks": "NJTR",
-    "service": "yard",
-    "voltage": "25000"
   }
 },
 {
@@ -3000,169 +2900,6 @@
     "railway:preferred_direction": "forward",
     "railway:track_ref": "2",
     "railway:track_ref:signals": "H2",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 46340252,
-  "bounds": {
-    "minlat": 40.7509458,
-    "minlon": -73.9475742,
-    "maxlat": 40.7566568,
-    "maxlon": -73.9366383
-  },
-  "nodes": [
-    6744451870,
-    8423720527,
-    591999324,
-    7656750794,
-    7647663262,
-    6744465998,
-    6744451884
-  ],
-  "geometry": [
-    { "lat": 40.7509458, "lon": -73.9366383 },
-    { "lat": 40.7537931, "lon": -73.9419933 },
-    { "lat": 40.7538847, "lon": -73.9421655 },
-    { "lat": 40.7547289, "lon": -73.9438064 },
-    { "lat": 40.7557199, "lon": -73.9457327 },
-    { "lat": 40.7564343, "lon": -73.9471017 },
-    { "lat": 40.7566568, "lon": -73.9475742 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "50 mph",
-    "name": "IND 63rd Street Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "1",
-    "railway:track_ref:signals": "T1",
-    "start_date": "1970",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 46340255,
-  "bounds": {
-    "minlat": 40.7509927,
-    "minlon": -73.9901022,
-    "maxlat": 40.7565068,
-    "maxlon": -73.9750788
-  },
-  "nodes": [
-    591997405,
-    10301631179,
-    10301631177,
-    5022414749,
-    7618672832,
-    8389156210,
-    7618672831,
-    10301631180,
-    7618672829,
-    7618672836,
-    10301631176,
-    8389156204,
-    8389156208,
-    591997413,
-    10798271937,
-    10798271936,
-    591997516,
-    10798271935,
-    591997542,
-    591997535,
-    10798271934,
-    10307955832,
-    591997530,
-    10798271941,
-    10307955834,
-    591997526,
-    10307955838,
-    591997550,
-    7618672838,
-    7650945009,
-    8389238655,
-    10307955837,
-    10307955836,
-    3918908280,
-    8389238671,
-    8389238657,
-    8389238672,
-    10312331520,
-    8389238667,
-    10312331521,
-    8389238668,
-    8389238660,
-    14067280904
-  ],
-  "geometry": [
-    { "lat": 40.7565068, "lon": -73.9901022 },
-    { "lat": 40.7560629, "lon": -73.9890489 },
-    { "lat": 40.7560262, "lon": -73.9889694 },
-    { "lat": 40.7559871, "lon": -73.9888924 },
-    { "lat": 40.7558574, "lon": -73.9886573 },
-    { "lat": 40.7557565, "lon": -73.9884598 },
-    { "lat": 40.7556783, "lon": -73.9882923 },
-    { "lat": 40.7555911, "lon": -73.9880928 },
-    { "lat": 40.7551699, "lon": -73.9870554 },
-    { "lat": 40.7550921, "lon": -73.9868471 },
-    { "lat": 40.7550444, "lon": -73.9867039 },
-    { "lat": 40.7549975, "lon": -73.9865400 },
-    { "lat": 40.7548611, "lon": -73.9862127 },
-    { "lat": 40.7541939, "lon": -73.9846683 },
-    { "lat": 40.7541540, "lon": -73.9845614 },
-    { "lat": 40.7541228, "lon": -73.9844496 },
-    { "lat": 40.7541005, "lon": -73.9843341 },
-    { "lat": 40.7540876, "lon": -73.9842161 },
-    { "lat": 40.7540840, "lon": -73.9840971 },
-    { "lat": 40.7540899, "lon": -73.9839781 },
-    { "lat": 40.7541282, "lon": -73.9835726 },
-    { "lat": 40.7541314, "lon": -73.9834555 },
-    { "lat": 40.7541254, "lon": -73.9833385 },
-    { "lat": 40.7541101, "lon": -73.9832230 },
-    { "lat": 40.7540864, "lon": -73.9830957 },
-    { "lat": 40.7540300, "lon": -73.9828532 },
-    { "lat": 40.7539622, "lon": -73.9826155 },
-    { "lat": 40.7538856, "lon": -73.9823823 },
-    { "lat": 40.7538036, "lon": -73.9821621 },
-    { "lat": 40.7534935, "lon": -73.9814074 },
-    { "lat": 40.7534575, "lon": -73.9813165 },
-    { "lat": 40.7534214, "lon": -73.9812159 },
-    { "lat": 40.7533876, "lon": -73.9811144 },
-    { "lat": 40.7533536, "lon": -73.9810018 },
-    { "lat": 40.7532784, "lon": -73.9807526 },
-    { "lat": 40.7532295, "lon": -73.9806172 },
-    { "lat": 40.7519736, "lon": -73.9775805 },
-    { "lat": 40.7519154, "lon": -73.9774241 },
-    { "lat": 40.7518080, "lon": -73.9770968 },
-    { "lat": 40.7516817, "lon": -73.9767306 },
-    { "lat": 40.7515712, "lon": -73.9764502 },
-    { "lat": 40.7510515, "lon": -73.9752191 },
-    { "lat": 40.7509927, "lon": -73.9750788 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-4",
-    "level": "-4",
-    "name": "IRT Flushing Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:cbtc": "sto",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "2",
-    "railway:track_ref:signals": "C3",
     "tunnel": "yes",
     "voltage": "625"
   }
@@ -6025,54 +5762,6 @@
 },
 {
   "type": "way",
-  "id": 46746199,
-  "bounds": {
-    "minlat": 40.7507665,
-    "minlon": -73.9154315,
-    "maxlat": 40.7508255,
-    "maxlon": -73.9151079
-  },
-  "nodes": [
-    597501026,
-    597501024
-  ],
-  "geometry": [
-    { "lat": 40.7508255, "lon": -73.9151079 },
-    { "lat": 40.7507665, "lon": -73.9154315 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "level": "1",
-    "maxspeed": "50 mph",
-    "maxspeed:freight": "40 mph",
-    "name": "Port Washington Branch",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Metropolitan Transportation Authority",
-    "owner:wikidata": "Q1146109",
-    "passenger_lines": "8",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_class": "3",
-    "railway:track_ref": "2",
-    "ref": "PWS",
-    "reporting_marks": "LI",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
   "id": 46746207,
   "bounds": {
     "minlat": 40.7503975,
@@ -6437,103 +6126,6 @@
     "railway:preferred_direction": "both",
     "railway:ptc": "yes",
     "railway:track_ref": "5",
-    "ref": "NYS",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 46746215,
-  "bounds": {
-    "minlat": 40.7507000,
-    "minlon": -73.9147220,
-    "maxlat": 40.7516042,
-    "maxlon": -73.9099573
-  },
-  "nodes": [
-    597501037,
-    3471725735,
-    3471725741,
-    597501038,
-    597501039,
-    597501040,
-    597501041,
-    597501042
-  ],
-  "geometry": [
-    { "lat": 40.7507000, "lon": -73.9147220 },
-    { "lat": 40.7507918, "lon": -73.9142491 },
-    { "lat": 40.7508531, "lon": -73.9139259 },
-    { "lat": 40.7509380, "lon": -73.9134886 },
-    { "lat": 40.7510710, "lon": -73.9127523 },
-    { "lat": 40.7511546, "lon": -73.9123353 },
-    { "lat": 40.7512706, "lon": -73.9116929 },
-    { "lat": 40.7516042, "lon": -73.9099573 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "maxspeed": "60 mph",
-    "name": "Northeast Corridor",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "Amtrak",
-    "owner:wikidata": "Q23239",
-    "passenger_lines": "2",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "HG 2",
-    "ref": "NYS",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 46746216,
-  "bounds": {
-    "minlat": 40.7508040,
-    "minlon": -73.9154221,
-    "maxlat": 40.7508653,
-    "maxlon": -73.9151018
-  },
-  "nodes": [
-    597501084,
-    597501085
-  ],
-  "geometry": [
-    { "lat": 40.7508653, "lon": -73.9151018 },
-    { "lat": 40.7508040, "lon": -73.9154221 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "1",
-    "level": "1",
-    "maxspeed": "50 mph",
-    "name": "Northeast Corridor",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "Amtrak",
-    "owner:wikidata": "Q23239",
-    "passenger_lines": "8",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "1",
     "ref": "NYS",
     "usage": "main",
     "voltage": "12000"
@@ -30700,101 +30292,6 @@
 },
 {
   "type": "way",
-  "id": 214528362,
-  "bounds": {
-    "minlat": 40.7342666,
-    "minlon": -74.0358439,
-    "maxlat": 40.7346110,
-    "maxlon": -74.0321395
-  },
-  "nodes": [
-    2240574782,
-    2240574776,
-    4424983036,
-    2240574774,
-    2240574784,
-    2240574797,
-    2240574818,
-    4424983022,
-    4424983023,
-    2240574914
-  ],
-  "geometry": [
-    { "lat": 40.7343041, "lon": -74.0321395 },
-    { "lat": 40.7342683, "lon": -74.0324961 },
-    { "lat": 40.7342666, "lon": -74.0333395 },
-    { "lat": 40.7342795, "lon": -74.0336373 },
-    { "lat": 40.7343318, "lon": -74.0342494 },
-    { "lat": 40.7343683, "lon": -74.0345444 },
-    { "lat": 40.7344222, "lon": -74.0348477 },
-    { "lat": 40.7344621, "lon": -74.0350471 },
-    { "lat": 40.7345404, "lon": -74.0353966 },
-    { "lat": 40.7346110, "lon": -74.0358439 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "8",
-    "railway:traffic_mode": "passenger",
-    "service": "yard",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528363,
-  "bounds": {
-    "minlat": 40.7343755,
-    "minlon": -74.0348943,
-    "maxlat": 40.7345307,
-    "maxlon": -74.0313396
-  },
-  "nodes": [
-    2240574849,
-    4424983033,
-    2240574832,
-    4424983041,
-    2240574802,
-    2240574804,
-    2240574811,
-    2240574826,
-    2240574837
-  ],
-  "geometry": [
-    { "lat": 40.7345307, "lon": -74.0348943 },
-    { "lat": 40.7344861, "lon": -74.0345902 },
-    { "lat": 40.7344519, "lon": -74.0343696 },
-    { "lat": 40.7343932, "lon": -74.0336963 },
-    { "lat": 40.7343755, "lon": -74.0333394 },
-    { "lat": 40.7343772, "lon": -74.0324400 },
-    { "lat": 40.7343907, "lon": -74.0320766 },
-    { "lat": 40.7344399, "lon": -74.0315872 },
-    { "lat": 40.7344676, "lon": -74.0313396 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "5",
-    "service": "yard",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:name_base": "Central Railroad of New Jersey",
-    "tiger:reviewed": "no",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
   "id": 214528364,
   "bounds": {
     "minlat": 40.7344539,
@@ -30829,101 +30326,6 @@
     "tiger:county": "Hudson, NJ",
     "tiger:reviewed": "no",
     "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528365,
-  "bounds": {
-    "minlat": 40.7343440,
-    "minlon": -74.0352108,
-    "maxlat": 40.7345575,
-    "maxlon": -74.0319722
-  },
-  "nodes": [
-    2240574852,
-    4424983032,
-    4424983031,
-    2240574816,
-    103870595,
-    103860623,
-    4424983039,
-    103870596,
-    103870597,
-    103870598,
-    2240574791
-  ],
-  "geometry": [
-    { "lat": 40.7345575, "lon": -74.0352108 },
-    { "lat": 40.7345036, "lon": -74.0348493 },
-    { "lat": 40.7344514, "lon": -74.0345835 },
-    { "lat": 40.7344148, "lon": -74.0343516 },
-    { "lat": 40.7343754, "lon": -74.0339253 },
-    { "lat": 40.7343540, "lon": -74.0336140 },
-    { "lat": 40.7343458, "lon": -74.0333342 },
-    { "lat": 40.7343440, "lon": -74.0331960 },
-    { "lat": 40.7343468, "lon": -74.0327200 },
-    { "lat": 40.7343471, "lon": -74.0322602 },
-    { "lat": 40.7343604, "lon": -74.0319722 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "6",
-    "service": "yard",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:name_base": "Norfolk Southern Railway",
-    "tiger:reviewed": "no",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528366,
-  "bounds": {
-    "minlat": 40.7349397,
-    "minlon": -74.0354418,
-    "maxlat": 40.7354737,
-    "maxlon": -74.0319455
-  },
-  "nodes": [
-    103856231,
-    2240575042,
-    4424938548,
-    2240575049,
-    2240575592,
-    103856210,
-    103856212,
-    2240575616
-  ],
-  "geometry": [
-    { "lat": 40.7349545, "lon": -74.0319455 },
-    { "lat": 40.7349397, "lon": -74.0322575 },
-    { "lat": 40.7349449, "lon": -74.0325869 },
-    { "lat": 40.7349727, "lon": -74.0328211 },
-    { "lat": 40.7352807, "lon": -74.0346855 },
-    { "lat": 40.7353410, "lon": -74.0349839 },
-    { "lat": 40.7353936, "lon": -74.0351806 },
-    { "lat": 40.7354737, "lon": -74.0354418 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "9L",
-    "service": "yard",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no"
   }
 },
 {
@@ -30984,42 +30386,6 @@
     "reporting_marks": "NJTR",
     "usage": "main",
     "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528379,
-  "bounds": {
-    "minlat": 40.7340491,
-    "minlon": -74.0332136,
-    "maxlat": 40.7341392,
-    "maxlon": -74.0319495
-  },
-  "nodes": [
-    2240574734,
-    3379176508,
-    2240574743,
-    3379176510,
-    4424895813,
-    3379176511
-  ],
-  "geometry": [
-    { "lat": 40.7340491, "lon": -74.0332136 },
-    { "lat": 40.7340595, "lon": -74.0327697 },
-    { "lat": 40.7340841, "lon": -74.0325612 },
-    { "lat": 40.7341192, "lon": -74.0323445 },
-    { "lat": 40.7341367, "lon": -74.0321517 },
-    { "lat": 40.7341392, "lon": -74.0319495 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "name": "Wheel True Track",
-    "operator": "New Jersey Transit Rail Operations",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard",
-    "source": "NTSB DCA16MR011"
   }
 },
 {
@@ -31221,46 +30587,6 @@
 },
 {
   "type": "way",
-  "id": 214528411,
-  "bounds": {
-    "minlat": 40.7349595,
-    "minlon": -74.0341620,
-    "maxlat": 40.7354666,
-    "maxlon": -74.0322129
-  },
-  "nodes": [
-    2240575619,
-    7070408323,
-    2240575588,
-    2240575552,
-    103856229,
-    2240575462,
-    2240575433
-  ],
-  "geometry": [
-    { "lat": 40.7354666, "lon": -74.0341620 },
-    { "lat": 40.7354254, "lon": -74.0339942 },
-    { "lat": 40.7352117, "lon": -74.0332577 },
-    { "lat": 40.7351475, "lon": -74.0330525 },
-    { "lat": 40.7350656, "lon": -74.0327867 },
-    { "lat": 40.7349960, "lon": -74.0324976 },
-    { "lat": 40.7349595, "lon": -74.0322129 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "name": "Days Yard Lead",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no"
-  }
-},
-{
-  "type": "way",
   "id": 214528413,
   "bounds": {
     "minlat": 40.7349508,
@@ -31357,130 +30683,6 @@
 },
 {
   "type": "way",
-  "id": 214528423,
-  "bounds": {
-    "minlat": 40.7345292,
-    "minlon": -74.0343626,
-    "maxlat": 40.7345810,
-    "maxlon": -74.0313634
-  },
-  "nodes": [
-    2240574850,
-    7070408309,
-    4424983046,
-    2240574851,
-    2240574864
-  ],
-  "geometry": [
-    { "lat": 40.7345326, "lon": -74.0343626 },
-    { "lat": 40.7345292, "lon": -74.0341715 },
-    { "lat": 40.7345365, "lon": -74.0319274 },
-    { "lat": 40.7345462, "lon": -74.0316863 },
-    { "lat": 40.7345810, "lon": -74.0313634 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "R",
-    "service": "yard",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528425,
-  "bounds": {
-    "minlat": 40.7349595,
-    "minlon": -74.0354418,
-    "maxlat": 40.7354737,
-    "maxlon": -74.0322129
-  },
-  "nodes": [
-    2240575433,
-    2240575452,
-    2240575466,
-    4424938546,
-    2240575616
-  ],
-  "geometry": [
-    { "lat": 40.7349595, "lon": -74.0322129 },
-    { "lat": 40.7349878, "lon": -74.0326544 },
-    { "lat": 40.7350292, "lon": -74.0329595 },
-    { "lat": 40.7354005, "lon": -74.0351280 },
-    { "lat": 40.7354737, "lon": -74.0354418 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "8L",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 214528431,
-  "bounds": {
-    "minlat": 40.7348106,
-    "minlon": -74.0353148,
-    "maxlat": 40.7349546,
-    "maxlon": -74.0315000
-  },
-  "nodes": [
-    2240574984,
-    2240575003,
-    2240575000,
-    2240575006,
-    2240575007,
-    2240575010,
-    2240575015,
-    2240575024,
-    2240575029,
-    2240575030,
-    103856189,
-    2240575430
-  ],
-  "geometry": [
-    { "lat": 40.7348106, "lon": -74.0353148 },
-    { "lat": 40.7348507, "lon": -74.0348567 },
-    { "lat": 40.7348534, "lon": -74.0344939 },
-    { "lat": 40.7348582, "lon": -74.0342728 },
-    { "lat": 40.7348609, "lon": -74.0340204 },
-    { "lat": 40.7348697, "lon": -74.0334571 },
-    { "lat": 40.7348711, "lon": -74.0330741 },
-    { "lat": 40.7348795, "lon": -74.0324577 },
-    { "lat": 40.7348815, "lon": -74.0323812 },
-    { "lat": 40.7349074, "lon": -74.0319729 },
-    { "lat": 40.7349315, "lon": -74.0317524 },
-    { "lat": 40.7349546, "lon": -74.0315000 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "name": "\"E\" Route",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "E",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:name_base": "Central Railroad of New Jersey",
-    "tiger:reviewed": "no",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
   "id": 214528435,
   "bounds": {
     "minlat": 40.7341397,
@@ -31524,159 +30726,6 @@
     "tiger:county": "Hudson, NJ",
     "tiger:reviewed": "no",
     "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528436,
-  "bounds": {
-    "minlat": 40.7343040,
-    "minlon": -74.0355274,
-    "maxlat": 40.7345842,
-    "maxlon": -74.0319722
-  },
-  "nodes": [
-    2240574859,
-    4424983024,
-    4424983030,
-    2240574820,
-    2240574792,
-    4424983040,
-    2240574780,
-    2240574781,
-    4424983045,
-    2240574791
-  ],
-  "geometry": [
-    { "lat": 40.7345842, "lon": -74.0355274 },
-    { "lat": 40.7344973, "lon": -74.0350313 },
-    { "lat": 40.7344483, "lon": -74.0347960 },
-    { "lat": 40.7344072, "lon": -74.0345586 },
-    { "lat": 40.7343542, "lon": -74.0341343 },
-    { "lat": 40.7343141, "lon": -74.0336524 },
-    { "lat": 40.7343040, "lon": -74.0333348 },
-    { "lat": 40.7343068, "lon": -74.0325332 },
-    { "lat": 40.7343184, "lon": -74.0323219 },
-    { "lat": 40.7343604, "lon": -74.0319722 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "7",
-    "railway:traffic_mode": "passenger",
-    "service": "yard",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528438,
-  "bounds": {
-    "minlat": 40.7348795,
-    "minlon": -74.0353599,
-    "maxlat": 40.7353571,
-    "maxlon": -74.0324577
-  },
-  "nodes": [
-    2240575024,
-    7070408321,
-    4424938549,
-    4424938554,
-    2240575595,
-    4424938998
-  ],
-  "geometry": [
-    { "lat": 40.7348795, "lon": -74.0324577 },
-    { "lat": 40.7348940, "lon": -74.0327259 },
-    { "lat": 40.7349433, "lon": -74.0330750 },
-    { "lat": 40.7351154, "lon": -74.0340772 },
-    { "lat": 40.7353021, "lon": -74.0350671 },
-    { "lat": 40.7353571, "lon": -74.0353599 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "B13",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 214528439,
-  "bounds": {
-    "minlat": 40.7349545,
-    "minlon": -74.0319455,
-    "maxlat": 40.7349775,
-    "maxlon": -74.0317371
-  },
-  "nodes": [
-    103856231,
-    2240575439
-  ],
-  "geometry": [
-    { "lat": 40.7349545, "lon": -74.0319455 },
-    { "lat": 40.7349775, "lon": -74.0317371 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no"
-  }
-},
-{
-  "type": "way",
-  "id": 214528443,
-  "bounds": {
-    "minlat": 40.7345775,
-    "minlon": -74.0347145,
-    "maxlat": 40.7348187,
-    "maxlon": -74.0316190
-  },
-  "nodes": [
-    2240574861,
-    2240574916,
-    2240574936,
-    2240574944,
-    2240574961,
-    2240574974,
-    2240574987
-  ],
-  "geometry": [
-    { "lat": 40.7345775, "lon": -74.0316190 },
-    { "lat": 40.7346078, "lon": -74.0321023 },
-    { "lat": 40.7346824, "lon": -74.0329614 },
-    { "lat": 40.7347249, "lon": -74.0334608 },
-    { "lat": 40.7347567, "lon": -74.0338273 },
-    { "lat": 40.7347856, "lon": -74.0342176 },
-    { "lat": 40.7348187, "lon": -74.0347145 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "name": "\"B\" Ladder",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "B",
     "voltage": "25000"
   }
 },
@@ -31759,87 +30808,6 @@
     "operator:wikidata": "Q498553",
     "railway": "rail",
     "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528452,
-  "bounds": {
-    "minlat": 40.7345632,
-    "minlon": -74.0347499,
-    "maxlat": 40.7345775,
-    "maxlon": -74.0316190
-  },
-  "nodes": [
-    2240574861,
-    7070408308,
-    2240574857
-  ],
-  "geometry": [
-    { "lat": 40.7345775, "lon": -74.0316190 },
-    { "lat": 40.7345632, "lon": -74.0345518 },
-    { "lat": 40.7345648, "lon": -74.0347499 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "Q",
-    "service": "yard",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 214528454,
-  "bounds": {
-    "minlat": 40.7344141,
-    "minlon": -74.0365281,
-    "maxlat": 40.7346898,
-    "maxlon": -74.0315872
-  },
-  "nodes": [
-    2240574935,
-    4424983021,
-    2240574914,
-    2240574859,
-    2240574852,
-    2240574849,
-    4424983034,
-    2240574828,
-    2240574814,
-    2240574823,
-    2240574826
-  ],
-  "geometry": [
-    { "lat": 40.7346898, "lon": -74.0365281 },
-    { "lat": 40.7346467, "lon": -74.0362338 },
-    { "lat": 40.7346110, "lon": -74.0358439 },
-    { "lat": 40.7345842, "lon": -74.0355274 },
-    { "lat": 40.7345575, "lon": -74.0352108 },
-    { "lat": 40.7345307, "lon": -74.0348943 },
-    { "lat": 40.7344869, "lon": -74.0343641 },
-    { "lat": 40.7344289, "lon": -74.0337050 },
-    { "lat": 40.7344141, "lon": -74.0333347 },
-    { "lat": 40.7344153, "lon": -74.0322321 },
-    { "lat": 40.7344399, "lon": -74.0315872 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "4",
-    "railway:traffic_mode": "passenger",
-    "service": "yard",
     "voltage": "25000"
   }
 },
@@ -32681,46 +31649,6 @@
 },
 {
   "type": "way",
-  "id": 220084249,
-  "bounds": {
-    "minlat": 40.7509115,
-    "minlon": -73.9258822,
-    "maxlat": 40.7511279,
-    "maxlon": -73.9250963
-  },
-  "nodes": [
-    2292059259,
-    2292059122,
-    2292059203,
-    2292059301
-  ],
-  "geometry": [
-    { "lat": 40.7511279, "lon": -73.9250963 },
-    { "lat": 40.7510669, "lon": -73.9253524 },
-    { "lat": 40.7510048, "lon": -73.9255471 },
-    { "lat": 40.7509115, "lon": -73.9258822 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "Sunnyside Yard",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
   "id": 220084251,
   "bounds": {
     "minlat": 40.7504917,
@@ -32844,60 +31772,6 @@
     "railway:ctc": "no",
     "railway:ptc": "no",
     "railway:track_class": "1",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 220084256,
-  "bounds": {
-    "minlat": 40.7510276,
-    "minlon": -73.9258256,
-    "maxlat": 40.7511820,
-    "maxlon": -73.9252368
-  },
-  "nodes": [
-    2292059082,
-    2292059192,
-    1414043545
-  ],
-  "geometry": [
-    { "lat": 40.7510276, "lon": -73.9258256 },
-    { "lat": 40.7510963, "lon": -73.9255578 },
-    { "lat": 40.7511820, "lon": -73.9252368 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "railway": "rail",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 220084257,
-  "bounds": {
-    "minlat": 40.7507604,
-    "minlon": -73.9270412,
-    "maxlat": 40.7508968,
-    "maxlon": -73.9265110
-  },
-  "nodes": [
-    1414043540,
-    2292059359,
-    2292059098
-  ],
-  "geometry": [
-    { "lat": 40.7508968, "lon": -73.9265110 },
-    { "lat": 40.7508353, "lon": -73.9267619 },
-    { "lat": 40.7507604, "lon": -73.9270412 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "railway": "rail",
     "service": "yard"
   }
 },
@@ -33126,33 +32000,6 @@
     "railway:ctc": "no",
     "railway:ptc": "no",
     "railway:track_class": "1",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 220084266,
-  "bounds": {
-    "minlat": 40.7508764,
-    "minlon": -73.9268159,
-    "maxlat": 40.7509558,
-    "maxlon": -73.9262012
-  },
-  "nodes": [
-    1414043541,
-    2292059276,
-    1414043539
-  ],
-  "geometry": [
-    { "lat": 40.7509558, "lon": -73.9262012 },
-    { "lat": 40.7509206, "lon": -73.9264776 },
-    { "lat": 40.7508764, "lon": -73.9268159 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "railway": "rail",
     "service": "yard"
   }
 },
@@ -33684,31 +32531,6 @@
     "railway:ctc": "no",
     "railway:ptc": "no",
     "railway:track_class": "1",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 220084278,
-  "bounds": {
-    "minlat": 40.7509626,
-    "minlon": -73.9261678,
-    "maxlat": 40.7510354,
-    "maxlon": -73.9255898
-  },
-  "nodes": [
-    2292059128,
-    1414043542
-  ],
-  "geometry": [
-    { "lat": 40.7510354, "lon": -73.9255898 },
-    { "lat": 40.7509626, "lon": -73.9261678 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "railway": "rail",
     "service": "yard"
   }
 },
@@ -34892,81 +33714,6 @@
     "railway:ptc": "no",
     "railway:track_class": "1",
     "railway:track_ref": "Loop A",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 220163342,
-  "bounds": {
-    "minlat": 40.7507981,
-    "minlon": -73.9308187,
-    "maxlat": 40.7510288,
-    "maxlon": -73.9294973
-  },
-  "nodes": [
-    5888694526,
-    5888694521,
-    2292893413,
-    2292893407,
-    2292893399,
-    2292893458
-  ],
-  "geometry": [
-    { "lat": 40.7510288, "lon": -73.9294973 },
-    { "lat": 40.7509886, "lon": -73.9299747 },
-    { "lat": 40.7509368, "lon": -73.9303948 },
-    { "lat": 40.7508995, "lon": -73.9305399 },
-    { "lat": 40.7508568, "lon": -73.9306826 },
-    { "lat": 40.7507981, "lon": -73.9308187 }
-  ],
-  "tags": {
-    "abandoned:railway": "rail",
-    "railway": "abandoned"
-  }
-},
-{
-  "type": "way",
-  "id": 220163343,
-  "bounds": {
-    "minlat": 40.7508985,
-    "minlon": -73.9307552,
-    "maxlat": 40.7515011,
-    "maxlon": -73.9273222
-  },
-  "nodes": [
-    5888694524,
-    5888694504,
-    5888694505,
-    5888694515,
-    5888694517,
-    5888694510,
-    2292893391,
-    2292059274
-  ],
-  "geometry": [
-    { "lat": 40.7508985, "lon": -73.9307552 },
-    { "lat": 40.7510476, "lon": -73.9304099 },
-    { "lat": 40.7510907, "lon": -73.9302691 },
-    { "lat": 40.7511437, "lon": -73.9299898 },
-    { "lat": 40.7513112, "lon": -73.9288804 },
-    { "lat": 40.7514082, "lon": -73.9282689 },
-    { "lat": 40.7514449, "lon": -73.9278603 },
-    { "lat": 40.7515011, "lon": -73.9273222 }
-  ],
-  "tags": {
-    "disused:railway": "rail",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "Sunnyside Yard",
-    "operator": "Amtrak",
-    "owner": "National Railroad Passenger Corporation",
-    "railway": "disused",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
     "service": "yard"
   }
 },
@@ -37543,59 +36290,6 @@
     { "lat": 40.7338329, "lon": -74.0308390 },
     { "lat": 40.7338117, "lon": -74.0309121 },
     { "lat": 40.7337832, "lon": -74.0309956 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "0",
-    "gauge": "1435",
-    "name": "Hudson-Bergen Light Rail",
-    "operator": "Herzog Transit Services, Inc.",
-    "operator:wikidata": "Q498553",
-    "owner": "New Jersey Transit Corporation",
-    "railway": "light_rail",
-    "railway:atc": "yes",
-    "railway:atp": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:radio": "tetra",
-    "railway:traffic_mode": "passenger",
-    "ref": "HBLR",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
-  "id": 232065107,
-  "bounds": {
-    "minlat": 40.7334340,
-    "minlon": -74.0339705,
-    "maxlat": 40.7335791,
-    "maxlon": -74.0316325
-  },
-  "nodes": [
-    7486842604,
-    4166626796,
-    2404083698,
-    4166626800,
-    2404083400,
-    4166626188,
-    2404083918,
-    2404083967,
-    2404083892,
-    4424895808
-  ],
-  "geometry": [
-    { "lat": 40.7335483, "lon": -74.0339705 },
-    { "lat": 40.7334379, "lon": -74.0327134 },
-    { "lat": 40.7334341, "lon": -74.0326219 },
-    { "lat": 40.7334340, "lon": -74.0325201 },
-    { "lat": 40.7334382, "lon": -74.0324227 },
-    { "lat": 40.7334460, "lon": -74.0323257 },
-    { "lat": 40.7334593, "lon": -74.0322213 },
-    { "lat": 40.7334711, "lon": -74.0321387 },
-    { "lat": 40.7334939, "lon": -74.0320216 },
-    { "lat": 40.7335791, "lon": -74.0316325 }
   ],
   "tags": {
     "electrified": "contact_line",
@@ -47022,45 +45716,6 @@
 },
 {
   "type": "way",
-  "id": 295593281,
-  "bounds": {
-    "minlat": 40.7065022,
-    "minlon": -73.8800601,
-    "maxlat": 40.7065752,
-    "maxlon": -73.8794613
-  },
-  "nodes": [
-    2993330560,
-    12134774261,
-    12134774259,
-    12134774260,
-    2993330645
-  ],
-  "geometry": [
-    { "lat": 40.7065022, "lon": -73.8800601 },
-    { "lat": 40.7065183, "lon": -73.8799104 },
-    { "lat": 40.7065387, "lon": -73.8797607 },
-    { "lat": 40.7065578, "lon": -73.8796155 },
-    { "lat": 40.7065752, "lon": -73.8794613 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "operator": "New York & Atlantic Railway",
-    "operator:wikidata": "Q7014887",
-    "owner": "Metropolitan Transportation Authority",
-    "owner:wikidata": "Q1146109",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "service": "crossover"
-  }
-},
-{
-  "type": "way",
   "id": 295593282,
   "bounds": {
     "minlat": 40.7083210,
@@ -54402,57 +53057,6 @@
 },
 {
   "type": "way",
-  "id": 319903757,
-  "bounds": {
-    "minlat": 40.7412132,
-    "minlon": -73.8799252,
-    "maxlat": 40.7447742,
-    "maxlon": -73.8679816
-  },
-  "nodes": [
-    3263867159,
-    3263867160,
-    3263868962,
-    3263868966,
-    3263868967,
-    3263868968
-  ],
-  "geometry": [
-    { "lat": 40.7412132, "lon": -73.8799252 },
-    { "lat": 40.7417601, "lon": -73.8780863 },
-    { "lat": 40.7418139, "lon": -73.8779096 },
-    { "lat": 40.7419655, "lon": -73.8773974 },
-    { "lat": 40.7430173, "lon": -73.8738743 },
-    { "lat": 40.7447742, "lon": -73.8679816 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "maxspeed": "60 mph",
-    "name": "Port Washington Branch",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Long Island Rail Road",
-    "owner:wikidata": "Q125943",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "2",
-    "ref": "PWS",
-    "reporting_marks": "LI",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Queens, NY",
-    "tiger:name_base": "Port Washighton Branch",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
   "id": 321059671,
   "bounds": {
     "minlat": 40.7163187,
@@ -55137,49 +53741,6 @@
   "tags": {
     "abandoned:railway": "rail",
     "railway": "abandoned"
-  }
-},
-{
-  "type": "way",
-  "id": 330880884,
-  "bounds": {
-    "minlat": 40.7341052,
-    "minlon": -74.0333166,
-    "maxlat": 40.7343531,
-    "maxlon": -74.0316924
-  },
-  "nodes": [
-    2240574741,
-    2240574755,
-    4424983042,
-    3379176509,
-    2240574772,
-    3379176514
-  ],
-  "geometry": [
-    { "lat": 40.7341052, "lon": -74.0333166 },
-    { "lat": 40.7341397, "lon": -74.0329802 },
-    { "lat": 40.7341723, "lon": -74.0326511 },
-    { "lat": 40.7341935, "lon": -74.0324896 },
-    { "lat": 40.7342657, "lon": -74.0321436 },
-    { "lat": 40.7343531, "lon": -74.0316924 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "name": "\"Z\" Ladder\"",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "Z",
-    "railway:traffic_mode": "passenger",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no",
-    "usage": "main",
-    "voltage": "25000"
   }
 },
 {
@@ -55943,49 +54504,6 @@
     "railway:ptc": "yes",
     "service": "crossover",
     "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 339978555,
-  "bounds": {
-    "minlat": 40.7507068,
-    "minlon": -73.9154460,
-    "maxlat": 40.7507529,
-    "maxlon": -73.9151116
-  },
-  "nodes": [
-    3471725734,
-    3471725729
-  ],
-  "geometry": [
-    { "lat": 40.7507529, "lon": -73.9151116 },
-    { "lat": 40.7507068, "lon": -73.9154460 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "maxspeed": "50 mph",
-    "name": "LIRR Main Line",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Long Island Rail Road",
-    "owner:wikidata": "Q125943",
-    "passenger_lines": "8",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "reporting_marks": "LI",
-    "usage": "main",
-    "voltage": "750"
   }
 },
 {
@@ -60300,59 +58818,6 @@
 },
 {
   "type": "way",
-  "id": 415669157,
-  "bounds": {
-    "minlat": 40.7334729,
-    "minlon": -74.0339617,
-    "maxlat": 40.7336210,
-    "maxlon": -74.0316499
-  },
-  "nodes": [
-    4424895809,
-    4166626790,
-    4166626791,
-    4166626187,
-    4166626186,
-    4166626798,
-    4166626793,
-    4166626789,
-    4166626797,
-    7486842605
-  ],
-  "geometry": [
-    { "lat": 40.7336210, "lon": -74.0316499 },
-    { "lat": 40.7335266, "lon": -74.0320784 },
-    { "lat": 40.7335119, "lon": -74.0321492 },
-    { "lat": 40.7334975, "lon": -74.0322309 },
-    { "lat": 40.7334845, "lon": -74.0323326 },
-    { "lat": 40.7334770, "lon": -74.0324268 },
-    { "lat": 40.7334729, "lon": -74.0325215 },
-    { "lat": 40.7334730, "lon": -74.0326205 },
-    { "lat": 40.7334767, "lon": -74.0327090 },
-    { "lat": 40.7335881, "lon": -74.0339617 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "0",
-    "gauge": "1435",
-    "name": "Hudson-Bergen Light Rail",
-    "operator": "Herzog Transit Services, Inc.",
-    "operator:wikidata": "Q498553",
-    "owner": "New Jersey Transit Corporation",
-    "railway": "light_rail",
-    "railway:atc": "yes",
-    "railway:atp": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:radio": "tetra",
-    "railway:traffic_mode": "passenger",
-    "ref": "HBLR",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
   "id": 416271676,
   "bounds": {
     "minlat": 40.6985497,
@@ -61226,55 +59691,6 @@
 },
 {
   "type": "way",
-  "id": 426139980,
-  "bounds": {
-    "minlat": 40.6621818,
-    "minlon": -73.8799283,
-    "maxlat": 40.6651689,
-    "maxlon": -73.8778644
-  },
-  "nodes": [
-    4254509381,
-    4254509374,
-    4254509372,
-    4254509364,
-    4254509647,
-    4254509645,
-    4254509643,
-    4254509642,
-    4254509640,
-    4254509638,
-    4254509605
-  ],
-  "geometry": [
-    { "lat": 40.6651689, "lon": -73.8799283 },
-    { "lat": 40.6650740, "lon": -73.8798710 },
-    { "lat": 40.6650229, "lon": -73.8798448 },
-    { "lat": 40.6649872, "lon": -73.8798301 },
-    { "lat": 40.6648279, "lon": -73.8797621 },
-    { "lat": 40.6647078, "lon": -73.8797100 },
-    { "lat": 40.6646589, "lon": -73.8796899 },
-    { "lat": 40.6646315, "lon": -73.8796782 },
-    { "lat": 40.6645928, "lon": -73.8796564 },
-    { "lat": 40.6645419, "lon": -73.8796215 },
-    { "lat": 40.6621818, "lon": -73.8778644 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "5",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
   "id": 426139981,
   "bounds": {
     "minlat": 40.6621165,
@@ -61388,324 +59804,6 @@
     "operator": "New York City Transit Authority",
     "operator:wikidata": "Q1325591",
     "railway": "subway",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 426139987,
-  "bounds": {
-    "minlat": 40.6622147,
-    "minlon": -73.8798301,
-    "maxlat": 40.6649872,
-    "maxlon": -73.8777891
-  },
-  "nodes": [
-    4254509364,
-    4254509360,
-    4254509354,
-    4254509607
-  ],
-  "geometry": [
-    { "lat": 40.6649872, "lon": -73.8798301 },
-    { "lat": 40.6648851, "lon": -73.8797766 },
-    { "lat": 40.6648045, "lon": -73.8797146 },
-    { "lat": 40.6622147, "lon": -73.8777891 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "7",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 426139989,
-  "bounds": {
-    "minlat": 40.6621969,
-    "minlon": -73.8797621,
-    "maxlat": 40.6648279,
-    "maxlon": -73.8778276
-  },
-  "nodes": [
-    4254509647,
-    4254509646,
-    4254509644,
-    4254509641,
-    4254509606
-  ],
-  "geometry": [
-    { "lat": 40.6648279, "lon": -73.8797621 },
-    { "lat": 40.6647409, "lon": -73.8797166 },
-    { "lat": 40.6646886, "lon": -73.8796794 },
-    { "lat": 40.6646186, "lon": -73.8796261 },
-    { "lat": 40.6621969, "lon": -73.8778276 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "6",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 426139992,
-  "bounds": {
-    "minlat": 40.6650754,
-    "minlon": -73.8799640,
-    "maxlat": 40.6654033,
-    "maxlon": -73.8795717
-  },
-  "nodes": [
-    4254507927,
-    4254509698,
-    4254509692,
-    4254509387,
-    4254509380,
-    7499413371
-  ],
-  "geometry": [
-    { "lat": 40.6654033, "lon": -73.8799640 },
-    { "lat": 40.6652949, "lon": -73.8798078 },
-    { "lat": 40.6652292, "lon": -73.8797092 },
-    { "lat": 40.6651763, "lon": -73.8796522 },
-    { "lat": 40.6651280, "lon": -73.8796106 },
-    { "lat": 40.6650754, "lon": -73.8795717 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "18",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 426139993,
-  "bounds": {
-    "minlat": 40.6621666,
-    "minlon": -73.8800881,
-    "maxlat": 40.6652250,
-    "maxlon": -73.8778992
-  },
-  "nodes": [
-    4254509386,
-    4254509378,
-    4254509370,
-    4254509367,
-    4254509361,
-    4254509604
-  ],
-  "geometry": [
-    { "lat": 40.6652250, "lon": -73.8800881 },
-    { "lat": 40.6650984, "lon": -73.8800312 },
-    { "lat": 40.6650035, "lon": -73.8799907 },
-    { "lat": 40.6649636, "lon": -73.8799722 },
-    { "lat": 40.6648980, "lon": -73.8799293 },
-    { "lat": 40.6621666, "lon": -73.8778992 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "4",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 426139994,
-  "bounds": {
-    "minlat": 40.6621320,
-    "minlon": -73.8801409,
-    "maxlat": 40.6651864,
-    "maxlon": -73.8779787
-  },
-  "nodes": [
-    4254509383,
-    4254509377,
-    4254509371,
-    4254509365,
-    4254509359,
-    4254509356,
-    4254509602
-  ],
-  "geometry": [
-    { "lat": 40.6651864, "lon": -73.8801409 },
-    { "lat": 40.6650900, "lon": -73.8801164 },
-    { "lat": 40.6650076, "lon": -73.8800862 },
-    { "lat": 40.6649410, "lon": -73.8800547 },
-    { "lat": 40.6648759, "lon": -73.8800168 },
-    { "lat": 40.6648329, "lon": -73.8799870 },
-    { "lat": 40.6621320, "lon": -73.8779787 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "2",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 426139996,
-  "bounds": {
-    "minlat": 40.6651099,
-    "minlon": -73.8799649,
-    "maxlat": 40.6654329,
-    "maxlon": -73.8794896
-  },
-  "nodes": [
-    4254507930,
-    4254507926,
-    4254509702,
-    4254509700,
-    4254509695,
-    4254509388,
-    7499413369
-  ],
-  "geometry": [
-    { "lat": 40.6654329, "lon": -73.8799649 },
-    { "lat": 40.6653704, "lon": -73.8798393 },
-    { "lat": 40.6653404, "lon": -73.8797558 },
-    { "lat": 40.6653114, "lon": -73.8796995 },
-    { "lat": 40.6652776, "lon": -73.8796479 },
-    { "lat": 40.6651832, "lon": -73.8795432 },
-    { "lat": 40.6651099, "lon": -73.8794896 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "20",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 426139998,
-  "bounds": {
-    "minlat": 40.6650927,
-    "minlon": -73.8801038,
-    "maxlat": 40.6655306,
-    "maxlon": -73.8795306
-  },
-  "nodes": [
-    4254507936,
-    4254507934,
-    4254507930,
-    4254509701,
-    4254509696,
-    4254509691,
-    4254509385,
-    4254509382,
-    7499413370
-  ],
-  "geometry": [
-    { "lat": 40.6655306, "lon": -73.8801038 },
-    { "lat": 40.6654688, "lon": -73.8800210 },
-    { "lat": 40.6654329, "lon": -73.8799649 },
-    { "lat": 40.6653228, "lon": -73.8797776 },
-    { "lat": 40.6652796, "lon": -73.8797099 },
-    { "lat": 40.6652272, "lon": -73.8796448 },
-    { "lat": 40.6651728, "lon": -73.8795919 },
-    { "lat": 40.6651387, "lon": -73.8795644 },
-    { "lat": 40.6650927, "lon": -73.8795306 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "19",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 426139999,
-  "bounds": {
-    "minlat": 40.6621495,
-    "minlon": -73.8800881,
-    "maxlat": 40.6652250,
-    "maxlon": -73.8779398
-  },
-  "nodes": [
-    4254509386,
-    4254509379,
-    4254509373,
-    4254509368,
-    4254509363,
-    4254509358,
-    4254509603
-  ],
-  "geometry": [
-    { "lat": 40.6652250, "lon": -73.8800881 },
-    { "lat": 40.6651093, "lon": -73.8800520 },
-    { "lat": 40.6650407, "lon": -73.8800413 },
-    { "lat": 40.6649743, "lon": -73.8800188 },
-    { "lat": 40.6649290, "lon": -73.8799970 },
-    { "lat": 40.6648591, "lon": -73.8799541 },
-    { "lat": 40.6621495, "lon": -73.8779398 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "3",
     "service": "yard",
     "voltage": "625"
   }
@@ -70412,48 +68510,6 @@
 },
 {
   "type": "way",
-  "id": 571475118,
-  "bounds": {
-    "minlat": 40.7510039,
-    "minlon": -73.9954627,
-    "maxlat": 40.7511015,
-    "maxlon": -73.9951247
-  },
-  "nodes": [
-    5492236405,
-    5492236385
-  ],
-  "geometry": [
-    { "lat": 40.7511015, "lon": -73.9954627 },
-    { "lat": 40.7510039, "lon": -73.9951247 }
-  ],
-  "tags": {
-    "electrified": "contact_line;rail",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "crossover",
-    "tunnel": "yes",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
   "id": 571475119,
   "bounds": {
     "minlat": 40.7496455,
@@ -70770,51 +68826,6 @@
 },
 {
   "type": "way",
-  "id": 571475138,
-  "bounds": {
-    "minlat": 40.7507804,
-    "minlon": -73.9957148,
-    "maxlat": 40.7509897,
-    "maxlon": -73.9954144
-  },
-  "nodes": [
-    5492236451,
-    5492236433
-  ],
-  "geometry": [
-    { "lat": 40.7509897, "lon": -73.9957148 },
-    { "lat": 40.7507804, "lon": -73.9954144 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "New York Terminal District",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "U",
-    "ref": "NYT",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
   "id": 571475139,
   "bounds": {
     "minlat": 40.7506036,
@@ -71097,92 +69108,6 @@
 },
 {
   "type": "way",
-  "id": 571475148,
-  "bounds": {
-    "minlat": 40.7509714,
-    "minlon": -73.9984667,
-    "maxlat": 40.7519264,
-    "maxlon": -73.9962244
-  },
-  "nodes": [
-    5492236469,
-    5492236461
-  ],
-  "geometry": [
-    { "lat": 40.7509714, "lon": -73.9962244 },
-    { "lat": 40.7519264, "lon": -73.9984667 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "3E",
-    "service": "yard",
-    "tunnel": "yes",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 571475149,
-  "bounds": {
-    "minlat": 40.7506727,
-    "minlon": -73.9984936,
-    "maxlat": 40.7518878,
-    "maxlon": -73.9956182
-  },
-  "nodes": [
-    5492236462,
-    5492236468,
-    5492236467
-  ],
-  "geometry": [
-    { "lat": 40.7518878, "lon": -73.9984936 },
-    { "lat": 40.7507926, "lon": -73.9958945 },
-    { "lat": 40.7506727, "lon": -73.9956182 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "2E",
-    "service": "yard",
-    "tunnel": "yes",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
   "id": 571475150,
   "bounds": {
     "minlat": 40.7504777,
@@ -71315,195 +69240,6 @@
     "ref": "NYT",
     "tunnel": "yes",
     "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 571797483,
-  "bounds": {
-    "minlat": 40.7509897,
-    "minlon": -73.9960554,
-    "maxlat": 40.7511705,
-    "maxlon": -73.9957148
-  },
-  "nodes": [
-    5492236452,
-    5492236451
-  ],
-  "geometry": [
-    { "lat": 40.7511705, "lon": -73.9960554 },
-    { "lat": 40.7509897, "lon": -73.9957148 }
-  ],
-  "tags": {
-    "electrified": "contact_line;rail",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "crossover",
-    "tunnel": "yes",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 571797485,
-  "bounds": {
-    "minlat": 40.7509389,
-    "minlon": -73.9960554,
-    "maxlat": 40.7511705,
-    "maxlon": -73.9957121
-  },
-  "nodes": [
-    5492236452,
-    5492236434
-  ],
-  "geometry": [
-    { "lat": 40.7511705, "lon": -73.9960554 },
-    { "lat": 40.7509389, "lon": -73.9957121 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "New York Terminal District",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "M",
-    "ref": "NYT",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 571797486,
-  "bounds": {
-    "minlat": 40.7507824,
-    "minlon": -73.9979169,
-    "maxlat": 40.7520504,
-    "maxlon": -73.9954895
-  },
-  "nodes": [
-    5492236446,
-    5492236445,
-    5492236444,
-    5492236443,
-    5492236442,
-    5492236441,
-    5492236440
-  ],
-  "geometry": [
-    { "lat": 40.7520504, "lon": -73.9979169 },
-    { "lat": 40.7519183, "lon": -73.9975762 },
-    { "lat": 40.7517984, "lon": -73.9973214 },
-    { "lat": 40.7512437, "lon": -73.9962861 },
-    { "lat": 40.7511462, "lon": -73.9961386 },
-    { "lat": 40.7510405, "lon": -73.9959830 },
-    { "lat": 40.7507824, "lon": -73.9954895 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "3D",
-    "service": "yard",
-    "tunnel": "yes",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 571797487,
-  "bounds": {
-    "minlat": 40.7507926,
-    "minlon": -73.9984260,
-    "maxlat": 40.7522758,
-    "maxlon": -73.9958945
-  },
-  "nodes": [
-    5492236472,
-    5492236471,
-    5492236470,
-    5492236469,
-    5492236468
-  ],
-  "geometry": [
-    { "lat": 40.7522758, "lon": -73.9984260 },
-    { "lat": 40.7521479, "lon": -73.9981583 },
-    { "lat": 40.7512315, "lon": -73.9966428 },
-    { "lat": 40.7509714, "lon": -73.9962244 },
-    { "lat": 40.7507926, "lon": -73.9958945 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "7E",
-    "service": "yard",
-    "tunnel": "yes",
     "voltage": "12000"
   }
 },
@@ -74284,47 +72020,6 @@
 },
 {
   "type": "way",
-  "id": 623561910,
-  "bounds": {
-    "minlat": 40.7507579,
-    "minlon": -73.9307978,
-    "maxlat": 40.7508759,
-    "maxlon": -73.9295892
-  },
-  "nodes": [
-    2292893385,
-    2292893393,
-    5888694531,
-    5888694522,
-    5888694503,
-    5888694523
-  ],
-  "geometry": [
-    { "lat": 40.7507579, "lon": -73.9307978 },
-    { "lat": 40.7508077, "lon": -73.9306369 },
-    { "lat": 40.7508500, "lon": -73.9304186 },
-    { "lat": 40.7508759, "lon": -73.9301223 },
-    { "lat": 40.7508708, "lon": -73.9296837 },
-    { "lat": 40.7508682, "lon": -73.9295892 }
-  ],
-  "tags": {
-    "disused:railway": "rail",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "Sunnyside Yard",
-    "operator": "Amtrak",
-    "owner": "National Railroad Passenger Corporation",
-    "railway": "disused",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
   "id": 623561912,
   "bounds": {
     "minlat": 40.7503137,
@@ -75104,126 +72799,6 @@
     "cutting": "yes",
     "gauge": "1435",
     "railway": "abandoned"
-  }
-},
-{
-  "type": "way",
-  "id": 626510548,
-  "bounds": {
-    "minlat": 40.6434872,
-    "minlon": -74.0318935,
-    "maxlat": 40.6438073,
-    "maxlon": -74.0314468
-  },
-  "nodes": [
-    5914706101,
-    5914706099,
-    5914706095
-  ],
-  "geometry": [
-    { "lat": 40.6434872, "lon": -74.0314468 },
-    { "lat": 40.6436413, "lon": -74.0316687 },
-    { "lat": 40.6438073, "lon": -74.0318935 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "New York New Jersey Rail",
-    "operator": "New York New Jersey Rail",
-    "operator:wikidata": "Q5800617",
-    "owner": "Port Authority of New York and New Jersey",
-    "owner:wikidata": "Q908666",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:traffic_mode": "freight",
-    "service": "yard",
-    "tiger:cfcc": "B13",
-    "tiger:county": "Kings, NY",
-    "tiger:name_base": "Long Island Railroad",
-    "tiger:name_base_1": "Conrail Railroad"
-  }
-},
-{
-  "type": "way",
-  "id": 626510550,
-  "bounds": {
-    "minlat": 40.6435170,
-    "minlon": -74.0319272,
-    "maxlat": 40.6437768,
-    "maxlon": -74.0314163
-  },
-  "nodes": [
-    5914706094,
-    13020083497,
-    5914706099,
-    5914706096
-  ],
-  "geometry": [
-    { "lat": 40.6437768, "lon": -74.0319272 },
-    { "lat": 40.6436545, "lon": -74.0316939 },
-    { "lat": 40.6436413, "lon": -74.0316687 },
-    { "lat": 40.6435170, "lon": -74.0314163 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "New York New Jersey Rail",
-    "operator": "New York New Jersey Rail",
-    "operator:wikidata": "Q5800617",
-    "owner": "Port Authority of New York and New Jersey",
-    "owner:wikidata": "Q908666",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:traffic_mode": "freight",
-    "service": "yard",
-    "tiger:cfcc": "B13",
-    "tiger:county": "Kings, NY",
-    "tiger:name_base": "Long Island Railroad",
-    "tiger:name_base_1": "Conrail Railroad"
-  }
-},
-{
-  "type": "way",
-  "id": 626510551,
-  "bounds": {
-    "minlat": 40.6433578,
-    "minlon": -74.0321090,
-    "maxlat": 40.6436180,
-    "maxlon": -74.0315967
-  },
-  "nodes": [
-    1413119281,
-    5914706106,
-    5914706107
-  ],
-  "geometry": [
-    { "lat": 40.6436180, "lon": -74.0321090 },
-    { "lat": 40.6434967, "lon": -74.0318714 },
-    { "lat": 40.6433578, "lon": -74.0315967 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "New York New Jersey Rail",
-    "operator": "New York New Jersey Rail",
-    "operator:wikidata": "Q5800617",
-    "owner": "Port Authority of New York and New Jersey",
-    "owner:wikidata": "Q908666",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "service": "yard"
   }
 },
 {
@@ -79339,93 +76914,6 @@
 },
 {
   "type": "way",
-  "id": 749974402,
-  "bounds": {
-    "minlat": 40.7508739,
-    "minlon": -73.9957148,
-    "maxlat": 40.7509897,
-    "maxlon": -73.9954975
-  },
-  "nodes": [
-    5492236451,
-    5492236450
-  ],
-  "geometry": [
-    { "lat": 40.7509897, "lon": -73.9957148 },
-    { "lat": 40.7508739, "lon": -73.9954975 }
-  ],
-  "tags": {
-    "electrified": "contact_line;rail",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "New York Terminal District",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "4",
-    "ref": "NYT",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 749974403,
-  "bounds": {
-    "minlat": 40.7507804,
-    "minlon": -73.9957121,
-    "maxlat": 40.7509389,
-    "maxlon": -73.9954144
-  },
-  "nodes": [
-    5492236434,
-    5492236433
-  ],
-  "geometry": [
-    { "lat": 40.7509389, "lon": -73.9957121 },
-    { "lat": 40.7507804, "lon": -73.9954144 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "crossover",
-    "tunnel": "yes",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
   "id": 750256034,
   "bounds": {
     "minlat": 40.7494394,
@@ -80203,51 +77691,6 @@
     "railway:preferred_direction": "both",
     "railway:ptc": "no",
     "railway:track_class": "1",
-    "ref": "NYT",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 756094485,
-  "bounds": {
-    "minlat": 40.7509897,
-    "minlon": -73.9960397,
-    "maxlat": 40.7512130,
-    "maxlon": -73.9957148
-  },
-  "nodes": [
-    7061962295,
-    5492236451
-  ],
-  "geometry": [
-    { "lat": 40.7512130, "lon": -73.9960397 },
-    { "lat": 40.7509897, "lon": -73.9957148 }
-  ],
-  "tags": {
-    "electrified": "contact_line;rail",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "New York Terminal District",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "U",
     "ref": "NYT",
     "tunnel": "yes",
     "usage": "main",
@@ -81079,51 +78522,6 @@
 },
 {
   "type": "way",
-  "id": 756094527,
-  "bounds": {
-    "minlat": 40.7507824,
-    "minlon": -73.9957121,
-    "maxlat": 40.7509389,
-    "maxlon": -73.9954895
-  },
-  "nodes": [
-    5492236434,
-    5492236440
-  ],
-  "geometry": [
-    { "lat": 40.7509389, "lon": -73.9957121 },
-    { "lat": 40.7507824, "lon": -73.9954895 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "New York Terminal District",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:acses": "no",
-    "railway:atc": "no",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "railway:track_ref": "M",
-    "ref": "NYT",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
   "id": 757069237,
   "bounds": {
     "minlat": 40.7342657,
@@ -81199,39 +78597,6 @@
     "railway": "rail",
     "railway:track_ref": "16",
     "railway:traffic_mode": "passenger",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 757069240,
-  "bounds": {
-    "minlat": 40.7343604,
-    "minlon": -74.0319722,
-    "maxlat": 40.7343848,
-    "maxlon": -74.0317518
-  },
-  "nodes": [
-    2240574791,
-    2240574809
-  ],
-  "geometry": [
-    { "lat": 40.7343604, "lon": -74.0319722 },
-    { "lat": 40.7343848, "lon": -74.0317518 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:name_base": "Norfolk Southern Railway",
-    "tiger:reviewed": "no",
     "voltage": "25000"
   }
 },
@@ -81613,67 +78978,6 @@
 },
 {
   "type": "way",
-  "id": 757069264,
-  "bounds": {
-    "minlat": 40.7341052,
-    "minlon": -74.0333166,
-    "maxlat": 40.7341731,
-    "maxlon": -74.0323360
-  },
-  "nodes": [
-    2240574763,
-    2240574753,
-    2240574742,
-    2240574741
-  ],
-  "geometry": [
-    { "lat": 40.7341731, "lon": -74.0323360 },
-    { "lat": 40.7341559, "lon": -74.0324536 },
-    { "lat": 40.7341265, "lon": -74.0327434 },
-    { "lat": 40.7341052, "lon": -74.0333166 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no"
-  }
-},
-{
-  "type": "way",
-  "id": 757069265,
-  "bounds": {
-    "minlat": 40.7339950,
-    "minlon": -74.0332136,
-    "maxlat": 40.7340491,
-    "maxlon": -74.0324648
-  },
-  "nodes": [
-    2240574734,
-    2240574732,
-    2240574730
-  ],
-  "geometry": [
-    { "lat": 40.7340491, "lon": -74.0332136 },
-    { "lat": 40.7340416, "lon": -74.0330447 },
-    { "lat": 40.7339950, "lon": -74.0324648 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
   "id": 757069268,
   "bounds": {
     "minlat": 40.7343848,
@@ -81742,110 +79046,6 @@
     "tiger:cfcc": "B11",
     "tiger:county": "Hudson, NJ",
     "tiger:reviewed": "no",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 757069271,
-  "bounds": {
-    "minlat": 40.7349545,
-    "minlon": -74.0322129,
-    "maxlat": 40.7349595,
-    "maxlon": -74.0319455
-  },
-  "nodes": [
-    2240575433,
-    103856231
-  ],
-  "geometry": [
-    { "lat": 40.7349595, "lon": -74.0322129 },
-    { "lat": 40.7349545, "lon": -74.0319455 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no"
-  }
-},
-{
-  "type": "way",
-  "id": 757069273,
-  "bounds": {
-    "minlat": 40.7349775,
-    "minlon": -74.0317371,
-    "maxlat": 40.7350228,
-    "maxlon": -74.0312946
-  },
-  "nodes": [
-    2240575439,
-    103856191
-  ],
-  "geometry": [
-    { "lat": 40.7349775, "lon": -74.0317371 },
-    { "lat": 40.7350228, "lon": -74.0312946 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no",
-    "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 757069276,
-  "bounds": {
-    "minlat": 40.7346140,
-    "minlon": -74.0344939,
-    "maxlat": 40.7348534,
-    "maxlon": -74.0315243
-  },
-  "nodes": [
-    2240574919,
-    7070408326,
-    2240574939,
-    2240574947,
-    2240574964,
-    2240574975,
-    2240574988,
-    2240575000
-  ],
-  "geometry": [
-    { "lat": 40.7346140, "lon": -74.0315243 },
-    { "lat": 40.7346278, "lon": -74.0317780 },
-    { "lat": 40.7346876, "lon": -74.0324719 },
-    { "lat": 40.7347288, "lon": -74.0329818 },
-    { "lat": 40.7347619, "lon": -74.0333513 },
-    { "lat": 40.7347933, "lon": -74.0337123 },
-    { "lat": 40.7348221, "lon": -74.0341190 },
-    { "lat": 40.7348534, "lon": -74.0344939 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "name": "'C' Ladder",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "C",
-    "source": "NTSB DCA16MR011",
     "voltage": "25000"
   }
 },
@@ -84290,67 +81490,6 @@
 },
 {
   "type": "way",
-  "id": 769520906,
-  "bounds": {
-    "minlat": 40.7343041,
-    "minlon": -74.0321395,
-    "maxlat": 40.7343531,
-    "maxlon": -74.0316924
-  },
-  "nodes": [
-    3379176514,
-    2240574782
-  ],
-  "geometry": [
-    { "lat": 40.7343531, "lon": -74.0316924 },
-    { "lat": 40.7343041, "lon": -74.0321395 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:traffic_mode": "passenger",
-    "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 769520909,
-  "bounds": {
-    "minlat": 40.7342201,
-    "minlon": -74.0325202,
-    "maxlat": 40.7342657,
-    "maxlon": -74.0321436
-  },
-  "nodes": [
-    2240574768,
-    10112545038,
-    2240574772
-  ],
-  "geometry": [
-    { "lat": 40.7342201, "lon": -74.0325202 },
-    { "lat": 40.7342528, "lon": -74.0322504 },
-    { "lat": 40.7342657, "lon": -74.0321436 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:traffic_mode": "passenger",
-    "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
   "id": 769520910,
   "bounds": {
     "minlat": 40.7345810,
@@ -84376,76 +81515,6 @@
     "operator": "New Jersey Transit",
     "operator:wikidata": "Q498553",
     "railway": "rail",
-    "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 769520915,
-  "bounds": {
-    "minlat": 40.7348815,
-    "minlon": -74.0323812,
-    "maxlat": 40.7349775,
-    "maxlon": -74.0317371
-  },
-  "nodes": [
-    2240575029,
-    2240575037,
-    2240575439
-  ],
-  "geometry": [
-    { "lat": 40.7348815, "lon": -74.0323812 },
-    { "lat": 40.7349157, "lon": -74.0320659 },
-    { "lat": 40.7349775, "lon": -74.0317371 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:name_base": "Central Railroad of New Jersey",
-    "tiger:reviewed": "no",
-    "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 769520919,
-  "bounds": {
-    "minlat": 40.7346824,
-    "minlon": -74.0329614,
-    "maxlat": 40.7346876,
-    "maxlon": -74.0324719
-  },
-  "nodes": [
-    2240574939,
-    2240574937,
-    2240574936
-  ],
-  "geometry": [
-    { "lat": 40.7346876, "lon": -74.0324719 },
-    { "lat": 40.7346835, "lon": -74.0325639 },
-    { "lat": 40.7346824, "lon": -74.0329614 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:traffic_mode": "passenger",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Hudson, NJ",
-    "tiger:reviewed": "no",
     "usage": "main",
     "voltage": "25000"
   }
@@ -84482,97 +81551,6 @@
     "tiger:county": "Hudson, NJ",
     "tiger:reviewed": "no",
     "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 769520922,
-  "bounds": {
-    "minlat": 40.7345775,
-    "minlon": -74.0316190,
-    "maxlat": 40.7345810,
-    "maxlon": -74.0313634
-  },
-  "nodes": [
-    2240574864,
-    2240574861
-  ],
-  "geometry": [
-    { "lat": 40.7345810, "lon": -74.0313634 },
-    { "lat": 40.7345775, "lon": -74.0316190 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "usage": "main",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 769520924,
-  "bounds": {
-    "minlat": 40.7345958,
-    "minlon": -74.0351372,
-    "maxlat": 40.7346078,
-    "maxlon": -74.0321023
-  },
-  "nodes": [
-    2240574916,
-    7070408307,
-    2240574912
-  ],
-  "geometry": [
-    { "lat": 40.7346078, "lon": -74.0321023 },
-    { "lat": 40.7345958, "lon": -74.0349530 },
-    { "lat": 40.7345970, "lon": -74.0351372 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "railway:track_ref": "P",
-    "service": "yard",
-    "voltage": "25000"
-  }
-},
-{
-  "type": "way",
-  "id": 769520925,
-  "bounds": {
-    "minlat": 40.7346078,
-    "minlon": -74.0321023,
-    "maxlat": 40.7346140,
-    "maxlon": -74.0315243
-  },
-  "nodes": [
-    2240574919,
-    2240574918,
-    2240574916
-  ],
-  "geometry": [
-    { "lat": 40.7346140, "lon": -74.0315243 },
-    { "lat": 40.7346083, "lon": -74.0317200 },
-    { "lat": 40.7346078, "lon": -74.0321023 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "60",
-    "gauge": "1435",
-    "old_railway_operator": "DL&W",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard",
     "voltage": "25000"
   }
 },
@@ -85642,52 +82620,6 @@
 },
 {
   "type": "way",
-  "id": 773611134,
-  "bounds": {
-    "minlat": 40.7509127,
-    "minlon": -74.0256399,
-    "maxlat": 40.7521647,
-    "maxlon": -74.0252561
-  },
-  "nodes": [
-    103867055,
-    6016798668,
-    6016798606,
-    103867054
-  ],
-  "geometry": [
-    { "lat": 40.7521647, "lon": -74.0252561 },
-    { "lat": 40.7521258, "lon": -74.0252691 },
-    { "lat": 40.7509816, "lon": -74.0256188 },
-    { "lat": 40.7509127, "lon": -74.0256399 }
-  ],
-  "tags": {
-    "HFCS": "Urban Collector",
-    "NJDOT_SRI": "09000679",
-    "bicycle": "yes",
-    "cycleway": "shared_lane",
-    "highway": "tertiary",
-    "lit": "yes",
-    "maxspeed": "20 mph",
-    "maxspeed:type": "sign",
-    "name": "Hudson Street",
-    "old_railway_operator": "Hoboken Shore Railroad",
-    "oneway": "no",
-    "railway": "abandoned",
-    "ref": "CR 679",
-    "sidewalk": "both",
-    "surface": "asphalt",
-    "tiger:cfcc": "A41",
-    "tiger:county": "Hudson, NJ",
-    "tiger:name_base": "Hudson",
-    "tiger:name_base_1": "County Road 679",
-    "tiger:name_type": "St",
-    "tiger:zip_left": "07030",
-    "tiger:zip_right": "07030"
-  }
-},
-{
-  "type": "way",
   "id": 787399935,
   "bounds": {
     "minlat": 40.7354645,
@@ -86018,239 +82950,6 @@
     "railway:ptc": "yes",
     "tunnel": "yes",
     "voltage": "650"
-  }
-},
-{
-  "type": "way",
-  "id": 787399961,
-  "bounds": {
-    "minlat": 40.7317392,
-    "minlon": -74.0323632,
-    "maxlat": 40.7317838,
-    "maxlon": -74.0315273
-  },
-  "nodes": [
-    7362096404,
-    7362096390,
-    7362096389,
-    7362096388,
-    7362096387,
-    7362096386,
-    7362096385,
-    7362096379,
-    7362096384
-  ],
-  "geometry": [
-    { "lat": 40.7317412, "lon": -74.0315273 },
-    { "lat": 40.7317473, "lon": -74.0316566 },
-    { "lat": 40.7317453, "lon": -74.0317344 },
-    { "lat": 40.7317402, "lon": -74.0318068 },
-    { "lat": 40.7317392, "lon": -74.0318913 },
-    { "lat": 40.7317392, "lon": -74.0319892 },
-    { "lat": 40.7317471, "lon": -74.0320896 },
-    { "lat": 40.7317615, "lon": -74.0322091 },
-    { "lat": 40.7317838, "lon": -74.0323632 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "15 mph",
-    "operator": "Port Authority Trans-Hudson",
-    "operator:wikidata": "Q1055811",
-    "railway": "subway",
-    "railway:cbtc": "yes",
-    "railway:preferred_direction": "forward",
-    "railway:ptc": "yes",
-    "tunnel": "yes",
-    "tunnel:name": "Uptown Hudson Tubes",
-    "voltage": "600",
-    "wikidata": "Q7899436",
-    "wikipedia": "en:Uptown Hudson Tubes"
-  }
-},
-{
-  "type": "way",
-  "id": 792728894,
-  "bounds": {
-    "minlat": 40.7508436,
-    "minlon": -73.9141701,
-    "maxlat": 40.7508813,
-    "maxlon": -73.9133389
-  },
-  "nodes": [
-    3471725745,
-    3471725743,
-    3471725740
-  ],
-  "geometry": [
-    { "lat": 40.7508813, "lon": -73.9133389 },
-    { "lat": 40.7508726, "lon": -73.9137076 },
-    { "lat": 40.7508436, "lon": -73.9141701 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-1",
-    "maxspeed": "60 mph",
-    "name": "LIRR Main Line",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Long Island Rail Road",
-    "owner:wikidata": "Q125943",
-    "passenger_lines": "6",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "ML 3",
-    "reporting_marks": "LI",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
-  "id": 792728895,
-  "bounds": {
-    "minlat": 40.7507529,
-    "minlon": -73.9151116,
-    "maxlat": 40.7508436,
-    "maxlon": -73.9141701
-  },
-  "nodes": [
-    3471725740,
-    9450358303,
-    3471725737,
-    3471725734
-  ],
-  "geometry": [
-    { "lat": 40.7508436, "lon": -73.9141701 },
-    { "lat": 40.7508292, "lon": -73.9143942 },
-    { "lat": 40.7508086, "lon": -73.9146247 },
-    { "lat": 40.7507529, "lon": -73.9151116 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "maxspeed": "50 mph",
-    "name": "LIRR Main Line",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Long Island Rail Road",
-    "owner:wikidata": "Q125943",
-    "passenger_lines": "6",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "ML 3",
-    "reporting_marks": "LI",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
-  "id": 792728896,
-  "bounds": {
-    "minlat": 40.7507032,
-    "minlon": -73.9151306,
-    "maxlat": 40.7507504,
-    "maxlon": -73.9146715
-  },
-  "nodes": [
-    597501073,
-    6745634291,
-    597501074
-  ],
-  "geometry": [
-    { "lat": 40.7507504, "lon": -73.9146715 },
-    { "lat": 40.7507309, "lon": -73.9148797 },
-    { "lat": 40.7507032, "lon": -73.9151306 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "maxspeed": "50 mph",
-    "name": "LIRR Main Line",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Long Island Rail Road",
-    "owner:wikidata": "Q125943",
-    "passenger_lines": "6",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "ML 1",
-    "reporting_marks": "LI",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
-  "id": 792728897,
-  "bounds": {
-    "minlat": 40.7507504,
-    "minlon": -73.9146715,
-    "maxlat": 40.7508087,
-    "maxlon": -73.9137868
-  },
-  "nodes": [
-    597501071,
-    597501072,
-    597501073
-  ],
-  "geometry": [
-    { "lat": 40.7508087, "lon": -73.9137868 },
-    { "lat": 40.7507770, "lon": -73.9142175 },
-    { "lat": 40.7507504, "lon": -73.9146715 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-1",
-    "maxspeed": "50 mph",
-    "name": "LIRR Main Line",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Long Island Rail Road",
-    "owner:wikidata": "Q125943",
-    "passenger_lines": "6",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "ML 1",
-    "reporting_marks": "LI",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "750"
   }
 },
 {
@@ -91127,68 +87826,6 @@
 },
 {
   "type": "way",
-  "id": 801739384,
-  "bounds": {
-    "minlat": 40.7506716,
-    "minlon": -73.9274021,
-    "maxlat": 40.7507507,
-    "maxlon": -73.9270935
-  },
-  "nodes": [
-    2292059322,
-    2292059267
-  ],
-  "geometry": [
-    { "lat": 40.7506716, "lon": -73.9274021 },
-    { "lat": 40.7507507, "lon": -73.9270935 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "railway": "rail",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 801739385,
-  "bounds": {
-    "minlat": 40.7507987,
-    "minlon": -73.9280067,
-    "maxlat": 40.7513000,
-    "maxlon": -73.9253349
-  },
-  "nodes": [
-    7499098036,
-    7499098037
-  ],
-  "geometry": [
-    { "lat": 40.7507987, "lon": -73.9280067 },
-    { "lat": 40.7513000, "lon": -73.9253349 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "Sunnyside Yard",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "yard",
-    "tunnel": "building_passage"
-  }
-},
-{
-  "type": "way",
   "id": 801739386,
   "bounds": {
     "minlat": 40.7506293,
@@ -91225,41 +87862,6 @@
     "railway:ptc": "no",
     "railway:track_class": "1",
     "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 801739387,
-  "bounds": {
-    "minlat": 40.7508626,
-    "minlon": -73.9280274,
-    "maxlat": 40.7513635,
-    "maxlon": -73.9253555
-  },
-  "nodes": [
-    7499098038,
-    7499098035
-  ],
-  "geometry": [
-    { "lat": 40.7513635, "lon": -73.9253555 },
-    { "lat": 40.7508626, "lon": -73.9280274 }
-  ],
-  "tags": {
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "Sunnyside Yard",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "yard",
-    "tunnel": "building_passage"
   }
 },
 {
@@ -91718,46 +88320,6 @@
 },
 {
   "type": "way",
-  "id": 801739400,
-  "bounds": {
-    "minlat": 40.7507024,
-    "minlon": -73.9264758,
-    "maxlat": 40.7509115,
-    "maxlon": -73.9258822
-  },
-  "nodes": [
-    2292059199,
-    2292059286,
-    2292059243,
-    2292059301
-  ],
-  "geometry": [
-    { "lat": 40.7507024, "lon": -73.9264758 },
-    { "lat": 40.7507275, "lon": -73.9264027 },
-    { "lat": 40.7508169, "lon": -73.9261546 },
-    { "lat": 40.7509115, "lon": -73.9258822 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "Sunnyside Yard",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
   "id": 801739401,
   "bounds": {
     "minlat": 40.7459805,
@@ -91799,52 +88361,6 @@
     "railway:track_ref": "Loop 1",
     "service": "yard",
     "voltage": "750"
-  }
-},
-{
-  "type": "way",
-  "id": 801739404,
-  "bounds": {
-    "minlat": 40.7509115,
-    "minlon": -73.9258822,
-    "maxlat": 40.7514521,
-    "maxlon": -73.9230670
-  },
-  "nodes": [
-    2292059301,
-    2292059032,
-    2292059291,
-    2292059059,
-    2292059285,
-    12373886213,
-    2292059355
-  ],
-  "geometry": [
-    { "lat": 40.7509115, "lon": -73.9258822 },
-    { "lat": 40.7509694, "lon": -73.9256206 },
-    { "lat": 40.7510446, "lon": -73.9252143 },
-    { "lat": 40.7513213, "lon": -73.9237789 },
-    { "lat": 40.7514103, "lon": -73.9233374 },
-    { "lat": 40.7514311, "lon": -73.9232194 },
-    { "lat": 40.7514521, "lon": -73.9230670 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "maxspeed": "10 mph",
-    "maxspeed:freight": "10 mph",
-    "name": "Sunnyside Yard",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "National Railroad Passenger Corporation",
-    "owner:wikidata": "Q23239",
-    "railway": "rail",
-    "railway:atc": "no",
-    "railway:ctc": "no",
-    "railway:ptc": "no",
-    "railway:track_class": "1",
-    "service": "yard"
   }
 },
 {
@@ -93255,134 +89771,6 @@
 },
 {
   "type": "way",
-  "id": 801778938,
-  "bounds": {
-    "minlat": 40.6639058,
-    "minlon": -73.8796130,
-    "maxlat": 40.6650581,
-    "maxlon": -73.8787490
-  },
-  "nodes": [
-    7499413372,
-    4254509634
-  ],
-  "geometry": [
-    { "lat": 40.6650581, "lon": -73.8796130 },
-    { "lat": 40.6639058, "lon": -73.8787490 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "17",
-    "service": "yard",
-    "tunnel": "building_passage",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 801778939,
-  "bounds": {
-    "minlat": 40.6639220,
-    "minlon": -73.8795717,
-    "maxlat": 40.6650754,
-    "maxlon": -73.8787181
-  },
-  "nodes": [
-    7499413371,
-    4254509635
-  ],
-  "geometry": [
-    { "lat": 40.6650754, "lon": -73.8795717 },
-    { "lat": 40.6639220, "lon": -73.8787181 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "18",
-    "service": "yard",
-    "tunnel": "building_passage",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 801778940,
-  "bounds": {
-    "minlat": 40.6639373,
-    "minlon": -73.8795306,
-    "maxlat": 40.6650927,
-    "maxlon": -73.8786819
-  },
-  "nodes": [
-    7499413370,
-    4254509636
-  ],
-  "geometry": [
-    { "lat": 40.6650927, "lon": -73.8795306 },
-    { "lat": 40.6639373, "lon": -73.8786819 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "19",
-    "service": "yard",
-    "tunnel": "building_passage",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 801778941,
-  "bounds": {
-    "minlat": 40.6639533,
-    "minlon": -73.8794896,
-    "maxlat": 40.6651099,
-    "maxlon": -73.8786444
-  },
-  "nodes": [
-    7499413369,
-    4254509637
-  ],
-  "geometry": [
-    { "lat": 40.6651099, "lon": -73.8794896 },
-    { "lat": 40.6639533, "lon": -73.8786444 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "1",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:track_ref": "20",
-    "service": "yard",
-    "tunnel": "building_passage",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
   "id": 801778944,
   "bounds": {
     "minlat": 40.6657057,
@@ -94499,56 +90887,6 @@
     "service": "spur",
     "tunnel": "yes",
     "voltage": "650"
-  }
-},
-{
-  "type": "way",
-  "id": 802716999,
-  "bounds": {
-    "minlat": 40.7316290,
-    "minlon": -74.0327206,
-    "maxlat": 40.7318220,
-    "maxlon": -74.0315400
-  },
-  "nodes": [
-    7508793729,
-    7362096383,
-    7362096380,
-    7362096364,
-    7362096363,
-    7362096381,
-    7362096382,
-    7362096401
-  ],
-  "geometry": [
-    { "lat": 40.7318220, "lon": -74.0327206 },
-    { "lat": 40.7317973, "lon": -74.0325447 },
-    { "lat": 40.7317788, "lon": -74.0324277 },
-    { "lat": 40.7317448, "lon": -74.0322674 },
-    { "lat": 40.7317092, "lon": -74.0321266 },
-    { "lat": 40.7316812, "lon": -74.0319892 },
-    { "lat": 40.7316386, "lon": -74.0316821 },
-    { "lat": 40.7316290, "lon": -74.0315400 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "15 mph",
-    "operator": "Port Authority Trans-Hudson",
-    "operator:wikidata": "Q1055811",
-    "railway": "subway",
-    "railway:cbtc": "yes",
-    "railway:preferred_direction": "forward",
-    "railway:ptc": "yes",
-    "railway:track_ref": "B",
-    "tunnel": "yes",
-    "tunnel:name": "Uptown Hudson Tubes",
-    "voltage": "600",
-    "wikidata": "Q7899436",
-    "wikipedia": "en:Uptown Hudson Tubes"
   }
 },
 {
@@ -95962,65 +92300,6 @@
     "voltage": "750",
     "wikidata": "Q937694",
     "wikipedia": "en:East Side Access"
-  }
-},
-{
-  "type": "way",
-  "id": 803981810,
-  "bounds": {
-    "minlat": 40.7507609,
-    "minlon": -73.9476001,
-    "maxlat": 40.7566565,
-    "maxlon": -73.9362773
-  },
-  "nodes": [
-    7520187885,
-    13374058009,
-    13374058007,
-    6744451874,
-    10555627606,
-    10555638609,
-    10555627601,
-    7647663273,
-    7647663271,
-    6744465992,
-    6744465990
-  ],
-  "geometry": [
-    { "lat": 40.7507609, "lon": -73.9362773 },
-    { "lat": 40.7507818, "lon": -73.9363165 },
-    { "lat": 40.7507935, "lon": -73.9363386 },
-    { "lat": 40.7510696, "lon": -73.9368567 },
-    { "lat": 40.7513917, "lon": -73.9374610 },
-    { "lat": 40.7533944, "lon": -73.9412196 },
-    { "lat": 40.7535945, "lon": -73.9415992 },
-    { "lat": 40.7537919, "lon": -73.9419814 },
-    { "lat": 40.7564126, "lon": -73.9471113 },
-    { "lat": 40.7564657, "lon": -73.9472160 },
-    { "lat": 40.7566565, "lon": -73.9476001 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-4",
-    "level": "-5",
-    "maxspeed": "60 mph",
-    "name": "Grand Central Branch",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "passenger_lines": "2",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:ptc": "yes",
-    "railway:track_ref": "1",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "750"
   }
 },
 {
@@ -98419,62 +94698,6 @@
     "operator:wikidata": "Q1325591",
     "railway": "subway",
     "railway:track_ref": "4",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813209612,
-  "bounds": {
-    "minlat": 40.6640194,
-    "minlon": -73.8792557,
-    "maxlat": 40.6642610,
-    "maxlon": -73.8790291
-  },
-  "nodes": [
-    7596057977,
-    7596057976
-  ],
-  "geometry": [
-    { "lat": 40.6642610, "lon": -73.8792557 },
-    { "lat": 40.6640194, "lon": -73.8790291 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "service": "yard",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813209613,
-  "bounds": {
-    "minlat": 40.6652084,
-    "minlon": -73.8801220,
-    "maxlat": 40.6655086,
-    "maxlon": -73.8799579
-  },
-  "nodes": [
-    7596057979,
-    7596057978
-  ],
-  "geometry": [
-    { "lat": 40.6655086, "lon": -73.8801220 },
-    { "lat": 40.6652084, "lon": -73.8799579 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
     "service": "yard",
     "voltage": "625"
   }
@@ -103147,145 +99370,6 @@
 },
 {
   "type": "way",
-  "id": 813334602,
-  "bounds": {
-    "minlat": 40.6201652,
-    "minlon": -73.9913301,
-    "maxlat": 40.6211527,
-    "maxlon": -73.9896828
-  },
-  "nodes": [
-    7597361629,
-    5407605480,
-    7597331445
-  ],
-  "geometry": [
-    { "lat": 40.6211527, "lon": -73.9913301 },
-    { "lat": 40.6201930, "lon": -73.9897472 },
-    { "lat": 40.6201652, "lon": -73.9896828 }
-  ],
-  "tags": {
-    "cutting": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "level": "-1",
-    "maxspeed": "35 mph",
-    "name": "BMT Sea Beach Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "1",
-    "railway:track_ref:signals": "E1",
-    "tunnel": "no",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813334603,
-  "bounds": {
-    "minlat": 40.6202475,
-    "minlon": -73.9912463,
-    "maxlat": 40.6212323,
-    "maxlon": -73.9895998
-  },
-  "nodes": [
-    7597331448,
-    7535641665,
-    7597361632
-  ],
-  "geometry": [
-    { "lat": 40.6202475, "lon": -73.9895998 },
-    { "lat": 40.6211932, "lon": -73.9911887 },
-    { "lat": 40.6212323, "lon": -73.9912463 }
-  ],
-  "tags": {
-    "cutting": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "level": "-1",
-    "maxspeed": "35 mph",
-    "name": "BMT Sea Beach Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "2",
-    "railway:track_ref:signals": "E2",
-    "tunnel": "no",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813334604,
-  "bounds": {
-    "minlat": 40.6212057,
-    "minlon": -73.9916771,
-    "maxlat": 40.6214499,
-    "maxlon": -73.9912742
-  },
-  "nodes": [
-    7597361627,
-    7597361631
-  ],
-  "geometry": [
-    { "lat": 40.6214499, "lon": -73.9916771 },
-    { "lat": 40.6212057, "lon": -73.9912742 }
-  ],
-  "tags": {
-    "cutting": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-1",
-    "level": "-1",
-    "maxspeed": "35 mph",
-    "name": "BMT Sea Beach Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:bidirectional": "regular",
-    "railway:preferred_direction": "both",
-    "railway:track_ref": "4",
-    "railway:track_ref:signals": "E4",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813334605,
-  "bounds": {
-    "minlat": 40.6201926,
-    "minlon": -73.9913021,
-    "maxlat": 40.6211792,
-    "maxlon": -73.9896551
-  },
-  "nodes": [
-    7597331446,
-    7597361630
-  ],
-  "geometry": [
-    { "lat": 40.6201926, "lon": -73.9896551 },
-    { "lat": 40.6211792, "lon": -73.9913021 }
-  ],
-  "tags": {
-    "abandoned:railway": "subway",
-    "cutting": "yes",
-    "electrified": "no",
-    "gauge": "1435",
-    "level": "-1",
-    "name": "BMT Sea Beach Line",
-    "railway": "abandoned",
-    "service": "spur"
-  }
-},
-{
-  "type": "way",
   "id": 813334619,
   "bounds": {
     "minlat": 40.6228986,
@@ -103796,144 +99880,6 @@
     "name": "BMT Sea Beach Line",
     "railway": "abandoned",
     "service": "spur"
-  }
-},
-{
-  "type": "way",
-  "id": 813335686,
-  "bounds": {
-    "minlat": 40.6212323,
-    "minlon": -73.9916493,
-    "maxlat": 40.6214770,
-    "maxlon": -73.9912463
-  },
-  "nodes": [
-    7597361632,
-    7597361626
-  ],
-  "geometry": [
-    { "lat": 40.6212323, "lon": -73.9912463 },
-    { "lat": 40.6214770, "lon": -73.9916493 }
-  ],
-  "tags": {
-    "cutting": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-1",
-    "level": "-1",
-    "maxspeed": "35 mph",
-    "name": "BMT Sea Beach Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "2",
-    "railway:track_ref:signals": "E2",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813335687,
-  "bounds": {
-    "minlat": 40.6202201,
-    "minlon": -73.9912742,
-    "maxlat": 40.6212057,
-    "maxlon": -73.9896275
-  },
-  "nodes": [
-    7597361631,
-    7597331447
-  ],
-  "geometry": [
-    { "lat": 40.6212057, "lon": -73.9912742 },
-    { "lat": 40.6202201, "lon": -73.9896275 }
-  ],
-  "tags": {
-    "cutting": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "level": "-1",
-    "maxspeed": "35 mph",
-    "name": "BMT Sea Beach Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:bidirectional": "regular",
-    "railway:preferred_direction": "both",
-    "railway:track_ref": "4",
-    "railway:track_ref:signals": "E4",
-    "tunnel": "no",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813335688,
-  "bounds": {
-    "minlat": 40.6211527,
-    "minlon": -73.9917327,
-    "maxlat": 40.6213958,
-    "maxlon": -73.9913301
-  },
-  "nodes": [
-    7597361628,
-    7597361629
-  ],
-  "geometry": [
-    { "lat": 40.6213958, "lon": -73.9917327 },
-    { "lat": 40.6211527, "lon": -73.9913301 }
-  ],
-  "tags": {
-    "cutting": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-1",
-    "level": "-1",
-    "maxspeed": "35 mph",
-    "name": "BMT Sea Beach Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "1",
-    "railway:track_ref:signals": "E1",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813335689,
-  "bounds": {
-    "minlat": 40.6211792,
-    "minlon": -73.9917049,
-    "maxlat": 40.6214229,
-    "maxlon": -73.9913021
-  },
-  "nodes": [
-    7597361630,
-    7597361625
-  ],
-  "geometry": [
-    { "lat": 40.6211792, "lon": -73.9913021 },
-    { "lat": 40.6214229, "lon": -73.9917049 }
-  ],
-  "tags": {
-    "abandoned:railway": "subway",
-    "cutting": "yes",
-    "electrified": "no",
-    "gauge": "1435",
-    "layer": "-1",
-    "level": "-1",
-    "name": "BMT Sea Beach Line",
-    "railway": "abandoned",
-    "service": "spur",
-    "tunnel": "yes"
   }
 },
 {
@@ -105241,45 +101187,6 @@
     "railway:preferred_direction": "forward",
     "railway:track_ref": "1",
     "railway:track_ref:signals": "G1",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 813459269,
-  "bounds": {
-    "minlat": 40.7508077,
-    "minlon": -73.9349534,
-    "maxlat": 40.7511260,
-    "maxlon": -73.9345598
-  },
-  "nodes": [
-    2292087063,
-    2292087090,
-    3576482675,
-    2292087004
-  ],
-  "geometry": [
-    { "lat": 40.7508077, "lon": -73.9349534 },
-    { "lat": 40.7510473, "lon": -73.9346739 },
-    { "lat": 40.7511097, "lon": -73.9345840 },
-    { "lat": 40.7511260, "lon": -73.9345598 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "2",
-    "level": "2",
-    "maxspeed": "20 mph",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:bidirectional": "regular",
-    "railway:preferred_direction": "both",
-    "railway:track_ref": "3-4",
-    "railway:track_ref:signals": "G3-4",
     "voltage": "625"
   }
 },
@@ -111699,285 +107606,6 @@
     "railway:preferred_direction": "forward",
     "railway:track_ref": "3",
     "railway:track_ref:signals": "MM1",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 817381397,
-  "bounds": {
-    "minlat": 40.7508591,
-    "minlon": -73.9877881,
-    "maxlat": 40.7513147,
-    "maxlon": -73.9877062
-  },
-  "nodes": [
-    7633705485,
-    7633705505
-  ],
-  "geometry": [
-    { "lat": 40.7513147, "lon": -73.9877062 },
-    { "lat": 40.7508591, "lon": -73.9877881 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "35 mph",
-    "name": "BMT Broadway Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "1",
-    "railway:track_ref:signals": "A1",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 817381399,
-  "bounds": {
-    "minlat": 40.7508543,
-    "minlon": -73.9877434,
-    "maxlat": 40.7513103,
-    "maxlon": -73.9876614
-  },
-  "nodes": [
-    7633691282,
-    7633705502
-  ],
-  "geometry": [
-    { "lat": 40.7513103, "lon": -73.9876614 },
-    { "lat": 40.7508543, "lon": -73.9877434 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "30 mph",
-    "name": "BMT Broadway Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "3",
-    "railway:track_ref:signals": "A3",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 817381401,
-  "bounds": {
-    "minlat": 40.7508495,
-    "minlon": -73.9876986,
-    "maxlat": 40.7513058,
-    "maxlon": -73.9876166
-  },
-  "nodes": [
-    7633705503,
-    7633691283
-  ],
-  "geometry": [
-    { "lat": 40.7508495, "lon": -73.9876986 },
-    { "lat": 40.7513058, "lon": -73.9876166 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "30 mph",
-    "name": "BMT Broadway Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "4",
-    "railway:track_ref:signals": "A4",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 817381403,
-  "bounds": {
-    "minlat": 40.7508447,
-    "minlon": -73.9876539,
-    "maxlat": 40.7513014,
-    "maxlon": -73.9875718
-  },
-  "nodes": [
-    7633705504,
-    7633691284
-  ],
-  "geometry": [
-    { "lat": 40.7508447, "lon": -73.9876539 },
-    { "lat": 40.7513014, "lon": -73.9875718 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "name": "BMT Broadway Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "2",
-    "railway:track_ref:signals": "A2",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 817381404,
-  "bounds": {
-    "minlat": 40.7508591,
-    "minlon": -73.9877881,
-    "maxlat": 40.7513103,
-    "maxlon": -73.9876614
-  },
-  "nodes": [
-    7633691282,
-    7633691281,
-    7633705505
-  ],
-  "geometry": [
-    { "lat": 40.7513103, "lon": -73.9876614 },
-    { "lat": 40.7510846, "lon": -73.9877248 },
-    { "lat": 40.7508591, "lon": -73.9877881 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "13 mph",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "service": "crossover",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 817381405,
-  "bounds": {
-    "minlat": 40.7508543,
-    "minlon": -73.9877434,
-    "maxlat": 40.7513147,
-    "maxlon": -73.9877062
-  },
-  "nodes": [
-    7633705485,
-    7633691281,
-    7633705502
-  ],
-  "geometry": [
-    { "lat": 40.7513147, "lon": -73.9877062 },
-    { "lat": 40.7510846, "lon": -73.9877248 },
-    { "lat": 40.7508543, "lon": -73.9877434 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "13 mph",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "service": "crossover",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 817381406,
-  "bounds": {
-    "minlat": 40.7508495,
-    "minlon": -73.9876986,
-    "maxlat": 40.7513014,
-    "maxlon": -73.9875718
-  },
-  "nodes": [
-    7633705503,
-    7633691280,
-    7633691284
-  ],
-  "geometry": [
-    { "lat": 40.7508495, "lon": -73.9876986 },
-    { "lat": 40.7510753, "lon": -73.9876352 },
-    { "lat": 40.7513014, "lon": -73.9875718 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "13 mph",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "service": "crossover",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 817381407,
-  "bounds": {
-    "minlat": 40.7508447,
-    "minlon": -73.9876539,
-    "maxlat": 40.7513058,
-    "maxlon": -73.9876166
-  },
-  "nodes": [
-    7633705504,
-    7633691280,
-    7633691283
-  ],
-  "geometry": [
-    { "lat": 40.7508447, "lon": -73.9876539 },
-    { "lat": 40.7510753, "lon": -73.9876352 },
-    { "lat": 40.7513058, "lon": -73.9876166 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "13 mph",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "service": "crossover",
     "tunnel": "yes",
     "voltage": "625"
   }
@@ -125519,64 +121147,6 @@
 },
 {
   "type": "way",
-  "id": 818637884,
-  "bounds": {
-    "minlat": 40.7508132,
-    "minlon": -73.9349289,
-    "maxlat": 40.7519777,
-    "maxlon": -73.9316407
-  },
-  "nodes": [
-    7644907468,
-    7644907467,
-    7644979887,
-    7644907466,
-    7644907465,
-    7644907464,
-    7644907463,
-    7644907462,
-    7644907461,
-    7644907460,
-    7644907459,
-    7644907458,
-    7644979886
-  ],
-  "geometry": [
-    { "lat": 40.7508132, "lon": -73.9349289 },
-    { "lat": 40.7509632, "lon": -73.9347534 },
-    { "lat": 40.7510977, "lon": -73.9345722 },
-    { "lat": 40.7512603, "lon": -73.9343301 },
-    { "lat": 40.7514080, "lon": -73.9340725 },
-    { "lat": 40.7515402, "lon": -73.9338006 },
-    { "lat": 40.7516560, "lon": -73.9335161 },
-    { "lat": 40.7517549, "lon": -73.9332206 },
-    { "lat": 40.7518363, "lon": -73.9329160 },
-    { "lat": 40.7518995, "lon": -73.9326039 },
-    { "lat": 40.7519443, "lon": -73.9322863 },
-    { "lat": 40.7519704, "lon": -73.9319652 },
-    { "lat": 40.7519777, "lon": -73.9316407 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "50 mph",
-    "name": "IND Queens Boulevard Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:bidirectional": "regular",
-    "railway:preferred_direction": "both",
-    "railway:track_ref": "5",
-    "railway:track_ref:signals": "D5",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
   "id": 818637885,
   "bounds": {
     "minlat": 40.7473676,
@@ -125607,80 +121177,6 @@
     "railway:preferred_direction": "forward",
     "railway:track_ref": "1",
     "railway:track_ref:signals": "D1",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 818637896,
-  "bounds": {
-    "minlat": 40.7507589,
-    "minlon": -73.9366383,
-    "maxlat": 40.7520461,
-    "maxlon": -73.9316430
-  },
-  "nodes": [
-    7644979801,
-    7644953583,
-    7644953584,
-    7644979785,
-    7644979786,
-    7644979787,
-    7644979788,
-    7644979789,
-    7644979790,
-    7644979791,
-    7644979799,
-    591999769,
-    7647663254,
-    7647663255,
-    591999675,
-    7647663256,
-    591999685,
-    591999662,
-    6744451872,
-    6744451871,
-    6744451870
-  ],
-  "geometry": [
-    { "lat": 40.7520461, "lon": -73.9316430 },
-    { "lat": 40.7520388, "lon": -73.9319713 },
-    { "lat": 40.7520121, "lon": -73.9322995 },
-    { "lat": 40.7519663, "lon": -73.9326239 },
-    { "lat": 40.7519017, "lon": -73.9329427 },
-    { "lat": 40.7518186, "lon": -73.9332539 },
-    { "lat": 40.7517176, "lon": -73.9335558 },
-    { "lat": 40.7515992, "lon": -73.9338465 },
-    { "lat": 40.7514642, "lon": -73.9341242 },
-    { "lat": 40.7513133, "lon": -73.9343874 },
-    { "lat": 40.7511478, "lon": -73.9346339 },
-    { "lat": 40.7510333, "lon": -73.9347933 },
-    { "lat": 40.7509361, "lon": -73.9349715 },
-    { "lat": 40.7508588, "lon": -73.9351658 },
-    { "lat": 40.7508028, "lon": -73.9353726 },
-    { "lat": 40.7507693, "lon": -73.9355876 },
-    { "lat": 40.7507589, "lon": -73.9358067 },
-    { "lat": 40.7507718, "lon": -73.9360256 },
-    { "lat": 40.7508078, "lon": -73.9362400 },
-    { "lat": 40.7508662, "lon": -73.9364455 },
-    { "lat": 40.7509458, "lon": -73.9366383 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "maxspeed": "20 mph",
-    "name": "IND 63rd Street Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "1",
-    "railway:track_ref:signals": "T1",
-    "start_date": "1970",
     "tunnel": "yes",
     "voltage": "625"
   }
@@ -127407,123 +122903,6 @@
     "railway:preferred_direction": "forward",
     "railway:track_ref": "3",
     "railway:track_ref:signals": "D3",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 818927669,
-  "bounds": {
-    "minlat": 40.7507118,
-    "minlon": -73.9366643,
-    "maxlat": 40.7519435,
-    "maxlon": -73.9316395
-  },
-  "nodes": [
-    7647663253,
-    7647663244,
-    7647663245,
-    7647663246,
-    7647663247,
-    7647663248,
-    7647663249,
-    7647663250,
-    7647663251,
-    7647663252,
-    7644979825,
-    7644979815,
-    7644979814,
-    7644979813,
-    7644979812,
-    7644979811,
-    7644979810,
-    7644979809,
-    7644979808,
-    7644979807,
-    7644979824
-  ],
-  "geometry": [
-    { "lat": 40.7509099, "lon": -73.9366643 },
-    { "lat": 40.7508283, "lon": -73.9364624 },
-    { "lat": 40.7507674, "lon": -73.9362482 },
-    { "lat": 40.7507283, "lon": -73.9360253 },
-    { "lat": 40.7507118, "lon": -73.9357975 },
-    { "lat": 40.7507181, "lon": -73.9355688 },
-    { "lat": 40.7507470, "lon": -73.9353432 },
-    { "lat": 40.7507982, "lon": -73.9351246 },
-    { "lat": 40.7508706, "lon": -73.9349167 },
-    { "lat": 40.7509631, "lon": -73.9347232 },
-    { "lat": 40.7510741, "lon": -73.9345415 },
-    { "lat": 40.7512338, "lon": -73.9343014 },
-    { "lat": 40.7513799, "lon": -73.9340466 },
-    { "lat": 40.7515107, "lon": -73.9337777 },
-    { "lat": 40.7516253, "lon": -73.9334962 },
-    { "lat": 40.7517231, "lon": -73.9332040 },
-    { "lat": 40.7518035, "lon": -73.9329026 },
-    { "lat": 40.7518661, "lon": -73.9325939 },
-    { "lat": 40.7519104, "lon": -73.9322798 },
-    { "lat": 40.7519363, "lon": -73.9319621 },
-    { "lat": 40.7519435, "lon": -73.9316395 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-3",
-    "level": "-3",
-    "name": "IND 63rd Street Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "2",
-    "railway:track_ref:signals": "T2",
-    "start_date": "1970",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 818927670,
-  "bounds": {
-    "minlat": 40.7509099,
-    "minlon": -73.9476201,
-    "maxlat": 40.7565979,
-    "maxlon": -73.9366643
-  },
-  "nodes": [
-    7647663261,
-    7647663257,
-    7647663258,
-    8423720528,
-    7656750795,
-    7647663253
-  ],
-  "geometry": [
-    { "lat": 40.7565979, "lon": -73.9476201 },
-    { "lat": 40.7563754, "lon": -73.9471475 },
-    { "lat": 40.7556860, "lon": -73.9457633 },
-    { "lat": 40.7546959, "lon": -73.9438388 },
-    { "lat": 40.7537595, "lon": -73.9420245 },
-    { "lat": 40.7509099, "lon": -73.9366643 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "50 mph",
-    "name": "IND 63rd Street Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "2",
-    "railway:track_ref:signals": "T2",
-    "start_date": "1970",
     "tunnel": "yes",
     "voltage": "625"
   }
@@ -131515,55 +126894,6 @@
 },
 {
   "type": "way",
-  "id": 827506838,
-  "bounds": {
-    "minlat": 40.7412409,
-    "minlon": -73.8799615,
-    "maxlat": 40.7448117,
-    "maxlon": -73.8680013
-  },
-  "nodes": [
-    42937165,
-    7814166944,
-    7814257191,
-    13571301752,
-    42937142
-  ],
-  "geometry": [
-    { "lat": 40.7448117, "lon": -73.8680013 },
-    { "lat": 40.7430495, "lon": -73.8738927 },
-    { "lat": 40.7417884, "lon": -73.8781210 },
-    { "lat": 40.7412696, "lon": -73.8798650 },
-    { "lat": 40.7412409, "lon": -73.8799615 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "maxspeed": "60 mph",
-    "name": "Port Washington Branch",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Long Island Rail Road",
-    "owner:wikidata": "Q125943",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "1",
-    "ref": "PWS",
-    "reporting_marks": "LI",
-    "tiger:cfcc": "B11",
-    "tiger:county": "Queens, NY",
-    "tiger:name_base": "Port Washighton Branch",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
   "id": 879081748,
   "bounds": {
     "minlat": 40.7503036,
@@ -134351,145 +129681,6 @@
 },
 {
   "type": "way",
-  "id": 1024906294,
-  "bounds": {
-    "minlat": 40.7507800,
-    "minlon": -73.9155517,
-    "maxlat": 40.7508040,
-    "maxlon": -73.9154221
-  },
-  "nodes": [
-    597501085,
-    3471725731
-  ],
-  "geometry": [
-    { "lat": 40.7508040, "lon": -73.9154221 },
-    { "lat": 40.7507800, "lon": -73.9155517 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "maxspeed": "50 mph",
-    "name": "Northeast Corridor",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "Amtrak",
-    "owner:wikidata": "Q23239",
-    "passenger_lines": "8",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "1",
-    "ref": "NYS",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 1024906295,
-  "bounds": {
-    "minlat": 40.7508653,
-    "minlon": -73.9151018,
-    "maxlat": 40.7511025,
-    "maxlon": -73.9138280
-  },
-  "nodes": [
-    9450384825,
-    597501098,
-    13575083444,
-    597501084
-  ],
-  "geometry": [
-    { "lat": 40.7511025, "lon": -73.9138280 },
-    { "lat": 40.7509979, "lon": -73.9143967 },
-    { "lat": 40.7509056, "lon": -73.9148875 },
-    { "lat": 40.7508653, "lon": -73.9151018 }
-  ],
-  "tags": {
-    "electrified": "contact_line",
-    "frequency": "25",
-    "gauge": "1435",
-    "maxspeed": "50 mph",
-    "name": "Northeast Corridor",
-    "old_railway_operator": "PRR",
-    "operator": "Amtrak",
-    "operator:wikidata": "Q23239",
-    "owner": "Amtrak",
-    "owner:wikidata": "Q23239",
-    "passenger_lines": "2",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_ref": "1",
-    "ref": "NYS",
-    "usage": "main",
-    "voltage": "12000"
-  }
-},
-{
-  "type": "way",
-  "id": 1024906296,
-  "bounds": {
-    "minlat": 40.7508255,
-    "minlon": -73.9151079,
-    "maxlat": 40.7510393,
-    "maxlon": -73.9137532
-  },
-  "nodes": [
-    9450384826,
-    9450358301,
-    597501050,
-    597501051,
-    9450358302,
-    597501026
-  ],
-  "geometry": [
-    { "lat": 40.7510393, "lon": -73.9137532 },
-    { "lat": 40.7510131, "lon": -73.9139691 },
-    { "lat": 40.7509846, "lon": -73.9141764 },
-    { "lat": 40.7509348, "lon": -73.9144846 },
-    { "lat": 40.7508901, "lon": -73.9147443 },
-    { "lat": 40.7508255, "lon": -73.9151079 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "maxspeed": "55 mph",
-    "maxspeed:freight": "40 mph",
-    "name": "Port Washington Branch",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "owner": "Metropolitan Transportation Authority",
-    "owner:wikidata": "Q1146109",
-    "passenger_lines": "6",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:preferred_direction": "both",
-    "railway:ptc": "yes",
-    "railway:track_class": "3",
-    "railway:track_ref": "2",
-    "ref": "PWS",
-    "reporting_marks": "LI",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
   "id": 1024906297,
   "bounds": {
     "minlat": 40.7463240,
@@ -136804,52 +131995,6 @@
 },
 {
   "type": "way",
-  "id": 1047532672,
-  "bounds": {
-    "minlat": 40.7509643,
-    "minlon": -73.9422517,
-    "maxlat": 40.7517095,
-    "maxlon": -73.9408636
-  },
-  "nodes": [
-    591999225,
-    9632460925,
-    9632460926,
-    9632460924,
-    9632460927,
-    9632460923,
-    9632460922,
-    9632460921,
-    9632460920,
-    9632460919,
-    9632460918,
-    9632460917
-  ],
-  "geometry": [
-    { "lat": 40.7517095, "lon": -73.9422517 },
-    { "lat": 40.7516005, "lon": -73.9420009 },
-    { "lat": 40.7515556, "lon": -73.9418993 },
-    { "lat": 40.7514964, "lon": -73.9417987 },
-    { "lat": 40.7513204, "lon": -73.9415513 },
-    { "lat": 40.7512620, "lon": -73.9414698 },
-    { "lat": 40.7512028, "lon": -73.9413843 },
-    { "lat": 40.7511812, "lon": -73.9413508 },
-    { "lat": 40.7511490, "lon": -73.9412897 },
-    { "lat": 40.7511167, "lon": -73.9412130 },
-    { "lat": 40.7510308, "lon": -73.9410138 },
-    { "lat": 40.7509643, "lon": -73.9408636 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "disused:railway": "subway",
-    "layer": "3",
-    "level": "3",
-    "name": "BMT Queensboro Plaza Tracks",
-    "railway": "disused"
-  }
-},
-{
-  "type": "way",
   "id": 1047533132,
   "bounds": {
     "minlat": 40.7467798,
@@ -138108,61 +133253,6 @@
 },
 {
   "type": "way",
-  "id": 1132071591,
-  "bounds": {
-    "minlat": 40.7507289,
-    "minlon": -73.9477887,
-    "maxlat": 40.7567007,
-    "maxlon": -73.9363084
-  },
-  "nodes": [
-    6744465985,
-    6744465986,
-    7647663272,
-    6312327445,
-    10555638614,
-    10555638621,
-    10555627603,
-    6744451873,
-    10555581309
-  ],
-  "geometry": [
-    { "lat": 40.7567007, "lon": -73.9477887 },
-    { "lat": 40.7564795, "lon": -73.9473388 },
-    { "lat": 40.7563913, "lon": -73.9471639 },
-    { "lat": 40.7537589, "lon": -73.9420106 },
-    { "lat": 40.7535617, "lon": -73.9416288 },
-    { "lat": 40.7533618, "lon": -73.9412496 },
-    { "lat": 40.7513591, "lon": -73.9374910 },
-    { "lat": 40.7510370, "lon": -73.9368867 },
-    { "lat": 40.7507289, "lon": -73.9363084 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-4",
-    "level": "-5",
-    "maxspeed": "60 mph",
-    "name": "Grand Central Branch",
-    "network": "Long Island Rail Road",
-    "network:wikidata": "Q125943",
-    "operator": "Long Island Rail Road",
-    "operator:wikidata": "Q125943",
-    "passenger_lines": "2",
-    "railway": "rail",
-    "railway:acses": "yes",
-    "railway:atc": "yes",
-    "railway:ctc": "yes",
-    "railway:ptc": "yes",
-    "railway:track_ref": "2",
-    "tunnel": "yes",
-    "usage": "main",
-    "voltage": "750"
-  }
-},
-{
-  "type": "way",
   "id": 1132071592,
   "bounds": {
     "minlat": 40.7500810,
@@ -138663,46 +133753,6 @@
 },
 {
   "type": "way",
-  "id": 1135522396,
-  "bounds": {
-    "minlat": 40.7165079,
-    "minlon": -74.0339032,
-    "maxlat": 40.7166982,
-    "maxlon": -74.0322385
-  },
-  "nodes": [
-    7496763931,
-    591990327,
-    7496763964
-  ],
-  "geometry": [
-    { "lat": 40.7166982, "lon": -74.0339032 },
-    { "lat": 40.7166835, "lon": -74.0338022 },
-    { "lat": 40.7165079, "lon": -74.0322385 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "20 mph",
-    "name": "PATH",
-    "operator": "Port Authority Trans-Hudson",
-    "operator:wikidata": "Q1055811",
-    "railway": "subway",
-    "railway:cbtc": "yes",
-    "railway:preferred_direction": "forward",
-    "railway:ptc": "yes",
-    "railway:track_ref": "F",
-    "tunnel": "yes",
-    "tunnel:name": "Downtown Hudson Tubes",
-    "voltage": "650",
-    "wikipedia": "en:Downtown Hudson Tubes"
-  }
-},
-{
-  "type": "way",
   "id": 1148607155,
   "bounds": {
     "minlat": 40.7125265,
@@ -138896,6 +133946,28 @@
     "railway:track_ref": "Wwd",
     "usage": "main",
     "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 1207909510,
+  "bounds": {
+    "minlat": 40.7463212,
+    "minlon": -73.9344920,
+    "maxlat": 40.7465110,
+    "maxlon": -73.9338657
+  },
+  "nodes": [
+    8445978342,
+    11191894564
+  ],
+  "geometry": [
+    { "lat": 40.7463212, "lon": -73.9344920 },
+    { "lat": 40.7465110, "lon": -73.9338657 }
+  ],
+  "tags": {
+    "construction": "yes",
+    "railway": "construction"
   }
 },
 {
@@ -141762,6 +136834,258 @@
 },
 {
   "type": "way",
+  "id": 1500048595,
+  "bounds": {
+    "minlat": 40.6253462,
+    "minlon": -74.0264462,
+    "maxlat": 40.7481956,
+    "maxlon": -73.8848854
+  },
+  "nodes": [
+    13805078258,
+    13735755345,
+    13788501234,
+    13788501235,
+    13788563625,
+    13788501236,
+    13788501238,
+    13762264308,
+    13762264307,
+    13788690406,
+    13762264306,
+    13762264305,
+    13785505233,
+    13762264303,
+    13785505234,
+    13762264304,
+    13785505236,
+    13788690407,
+    13735755346,
+    13735755347,
+    13735755348,
+    13735755349,
+    13735755350,
+    13788648098,
+    13735755351,
+    13785505237,
+    13735755352,
+    13735755353,
+    13785505238,
+    13735755354,
+    13785505240,
+    13735755355,
+    13788648099,
+    13735755356,
+    13788648100,
+    13788690401,
+    13735755358,
+    13735755359,
+    13788471097,
+    13735755360,
+    13735755361,
+    13735755362,
+    13788690402,
+    13735755363,
+    13788471098,
+    13788690403,
+    13735755365,
+    13735755366,
+    13735755367,
+    13735755368,
+    13788690408,
+    13788690409,
+    13788471099,
+    13735755369,
+    13735755370,
+    13735755371,
+    13788690404,
+    13788471100,
+    13788690405,
+    13788690410,
+    13788690411,
+    13735755373,
+    13788491501,
+    13735755374,
+    13788690412,
+    13735755375,
+    13788690413,
+    13735755376,
+    13735755377,
+    13788690415,
+    13735755378,
+    13788491502,
+    13735755379,
+    13735755380,
+    13788690416,
+    13788690418,
+    13788690417,
+    13788690419,
+    13735755382,
+    13788690420,
+    13788690421,
+    13788690423,
+    13788491503,
+    13788690422,
+    13735755383,
+    13735755384,
+    13735755385,
+    13788690424,
+    13735755386,
+    13788690425,
+    13735755387,
+    13788491504,
+    13735755388,
+    13788690426,
+    13735755389,
+    13735755390,
+    13735755391,
+    13788690427,
+    13788466357,
+    13788690428,
+    13735755393,
+    13735755394,
+    13735755395,
+    13788466358,
+    13735755397,
+    13735755398,
+    13735755399,
+    13788690430,
+    13788690429,
+    13735755400,
+    13788466359,
+    13762264310
+  ],
+  "geometry": [
+    { "lat": 40.6441925, "lon": -74.0235315 },
+    { "lat": 40.6434456, "lon": -74.0243317 },
+    { "lat": 40.6424702, "lon": -74.0253768 },
+    { "lat": 40.6419752, "lon": -74.0260576 },
+    { "lat": 40.6416581, "lon": -74.0263339 },
+    { "lat": 40.6413898, "lon": -74.0264462 },
+    { "lat": 40.6411837, "lon": -74.0264432 },
+    { "lat": 40.6405990, "lon": -74.0262255 },
+    { "lat": 40.6401947, "lon": -74.0258209 },
+    { "lat": 40.6380676, "lon": -74.0223086 },
+    { "lat": 40.6378141, "lon": -74.0218221 },
+    { "lat": 40.6376221, "lon": -74.0213550 },
+    { "lat": 40.6371667, "lon": -74.0197056 },
+    { "lat": 40.6348755, "lon": -74.0110096 },
+    { "lat": 40.6344187, "lon": -74.0097418 },
+    { "lat": 40.6336626, "lon": -74.0083111 },
+    { "lat": 40.6272933, "lon": -73.9977725 },
+    { "lat": 40.6265336, "lon": -73.9966961 },
+    { "lat": 40.6261017, "lon": -73.9959924 },
+    { "lat": 40.6257373, "lon": -73.9950881 },
+    { "lat": 40.6254398, "lon": -73.9938007 },
+    { "lat": 40.6253462, "lon": -73.9925938 },
+    { "lat": 40.6254422, "lon": -73.9913501 },
+    { "lat": 40.6261779, "lon": -73.9836980 },
+    { "lat": 40.6262879, "lon": -73.9828276 },
+    { "lat": 40.6274356, "lon": -73.9759525 },
+    { "lat": 40.6279597, "lon": -73.9726223 },
+    { "lat": 40.6282422, "lon": -73.9702103 },
+    { "lat": 40.6292579, "lon": -73.9607474 },
+    { "lat": 40.6304502, "lon": -73.9490955 },
+    { "lat": 40.6305368, "lon": -73.9483483 },
+    { "lat": 40.6313268, "lon": -73.9412120 },
+    { "lat": 40.6315160, "lon": -73.9402471 },
+    { "lat": 40.6317040, "lon": -73.9394613 },
+    { "lat": 40.6319591, "lon": -73.9385936 },
+    { "lat": 40.6322788, "lon": -73.9377257 },
+    { "lat": 40.6326688, "lon": -73.9367647 },
+    { "lat": 40.6334285, "lon": -73.9352968 },
+    { "lat": 40.6370355, "lon": -73.9284518 },
+    { "lat": 40.6388451, "lon": -73.9250288 },
+    { "lat": 40.6393662, "lon": -73.9241983 },
+    { "lat": 40.6403399, "lon": -73.9229706 },
+    { "lat": 40.6435656, "lon": -73.9189043 },
+    { "lat": 40.6456475, "lon": -73.9162669 },
+    { "lat": 40.6474837, "lon": -73.9134141 },
+    { "lat": 40.6545970, "lon": -73.9024195 },
+    { "lat": 40.6550035, "lon": -73.9018654 },
+    { "lat": 40.6557494, "lon": -73.9009995 },
+    { "lat": 40.6564190, "lon": -73.9004298 },
+    { "lat": 40.6570266, "lon": -73.9000492 },
+    { "lat": 40.6573300, "lon": -73.8999313 },
+    { "lat": 40.6577392, "lon": -73.8997987 },
+    { "lat": 40.6578760, "lon": -73.8997686 },
+    { "lat": 40.6584176, "lon": -73.8996448 },
+    { "lat": 40.6590869, "lon": -73.8996566 },
+    { "lat": 40.6597620, "lon": -73.8997657 },
+    { "lat": 40.6605277, "lon": -73.8999209 },
+    { "lat": 40.6641654, "lon": -73.9008357 },
+    { "lat": 40.6678882, "lon": -73.9018161 },
+    { "lat": 40.6707383, "lon": -73.9025411 },
+    { "lat": 40.6723506, "lon": -73.9030609 },
+    { "lat": 40.6752543, "lon": -73.9038143 },
+    { "lat": 40.6766158, "lon": -73.9041713 },
+    { "lat": 40.6836603, "lon": -73.9059508 },
+    { "lat": 40.6838934, "lon": -73.9059852 },
+    { "lat": 40.6848936, "lon": -73.9059219 },
+    { "lat": 40.6857395, "lon": -73.9058611 },
+    { "lat": 40.6865230, "lon": -73.9056844 },
+    { "lat": 40.6876496, "lon": -73.9052444 },
+    { "lat": 40.6882877, "lon": -73.9048771 },
+    { "lat": 40.6886787, "lon": -73.9045936 },
+    { "lat": 40.6890315, "lon": -73.9043091 },
+    { "lat": 40.6921377, "lon": -73.9013401 },
+    { "lat": 40.6931849, "lon": -73.9006390 },
+    { "lat": 40.6955364, "lon": -73.8992673 },
+    { "lat": 40.6962754, "lon": -73.8987558 },
+    { "lat": 40.6970287, "lon": -73.8982046 },
+    { "lat": 40.6973836, "lon": -73.8979183 },
+    { "lat": 40.6984136, "lon": -73.8969068 },
+    { "lat": 40.7003097, "lon": -73.8949651 },
+    { "lat": 40.7011087, "lon": -73.8941258 },
+    { "lat": 40.7016412, "lon": -73.8935977 },
+    { "lat": 40.7016856, "lon": -73.8935537 },
+    { "lat": 40.7017596, "lon": -73.8934803 },
+    { "lat": 40.7028794, "lon": -73.8925480 },
+    { "lat": 40.7041569, "lon": -73.8915997 },
+    { "lat": 40.7051316, "lon": -73.8911039 },
+    { "lat": 40.7055639, "lon": -73.8909446 },
+    { "lat": 40.7095259, "lon": -73.8900218 },
+    { "lat": 40.7099132, "lon": -73.8899074 },
+    { "lat": 40.7112521, "lon": -73.8893962 },
+    { "lat": 40.7116550, "lon": -73.8892100 },
+    { "lat": 40.7139932, "lon": -73.8881290 },
+    { "lat": 40.7173908, "lon": -73.8864649 },
+    { "lat": 40.7191068, "lon": -73.8856947 },
+    { "lat": 40.7203651, "lon": -73.8853078 },
+    { "lat": 40.7217841, "lon": -73.8850061 },
+    { "lat": 40.7224148, "lon": -73.8849322 },
+    { "lat": 40.7229001, "lon": -73.8848907 },
+    { "lat": 40.7235939, "lon": -73.8848854 },
+    { "lat": 40.7245049, "lon": -73.8849180 },
+    { "lat": 40.7262978, "lon": -73.8852192 },
+    { "lat": 40.7285180, "lon": -73.8857347 },
+    { "lat": 40.7302679, "lon": -73.8862497 },
+    { "lat": 40.7330260, "lon": -73.8872578 },
+    { "lat": 40.7349289, "lon": -73.8880176 },
+    { "lat": 40.7391268, "lon": -73.8902088 },
+    { "lat": 40.7403527, "lon": -73.8908049 },
+    { "lat": 40.7417533, "lon": -73.8915965 },
+    { "lat": 40.7431684, "lon": -73.8924357 },
+    { "lat": 40.7461084, "lon": -73.8942285 },
+    { "lat": 40.7481956, "lon": -73.8955172 }
+  ],
+  "tags": {
+    "check_date": "2026-04-25",
+    "fixme": "routing approximate per proposal documents",
+    "gauge": "1435",
+    "opening_date": "2035",
+    "proposed": "light_rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "0",
+    "proposed:railway": "light_rail",
+    "proposed:voltage": "1500",
+    "railway": "proposed",
+    "wikidata": "Q116881946",
+    "wikipedia": "en:Interborough Express"
+  }
+},
+{
+  "type": "way",
   "id": 1501251548,
   "bounds": {
     "minlat": 40.7394501,
@@ -142059,6 +137383,38 @@
     "railway:track_class": "1",
     "service": "yard",
     "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 1537584424,
+  "bounds": {
+    "minlat": 40.7499453,
+    "minlon": -73.9316127,
+    "maxlat": 40.7500795,
+    "maxlon": -73.9311922
+  },
+  "nodes": [
+    14005509888,
+    14005509877,
+    14005509887,
+    1414043483
+  ],
+  "geometry": [
+    { "lat": 40.7499453, "lon": -73.9316127 },
+    { "lat": 40.7499511, "lon": -73.9315989 },
+    { "lat": 40.7500052, "lon": -73.9314705 },
+    { "lat": 40.7500795, "lon": -73.9311922 }
+  ],
+  "tags": {
+    "construction": "railway",
+    "gauge": "1435",
+    "name": "Sunnyside Yard",
+    "operator": "Amtrak",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "construction",
+    "ref": "RA-3",
+    "service": "yard"
   }
 },
 {
@@ -142497,69 +137853,6 @@
     "layer": "-2",
     "level": "-2",
     "maxspeed": "25 mph",
-    "name": "IRT Lexington Avenue Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "3",
-    "railway:track_ref:signals": "L1",
-    "tunnel": "yes",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 1546615885,
-  "bounds": {
-    "minlat": 40.7507647,
-    "minlon": -73.9785815,
-    "maxlat": 40.7521586,
-    "maxlon": -73.9755114
-  },
-  "nodes": [
-    10312395864,
-    7630588886,
-    10312395870,
-    7630588885,
-    7630558484,
-    9147313509,
-    7630558483,
-    9147313510,
-    7630558482,
-    7630558481,
-    7630558480,
-    7630558479,
-    7630558478,
-    7630558477,
-    10312395856,
-    7630588797
-  ],
-  "geometry": [
-    { "lat": 40.7507647, "lon": -73.9785815 },
-    { "lat": 40.7512958, "lon": -73.9781923 },
-    { "lat": 40.7513486, "lon": -73.9781467 },
-    { "lat": 40.7513947, "lon": -73.9780929 },
-    { "lat": 40.7514460, "lon": -73.9780190 },
-    { "lat": 40.7514915, "lon": -73.9779356 },
-    { "lat": 40.7515361, "lon": -73.9778265 },
-    { "lat": 40.7515710, "lon": -73.9777140 },
-    { "lat": 40.7516115, "lon": -73.9775273 },
-    { "lat": 40.7519139, "lon": -73.9759625 },
-    { "lat": 40.7519376, "lon": -73.9758617 },
-    { "lat": 40.7519683, "lon": -73.9757725 },
-    { "lat": 40.7520030, "lon": -73.9756991 },
-    { "lat": 40.7520484, "lon": -73.9756240 },
-    { "lat": 40.7521042, "lon": -73.9755590 },
-    { "lat": 40.7521586, "lon": -73.9755114 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "20 mph",
     "name": "IRT Lexington Avenue Line",
     "operator": "New York City Transit Authority",
     "operator:wikidata": "Q1325591",
@@ -144260,43 +139553,6 @@
     "railway:preferred_direction": "forward",
     "railway:ptc": "yes",
     "railway:track_ref": "B",
-    "tunnel": "yes",
-    "tunnel:name": "Uptown Hudson Tubes",
-    "voltage": "600",
-    "wikidata": "Q7899436",
-    "wikipedia": "en:Uptown Hudson Tubes"
-  }
-},
-{
-  "type": "way",
-  "id": 1547121839,
-  "bounds": {
-    "minlat": 40.7317838,
-    "minlon": -74.0327201,
-    "maxlat": 40.7318245,
-    "maxlon": -74.0323632
-  },
-  "nodes": [
-    7362096384,
-    591990385
-  ],
-  "geometry": [
-    { "lat": 40.7317838, "lon": -74.0323632 },
-    { "lat": 40.7318245, "lon": -74.0327201 }
-  ],
-  "tags": {
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "-2",
-    "level": "-2",
-    "maxspeed": "8 mph",
-    "operator": "Port Authority Trans-Hudson",
-    "operator:wikidata": "Q1055811",
-    "railway": "subway",
-    "railway:cbtc": "yes",
-    "railway:preferred_direction": "forward",
-    "railway:ptc": "yes",
     "tunnel": "yes",
     "tunnel:name": "Uptown Hudson Tubes",
     "voltage": "600",
@@ -146060,65 +141316,6 @@
 },
 {
   "type": "way",
-  "id": 1547332518,
-  "bounds": {
-    "minlat": 40.7509105,
-    "minlon": -73.9426647,
-    "maxlat": 40.7512208,
-    "maxlon": -73.9412914
-  },
-  "nodes": [
-    14073618778,
-    2292638867,
-    2292638875,
-    2292638873,
-    2292638869,
-    2292638871,
-    2292638878,
-    2292638866,
-    3282111896,
-    2292638877,
-    3282111891,
-    2292637618,
-    2292637604
-  ],
-  "geometry": [
-    { "lat": 40.7510190, "lon": -73.9412914 },
-    { "lat": 40.7511504, "lon": -73.9415928 },
-    { "lat": 40.7511815, "lon": -73.9416820 },
-    { "lat": 40.7512100, "lon": -73.9418187 },
-    { "lat": 40.7512208, "lon": -73.9419580 },
-    { "lat": 40.7512124, "lon": -73.9421057 },
-    { "lat": 40.7511804, "lon": -73.9422409 },
-    { "lat": 40.7511395, "lon": -73.9423485 },
-    { "lat": 40.7511114, "lon": -73.9424024 },
-    { "lat": 40.7510707, "lon": -73.9424695 },
-    { "lat": 40.7510273, "lon": -73.9425281 },
-    { "lat": 40.7509793, "lon": -73.9425875 },
-    { "lat": 40.7509105, "lon": -73.9426647 }
-  ],
-  "tags": {
-    "bridge": "yes",
-    "covered": "yes",
-    "electrified": "rail",
-    "frequency": "0",
-    "gauge": "1435",
-    "layer": "2",
-    "level": "2",
-    "maxspeed": "15 mph",
-    "name": "IRT Flushing Line",
-    "operator": "New York City Transit Authority",
-    "operator:wikidata": "Q1325591",
-    "railway": "subway",
-    "railway:cbtc": "sto",
-    "railway:preferred_direction": "forward",
-    "railway:track_ref": "1",
-    "railway:track_ref:signals": "C4",
-    "voltage": "625"
-  }
-},
-{
-  "type": "way",
   "id": 1547332519,
   "bounds": {
     "minlat": 40.7430146,
@@ -147236,122 +142433,6 @@
     "railway:track_ref:signals": "B3",
     "tunnel": "yes",
     "voltage": "625"
-  }
-},
-{
-  "type": "way",
-  "id": 1550919042,
-  "bounds": {
-    "minlat": 40.7350309,
-    "minlon": -74.0324637,
-    "maxlat": 40.7351479,
-    "maxlon": -74.0312569
-  },
-  "nodes": [
-    2240575485,
-    14106327985,
-    2240575477,
-    14106327984,
-    14106327983,
-    2240575496,
-    2240575518,
-    14106327982
-  ],
-  "geometry": [
-    { "lat": 40.7350716, "lon": -74.0312569 },
-    { "lat": 40.7350488, "lon": -74.0314449 },
-    { "lat": 40.7350353, "lon": -74.0315782 },
-    { "lat": 40.7350309, "lon": -74.0316869 },
-    { "lat": 40.7350368, "lon": -74.0317976 },
-    { "lat": 40.7350524, "lon": -74.0319341 },
-    { "lat": 40.7350633, "lon": -74.0319980 },
-    { "lat": 40.7351479, "lon": -74.0324637 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 1550919045,
-  "bounds": {
-    "minlat": 40.7351564,
-    "minlon": -74.0333713,
-    "maxlat": 40.7354242,
-    "maxlon": -74.0317704
-  },
-  "nodes": [
-    2240575536,
-    2240575546,
-    2240575607
-  ],
-  "geometry": [
-    { "lat": 40.7351564, "lon": -74.0317704 },
-    { "lat": 40.7351820, "lon": -74.0319553 },
-    { "lat": 40.7354242, "lon": -74.0333713 }
-  ],
-  "tags": {
-    "name": "3 Express East",
-    "operator:wikidata": "Q498553",
-    "railway": "abandoned",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 1550919046,
-  "bounds": {
-    "minlat": 40.7350633,
-    "minlon": -74.0325113,
-    "maxlat": 40.7351984,
-    "maxlon": -74.0319980
-  },
-  "nodes": [
-    2240575518,
-    2240575576
-  ],
-  "geometry": [
-    { "lat": 40.7350633, "lon": -74.0319980 },
-    { "lat": 40.7351984, "lon": -74.0325113 }
-  ],
-  "tags": {
-    "electrified": "no",
-    "gauge": "1435",
-    "operator": "New Jersey Transit",
-    "operator:wikidata": "Q498553",
-    "railway": "rail",
-    "service": "yard"
-  }
-},
-{
-  "type": "way",
-  "id": 1550919047,
-  "bounds": {
-    "minlat": 40.7351479,
-    "minlon": -74.0334033,
-    "maxlat": 40.7353180,
-    "maxlon": -74.0324637
-  },
-  "nodes": [
-    14106327982,
-    14106327981,
-    14106327978
-  ],
-  "geometry": [
-    { "lat": 40.7351479, "lon": -74.0324637 },
-    { "lat": 40.7352966, "lon": -74.0332786 },
-    { "lat": 40.7353180, "lon": -74.0334033 }
-  ],
-  "tags": {
-    "name": "Paper Track",
-    "operator:wikidata": "Q498553",
-    "railway": "abandoned",
-    "service": "yard"
   }
 },
 {
