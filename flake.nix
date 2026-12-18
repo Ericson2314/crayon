@@ -313,6 +313,11 @@
           view = "12.8/40.66/-73.96";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-flushing-avenue = {
+          output = "streetcar_flushing_avenue.geojson";
+          view = "12.8/40.71/-73.94";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
