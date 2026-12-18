@@ -192,6 +192,10 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
 - `red-hook` – the 1 on from South Ferry under the harbour to Red Hook.
 - `r-staten-island` – the R on from Bay Ridge–95th Street under the Narrows to Grasmere on
   the Staten Island Railway.
+- Streetcars, in their own lanes down the middle of the street (`kind := .tram`; the
+  map's black-and-white dotted lines), with stops about every 400 m:
+  - `streetcar-pennsylvania-avenue` – from Broadway Junction along Atlantic Avenue and
+    down Pennsylvania Avenue to Gateway Center.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
