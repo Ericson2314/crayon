@@ -196,6 +196,7 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
   map's black-and-white dotted lines), with stops about every 400 m:
   - `streetcar-pennsylvania-avenue` – from Broadway Junction along Atlantic Avenue and
     down Pennsylvania Avenue to Gateway Center.
+  - `streetcar-86th-street` – from Bay Ridge along 86th Street and Avenue U to Kings Plaza.
   - `streetcar-flushing-avenue` – a branch of the Brooklyn Bridge trunk: from the bridge
     along Sands Street and Flushing Avenue, and along Grand Avenue in Queens to Queens
     Boulevard.
