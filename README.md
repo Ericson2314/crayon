@@ -155,11 +155,11 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
 - `ibx-bronx` – the IBX on from Roosevelt Avenue up the freight corridor to Astoria, over the
   Hell Gate Bridge on the freight track's side, and up the abandoned Port Morris Connection to
   Melrose and 161st Street–Grand Concourse.
-- `seven-hoboken` – the 7 on from its tail tracks under 11th Avenue to 24th Street (shared
-  with the L), under the Hudson to Hoboken (14th Street, 4th Street) and onto PATH at Hoboken
+- `seven-hoboken` – the 7 on from its tail tracks down 11th Avenue (no stop at 24th Street:
+  see the module), under the Hudson to Hoboken (14th Street, 4th Street) and onto PATH at Hoboken
   Terminal.
-- `l-secaucus` – the L on from its tail tracks under 14th Street, north to 24th Street
-  (beside the 7), under the Hudson to Hoboken's 14th Street, through the Palisades under
+- `l-secaucus` – the L on from its tail tracks under 14th Street, north under 11th Avenue
+  (no stop), under the Hudson to Hoboken's 14th Street, through the Palisades under
   Union City (Palisade Avenue, Summit Avenue) and elevated from Tonnelle Avenue across the
   Meadowlands to Secaucus Junction.
 - `jersey-city-subway` – the 7 (on PATH from Hoboken) on from PATH south of Newport, under
@@ -178,8 +178,18 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
   straight, elevated across the Hackensack and Passaic, to Newark Penn Station.
 - `hblr-staten-island` – the Hudson-Bergen Light Rail's Bayonne branch on from 8th Street
   over the Bayonne Bridge to Port Richmond.
-- `six-path` – the 6 from Brooklyn Bridge–City Hall west under Barclay Street into PATH's
-  World Trade Center station, taking over PATH's Newark service.
+- `six-path` – the 6 from Brooklyn Bridge–City Hall west under Park Place to a new,
+  east–west World Trade Center station under Barclay Street and straight on into PATH's
+  downtown tubes, in place of PATH's World Trade Center loop and its station. PATH
+  deinterlined, as revised from Alon's plan (each pair of tubes one service, none sharing
+  track): the 6 through the downtown tubes to Exchange Place, Newport and Hoboken; the uptown
+  tubes a 33rd Street–Hoboken shuttle that stub-ends at Hoboken (Newport has the 7, so it no
+  longer runs on to Journal Square); Newark–Journal Square–Grove Street stub-ending at
+  Exchange Place. The junction tracks between them are kept for moves and emergencies, out
+  of revenue service (drawn as service track). Not drawable on existing track, and said in
+  the module: the Newark line has no platforms of its own at Exchange Place (its tracks join
+  the 6's just west of the station), and the 6 and the shuttle share Hoboken Terminal's
+  throat.
 - `utica-third-avenue` – Utica–3rd Avenue: off the Eighth Avenue locals south of 125th
   Street, under Central Park, Third Avenue and Houston Street, across the East River to
   Williamsburg and Bushwick, and down Utica Avenue to Kings Plaza.
