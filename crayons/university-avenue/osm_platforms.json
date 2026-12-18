@@ -1,0 +1,132 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:01:46Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 326119859,
+  "bounds": {
+    "minlat": 40.8741600,
+    "minlon": -73.9105551,
+    "maxlat": 40.8751408,
+    "maxlon": -73.9091766
+  },
+  "nodes": [
+    3327370926,
+    4248093278,
+    9377187350,
+    4248093281,
+    4248093283,
+    4248093286,
+    4248093288,
+    3327370942,
+    3327370938,
+    3327370935,
+    3327370929,
+    3966664783,
+    3327370926
+  ],
+  "geometry": [
+    { "lat": 40.8741600, "lon": -73.9105186 },
+    { "lat": 40.8741856, "lon": -73.9105551 },
+    { "lat": 40.8743262, "lon": -73.9103500 },
+    { "lat": 40.8745263, "lon": -73.9100582 },
+    { "lat": 40.8745927, "lon": -73.9099348 },
+    { "lat": 40.8749725, "lon": -73.9094098 },
+    { "lat": 40.8751408, "lon": -73.9091959 },
+    { "lat": 40.8751281, "lon": -73.9091766 },
+    { "lat": 40.8748439, "lon": -73.9095415 },
+    { "lat": 40.8746421, "lon": -73.9098244 },
+    { "lat": 40.8743625, "lon": -73.9102373 },
+    { "lat": 40.8742157, "lon": -73.9104425 },
+    { "lat": 40.8741600, "lon": -73.9105186 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "Downtown",
+    "layer": "2",
+    "level": "2",
+    "name": "Marble Hill-225th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 326119860,
+  "bounds": {
+    "minlat": 40.8740701,
+    "minlon": -73.9104277,
+    "maxlat": 40.8750625,
+    "maxlon": -73.9090675
+  },
+  "nodes": [
+    3327370924,
+    4248093277,
+    9377187354,
+    4248093279,
+    4248093280,
+    4248093282,
+    4248093284,
+    4248093285,
+    4248093287,
+    3327370941,
+    3327370937,
+    3327370933,
+    3327370928,
+    3966664782,
+    3327370924
+  ],
+  "geometry": [
+    { "lat": 40.8740936, "lon": -73.9104277 },
+    { "lat": 40.8740701, "lon": -73.9103945 },
+    { "lat": 40.8742950, "lon": -73.9100744 },
+    { "lat": 40.8744042, "lon": -73.9099191 },
+    { "lat": 40.8744864, "lon": -73.9098299 },
+    { "lat": 40.8745274, "lon": -73.9097762 },
+    { "lat": 40.8746354, "lon": -73.9096160 },
+    { "lat": 40.8748590, "lon": -73.9093176 },
+    { "lat": 40.8750502, "lon": -73.9090675 },
+    { "lat": 40.8750625, "lon": -73.9090893 },
+    { "lat": 40.8747724, "lon": -73.9094655 },
+    { "lat": 40.8745726, "lon": -73.9097458 },
+    { "lat": 40.8743014, "lon": -73.9101377 },
+    { "lat": 40.8741575, "lon": -73.9103439 },
+    { "lat": 40.8740936, "lon": -73.9104277 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "242nd Street",
+    "layer": "2",
+    "level": "2",
+    "name": "Marble Hill-225th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+}
+
+  ]
+}

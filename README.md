@@ -168,3 +168,18 @@ regional through-running crayons) are drawn once.
 - `tottenville-perth-amboy` – (a separate idea, in no group) the Staten Island Railway on from
   Tottenville over the Arthur Kill on a lift bridge, and under Smith Street to a terminal at NJ
   Transit's Perth Amboy station on the North Jersey Coast Line.
+
+In `assume-normal-costs` only:
+
+- `university-avenue` – a branch of the 4 off the Jerome Avenue el north of 161st Street, in
+  tunnel under Ogden and University Avenues to Fordham Road, north to Kingsbridge Road and west
+  to Marble Hill–225th Street.
+- `one-city-line` – the 1 on from Van Cortlandt Park–242nd Street, elevated up Broadway to
+  the Yonkers city line.
+- `d-gun-hill` – the D on from Norwood–205th Street, in tunnel to Webster Avenue and the 2
+  and 5 at Gun Hill Road.
+- `six-dyre` – the 6 on from Pelham Bay Park, elevated beside the Hutchinson River Parkway
+  and up Co-op City Boulevard, then in tunnel to Eastchester–Dyre Avenue on the 5.
+- `ibx-bronx` – the IBX on from Roosevelt Avenue up the freight corridor to Astoria, over the
+  Hell Gate Bridge on the freight track's side, and up the abandoned Port Morris Connection to
+  Melrose and 161st Street–Grand Concourse.

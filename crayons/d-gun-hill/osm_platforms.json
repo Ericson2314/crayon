@@ -1,0 +1,96 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:09:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 326136530,
+  "bounds": {
+    "minlat": 40.8770553,
+    "minlon": -73.8667273,
+    "maxlat": 40.8783705,
+    "maxlon": -73.8658670
+  },
+  "nodes": [
+    3327514227,
+    3327514225,
+    4248886686,
+    4248886792,
+    3327514227
+  ],
+  "geometry": [
+    { "lat": 40.8783705, "lon": -73.8659206 },
+    { "lat": 40.8770758, "lon": -73.8667273 },
+    { "lat": 40.8770553, "lon": -73.8666733 },
+    { "lat": 40.8783505, "lon": -73.8658670 },
+    { "lat": 40.8783705, "lon": -73.8659206 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "Wakefield",
+    "layer": "2",
+    "level": "2",
+    "name": "Gun Hill Road",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 326136533,
+  "bounds": {
+    "minlat": 40.8770857,
+    "minlon": -73.8668155,
+    "maxlat": 40.8784019,
+    "maxlon": -73.8659529
+  },
+  "nodes": [
+    4248886687,
+    3327514226,
+    3327514228,
+    4248886793,
+    4248886687
+  ],
+  "geometry": [
+    { "lat": 40.8771007, "lon": -73.8668155 },
+    { "lat": 40.8770857, "lon": -73.8667599 },
+    { "lat": 40.8783820, "lon": -73.8659529 },
+    { "lat": 40.8784019, "lon": -73.8660078 },
+    { "lat": 40.8771007, "lon": -73.8668155 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "Manhattan",
+    "layer": "2",
+    "level": "2",
+    "name": "Gun Hill Road",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

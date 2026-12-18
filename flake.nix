@@ -171,6 +171,31 @@
           output = "tottenville_perth_amboy.geojson";
           view = "14.6/40.509/-74.262";
         };
+        university-avenue = {
+          output = "university_avenue.geojson";
+          view = "13.6/40.852/-73.915";
+          groups = [ "assume-normal-costs" ];
+        };
+        one-city-line = {
+          output = "one_city_line.geojson";
+          view = "14.6/40.900/-73.897";
+          groups = [ "assume-normal-costs" ];
+        };
+        d-gun-hill = {
+          output = "d_gun_hill.geojson";
+          view = "15.4/40.875/-73.871";
+          groups = [ "assume-normal-costs" ];
+        };
+        six-dyre = {
+          output = "six_dyre.geojson";
+          view = "14/40.870/-73.827";
+          groups = [ "assume-normal-costs" ];
+        };
+        ibx-bronx = {
+          output = "ibx_bronx.geojson";
+          view = "12.8/40.788/-73.912";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

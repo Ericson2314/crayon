@@ -1,0 +1,3180 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:01:46Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 40339936,
+  "bounds": {
+    "minlat": 40.8624129,
+    "minlon": -73.8189983,
+    "maxlat": 40.8633315,
+    "maxlon": -73.8179420
+  },
+  "nodes": [
+    3719454283,
+    7412701941
+  ],
+  "geometry": [
+    { "lat": 40.8624129, "lon": -73.8189983 },
+    { "lat": 40.8633315, "lon": -73.8179420 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Pelham Bay Bridge",
+    "bridge:wikidata": "Q20880724",
+    "bridge:wikipedia": "en:Pelham Bay Bridge",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 61412128,
+  "bounds": {
+    "minlat": 40.8611782,
+    "minlon": -73.8211487,
+    "maxlat": 40.8624129,
+    "maxlon": -73.8189983
+  },
+  "nodes": [
+    60658743,
+    14421172124,
+    3719454293,
+    3719454294,
+    3719454295,
+    3719454291,
+    3719454292,
+    3719454289,
+    3719454290,
+    3719454283
+  ],
+  "geometry": [
+    { "lat": 40.8611782, "lon": -73.8211487 },
+    { "lat": 40.8611972, "lon": -73.8211006 },
+    { "lat": 40.8614369, "lon": -73.8204929 },
+    { "lat": 40.8616135, "lon": -73.8201562 },
+    { "lat": 40.8617256, "lon": -73.8199480 },
+    { "lat": 40.8618440, "lon": -73.8197547 },
+    { "lat": 40.8619475, "lon": -73.8195969 },
+    { "lat": 40.8620447, "lon": -73.8194660 },
+    { "lat": 40.8621967, "lon": -73.8192572 },
+    { "lat": 40.8624129, "lon": -73.8189983 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 76016761,
+  "bounds": {
+    "minlat": 40.8865181,
+    "minlon": -73.8320526,
+    "maxlat": 40.8871100,
+    "maxlon": -73.8316345
+  },
+  "nodes": [
+    4248886862,
+    3719446382,
+    3719446381,
+    3719446380,
+    3719446379,
+    3719446378,
+    3719446377
+  ],
+  "geometry": [
+    { "lat": 40.8871100, "lon": -73.8316345 },
+    { "lat": 40.8870916, "lon": -73.8316470 },
+    { "lat": 40.8869602, "lon": -73.8317407 },
+    { "lat": 40.8868308, "lon": -73.8318326 },
+    { "lat": 40.8867527, "lon": -73.8318871 },
+    { "lat": 40.8866684, "lon": -73.8319460 },
+    { "lat": 40.8865181, "lon": -73.8320526 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016762,
+  "bounds": {
+    "minlat": 40.8893489,
+    "minlon": -73.8302341,
+    "maxlat": 40.8908212,
+    "maxlon": -73.8293177
+  },
+  "nodes": [
+    592006488,
+    592006496
+  ],
+  "geometry": [
+    { "lat": 40.8893489, "lon": -73.8302341 },
+    { "lat": 40.8908212, "lon": -73.8293177 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "15 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016763,
+  "bounds": {
+    "minlat": 40.8889603,
+    "minlon": -73.8304732,
+    "maxlat": 40.8893489,
+    "maxlon": -73.8302341
+  },
+  "nodes": [
+    897047030,
+    592006488
+  ],
+  "geometry": [
+    { "lat": 40.8889603, "lon": -73.8304732 },
+    { "lat": 40.8893489, "lon": -73.8302341 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "15 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016764,
+  "bounds": {
+    "minlat": 40.8873027,
+    "minlon": -73.8315025,
+    "maxlat": 40.8880702,
+    "maxlon": -73.8310299
+  },
+  "nodes": [
+    592006479,
+    8403137739,
+    897047031
+  ],
+  "geometry": [
+    { "lat": 40.8873027, "lon": -73.8315025 },
+    { "lat": 40.8877323, "lon": -73.8312380 },
+    { "lat": 40.8880702, "lon": -73.8310299 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016765,
+  "bounds": {
+    "minlat": 40.8880702,
+    "minlon": -73.8310299,
+    "maxlat": 40.8889603,
+    "maxlon": -73.8304732
+  },
+  "nodes": [
+    897047031,
+    897047030
+  ],
+  "geometry": [
+    { "lat": 40.8880702, "lon": -73.8310299 },
+    { "lat": 40.8889603, "lon": -73.8304732 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016766,
+  "bounds": {
+    "minlat": 40.8819864,
+    "minlon": -73.8358454,
+    "maxlat": 40.8835513,
+    "maxlon": -73.8345180
+  },
+  "nodes": [
+    897047034,
+    897047033
+  ],
+  "geometry": [
+    { "lat": 40.8835513, "lon": -73.8345180 },
+    { "lat": 40.8819864, "lon": -73.8358454 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016767,
+  "bounds": {
+    "minlat": 40.8816728,
+    "minlon": -73.8361124,
+    "maxlat": 40.8819864,
+    "maxlon": -73.8358454
+  },
+  "nodes": [
+    897047033,
+    897047035
+  ],
+  "geometry": [
+    { "lat": 40.8819864, "lon": -73.8358454 },
+    { "lat": 40.8816728, "lon": -73.8361124 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016768,
+  "bounds": {
+    "minlat": 40.8835513,
+    "minlon": -73.8345180,
+    "maxlat": 40.8844428,
+    "maxlon": -73.8337576
+  },
+  "nodes": [
+    897047036,
+    897047034
+  ],
+  "geometry": [
+    { "lat": 40.8844428, "lon": -73.8337576 },
+    { "lat": 40.8835513, "lon": -73.8345180 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016769,
+  "bounds": {
+    "minlat": 40.8844428,
+    "minlon": -73.8337576,
+    "maxlat": 40.8856467,
+    "maxlon": -73.8327321
+  },
+  "nodes": [
+    897047037,
+    4248886848,
+    897047036
+  ],
+  "geometry": [
+    { "lat": 40.8856467, "lon": -73.8327321 },
+    { "lat": 40.8854585, "lon": -73.8328920 },
+    { "lat": 40.8844428, "lon": -73.8337576 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 76016770,
+  "bounds": {
+    "minlat": 40.8856467,
+    "minlon": -73.8327321,
+    "maxlat": 40.8860500,
+    "maxlon": -73.8324157
+  },
+  "nodes": [
+    897047029,
+    897047037
+  ],
+  "geometry": [
+    { "lat": 40.8860500, "lon": -73.8324157 },
+    { "lat": 40.8856467, "lon": -73.8327321 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 98567852,
+  "bounds": {
+    "minlat": 40.8588627,
+    "minlon": -73.8280070,
+    "maxlat": 40.8598247,
+    "maxlon": -73.8253777
+  },
+  "nodes": [
+    1140283222,
+    3479751298
+  ],
+  "geometry": [
+    { "lat": 40.8598247, "lon": -73.8253777 },
+    { "lat": 40.8588627, "lon": -73.8280070 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 98567862,
+  "bounds": {
+    "minlat": 40.8527148,
+    "minlon": -73.8418115,
+    "maxlat": 40.8561102,
+    "maxlon": -73.8364424
+  },
+  "nodes": [
+    1140283231,
+    1140283197,
+    14322105481,
+    1140283258,
+    3719454310,
+    1140283254,
+    3719454308,
+    1140283165,
+    3719454307,
+    3719454306,
+    1140283150,
+    3719454304,
+    3719454305,
+    1140283189,
+    1140283217
+  ],
+  "geometry": [
+    { "lat": 40.8527148, "lon": -73.8418115 },
+    { "lat": 40.8533563, "lon": -73.8413336 },
+    { "lat": 40.8536435, "lon": -73.8410943 },
+    { "lat": 40.8539212, "lon": -73.8408072 },
+    { "lat": 40.8542377, "lon": -73.8404483 },
+    { "lat": 40.8544668, "lon": -73.8401448 },
+    { "lat": 40.8546293, "lon": -73.8399280 },
+    { "lat": 40.8549358, "lon": -73.8394438 },
+    { "lat": 40.8550573, "lon": -73.8392453 },
+    { "lat": 40.8551577, "lon": -73.8390509 },
+    { "lat": 40.8553150, "lon": -73.8387263 },
+    { "lat": 40.8554357, "lon": -73.8384447 },
+    { "lat": 40.8555270, "lon": -73.8382113 },
+    { "lat": 40.8556236, "lon": -73.8379364 },
+    { "lat": 40.8561102, "lon": -73.8364424 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "passenger",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 226562815,
+  "bounds": {
+    "minlat": 40.8429763,
+    "minlon": -73.8375925,
+    "maxlat": 40.8499732,
+    "maxlon": -73.8302524
+  },
+  "nodes": [
+    2353473449,
+    7599064775,
+    3640938412,
+    3640938413,
+    592005591,
+    3640912078,
+    3640912077,
+    3640912075,
+    4252649745,
+    3640802373,
+    3640802374,
+    592005835,
+    3640802372,
+    3640802371,
+    3640796168,
+    3640761150,
+    3640761149,
+    592005810,
+    3640761148,
+    3640761147,
+    3640761146,
+    592005801,
+    4252649773,
+    4252649775
+  ],
+  "geometry": [
+    { "lat": 40.8429763, "lon": -73.8375925 },
+    { "lat": 40.8431040, "lon": -73.8373551 },
+    { "lat": 40.8432619, "lon": -73.8371086 },
+    { "lat": 40.8433989, "lon": -73.8369128 },
+    { "lat": 40.8435470, "lon": -73.8367183 },
+    { "lat": 40.8455172, "lon": -73.8342131 },
+    { "lat": 40.8458277, "lon": -73.8338202 },
+    { "lat": 40.8460509, "lon": -73.8335372 },
+    { "lat": 40.8474355, "lon": -73.8317733 },
+    { "lat": 40.8475509, "lon": -73.8316367 },
+    { "lat": 40.8476194, "lon": -73.8315562 },
+    { "lat": 40.8476909, "lon": -73.8314835 },
+    { "lat": 40.8477705, "lon": -73.8314101 },
+    { "lat": 40.8478588, "lon": -73.8313356 },
+    { "lat": 40.8480064, "lon": -73.8312304 },
+    { "lat": 40.8486450, "lon": -73.8308304 },
+    { "lat": 40.8488509, "lon": -73.8307110 },
+    { "lat": 40.8490376, "lon": -73.8306104 },
+    { "lat": 40.8492263, "lon": -73.8305192 },
+    { "lat": 40.8494150, "lon": -73.8304361 },
+    { "lat": 40.8495823, "lon": -73.8303717 },
+    { "lat": 40.8497518, "lon": -73.8303181 },
+    { "lat": 40.8499506, "lon": -73.8302591 },
+    { "lat": 40.8499732, "lon": -73.8302524 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "P1-2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 226563032,
+  "bounds": {
+    "minlat": 40.8508809,
+    "minlon": -73.8299605,
+    "maxlat": 40.8519908,
+    "maxlon": -73.8290763
+  },
+  "nodes": [
+    4252649991,
+    4252649992,
+    4252649995,
+    4252649997,
+    4252650000,
+    4252650002,
+    4252650005,
+    4252650007,
+    4252650010,
+    4252650017,
+    4252650020,
+    4252650023,
+    4252650025
+  ],
+  "geometry": [
+    { "lat": 40.8508809, "lon": -73.8299605 },
+    { "lat": 40.8510033, "lon": -73.8299269 },
+    { "lat": 40.8511682, "lon": -73.8298732 },
+    { "lat": 40.8512717, "lon": -73.8298310 },
+    { "lat": 40.8513761, "lon": -73.8297767 },
+    { "lat": 40.8514558, "lon": -73.8297304 },
+    { "lat": 40.8515486, "lon": -73.8296580 },
+    { "lat": 40.8516186, "lon": -73.8295970 },
+    { "lat": 40.8517084, "lon": -73.8295058 },
+    { "lat": 40.8518108, "lon": -73.8293790 },
+    { "lat": 40.8518965, "lon": -73.8292469 },
+    { "lat": 40.8519528, "lon": -73.8291501 },
+    { "lat": 40.8519908, "lon": -73.8290763 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "P3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 340682534,
+  "bounds": {
+    "minlat": 40.8612101,
+    "minlon": -73.8211608,
+    "maxlat": 40.8624383,
+    "maxlon": -73.8190374
+  },
+  "nodes": [
+    1140283163,
+    3719454287,
+    3719454286,
+    3719454288,
+    1140283250,
+    3719454300,
+    3719454299,
+    1140283274,
+    3719454298,
+    3719454297,
+    1140283215,
+    3719454296,
+    1140283230
+  ],
+  "geometry": [
+    { "lat": 40.8624383, "lon": -73.8190374 },
+    { "lat": 40.8623138, "lon": -73.8191840 },
+    { "lat": 40.8622448, "lon": -73.8192680 },
+    { "lat": 40.8621354, "lon": -73.8194102 },
+    { "lat": 40.8620674, "lon": -73.8195050 },
+    { "lat": 40.8619870, "lon": -73.8196137 },
+    { "lat": 40.8618913, "lon": -73.8197580 },
+    { "lat": 40.8617499, "lon": -73.8199883 },
+    { "lat": 40.8616744, "lon": -73.8201218 },
+    { "lat": 40.8615929, "lon": -73.8202780 },
+    { "lat": 40.8614748, "lon": -73.8205143 },
+    { "lat": 40.8614015, "lon": -73.8206794 },
+    { "lat": 40.8612101, "lon": -73.8211608 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 340723787,
+  "bounds": {
+    "minlat": 40.8527679,
+    "minlon": -73.8419290,
+    "maxlat": 40.8561810,
+    "maxlon": -73.8366300
+  },
+  "nodes": [
+    1140283277,
+    1140283269,
+    1140283157,
+    1140283240,
+    3719454309,
+    1140283249,
+    1140283187,
+    1140283214,
+    1140283161
+  ],
+  "geometry": [
+    { "lat": 40.8561810, "lon": -73.8366300 },
+    { "lat": 40.8557390, "lon": -73.8380010 },
+    { "lat": 40.8554053, "lon": -73.8387975 },
+    { "lat": 40.8550049, "lon": -73.8395549 },
+    { "lat": 40.8547469, "lon": -73.8399655 },
+    { "lat": 40.8545432, "lon": -73.8402461 },
+    { "lat": 40.8539930, "lon": -73.8409054 },
+    { "lat": 40.8533834, "lon": -73.8414801 },
+    { "lat": 40.8527679, "lon": -73.8419290 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "passenger",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 340723790,
+  "bounds": {
+    "minlat": 40.8577612,
+    "minlon": -73.8317480,
+    "maxlat": 40.8585683,
+    "maxlon": -73.8289223
+  },
+  "nodes": [
+    3479751297,
+    1140283166
+  ],
+  "geometry": [
+    { "lat": 40.8585683, "lon": -73.8289223 },
+    { "lat": 40.8577612, "lon": -73.8317480 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 358719322,
+  "bounds": {
+    "minlat": 40.8798159,
+    "minlon": -73.8376943,
+    "maxlat": 40.8816728,
+    "maxlon": -73.8361124
+  },
+  "nodes": [
+    897047035,
+    3636043176
+  ],
+  "geometry": [
+    { "lat": 40.8816728, "lon": -73.8361124 },
+    { "lat": 40.8798159, "lon": -73.8376943 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 368083845,
+  "bounds": {
+    "minlat": 40.8858245,
+    "minlon": -73.8324346,
+    "maxlat": 40.8864814,
+    "maxlon": -73.8319675
+  },
+  "nodes": [
+    3719446376,
+    4248886849,
+    4248886850
+  ],
+  "geometry": [
+    { "lat": 40.8858245, "lon": -73.8324346 },
+    { "lat": 40.8861017, "lon": -73.8322279 },
+    { "lat": 40.8864814, "lon": -73.8319675 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 368083847,
+  "bounds": {
+    "minlat": 40.8816163,
+    "minlon": -73.8359989,
+    "maxlat": 40.8819311,
+    "maxlon": -73.8357310
+  },
+  "nodes": [
+    3719446384,
+    3719446383
+  ],
+  "geometry": [
+    { "lat": 40.8816163, "lon": -73.8359989 },
+    { "lat": 40.8819311, "lon": -73.8357310 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601288,
+  "bounds": {
+    "minlat": 40.8864814,
+    "minlon": -73.8319675,
+    "maxlat": 40.8871100,
+    "maxlon": -73.8316345
+  },
+  "nodes": [
+    4248886850,
+    4248886851,
+    4248886853,
+    4248886856,
+    4248886858,
+    4248886860,
+    4248886862
+  ],
+  "geometry": [
+    { "lat": 40.8864814, "lon": -73.8319675 },
+    { "lat": 40.8865473, "lon": -73.8319285 },
+    { "lat": 40.8866751, "lon": -73.8318614 },
+    { "lat": 40.8867951, "lon": -73.8318019 },
+    { "lat": 40.8869113, "lon": -73.8317495 },
+    { "lat": 40.8870533, "lon": -73.8316683 },
+    { "lat": 40.8871100, "lon": -73.8316345 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601289,
+  "bounds": {
+    "minlat": 40.8865181,
+    "minlon": -73.8320526,
+    "maxlat": 40.8870758,
+    "maxlon": -73.8315509
+  },
+  "nodes": [
+    4248886861,
+    4248886859,
+    4248886857,
+    4248886856,
+    4248886854,
+    4248886852,
+    3719446377
+  ],
+  "geometry": [
+    { "lat": 40.8870758, "lon": -73.8315509 },
+    { "lat": 40.8870000, "lon": -73.8316147 },
+    { "lat": 40.8868997, "lon": -73.8317052 },
+    { "lat": 40.8867951, "lon": -73.8318019 },
+    { "lat": 40.8866873, "lon": -73.8319017 },
+    { "lat": 40.8866087, "lon": -73.8319761 },
+    { "lat": 40.8865181, "lon": -73.8320526 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601292,
+  "bounds": {
+    "minlat": 40.8797247,
+    "minlon": -73.8376144,
+    "maxlat": 40.8816163,
+    "maxlon": -73.8359989
+  },
+  "nodes": [
+    3719446385,
+    3719446384
+  ],
+  "geometry": [
+    { "lat": 40.8797247, "lon": -73.8376144 },
+    { "lat": 40.8816163, "lon": -73.8359989 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601294,
+  "bounds": {
+    "minlat": 40.8835340,
+    "minlon": -73.8344781,
+    "maxlat": 40.8844243,
+    "maxlon": -73.8337203
+  },
+  "nodes": [
+    4248886816,
+    4248886820
+  ],
+  "geometry": [
+    { "lat": 40.8835340, "lon": -73.8344781 },
+    { "lat": 40.8844243, "lon": -73.8337203 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "Y2",
+    "service": "siding",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601297,
+  "bounds": {
+    "minlat": 40.8872307,
+    "minlon": -73.8314460,
+    "maxlat": 40.8880281,
+    "maxlon": -73.8309512
+  },
+  "nodes": [
+    4248886864,
+    8403137738,
+    4248886873
+  ],
+  "geometry": [
+    { "lat": 40.8872307, "lon": -73.8314460 },
+    { "lat": 40.8877067, "lon": -73.8311506 },
+    { "lat": 40.8880281, "lon": -73.8309512 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601299,
+  "bounds": {
+    "minlat": 40.8854338,
+    "minlon": -73.8327484,
+    "maxlat": 40.8858245,
+    "maxlon": -73.8324346
+  },
+  "nodes": [
+    3719446375,
+    3719446376
+  ],
+  "geometry": [
+    { "lat": 40.8854338, "lon": -73.8327484 },
+    { "lat": 40.8858245, "lon": -73.8324346 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601303,
+  "bounds": {
+    "minlat": 40.8816540,
+    "minlon": -73.8360746,
+    "maxlat": 40.8819680,
+    "maxlon": -73.8358073
+  },
+  "nodes": [
+    4248886805,
+    4248886806
+  ],
+  "geometry": [
+    { "lat": 40.8816540, "lon": -73.8360746 },
+    { "lat": 40.8819680, "lon": -73.8358073 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "Y2",
+    "service": "siding",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601313,
+  "bounds": {
+    "minlat": 40.8797901,
+    "minlon": -73.8376656,
+    "maxlat": 40.8816540,
+    "maxlon": -73.8360746
+  },
+  "nodes": [
+    4248886804,
+    4248886805
+  ],
+  "geometry": [
+    { "lat": 40.8797901, "lon": -73.8376656 },
+    { "lat": 40.8816540, "lon": -73.8360746 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "Y2",
+    "service": "siding",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601314,
+  "bounds": {
+    "minlat": 40.8834995,
+    "minlon": -73.8343983,
+    "maxlat": 40.8843874,
+    "maxlon": -73.8336459
+  },
+  "nodes": [
+    4248886815,
+    4248886819
+  ],
+  "geometry": [
+    { "lat": 40.8834995, "lon": -73.8343983 },
+    { "lat": 40.8843874, "lon": -73.8336459 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601317,
+  "bounds": {
+    "minlat": 40.8819680,
+    "minlon": -73.8358073,
+    "maxlat": 40.8835340,
+    "maxlon": -73.8344781
+  },
+  "nodes": [
+    4248886806,
+    4248886816
+  ],
+  "geometry": [
+    { "lat": 40.8819680, "lon": -73.8358073 },
+    { "lat": 40.8835340, "lon": -73.8344781 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "Y2",
+    "service": "siding",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601318,
+  "bounds": {
+    "minlat": 40.8893182,
+    "minlon": -73.8301532,
+    "maxlat": 40.8907781,
+    "maxlon": -73.8292486
+  },
+  "nodes": [
+    4248886880,
+    4248886881
+  ],
+  "geometry": [
+    { "lat": 40.8893182, "lon": -73.8301532 },
+    { "lat": 40.8907781, "lon": -73.8292486 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "15 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601321,
+  "bounds": {
+    "minlat": 40.8889400,
+    "minlon": -73.8303886,
+    "maxlat": 40.8893182,
+    "maxlon": -73.8301532
+  },
+  "nodes": [
+    4248884825,
+    4248886880
+  ],
+  "geometry": [
+    { "lat": 40.8889400, "lon": -73.8303886 },
+    { "lat": 40.8893182, "lon": -73.8301532 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "level": "2",
+    "maxspeed": "15 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "source": "Yahoo",
+    "tunnel": "no",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601324,
+  "bounds": {
+    "minlat": 40.8880281,
+    "minlon": -73.8309512,
+    "maxlat": 40.8889400,
+    "maxlon": -73.8303886
+  },
+  "nodes": [
+    4248886873,
+    4248884825
+  ],
+  "geometry": [
+    { "lat": 40.8880281, "lon": -73.8309512 },
+    { "lat": 40.8889400, "lon": -73.8303886 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601331,
+  "bounds": {
+    "minlat": 40.8843874,
+    "minlon": -73.8336459,
+    "maxlat": 40.8854338,
+    "maxlon": -73.8327484
+  },
+  "nodes": [
+    4248886819,
+    4248886825,
+    4248886832,
+    4248886846,
+    3719446375
+  ],
+  "geometry": [
+    { "lat": 40.8843874, "lon": -73.8336459 },
+    { "lat": 40.8845825, "lon": -73.8334669 },
+    { "lat": 40.8849080, "lon": -73.8331873 },
+    { "lat": 40.8854020, "lon": -73.8327749 },
+    { "lat": 40.8854338, "lon": -73.8327484 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601332,
+  "bounds": {
+    "minlat": 40.8819311,
+    "minlon": -73.8357310,
+    "maxlat": 40.8834995,
+    "maxlon": -73.8343983
+  },
+  "nodes": [
+    3719446383,
+    4248886807,
+    4248886810,
+    4248886811,
+    4248886815
+  ],
+  "geometry": [
+    { "lat": 40.8819311, "lon": -73.8357310 },
+    { "lat": 40.8821060, "lon": -73.8355818 },
+    { "lat": 40.8824421, "lon": -73.8352982 },
+    { "lat": 40.8830444, "lon": -73.8347845 },
+    { "lat": 40.8834995, "lon": -73.8343983 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601333,
+  "bounds": {
+    "minlat": 40.8848681,
+    "minlon": -73.8333421,
+    "maxlat": 40.8854020,
+    "maxlon": -73.8327749
+  },
+  "nodes": [
+    4248886836,
+    4248886838,
+    4248886841,
+    4248886842,
+    4248886844,
+    4248886846
+  ],
+  "geometry": [
+    { "lat": 40.8848681, "lon": -73.8333421 },
+    { "lat": 40.8849998, "lon": -73.8332110 },
+    { "lat": 40.8852138, "lon": -73.8329846 },
+    { "lat": 40.8852698, "lon": -73.8329229 },
+    { "lat": 40.8853466, "lon": -73.8328337 },
+    { "lat": 40.8854020, "lon": -73.8327749 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "25 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "siding",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425601334,
+  "bounds": {
+    "minlat": 40.8848681,
+    "minlon": -73.8333421,
+    "maxlat": 40.8854585,
+    "maxlon": -73.8328920
+  },
+  "nodes": [
+    4248886848,
+    4248886847,
+    4248886845,
+    4248886843,
+    4248886840,
+    4248886839,
+    4248886836
+  ],
+  "geometry": [
+    { "lat": 40.8854585, "lon": -73.8328920 },
+    { "lat": 40.8854082, "lon": -73.8329280 },
+    { "lat": 40.8853674, "lon": -73.8329518 },
+    { "lat": 40.8852911, "lon": -73.8329920 },
+    { "lat": 40.8852113, "lon": -73.8330433 },
+    { "lat": 40.8851355, "lon": -73.8331068 },
+    { "lat": 40.8848681, "lon": -73.8333421 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "22 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "Y2",
+    "service": "siding",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425936064,
+  "bounds": {
+    "minlat": 40.8500392,
+    "minlon": -73.8301886,
+    "maxlat": 40.8504643,
+    "maxlon": -73.8301209
+  },
+  "nodes": [
+    4252649777,
+    4252649778,
+    4252641686,
+    4252641687
+  ],
+  "geometry": [
+    { "lat": 40.8500392, "lon": -73.8301886 },
+    { "lat": 40.8501880, "lon": -73.8301616 },
+    { "lat": 40.8503361, "lon": -73.8301465 },
+    { "lat": 40.8504643, "lon": -73.8301209 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425936066,
+  "bounds": {
+    "minlat": 40.8505351,
+    "minlon": -73.8301024,
+    "maxlat": 40.8508809,
+    "maxlon": -73.8299605
+  },
+  "nodes": [
+    4252641688,
+    4252649989,
+    4252649990,
+    4252649991
+  ],
+  "geometry": [
+    { "lat": 40.8505351, "lon": -73.8301024 },
+    { "lat": 40.8506480, "lon": -73.8300590 },
+    { "lat": 40.8507571, "lon": -73.8300040 },
+    { "lat": 40.8508809, "lon": -73.8299605 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425936067,
+  "bounds": {
+    "minlat": 40.8499732,
+    "minlon": -73.8302524,
+    "maxlat": 40.8503334,
+    "maxlon": -73.8302014
+  },
+  "nodes": [
+    4252641685,
+    4252649779,
+    4252649776,
+    4252649775
+  ],
+  "geometry": [
+    { "lat": 40.8503334, "lon": -73.8302014 },
+    { "lat": 40.8502012, "lon": -73.8302256 },
+    { "lat": 40.8500886, "lon": -73.8302310 },
+    { "lat": 40.8499732, "lon": -73.8302524 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 425936104,
+  "bounds": {
+    "minlat": 40.8516212,
+    "minlon": -73.8297146,
+    "maxlat": 40.8519908,
+    "maxlon": -73.8290763
+  },
+  "nodes": [
+    4252650025,
+    4252650021,
+    4252650018,
+    3640761141,
+    4252650016,
+    4252650015,
+    4252650013,
+    4252650011,
+    4252650009
+  ],
+  "geometry": [
+    { "lat": 40.8519908, "lon": -73.8290763 },
+    { "lat": 40.8519465, "lon": -73.8291729 },
+    { "lat": 40.8518615, "lon": -73.8293569 },
+    { "lat": 40.8518313, "lon": -73.8294256 },
+    { "lat": 40.8518085, "lon": -73.8294726 },
+    { "lat": 40.8517791, "lon": -73.8295262 },
+    { "lat": 40.8517502, "lon": -73.8295712 },
+    { "lat": 40.8517203, "lon": -73.8296114 },
+    { "lat": 40.8516212, "lon": -73.8297146 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 764882356,
+  "bounds": {
+    "minlat": 40.8505351,
+    "minlon": -73.8301024,
+    "maxlat": 40.8521117,
+    "maxlon": -73.8289848
+  },
+  "nodes": [
+    4252641688,
+    4252649993,
+    3640761142,
+    4252649998,
+    592005782,
+    4252650003,
+    592005823,
+    4252650008,
+    592005817,
+    3640761141,
+    3640761140,
+    4252650024,
+    4252650026,
+    4252650029,
+    4252650030
+  ],
+  "geometry": [
+    { "lat": 40.8505351, "lon": -73.8301024 },
+    { "lat": 40.8510115, "lon": -73.8299728 },
+    { "lat": 40.8511740, "lon": -73.8299171 },
+    { "lat": 40.8512722, "lon": -73.8298823 },
+    { "lat": 40.8513698, "lon": -73.8298380 },
+    { "lat": 40.8514644, "lon": -73.8297817 },
+    { "lat": 40.8515524, "lon": -73.8297173 },
+    { "lat": 40.8516344, "lon": -73.8296476 },
+    { "lat": 40.8517112, "lon": -73.8295710 },
+    { "lat": 40.8518313, "lon": -73.8294256 },
+    { "lat": 40.8519272, "lon": -73.8292975 },
+    { "lat": 40.8519708, "lon": -73.8292312 },
+    { "lat": 40.8520114, "lon": -73.8291675 },
+    { "lat": 40.8520553, "lon": -73.8290921 },
+    { "lat": 40.8521117, "lon": -73.8289848 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "P1-2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 764882357,
+  "bounds": {
+    "minlat": 40.8503334,
+    "minlon": -73.8302014,
+    "maxlat": 40.8516212,
+    "maxlon": -73.8297146
+  },
+  "nodes": [
+    4252650009,
+    4252650006,
+    4252650004,
+    4252650001,
+    4252649999,
+    4252649996,
+    4252649994,
+    4252641685
+  ],
+  "geometry": [
+    { "lat": 40.8516212, "lon": -73.8297146 },
+    { "lat": 40.8515648, "lon": -73.8297649 },
+    { "lat": 40.8514776, "lon": -73.8298266 },
+    { "lat": 40.8513802, "lon": -73.8298830 },
+    { "lat": 40.8512823, "lon": -73.8299286 },
+    { "lat": 40.8511793, "lon": -73.8299648 },
+    { "lat": 40.8510201, "lon": -73.8300157 },
+    { "lat": 40.8503334, "lon": -73.8302014 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "P4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 764882361,
+  "bounds": {
+    "minlat": 40.8521117,
+    "minlon": -73.8289848,
+    "maxlat": 40.8529246,
+    "maxlon": -73.8271974
+  },
+  "nodes": [
+    4252650030,
+    8402894368,
+    4252623572
+  ],
+  "geometry": [
+    { "lat": 40.8521117, "lon": -73.8289848 },
+    { "lat": 40.8522255, "lon": -73.8287369 },
+    { "lat": 40.8529246, "lon": -73.8271974 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "P4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 764882372,
+  "bounds": {
+    "minlat": 40.8424443,
+    "minlon": -73.8385322,
+    "maxlat": 40.8500392,
+    "maxlon": -73.8301886
+  },
+  "nodes": [
+    7599064773,
+    3640938411,
+    4252648286,
+    4252648994,
+    4252648997,
+    4252649003,
+    4252649009,
+    4252649029,
+    4254159323,
+    4252649470,
+    4252641650,
+    4252641672,
+    8402863892,
+    4252649740,
+    4252649741,
+    4252649744,
+    4252649748,
+    4252649751,
+    4252649753,
+    4252649756,
+    4252649757,
+    4252649758,
+    4252649760,
+    4252649761,
+    4252649763,
+    4252649765,
+    4252649767,
+    4252649769,
+    4252649770,
+    4252649772,
+    4252649777
+  ],
+  "geometry": [
+    { "lat": 40.8424443, "lon": -73.8385322 },
+    { "lat": 40.8429697, "lon": -73.8375230 },
+    { "lat": 40.8430604, "lon": -73.8373506 },
+    { "lat": 40.8431360, "lon": -73.8372225 },
+    { "lat": 40.8432339, "lon": -73.8370750 },
+    { "lat": 40.8433318, "lon": -73.8369382 },
+    { "lat": 40.8434353, "lon": -73.8368101 },
+    { "lat": 40.8436153, "lon": -73.8365821 },
+    { "lat": 40.8443451, "lon": -73.8356463 },
+    { "lat": 40.8445492, "lon": -73.8353845 },
+    { "lat": 40.8452746, "lon": -73.8344605 },
+    { "lat": 40.8458387, "lon": -73.8337417 },
+    { "lat": 40.8462831, "lon": -73.8331763 },
+    { "lat": 40.8464306, "lon": -73.8329886 },
+    { "lat": 40.8473034, "lon": -73.8318766 },
+    { "lat": 40.8474350, "lon": -73.8317079 },
+    { "lat": 40.8475938, "lon": -73.8315248 },
+    { "lat": 40.8477596, "lon": -73.8313639 },
+    { "lat": 40.8478824, "lon": -73.8312599 },
+    { "lat": 40.8480315, "lon": -73.8311587 },
+    { "lat": 40.8482800, "lon": -73.8310025 },
+    { "lat": 40.8486691, "lon": -73.8307691 },
+    { "lat": 40.8488679, "lon": -73.8306497 },
+    { "lat": 40.8490272, "lon": -73.8305679 },
+    { "lat": 40.8491921, "lon": -73.8304888 },
+    { "lat": 40.8493331, "lon": -73.8304251 },
+    { "lat": 40.8494690, "lon": -73.8303708 },
+    { "lat": 40.8496024, "lon": -73.8303225 },
+    { "lat": 40.8497530, "lon": -73.8302702 },
+    { "lat": 40.8499468, "lon": -73.8302146 },
+    { "lat": 40.8500392, "lon": -73.8301886 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "P3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 792728992,
+  "bounds": {
+    "minlat": 40.8577612,
+    "minlon": -73.8317480,
+    "maxlat": 40.8598247,
+    "maxlon": -73.8253777
+  },
+  "nodes": [
+    1140283222,
+    8180578478,
+    10795807280,
+    1140283166
+  ],
+  "geometry": [
+    { "lat": 40.8598247, "lon": -73.8253777 },
+    { "lat": 40.8594532, "lon": -73.8265247 },
+    { "lat": 40.8585678, "lon": -73.8292580 },
+    { "lat": 40.8577612, "lon": -73.8317480 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "passenger",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 792728993,
+  "bounds": {
+    "minlat": 40.8585683,
+    "minlon": -73.8289223,
+    "maxlat": 40.8587493,
+    "maxlon": -73.8283514
+  },
+  "nodes": [
+    3479751297,
+    14322105461
+  ],
+  "geometry": [
+    { "lat": 40.8585683, "lon": -73.8289223 },
+    { "lat": 40.8587493, "lon": -73.8283514 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "railway": "rail",
+    "railway:atc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "passenger",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 792728994,
+  "bounds": {
+    "minlat": 40.8587493,
+    "minlon": -73.8283514,
+    "maxlat": 40.8588627,
+    "maxlon": -73.8280070
+  },
+  "nodes": [
+    14322105461,
+    3479751298
+  ],
+  "geometry": [
+    { "lat": 40.8587493, "lon": -73.8283514 },
+    { "lat": 40.8588627, "lon": -73.8280070 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "railway": "rail",
+    "railway:atc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 792729000,
+  "bounds": {
+    "minlat": 40.8633315,
+    "minlon": -73.8179420,
+    "maxlat": 40.8635606,
+    "maxlon": -73.8176786
+  },
+  "nodes": [
+    7412701941,
+    7412701942
+  ],
+  "geometry": [
+    { "lat": 40.8633315, "lon": -73.8179420 },
+    { "lat": 40.8635606, "lon": -73.8176786 }
+  ],
+  "tags": {
+    "bridge": "movable",
+    "bridge:movable": "bascule",
+    "bridge:name": "Pelham Bay Bridge",
+    "bridge:wikidata": "Q20880724",
+    "bridge:wikipedia": "en:Pelham Bay Bridge",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 792729001,
+  "bounds": {
+    "minlat": 40.8624383,
+    "minlon": -73.8190374,
+    "maxlat": 40.8633567,
+    "maxlon": -73.8179813
+  },
+  "nodes": [
+    7412701940,
+    1140283163
+  ],
+  "geometry": [
+    { "lat": 40.8633567, "lon": -73.8179813 },
+    { "lat": 40.8624383, "lon": -73.8190374 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "bridge:name": "Pelham Bay Bridge",
+    "bridge:wikidata": "Q20880724",
+    "bridge:wikipedia": "en:Pelham Bay Bridge",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 792729002,
+  "bounds": {
+    "minlat": 40.8633567,
+    "minlon": -73.8179813,
+    "maxlat": 40.8635856,
+    "maxlon": -73.8177180
+  },
+  "nodes": [
+    7412701943,
+    7412701940
+  ],
+  "geometry": [
+    { "lat": 40.8635856, "lon": -73.8177180 },
+    { "lat": 40.8633567, "lon": -73.8179813 }
+  ],
+  "tags": {
+    "bridge": "movable",
+    "bridge:movable": "bascule",
+    "bridge:name": "Pelham Bay Bridge",
+    "bridge:wikidata": "Q20880724",
+    "bridge:wikipedia": "en:Pelham Bay Bridge",
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "45 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 813520867,
+  "bounds": {
+    "minlat": 40.8519908,
+    "minlon": -73.8290763,
+    "maxlat": 40.8528567,
+    "maxlon": -73.8271723
+  },
+  "nodes": [
+    4252623570,
+    8402894367,
+    4252650027,
+    4252650025
+  ],
+  "geometry": [
+    { "lat": 40.8528567, "lon": -73.8271723 },
+    { "lat": 40.8521634, "lon": -73.8286918 },
+    { "lat": 40.8520238, "lon": -73.8290002 },
+    { "lat": 40.8519908, "lon": -73.8290763 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "P3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813520868,
+  "bounds": {
+    "minlat": 40.8516212,
+    "minlon": -73.8297146,
+    "maxlat": 40.8521117,
+    "maxlon": -73.8289848
+  },
+  "nodes": [
+    4252650030,
+    4252650028,
+    4252650022,
+    4252650019,
+    4252650014,
+    4252650012,
+    4252650009
+  ],
+  "geometry": [
+    { "lat": 40.8521117, "lon": -73.8289848 },
+    { "lat": 40.8520254, "lon": -73.8291749 },
+    { "lat": 40.8519493, "lon": -73.8293277 },
+    { "lat": 40.8518742, "lon": -73.8294350 },
+    { "lat": 40.8517667, "lon": -73.8295651 },
+    { "lat": 40.8517203, "lon": -73.8296184 },
+    { "lat": 40.8516212, "lon": -73.8297146 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "P4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813520869,
+  "bounds": {
+    "minlat": 40.8500392,
+    "minlon": -73.8301886,
+    "maxlat": 40.8508809,
+    "maxlon": -73.8299605
+  },
+  "nodes": [
+    4252649777,
+    4252649991
+  ],
+  "geometry": [
+    { "lat": 40.8500392, "lon": -73.8301886 },
+    { "lat": 40.8508809, "lon": -73.8299605 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "P3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813520870,
+  "bounds": {
+    "minlat": 40.8504643,
+    "minlon": -73.8301209,
+    "maxlat": 40.8505351,
+    "maxlon": -73.8301024
+  },
+  "nodes": [
+    4252641687,
+    4252641688
+  ],
+  "geometry": [
+    { "lat": 40.8504643, "lon": -73.8301209 },
+    { "lat": 40.8505351, "lon": -73.8301024 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "P1-2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813520871,
+  "bounds": {
+    "minlat": 40.8499732,
+    "minlon": -73.8302524,
+    "maxlat": 40.8504643,
+    "maxlon": -73.8301209
+  },
+  "nodes": [
+    4252649775,
+    4252641687
+  ],
+  "geometry": [
+    { "lat": 40.8499732, "lon": -73.8302524 },
+    { "lat": 40.8504643, "lon": -73.8301209 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "P1-2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813520877,
+  "bounds": {
+    "minlat": 40.8430435,
+    "minlon": -73.8375384,
+    "maxlat": 40.8503334,
+    "maxlon": -73.8302014
+  },
+  "nodes": [
+    4252641685,
+    4252649774,
+    4252649771,
+    4252649768,
+    4252649766,
+    4252649764,
+    4252649762,
+    4252649759,
+    4252649755,
+    4252649754,
+    4252649752,
+    4252649750,
+    4252649749,
+    4252649747,
+    4252649746,
+    8402863893,
+    11694093788,
+    4252649742,
+    8402903266,
+    4252649031,
+    4252649008,
+    4252649001,
+    4252648993,
+    2353479130
+  ],
+  "geometry": [
+    { "lat": 40.8503334, "lon": -73.8302014 },
+    { "lat": 40.8499590, "lon": -73.8303027 },
+    { "lat": 40.8497591, "lon": -73.8303617 },
+    { "lat": 40.8495917, "lon": -73.8304167 },
+    { "lat": 40.8494254, "lon": -73.8304784 },
+    { "lat": 40.8492347, "lon": -73.8305629 },
+    { "lat": 40.8490470, "lon": -73.8306514 },
+    { "lat": 40.8488624, "lon": -73.8307513 },
+    { "lat": 40.8480264, "lon": -73.8312663 },
+    { "lat": 40.8478930, "lon": -73.8313609 },
+    { "lat": 40.8477926, "lon": -73.8314494 },
+    { "lat": 40.8477145, "lon": -73.8315164 },
+    { "lat": 40.8476450, "lon": -73.8315855 },
+    { "lat": 40.8475689, "lon": -73.8316713 },
+    { "lat": 40.8474507, "lon": -73.8318175 },
+    { "lat": 40.8473679, "lon": -73.8319209 },
+    { "lat": 40.8469270, "lon": -73.8324849 },
+    { "lat": 40.8463440, "lon": -73.8332306 },
+    { "lat": 40.8444815, "lon": -73.8355983 },
+    { "lat": 40.8434769, "lon": -73.8368770 },
+    { "lat": 40.8434246, "lon": -73.8369459 },
+    { "lat": 40.8432927, "lon": -73.8371256 },
+    { "lat": 40.8431253, "lon": -73.8373824 },
+    { "lat": 40.8430435, "lon": -73.8375384 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "2",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "IRT Pelham Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "P4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 824260890,
+  "bounds": {
+    "minlat": 40.8844243,
+    "minlon": -73.8337203,
+    "maxlat": 40.8848681,
+    "maxlon": -73.8333421
+  },
+  "nodes": [
+    4248886820,
+    4248886836
+  ],
+  "geometry": [
+    { "lat": 40.8844243, "lon": -73.8337203 },
+    { "lat": 40.8848681, "lon": -73.8333421 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "Y2",
+    "service": "siding",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 824260891,
+  "bounds": {
+    "minlat": 40.8860500,
+    "minlon": -73.8324157,
+    "maxlat": 40.8865181,
+    "maxlon": -73.8320526
+  },
+  "nodes": [
+    3719446377,
+    897047029
+  ],
+  "geometry": [
+    { "lat": 40.8865181, "lon": -73.8320526 },
+    { "lat": 40.8860500, "lon": -73.8324157 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 824260892,
+  "bounds": {
+    "minlat": 40.8864814,
+    "minlon": -73.8319675,
+    "maxlat": 40.8870758,
+    "maxlon": -73.8315509
+  },
+  "nodes": [
+    4248886850,
+    4248886855,
+    4248886861
+  ],
+  "geometry": [
+    { "lat": 40.8864814, "lon": -73.8319675 },
+    { "lat": 40.8866888, "lon": -73.8318242 },
+    { "lat": 40.8870758, "lon": -73.8315509 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 824260893,
+  "bounds": {
+    "minlat": 40.8871100,
+    "minlon": -73.8316345,
+    "maxlat": 40.8873027,
+    "maxlon": -73.8315025
+  },
+  "nodes": [
+    4248886862,
+    592006479
+  ],
+  "geometry": [
+    { "lat": 40.8871100, "lon": -73.8316345 },
+    { "lat": 40.8873027, "lon": -73.8315025 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Y4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 824260894,
+  "bounds": {
+    "minlat": 40.8870758,
+    "minlon": -73.8315509,
+    "maxlat": 40.8872307,
+    "maxlon": -73.8314460
+  },
+  "nodes": [
+    4248886861,
+    4248886863,
+    4248886864
+  ],
+  "geometry": [
+    { "lat": 40.8870758, "lon": -73.8315509 },
+    { "lat": 40.8871379, "lon": -73.8315071 },
+    { "lat": 40.8872307, "lon": -73.8314460 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "2",
+    "maxspeed": "55 mph",
+    "name": "IRT Dyre Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Y3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016734,
+  "bounds": {
+    "minlat": 40.8599959,
+    "minlon": -73.8248514,
+    "maxlat": 40.8612101,
+    "maxlon": -73.8211608
+  },
+  "nodes": [
+    1140283230,
+    1140283206,
+    14307079988,
+    3719454302,
+    3719454301,
+    9451304506
+  ],
+  "geometry": [
+    { "lat": 40.8612101, "lon": -73.8211608 },
+    { "lat": 40.8610710, "lon": -73.8215686 },
+    { "lat": 40.8609341, "lon": -73.8219763 },
+    { "lat": 40.8605160, "lon": -73.8232211 },
+    { "lat": 40.8602302, "lon": -73.8241102 },
+    { "lat": 40.8599959, "lon": -73.8248514 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016735,
+  "bounds": {
+    "minlat": 40.8599066,
+    "minlon": -73.8247937,
+    "maxlat": 40.8611782,
+    "maxlon": -73.8211487
+  },
+  "nodes": [
+    9451304505,
+    3400630351,
+    3719454303,
+    14322105451,
+    1140283213,
+    486907797,
+    60658743
+  ],
+  "geometry": [
+    { "lat": 40.8599066, "lon": -73.8247937 },
+    { "lat": 40.8604322, "lon": -73.8232358 },
+    { "lat": 40.8606109, "lon": -73.8227134 },
+    { "lat": 40.8608919, "lon": -73.8219522 },
+    { "lat": 40.8609059, "lon": -73.8219142 },
+    { "lat": 40.8610364, "lon": -73.8215504 },
+    { "lat": 40.8611782, "lon": -73.8211487 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016738,
+  "bounds": {
+    "minlat": 40.8588627,
+    "minlon": -73.8280070,
+    "maxlat": 40.8599066,
+    "maxlon": -73.8247937
+  },
+  "nodes": [
+    3479751298,
+    8180578477,
+    3400630350,
+    10795807279,
+    9451304505
+  ],
+  "geometry": [
+    { "lat": 40.8588627, "lon": -73.8280070 },
+    { "lat": 40.8593611, "lon": -73.8264744 },
+    { "lat": 40.8597401, "lon": -73.8253091 },
+    { "lat": 40.8597550, "lon": -73.8252631 },
+    { "lat": 40.8599066, "lon": -73.8247937 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "NYNH&H",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016739,
+  "bounds": {
+    "minlat": 40.8598247,
+    "minlon": -73.8253777,
+    "maxlat": 40.8599959,
+    "maxlon": -73.8248514
+  },
+  "nodes": [
+    9451304506,
+    1140283222
+  ],
+  "geometry": [
+    { "lat": 40.8599959, "lon": -73.8248514 },
+    { "lat": 40.8598247, "lon": -73.8253777 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "mixed",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016740,
+  "bounds": {
+    "minlat": 40.8561810,
+    "minlon": -73.8366300,
+    "maxlat": 40.8577612,
+    "maxlon": -73.8317480
+  },
+  "nodes": [
+    1140283166,
+    1140283181,
+    1140283277
+  ],
+  "geometry": [
+    { "lat": 40.8577612, "lon": -73.8317480 },
+    { "lat": 40.8568666, "lon": -73.8344967 },
+    { "lat": 40.8561810, "lon": -73.8366300 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator": "Amtrak",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "passenger",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1025016741,
+  "bounds": {
+    "minlat": 40.8561102,
+    "minlon": -73.8364424,
+    "maxlat": 40.8585683,
+    "maxlon": -73.8289223
+  },
+  "nodes": [
+    1140283217,
+    1140283202,
+    1140283151,
+    1140283191,
+    3479751297
+  ],
+  "geometry": [
+    { "lat": 40.8561102, "lon": -73.8364424 },
+    { "lat": 40.8568347, "lon": -73.8342119 },
+    { "lat": 40.8574694, "lon": -73.8323172 },
+    { "lat": 40.8578449, "lon": -73.8311781 },
+    { "lat": 40.8585683, "lon": -73.8289223 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "name": "Northeast Corridor",
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "owner": "Amtrak",
+    "owner:wikidata": "Q23239",
+    "passenger_lines": "2",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "railway:traffic_mode": "passenger",
+    "ref": "NYS",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1570473909,
+  "bounds": {
+    "minlat": 40.8484862,
+    "minlon": -73.8447743,
+    "maxlat": 40.8609341,
+    "maxlon": -73.8219763
+  },
+  "nodes": [
+    14307079988,
+    14307079992,
+    14322118203,
+    14307079993,
+    14322118205,
+    14307079995,
+    14307079994,
+    14322105460,
+    14307079997,
+    14322105459,
+    14307079996,
+    14322105487,
+    14322105462,
+    14307094903,
+    14322105463,
+    14307094902,
+    14322105464,
+    14307094901,
+    14307080000,
+    14307094920,
+    14307094921,
+    14322105466
+  ],
+  "geometry": [
+    { "lat": 40.8609341, "lon": -73.8219763 },
+    { "lat": 40.8600834, "lon": -73.8244132 },
+    { "lat": 40.8599499, "lon": -73.8248198 },
+    { "lat": 40.8595376, "lon": -73.8261242 },
+    { "lat": 40.8594133, "lon": -73.8265110 },
+    { "lat": 40.8582938, "lon": -73.8299951 },
+    { "lat": 40.8558855, "lon": -73.8374122 },
+    { "lat": 40.8556998, "lon": -73.8379539 },
+    { "lat": 40.8554672, "lon": -73.8385386 },
+    { "lat": 40.8552850, "lon": -73.8389224 },
+    { "lat": 40.8548946, "lon": -73.8396390 },
+    { "lat": 40.8547642, "lon": -73.8398436 },
+    { "lat": 40.8545132, "lon": -73.8401969 },
+    { "lat": 40.8541895, "lon": -73.8406077 },
+    { "lat": 40.8538868, "lon": -73.8409417 },
+    { "lat": 40.8535167, "lon": -73.8412829 },
+    { "lat": 40.8532860, "lon": -73.8414781 },
+    { "lat": 40.8521440, "lon": -73.8422856 },
+    { "lat": 40.8502844, "lon": -73.8435680 },
+    { "lat": 40.8493509, "lon": -73.8441946 },
+    { "lat": 40.8485723, "lon": -73.8447099 },
+    { "lat": 40.8484862, "lon": -73.8447743 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "construction",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "passenger",
+    "usage": "main",
+    "voltage": "12500"
+  }
+},
+{
+  "type": "way",
+  "id": 1572066932,
+  "bounds": {
+    "minlat": 40.8482808,
+    "minlon": -73.8447449,
+    "maxlat": 40.8608919,
+    "maxlon": -73.8219522
+  },
+  "nodes": [
+    14322105451,
+    14322105500,
+    14322118201,
+    14322105499,
+    14322118202,
+    14322118204,
+    14322105498,
+    14322105497,
+    14322105496,
+    14322105495,
+    14322105494,
+    14322105493,
+    14322105484,
+    14322105483,
+    14322105486,
+    14322105485,
+    14322105489,
+    14322105488,
+    14322105490,
+    14322105491,
+    14322105482,
+    14322105492,
+    14322105480,
+    14322105479
+  ],
+  "geometry": [
+    { "lat": 40.8608919, "lon": -73.8219522 },
+    { "lat": 40.8604242, "lon": -73.8231360 },
+    { "lat": 40.8603345, "lon": -73.8233644 },
+    { "lat": 40.8600244, "lon": -73.8242841 },
+    { "lat": 40.8598656, "lon": -73.8247735 },
+    { "lat": 40.8593189, "lon": -73.8264578 },
+    { "lat": 40.8586690, "lon": -73.8284602 },
+    { "lat": 40.8577605, "lon": -73.8312407 },
+    { "lat": 40.8568828, "lon": -73.8339089 },
+    { "lat": 40.8562085, "lon": -73.8359807 },
+    { "lat": 40.8557870, "lon": -73.8373217 },
+    { "lat": 40.8555194, "lon": -73.8381038 },
+    { "lat": 40.8553984, "lon": -73.8384155 },
+    { "lat": 40.8552028, "lon": -73.8388741 },
+    { "lat": 40.8548646, "lon": -73.8394883 },
+    { "lat": 40.8545623, "lon": -73.8399293 },
+    { "lat": 40.8543633, "lon": -73.8402146 },
+    { "lat": 40.8540860, "lon": -73.8405507 },
+    { "lat": 40.8536262, "lon": -73.8410227 },
+    { "lat": 40.8533907, "lon": -73.8412366 },
+    { "lat": 40.8531492, "lon": -73.8414242 },
+    { "lat": 40.8529792, "lon": -73.8415557 },
+    { "lat": 40.8486294, "lon": -73.8445121 },
+    { "lat": 40.8482808, "lon": -73.8447449 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "60",
+    "gauge": "1435",
+    "maxspeed": "70 mph",
+    "maxspeed:freight": "40 mph",
+    "name": "Northeast Corridor",
+    "old_railway_operator": "New York Connecting Railroad",
+    "operator:freight": "CSX",
+    "operator:wikidata": "Q23239",
+    "owner": "National Railroad Passenger Corporation",
+    "railway": "construction",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_class": "4",
+    "railway:traffic_mode": "passenger",
+    "usage": "main",
+    "voltage": "12500"
+  }
+}
+
+  ]
+}
