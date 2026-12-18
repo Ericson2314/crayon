@@ -30,7 +30,7 @@
         };
         ballpark-bayonne = {
           output = "ballpark_bayonne.geojson";
-          view = "14/40.650/-74.103";
+          view = "14/40.652/-74.097";
           groups = [ "seven-perth-amboy-flushing" ];
         };
         empire-connection = {
