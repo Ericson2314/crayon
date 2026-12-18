@@ -173,6 +173,11 @@
           view = "14.6/40.716/-74.046";
           groups = [ "assume-normal-costs" ];
         };
+        gwb-route-4 = {
+          output = "gwb_route_4.geojson";
+          view = "12/40.89/-74.05";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

@@ -1,0 +1,103 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:19:12Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 222269140,
+  "bounds": {
+    "minlat": 40.9221970,
+    "minlon": -74.1152723,
+    "maxlat": 40.9227672,
+    "maxlon": -74.1150624
+  },
+  "nodes": [
+    2312540562,
+    2312540566
+  ],
+  "geometry": [
+    { "lat": 40.9221970, "lon": -74.1150624 },
+    { "lat": 40.9227672, "lon": -74.1152723 }
+  ],
+  "tags": {
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 222269142,
+  "bounds": {
+    "minlat": 40.9221615,
+    "minlon": -74.1153583,
+    "maxlat": 40.9227650,
+    "maxlon": -74.1151389
+  },
+  "nodes": [
+    2312540571,
+    2312540569
+  ],
+  "geometry": [
+    { "lat": 40.9227650, "lon": -74.1153583 },
+    { "lat": 40.9221615, "lon": -74.1151389 }
+  ],
+  "tags": {
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 536928026,
+  "bounds": {
+    "minlat": 40.9144050,
+    "minlon": -74.1673524,
+    "maxlat": 40.9159988,
+    "maxlon": -74.1672866
+  },
+  "nodes": [
+    5200263801,
+    5200263802,
+    5200263810,
+    5200263811,
+    5200263803,
+    5200263804,
+    5200263812,
+    5200263809,
+    5200263801
+  ],
+  "geometry": [
+    { "lat": 40.9144050, "lon": -74.1673443 },
+    { "lat": 40.9144071, "lon": -74.1672866 },
+    { "lat": 40.9145098, "lon": -74.1672874 },
+    { "lat": 40.9155225, "lon": -74.1672951 },
+    { "lat": 40.9159988, "lon": -74.1672987 },
+    { "lat": 40.9159714, "lon": -74.1673524 },
+    { "lat": 40.9155235, "lon": -74.1673501 },
+    { "lat": 40.9145119, "lon": -74.1673449 },
+    { "lat": 40.9144050, "lon": -74.1673443 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "layer": "1",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes"
+  }
+}
+
+  ]
+}

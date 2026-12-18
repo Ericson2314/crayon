@@ -169,3 +169,6 @@ In `assume-normal-costs` only:
 - `jersey-city-subway` – the 7 (on PATH from Hoboken) on from PATH south of Newport, under
   Grand Street (Marin Boulevard, Jersey Avenue) onto the Hudson-Bergen Light Rail north of
   Liberty State Park.
+- `gwb-route-4` – the C on from 168th Street up the 174th Street yard tracks, across the
+  George Washington Bridge and elevated up Route 4 (Fort Lee, Englewood, Teaneck, Paramus,
+  Saddle Brook, Elmwood Park) and Broadway to Paterson station.
