@@ -164,3 +164,5 @@ In `assume-normal-costs` only:
   to Marble Hill–225th Street.
 - `one-city-line` – the 1 on from Van Cortlandt Park–242nd Street, elevated up Broadway to
   the Yonkers city line.
+- `d-gun-hill` – the D on from Norwood–205th Street, in tunnel to Webster Avenue and the 2
+  and 5 at Gun Hill Road.
