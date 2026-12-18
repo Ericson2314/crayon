@@ -177,3 +177,39 @@ srcDir = "crayons/r-staten-island"
 [[lean_lib]]
 name = "UticaThirdAvenue"
 srcDir = "crayons/utica-third-avenue"
+
+[[lean_lib]]
+name = "SevenHoboken"
+srcDir = "crayons/seven-hoboken"
+
+[[lean_lib]]
+name = "LSecaucus"
+srcDir = "crayons/l-secaucus"
+
+[[lean_lib]]
+name = "JerseyCitySubway"
+srcDir = "crayons/jersey-city-subway"
+
+[[lean_lib]]
+name = "GwbRoute4"
+srcDir = "crayons/gwb-route-4"
+
+[[lean_lib]]
+name = "Bergenline"
+srcDir = "crayons/bergenline"
+
+[[lean_lib]]
+name = "OliveTrunkNj"
+srcDir = "crayons/olive-trunk-nj"
+
+[[lean_lib]]
+name = "HblrNewark"
+srcDir = "crayons/hblr-newark"
+
+[[lean_lib]]
+name = "HblrStatenIsland"
+srcDir = "crayons/hblr-staten-island"
+
+[[lean_lib]]
+name = "SixPath"
+srcDir = "crayons/six-path"

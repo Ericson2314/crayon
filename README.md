@@ -69,7 +69,7 @@ and its GeoJSON when exported (not committed: the outputs are on the `overlays` 
   overlay) reroute the LIRR Main Line from Harold interlocking along the CSX
   Fremont Secondary to a new Jackson Heights station at Roosevelt Avenue, with a
   connection to the Port Washington Branch.
-- `ballpark-bayonne` – (a separate idea, in no group) the Staten Island Railway's
+- `ballpark-bayonne` – (in `seven-perth-amboy-flushing`) the Staten Island Railway's
   Richmond County Bank Ballpark station double-tracked, and the line on west along the
   North Shore Branch's right of way through Snug Harbor and West Brighton, north over a new
   lift bridge across the Kill Van Kull, and onto the Hudson-Bergen Light Rail's Bayonne branch
@@ -116,6 +116,13 @@ Cloudflare tunnel, so these links will stop working (replace the host for anothe
 - [`a-better-billion-3`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fa-better-billion-3.geojson#view=11/40.7209/-73.9731): through the third decade (+ Second Avenue Phases 3 and 4, Southeast Queens, the Pelham extension)
 - [`a-better-billion-4`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fa-better-billion-4.geojson#view=11/40.7209/-73.9731): the whole plan (+ the IBX–Astoria extension, Hillside Avenue, the Cross Bronx Express)
 
+With two bridges of our own, Alon Levy's 7 runs from Perth Amboy to Flushing: the
+`seven-perth-amboy-flushing` overlay is the 7 to Hoboken and the Jersey City subway onto the
+light rail's Bayonne branch (from their plan), `ballpark-bayonne` over the Kill Van Kull onto
+the Staten Island Railway, and `tottenville-perth-amboy` over the Arthur Kill (existing track
+between them). The 7's cars are IRT width and the Staten Island Railway's B Division width, so
+through service needs gap fillers or one gauge.
+
 Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023: four new trunk
 lines, the IBX, about two dozen subway extensions in the city and New Jersey, regional
 through-running tunnels and 278 km of streetcars) is the `assume-normal-costs` overlay. A crayon
@@ -136,6 +143,55 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
 - `cambria-heights` – (in `assume-normal-costs`) the E on from the Archer Avenue line's
   lower-level tail tracks east of Jamaica Center, down Merrick Boulevard and east under Linden
   Boulevard through St. Albans to Cambria Heights at 229th Street.
+- `university-avenue` – a branch of the 4 off the Jerome Avenue el north of 161st Street, in
+  tunnel under Ogden and University Avenues to Fordham Road, north to Kingsbridge Road and west
+  to Marble Hill–225th Street.
+- `one-city-line` – the 1 on from Van Cortlandt Park–242nd Street, elevated up Broadway to
+  the Yonkers city line.
+- `d-gun-hill` – the D on from Norwood–205th Street, in tunnel to Webster Avenue and the 2
+  and 5 at Gun Hill Road.
+- `six-dyre` – the 6 on from Pelham Bay Park, elevated beside the Hutchinson River Parkway
+  and up Co-op City Boulevard, then in tunnel to Eastchester–Dyre Avenue on the 5.
+- `ibx-bronx` – the IBX on from Roosevelt Avenue up the freight corridor to Astoria, over the
+  Hell Gate Bridge on the freight track's side, and up the abandoned Port Morris Connection to
+  Melrose and 161st Street–Grand Concourse.
+- `seven-hoboken` – the 7 on from its tail tracks under 11th Avenue to 24th Street (shared
+  with the L), under the Hudson to Hoboken (14th Street, 4th Street) and onto PATH at Hoboken
+  Terminal.
+- `l-secaucus` – the L on from its tail tracks under 14th Street, north to 24th Street
+  (beside the 7), under the Hudson to Hoboken's 14th Street, through the Palisades under
+  Union City (Palisade Avenue, Summit Avenue) and elevated from Tonnelle Avenue across the
+  Meadowlands to Secaucus Junction.
+- `jersey-city-subway` – the 7 (on PATH from Hoboken) on from PATH south of Newport, under
+  Grand Street (Marin Boulevard, Jersey Avenue) onto the Hudson-Bergen Light Rail north of
+  Liberty State Park.
+- `gwb-route-4` – the C on from 168th Street up the 174th Street yard tracks, across the
+  George Washington Bridge and elevated up Route 4 (Fort Lee, Englewood, Teaneck, Paramus,
+  Saddle Brook, Elmwood Park) and Broadway to Paterson station.
+- `bergenline` – a subway from Fort Lee under Anderson and Bergenline Avenues and Summit
+  Avenue through Union City and Journal Square to Liberty State Park.
+- `olive-trunk-nj` – the Northern Boulevard–50th Street trunk's New Jersey end: on from the
+  light rail's tracks at Tonnelle Avenue (its tunnel from Port Imperial taken over), elevated
+  through Secaucus to the Meadowlands and up the old Erie Main Line through Passaic and Clifton
+  to Paterson.
+- `hblr-newark` – the Hudson-Bergen Light Rail's West Side Avenue branch on west in one
+  straight, elevated across the Hackensack and Passaic, to Newark Penn Station.
+- `hblr-staten-island` – the Hudson-Bergen Light Rail's Bayonne branch on from 8th Street
+  over the Bayonne Bridge to Port Richmond.
+- `six-path` – the 6 from Brooklyn Bridge–City Hall west under Barclay Street into PATH's
+  World Trade Center station, taking over PATH's Newark service.
+- `utica-third-avenue` – Utica–3rd Avenue: off the Eighth Avenue locals south of 125th
+  Street, under Central Park, Third Avenue and Houston Street, across the East River to
+  Williamsburg and Bushwick, and down Utica Avenue to Kings Plaza.
+- `nostrand-sheepshead` – the 2 on from Flatbush Avenue–Brooklyn College under Nostrand
+  Avenue to Sheepshead Bay and Kingsborough Community College.
+- `canarsie-pier` – the L on from Canarsie–Rockaway Parkway under Rockaway Parkway to
+  Canarsie Pier.
+- `gateway-center` – the 3 on from New Lots Avenue, elevated over Livonia Yard, to the
+  Gateway Center mall.
+- `red-hook` – the 1 on from South Ferry under the harbour to Red Hook.
+- `r-staten-island` – the R on from Bay Ridge–95th Street under the Narrows to Grasmere on
+  the Staten Island Railway.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
@@ -179,36 +235,6 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
   Street, under Hillside Avenue to Springfield Boulevard–Queens Village.
 - `cross-bronx-express` – (in `a-better-billion`) a new line across the north Bronx, in
   tunnel from Broadway at Marble Hill along Fordham Road and Pelham Parkway to Co-op City South.
-- `tottenville-perth-amboy` – (a separate idea, in no group) the Staten Island Railway on from
+- `tottenville-perth-amboy` – (in `seven-perth-amboy-flushing`) the Staten Island Railway on from
   Tottenville over the Arthur Kill on a lift bridge, and under Smith Street to a terminal at NJ
   Transit's Perth Amboy station on the North Jersey Coast Line.
-
-In `assume-normal-costs` only:
-
-- `university-avenue` – a branch of the 4 off the Jerome Avenue el north of 161st Street, in
-  tunnel under Ogden and University Avenues to Fordham Road, north to Kingsbridge Road and west
-  to Marble Hill–225th Street.
-- `one-city-line` – the 1 on from Van Cortlandt Park–242nd Street, elevated up Broadway to
-  the Yonkers city line.
-- `d-gun-hill` – the D on from Norwood–205th Street, in tunnel to Webster Avenue and the 2
-  and 5 at Gun Hill Road.
-- `six-dyre` – the 6 on from Pelham Bay Park, elevated beside the Hutchinson River Parkway
-  and up Co-op City Boulevard, then in tunnel to Eastchester–Dyre Avenue on the 5.
-- `ibx-bronx` – the IBX on from Roosevelt Avenue up the freight corridor to Astoria, over the
-  Hell Gate Bridge on the freight track's side, and up the abandoned Port Morris Connection to
-  Melrose and 161st Street–Grand Concourse.
-
-Drawn for `assume-normal-costs` alone:
-
-- `utica-third-avenue` – Utica–3rd Avenue: off the Eighth Avenue locals south of 125th
-  Street, under Central Park, Third Avenue and Houston Street, across the East River to
-  Williamsburg and Bushwick, and down Utica Avenue to Kings Plaza.
-- `nostrand-sheepshead` – the 2 on from Flatbush Avenue–Brooklyn College under Nostrand
-  Avenue to Sheepshead Bay and Kingsborough Community College.
-- `canarsie-pier` – the L on from Canarsie–Rockaway Parkway under Rockaway Parkway to
-  Canarsie Pier.
-- `gateway-center` – the 3 on from New Lots Avenue, elevated over Livonia Yard, to the
-  Gateway Center mall.
-- `red-hook` – the 1 on from South Ferry under the harbour to Red Hook.
-- `r-staten-island` – the R on from Bay Ridge–95th Street under the Narrows to Grasmere on
-  the Staten Island Railway.

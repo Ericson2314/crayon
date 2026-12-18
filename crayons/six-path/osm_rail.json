@@ -1,0 +1,5293 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:39:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 46346126,
+  "bounds": {
+    "minlat": 40.7130238,
+    "minlon": -74.0241723,
+    "maxlat": 40.7150563,
+    "maxlon": -74.0140311
+  },
+  "nodes": [
+    7496765316,
+    7496765302,
+    7496765303,
+    7496765304,
+    7496765306,
+    7496765309
+  ],
+  "geometry": [
+    { "lat": 40.7130238, "lon": -74.0140311 },
+    { "lat": 40.7135354, "lon": -74.0177482 },
+    { "lat": 40.7135601, "lon": -74.0178768 },
+    { "lat": 40.7135883, "lon": -74.0180118 },
+    { "lat": 40.7136200, "lon": -74.0181507 },
+    { "lat": 40.7150563, "lon": -74.0241723 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "45 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "E",
+    "source": "Traced from official subsurface easement GIS data (NYC, Digital Tax Map)",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 447790883,
+  "bounds": {
+    "minlat": 40.7136833,
+    "minlon": -74.0088969,
+    "maxlat": 40.7138231,
+    "maxlon": -74.0087049
+  },
+  "nodes": [
+    5216470311,
+    7450298344,
+    7218038774
+  ],
+  "geometry": [
+    { "lat": 40.7136833, "lon": -74.0088969 },
+    { "lat": 40.7137532, "lon": -74.0088009 },
+    { "lat": 40.7138231, "lon": -74.0087049 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 483762087,
+  "bounds": {
+    "minlat": 40.7107352,
+    "minlon": -74.0082074,
+    "maxlat": 40.7126804,
+    "maxlon": -74.0059843
+  },
+  "nodes": [
+    5106263430,
+    5106082732,
+    5106082733,
+    5106082734,
+    5106082735,
+    5106082736,
+    5106082737
+  ],
+  "geometry": [
+    { "lat": 40.7126804, "lon": -74.0082074 },
+    { "lat": 40.7125785, "lon": -74.0079890 },
+    { "lat": 40.7124436, "lon": -74.0077306 },
+    { "lat": 40.7122590, "lon": -74.0074804 },
+    { "lat": 40.7117854, "lon": -74.0070970 },
+    { "lat": 40.7109590, "lon": -74.0062189 },
+    { "lat": 40.7107352, "lon": -74.0059843 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "maxspeed": "25 mph",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "K4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 524704509,
+  "bounds": {
+    "minlat": 40.7041372,
+    "minlon": -74.0144906,
+    "maxlat": 40.7119130,
+    "maxlon": -74.0064098
+  },
+  "nodes": [
+    5105725722,
+    5105725212,
+    5105725213,
+    5105725214,
+    5105725215,
+    7523609871,
+    5105725216,
+    5105725435,
+    8427271287,
+    5105725437,
+    8427268199,
+    8427268200,
+    8427268198,
+    5105725364
+  ],
+  "geometry": [
+    { "lat": 40.7119130, "lon": -74.0064098 },
+    { "lat": 40.7115836, "lon": -74.0077414 },
+    { "lat": 40.7113689, "lon": -74.0085716 },
+    { "lat": 40.7112896, "lon": -74.0087574 },
+    { "lat": 40.7111981, "lon": -74.0088874 },
+    { "lat": 40.7110302, "lon": -74.0090350 },
+    { "lat": 40.7097930, "lon": -74.0100679 },
+    { "lat": 40.7089084, "lon": -74.0107972 },
+    { "lat": 40.7083434, "lon": -74.0112475 },
+    { "lat": 40.7071297, "lon": -74.0122150 },
+    { "lat": 40.7056142, "lon": -74.0134600 },
+    { "lat": 40.7053894, "lon": -74.0136307 },
+    { "lat": 40.7043818, "lon": -74.0143606 },
+    { "lat": 40.7041372, "lon": -74.0144906 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "M4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 524705854,
+  "bounds": {
+    "minlat": 40.7048748,
+    "minlon": -74.0148653,
+    "maxlat": 40.7142384,
+    "maxlon": -74.0101578
+  },
+  "nodes": [
+    5105724313,
+    5105725448,
+    8423331039,
+    5105725449,
+    8423325117,
+    8423325126,
+    5105725451,
+    5105725452,
+    5105725624,
+    4765053405,
+    4765053409,
+    4464067141
+  ],
+  "geometry": [
+    { "lat": 40.7048748, "lon": -74.0148653 },
+    { "lat": 40.7052717, "lon": -74.0146841 },
+    { "lat": 40.7065287, "lon": -74.0141681 },
+    { "lat": 40.7078701, "lon": -74.0136121 },
+    { "lat": 40.7110103, "lon": -74.0122897 },
+    { "lat": 40.7121079, "lon": -74.0118512 },
+    { "lat": 40.7123515, "lon": -74.0117189 },
+    { "lat": 40.7127769, "lon": -74.0114877 },
+    { "lat": 40.7133308, "lon": -74.0109649 },
+    { "lat": 40.7141055, "lon": -74.0103030 },
+    { "lat": 40.7141782, "lon": -74.0102151 },
+    { "lat": 40.7142384, "lon": -74.0101578 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "V3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 524705855,
+  "bounds": {
+    "minlat": 40.7048859,
+    "minlon": -74.0149065,
+    "maxlat": 40.7142899,
+    "maxlon": -74.0102713
+  },
+  "nodes": [
+    4464067144,
+    4765053410,
+    4765053404,
+    5105725735,
+    5105725733,
+    8423287911,
+    5105725732,
+    5105725731,
+    8423331043,
+    5105725730,
+    5105725729,
+    5105725211
+  ],
+  "geometry": [
+    { "lat": 40.7142899, "lon": -74.0102713 },
+    { "lat": 40.7142260, "lon": -74.0103134 },
+    { "lat": 40.7141259, "lon": -74.0103658 },
+    { "lat": 40.7133503, "lon": -74.0110009 },
+    { "lat": 40.7127933, "lon": -74.0115267 },
+    { "lat": 40.7123644, "lon": -74.0117598 },
+    { "lat": 40.7121199, "lon": -74.0118927 },
+    { "lat": 40.7110205, "lon": -74.0123319 },
+    { "lat": 40.7078792, "lon": -74.0136548 },
+    { "lat": 40.7065383, "lon": -74.0142106 },
+    { "lat": 40.7052822, "lon": -74.0147262 },
+    { "lat": 40.7048859, "lon": -74.0149065 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "V4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 524775399,
+  "bounds": {
+    "minlat": 40.7142728,
+    "minlon": -74.0102336,
+    "maxlat": 40.7163617,
+    "maxlon": -74.0085846
+  },
+  "nodes": [
+    5106302867,
+    8423267790,
+    5106305541,
+    5106263525,
+    4464067143
+  ],
+  "geometry": [
+    { "lat": 40.7163617, "lon": -74.0085846 },
+    { "lat": 40.7162124, "lon": -74.0087025 },
+    { "lat": 40.7160154, "lon": -74.0088580 },
+    { "lat": 40.7150060, "lon": -74.0096548 },
+    { "lat": 40.7142728, "lon": -74.0102336 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "V2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 524775400,
+  "bounds": {
+    "minlat": 40.7142899,
+    "minlon": -74.0102713,
+    "maxlat": 40.7166301,
+    "maxlon": -74.0084239
+  },
+  "nodes": [
+    5106302866,
+    5106302865,
+    8423267789,
+    5106263524,
+    4464067144
+  ],
+  "geometry": [
+    { "lat": 40.7166301, "lon": -74.0084239 },
+    { "lat": 40.7163752, "lon": -74.0086252 },
+    { "lat": 40.7162457, "lon": -74.0087847 },
+    { "lat": 40.7150419, "lon": -74.0097355 },
+    { "lat": 40.7142899, "lon": -74.0102713 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "V4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 524775409,
+  "bounds": {
+    "minlat": 40.7160154,
+    "minlon": -74.0088580,
+    "maxlat": 40.7162742,
+    "maxlon": -74.0086023
+  },
+  "nodes": [
+    5106305541,
+    5106305540
+  ],
+  "geometry": [
+    { "lat": 40.7160154, "lon": -74.0088580 },
+    { "lat": 40.7162742, "lon": -74.0086023 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 539026421,
+  "bounds": {
+    "minlat": 40.7120222,
+    "minlon": -74.0243363,
+    "maxlat": 40.7143549,
+    "maxlon": -74.0152016
+  },
+  "nodes": [
+    7496765317,
+    7496765323,
+    7496765324,
+    7496765321,
+    7496765295,
+    7496765293,
+    7496765292,
+    7496765291,
+    7496765290,
+    7496765289,
+    7496765288,
+    7496765287,
+    7496765286,
+    7496765285,
+    7496765294,
+    7496765319,
+    591989069
+  ],
+  "geometry": [
+    { "lat": 40.7143549, "lon": -74.0243363 },
+    { "lat": 40.7132408, "lon": -74.0206711 },
+    { "lat": 40.7129185, "lon": -74.0195679 },
+    { "lat": 40.7126172, "lon": -74.0185371 },
+    { "lat": 40.7125805, "lon": -74.0183970 },
+    { "lat": 40.7125387, "lon": -74.0182299 },
+    { "lat": 40.7125015, "lon": -74.0180729 },
+    { "lat": 40.7124688, "lon": -74.0179277 },
+    { "lat": 40.7124406, "lon": -74.0177961 },
+    { "lat": 40.7124168, "lon": -74.0176799 },
+    { "lat": 40.7123975, "lon": -74.0175808 },
+    { "lat": 40.7123825, "lon": -74.0175007 },
+    { "lat": 40.7123718, "lon": -74.0174413 },
+    { "lat": 40.7123654, "lon": -74.0174043 },
+    { "lat": 40.7123633, "lon": -74.0173916 },
+    { "lat": 40.7122417, "lon": -74.0166411 },
+    { "lat": 40.7120222, "lon": -74.0152016 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "45 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "source": "Traced from official subsurface easement GIS data (NYC, Digital Tax Map)",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 551182884,
+  "bounds": {
+    "minlat": 40.7055764,
+    "minlon": -74.0133652,
+    "maxlat": 40.7110085,
+    "maxlon": -74.0090018
+  },
+  "nodes": [
+    1695334034,
+    8427271286,
+    1695334019,
+    5889525250,
+    597928332,
+    1695334066,
+    7523609872,
+    1695334087
+  ],
+  "geometry": [
+    { "lat": 40.7055764, "lon": -74.0133652 },
+    { "lat": 40.7067119, "lon": -74.0125071 },
+    { "lat": 40.7071124, "lon": -74.0121781 },
+    { "lat": 40.7073126, "lon": -74.0120146 },
+    { "lat": 40.7079121, "lon": -74.0115251 },
+    { "lat": 40.7088906, "lon": -74.0107607 },
+    { "lat": 40.7097720, "lon": -74.0100341 },
+    { "lat": 40.7110085, "lon": -74.0090018 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-1",
+    "maxspeed": "25 mph",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "M3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 694696341,
+  "bounds": {
+    "minlat": 40.7142384,
+    "minlon": -74.0101578,
+    "maxlat": 40.7165912,
+    "maxlon": -74.0083005
+  },
+  "nodes": [
+    4464067141,
+    8423267792,
+    11308541285,
+    5106263522,
+    5106305537,
+    5106305538
+  ],
+  "geometry": [
+    { "lat": 40.7142384, "lon": -74.0101578 },
+    { "lat": 40.7149547, "lon": -74.0095347 },
+    { "lat": 40.7153573, "lon": -74.0092170 },
+    { "lat": 40.7161617, "lon": -74.0085822 },
+    { "lat": 40.7163234, "lon": -74.0085119 },
+    { "lat": 40.7165912, "lon": -74.0083005 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "V3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 694696343,
+  "bounds": {
+    "minlat": 40.7142556,
+    "minlon": -74.0101958,
+    "maxlat": 40.7162742,
+    "maxlon": -74.0086023
+  },
+  "nodes": [
+    4464067142,
+    8423267791,
+    5106263523,
+    5106305540
+  ],
+  "geometry": [
+    { "lat": 40.7142556, "lon": -74.0101958 },
+    { "lat": 40.7149893, "lon": -74.0096166 },
+    { "lat": 40.7161963, "lon": -74.0086638 },
+    { "lat": 40.7162742, "lon": -74.0086023 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "V1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 772047810,
+  "bounds": {
+    "minlat": 40.7138231,
+    "minlon": -74.0087049,
+    "maxlat": 40.7218134,
+    "maxlon": -74.0050282
+  },
+  "nodes": [
+    7218038774,
+    7218038818,
+    7218038819,
+    7218038820,
+    7218038821,
+    7218038822,
+    7218038823,
+    7218038824,
+    7218038825,
+    7218038782,
+    7218038783,
+    7218038784,
+    7218038785,
+    7218038786,
+    7218038787,
+    7218038788,
+    7218038803,
+    7207425600,
+    7207406471,
+    7207425592,
+    7207425593,
+    7207425594,
+    7207425595,
+    7207425596,
+    7207425597,
+    5216470723
+  ],
+  "geometry": [
+    { "lat": 40.7138231, "lon": -74.0087049 },
+    { "lat": 40.7143821, "lon": -74.0082955 },
+    { "lat": 40.7149042, "lon": -74.0078874 },
+    { "lat": 40.7153396, "lon": -74.0075471 },
+    { "lat": 40.7157140, "lon": -74.0072464 },
+    { "lat": 40.7164065, "lon": -74.0067007 },
+    { "lat": 40.7171801, "lon": -74.0060911 },
+    { "lat": 40.7174013, "lon": -74.0059168 },
+    { "lat": 40.7180232, "lon": -74.0054267 },
+    { "lat": 40.7181982, "lon": -74.0052959 },
+    { "lat": 40.7182948, "lon": -74.0052359 },
+    { "lat": 40.7184454, "lon": -74.0051592 },
+    { "lat": 40.7185533, "lon": -74.0051210 },
+    { "lat": 40.7187131, "lon": -74.0050831 },
+    { "lat": 40.7188171, "lon": -74.0050623 },
+    { "lat": 40.7189200, "lon": -74.0050417 },
+    { "lat": 40.7190721, "lon": -74.0050282 },
+    { "lat": 40.7194691, "lon": -74.0050450 },
+    { "lat": 40.7196286, "lon": -74.0050386 },
+    { "lat": 40.7197294, "lon": -74.0050407 },
+    { "lat": 40.7198390, "lon": -74.0050468 },
+    { "lat": 40.7200535, "lon": -74.0050586 },
+    { "lat": 40.7201512, "lon": -74.0050640 },
+    { "lat": 40.7214505, "lon": -74.0051360 },
+    { "lat": 40.7215907, "lon": -74.0051438 },
+    { "lat": 40.7218134, "lon": -74.0051561 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "A2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 772047812,
+  "bounds": {
+    "minlat": 40.7128504,
+    "minlon": -74.0097131,
+    "maxlat": 40.7177697,
+    "maxlon": -74.0058474
+  },
+  "nodes": [
+    7685372572,
+    7218038815,
+    7218038814,
+    7218038813,
+    7218038812,
+    7218038811,
+    7218038810,
+    7218038809,
+    7218038808,
+    8410337204,
+    8410337205,
+    8410337206,
+    7218038804,
+    7218038763
+  ],
+  "geometry": [
+    { "lat": 40.7177697, "lon": -74.0058474 },
+    { "lat": 40.7174750, "lon": -74.0060796 },
+    { "lat": 40.7172538, "lon": -74.0062539 },
+    { "lat": 40.7164802, "lon": -74.0068635 },
+    { "lat": 40.7157882, "lon": -74.0074088 },
+    { "lat": 40.7154136, "lon": -74.0077097 },
+    { "lat": 40.7152346, "lon": -74.0078496 },
+    { "lat": 40.7149775, "lon": -74.0080506 },
+    { "lat": 40.7144554, "lon": -74.0084587 },
+    { "lat": 40.7139067, "lon": -74.0088875 },
+    { "lat": 40.7137442, "lon": -74.0090145 },
+    { "lat": 40.7134599, "lon": -74.0092367 },
+    { "lat": 40.7133933, "lon": -74.0092889 },
+    { "lat": 40.7128504, "lon": -74.0097131 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "A3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078859,
+  "bounds": {
+    "minlat": 40.7061887,
+    "minlon": -74.0102002,
+    "maxlat": 40.7128504,
+    "maxlon": -74.0031410
+  },
+  "nodes": [
+    7218038763,
+    7218038817,
+    7523609881,
+    7523609879,
+    7218038689,
+    7218038688,
+    7218038687,
+    7218038686,
+    7218038685,
+    7218020884,
+    7218020883,
+    7218020882,
+    7218020881,
+    7218038690,
+    7460755766,
+    7460755764,
+    7460755762,
+    7475505022,
+    7475505021,
+    7475505020,
+    7475504997,
+    7475500978,
+    7475500979,
+    7475500980,
+    7475500981,
+    7475500982,
+    7475500983,
+    7475500984,
+    7475504985,
+    7475504986,
+    7475504987,
+    7475504988,
+    7475504989,
+    7475504990,
+    7475504991,
+    7475504992,
+    7475504993,
+    1692394952
+  ],
+  "geometry": [
+    { "lat": 40.7128504, "lon": -74.0097131 },
+    { "lat": 40.7125108, "lon": -74.0099893 },
+    { "lat": 40.7123982, "lon": -74.0100654 },
+    { "lat": 40.7122748, "lon": -74.0101300 },
+    { "lat": 40.7121689, "lon": -74.0101732 },
+    { "lat": 40.7120757, "lon": -74.0101931 },
+    { "lat": 40.7119344, "lon": -74.0102002 },
+    { "lat": 40.7118280, "lon": -74.0101967 },
+    { "lat": 40.7117331, "lon": -74.0101804 },
+    { "lat": 40.7116466, "lon": -74.0101511 },
+    { "lat": 40.7115784, "lon": -74.0101164 },
+    { "lat": 40.7114745, "lon": -74.0100506 },
+    { "lat": 40.7113739, "lon": -74.0099648 },
+    { "lat": 40.7112490, "lon": -74.0098193 },
+    { "lat": 40.7109367, "lon": -74.0092474 },
+    { "lat": 40.7106842, "lon": -74.0087509 },
+    { "lat": 40.7096917, "lon": -74.0067986 },
+    { "lat": 40.7095716, "lon": -74.0065624 },
+    { "lat": 40.7094171, "lon": -74.0062066 },
+    { "lat": 40.7092641, "lon": -74.0058549 },
+    { "lat": 40.7091548, "lon": -74.0056415 },
+    { "lat": 40.7091478, "lon": -74.0056281 },
+    { "lat": 40.7091270, "lon": -74.0055905 },
+    { "lat": 40.7090930, "lon": -74.0055323 },
+    { "lat": 40.7090463, "lon": -74.0054577 },
+    { "lat": 40.7089874, "lon": -74.0053706 },
+    { "lat": 40.7089171, "lon": -74.0052752 },
+    { "lat": 40.7088359, "lon": -74.0051754 },
+    { "lat": 40.7087445, "lon": -74.0050753 },
+    { "lat": 40.7086435, "lon": -74.0049790 },
+    { "lat": 40.7085330, "lon": -74.0048900 },
+    { "lat": 40.7067743, "lon": -74.0036059 },
+    { "lat": 40.7067542, "lon": -74.0035911 },
+    { "lat": 40.7066970, "lon": -74.0035481 },
+    { "lat": 40.7066074, "lon": -74.0034794 },
+    { "lat": 40.7064898, "lon": -74.0033871 },
+    { "lat": 40.7063487, "lon": -74.0032736 },
+    { "lat": 40.7061887, "lon": -74.0031410 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "A3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078863,
+  "bounds": {
+    "minlat": 40.7120063,
+    "minlon": -74.0102351,
+    "maxlat": 40.7136833,
+    "maxlon": -74.0088969
+  },
+  "nodes": [
+    5216470311,
+    7218038853,
+    7218038852,
+    7218038758,
+    7218038751,
+    7218038750,
+    7218038749,
+    7218038748,
+    7218038762,
+    7218038761,
+    7218038760,
+    7218038759,
+    7218038866,
+    7218038715,
+    7218038718
+  ],
+  "geometry": [
+    { "lat": 40.7136833, "lon": -74.0088969 },
+    { "lat": 40.7134031, "lon": -74.0091159 },
+    { "lat": 40.7133383, "lon": -74.0091665 },
+    { "lat": 40.7127955, "lon": -74.0095908 },
+    { "lat": 40.7127370, "lon": -74.0096420 },
+    { "lat": 40.7126726, "lon": -74.0096993 },
+    { "lat": 40.7125959, "lon": -74.0097663 },
+    { "lat": 40.7125019, "lon": -74.0098439 },
+    { "lat": 40.7124289, "lon": -74.0099048 },
+    { "lat": 40.7123739, "lon": -74.0099479 },
+    { "lat": 40.7123035, "lon": -74.0100028 },
+    { "lat": 40.7122164, "lon": -74.0100710 },
+    { "lat": 40.7121692, "lon": -74.0101078 },
+    { "lat": 40.7120441, "lon": -74.0102056 },
+    { "lat": 40.7120063, "lon": -74.0102351 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "A1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078864,
+  "bounds": {
+    "minlat": 40.7119605,
+    "minlon": -74.0101331,
+    "maxlat": 40.7136558,
+    "maxlon": -74.0088357
+  },
+  "nodes": [
+    7218038773,
+    7218038757,
+    7218038756,
+    7218038755,
+    7218038747,
+    7218038746,
+    7218038745,
+    7218038744,
+    7218038743,
+    7218038754,
+    7218038753,
+    7218038752,
+    7218038721,
+    7218038714,
+    7218038717
+  ],
+  "geometry": [
+    { "lat": 40.7136558, "lon": -74.0088357 },
+    { "lat": 40.7133756, "lon": -74.0090547 },
+    { "lat": 40.7133108, "lon": -74.0091053 },
+    { "lat": 40.7127680, "lon": -74.0095296 },
+    { "lat": 40.7127063, "lon": -74.0095735 },
+    { "lat": 40.7126375, "lon": -74.0096212 },
+    { "lat": 40.7125557, "lon": -74.0096769 },
+    { "lat": 40.7124589, "lon": -74.0097482 },
+    { "lat": 40.7123834, "lon": -74.0098033 },
+    { "lat": 40.7123281, "lon": -74.0098459 },
+    { "lat": 40.7122577, "lon": -74.0099009 },
+    { "lat": 40.7121706, "lon": -74.0099690 },
+    { "lat": 40.7121223, "lon": -74.0100067 },
+    { "lat": 40.7119983, "lon": -74.0101036 },
+    { "lat": 40.7119605, "lon": -74.0101331 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "A2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078865,
+  "bounds": {
+    "minlat": 40.7136558,
+    "minlon": -74.0088357,
+    "maxlat": 40.7138231,
+    "maxlon": -74.0087049
+  },
+  "nodes": [
+    7218038773,
+    7218038774
+  ],
+  "geometry": [
+    { "lat": 40.7136558, "lon": -74.0088357 },
+    { "lat": 40.7138231, "lon": -74.0087049 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "A2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078866,
+  "bounds": {
+    "minlat": 40.7136833,
+    "minlon": -74.0088969,
+    "maxlat": 40.7138506,
+    "maxlon": -74.0087661
+  },
+  "nodes": [
+    7218038854,
+    5216470311
+  ],
+  "geometry": [
+    { "lat": 40.7138506, "lon": -74.0087661 },
+    { "lat": 40.7136833, "lon": -74.0088969 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "A1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078867,
+  "bounds": {
+    "minlat": 40.7136558,
+    "minlon": -74.0088357,
+    "maxlat": 40.7138506,
+    "maxlon": -74.0087661
+  },
+  "nodes": [
+    7218038854,
+    7450298344,
+    7218038773
+  ],
+  "geometry": [
+    { "lat": 40.7138506, "lon": -74.0087661 },
+    { "lat": 40.7137532, "lon": -74.0088009 },
+    { "lat": 40.7136558, "lon": -74.0088357 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078868,
+  "bounds": {
+    "minlat": 40.7151980,
+    "minlon": -74.0077681,
+    "maxlat": 40.7153951,
+    "maxlon": -74.0076691
+  },
+  "nodes": [
+    7218038835,
+    7218038826
+  ],
+  "geometry": [
+    { "lat": 40.7151980, "lon": -74.0077681 },
+    { "lat": 40.7153951, "lon": -74.0076691 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078869,
+  "bounds": {
+    "minlat": 40.7152346,
+    "minlon": -74.0078496,
+    "maxlat": 40.7153951,
+    "maxlon": -74.0076691
+  },
+  "nodes": [
+    7218038826,
+    7218038810
+  ],
+  "geometry": [
+    { "lat": 40.7153951, "lon": -74.0076691 },
+    { "lat": 40.7152346, "lon": -74.0078496 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078871,
+  "bounds": {
+    "minlat": 40.7138506,
+    "minlon": -74.0087661,
+    "maxlat": 40.7200445,
+    "maxlon": -74.0052890
+  },
+  "nodes": [
+    7207425601,
+    7207406469,
+    7207406468,
+    7218038802,
+    7218038801,
+    7218038800,
+    7218038799,
+    7218038798,
+    7218038797,
+    7218038796,
+    7218038789,
+    7218038795,
+    7218038790,
+    7218038794,
+    7218038791,
+    7218038793,
+    7218038792,
+    7218038863,
+    7218038862,
+    7218038861,
+    7218038860,
+    7218038859,
+    7218038858,
+    7218038857,
+    7218038856,
+    7218038855,
+    7218038854
+  ],
+  "geometry": [
+    { "lat": 40.7200445, "lon": -74.0053429 },
+    { "lat": 40.7198299, "lon": -74.0053310 },
+    { "lat": 40.7197204, "lon": -74.0053249 },
+    { "lat": 40.7194601, "lon": -74.0053105 },
+    { "lat": 40.7190692, "lon": -74.0052890 },
+    { "lat": 40.7189285, "lon": -74.0052913 },
+    { "lat": 40.7188310, "lon": -74.0052944 },
+    { "lat": 40.7187310, "lon": -74.0052985 },
+    { "lat": 40.7185814, "lon": -74.0053107 },
+    { "lat": 40.7184842, "lon": -74.0053229 },
+    { "lat": 40.7184070, "lon": -74.0053336 },
+    { "lat": 40.7183294, "lon": -74.0053477 },
+    { "lat": 40.7182789, "lon": -74.0053605 },
+    { "lat": 40.7182281, "lon": -74.0053745 },
+    { "lat": 40.7181778, "lon": -74.0053900 },
+    { "lat": 40.7181287, "lon": -74.0054158 },
+    { "lat": 40.7180784, "lon": -74.0054439 },
+    { "lat": 40.7180412, "lon": -74.0054678 },
+    { "lat": 40.7174197, "lon": -74.0059575 },
+    { "lat": 40.7171985, "lon": -74.0061318 },
+    { "lat": 40.7164249, "lon": -74.0067414 },
+    { "lat": 40.7157325, "lon": -74.0072870 },
+    { "lat": 40.7153581, "lon": -74.0075878 },
+    { "lat": 40.7151796, "lon": -74.0077273 },
+    { "lat": 40.7149225, "lon": -74.0079282 },
+    { "lat": 40.7144004, "lon": -74.0083363 },
+    { "lat": 40.7138506, "lon": -74.0087661 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "A1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 773078874,
+  "bounds": {
+    "minlat": 40.7153951,
+    "minlon": -74.0076691,
+    "maxlat": 40.7172354,
+    "maxlon": -74.0062132
+  },
+  "nodes": [
+    7218038826,
+    7218038827,
+    7218038828
+  ],
+  "geometry": [
+    { "lat": 40.7153951, "lon": -74.0076691 },
+    { "lat": 40.7157697, "lon": -74.0073682 },
+    { "lat": 40.7172354, "lon": -74.0062132 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "5",
+    "railway:track_ref:signals": "A5",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 797157463,
+  "bounds": {
+    "minlat": 40.7107554,
+    "minlon": -74.0081531,
+    "maxlat": 40.7127469,
+    "maxlon": -74.0059508
+  },
+  "nodes": [
+    5106082647,
+    5106075994,
+    5106075993,
+    5106075992,
+    5106075991,
+    5106075990,
+    7523609878
+  ],
+  "geometry": [
+    { "lat": 40.7107554, "lon": -74.0059508 },
+    { "lat": 40.7109797, "lon": -74.0061858 },
+    { "lat": 40.7118040, "lon": -74.0070617 },
+    { "lat": 40.7122800, "lon": -74.0074471 },
+    { "lat": 40.7124833, "lon": -74.0076800 },
+    { "lat": 40.7126453, "lon": -74.0079529 },
+    { "lat": 40.7127469, "lon": -74.0081531 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "maxspeed": "25 mph",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "K3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 797710588,
+  "bounds": {
+    "minlat": 40.7062177,
+    "minlon": -74.0101057,
+    "maxlat": 40.7128138,
+    "maxlon": -74.0030810
+  },
+  "nodes": [
+    1692394940,
+    7475505014,
+    7475505013,
+    7475505012,
+    7475505011,
+    7475505010,
+    7475505009,
+    7475505008,
+    7475505007,
+    7475505006,
+    7475505005,
+    7475505004,
+    7475505003,
+    7475505002,
+    7475505001,
+    7475505000,
+    7475504999,
+    7460755761,
+    11374406711,
+    7460755763,
+    7460755765,
+    7460755767,
+    7218038700,
+    7218038691,
+    7218038692,
+    7218038693,
+    7218038694,
+    7218038695,
+    7218038696,
+    7218038697,
+    7218038698,
+    7218038699,
+    7523609880,
+    7523609882,
+    7218038850,
+    7218038764
+  ],
+  "geometry": [
+    { "lat": 40.7062177, "lon": -74.0030810 },
+    { "lat": 40.7063771, "lon": -74.0032131 },
+    { "lat": 40.7065176, "lon": -74.0033263 },
+    { "lat": 40.7066347, "lon": -74.0034181 },
+    { "lat": 40.7067239, "lon": -74.0034865 },
+    { "lat": 40.7067806, "lon": -74.0035292 },
+    { "lat": 40.7068005, "lon": -74.0035438 },
+    { "lat": 40.7085601, "lon": -74.0048286 },
+    { "lat": 40.7086733, "lon": -74.0049198 },
+    { "lat": 40.7087775, "lon": -74.0050191 },
+    { "lat": 40.7088715, "lon": -74.0051220 },
+    { "lat": 40.7089548, "lon": -74.0052243 },
+    { "lat": 40.7090269, "lon": -74.0053222 },
+    { "lat": 40.7090872, "lon": -74.0054114 },
+    { "lat": 40.7091351, "lon": -74.0054880 },
+    { "lat": 40.7091702, "lon": -74.0055479 },
+    { "lat": 40.7091917, "lon": -74.0055870 },
+    { "lat": 40.7091991, "lon": -74.0056010 },
+    { "lat": 40.7092701, "lon": -74.0057409 },
+    { "lat": 40.7097712, "lon": -74.0067281 },
+    { "lat": 40.7107638, "lon": -74.0086804 },
+    { "lat": 40.7110061, "lon": -74.0092011 },
+    { "lat": 40.7113047, "lon": -74.0097593 },
+    { "lat": 40.7114246, "lon": -74.0098967 },
+    { "lat": 40.7115153, "lon": -74.0099724 },
+    { "lat": 40.7116131, "lon": -74.0100333 },
+    { "lat": 40.7116721, "lon": -74.0100619 },
+    { "lat": 40.7117433, "lon": -74.0100860 },
+    { "lat": 40.7118280, "lon": -74.0101019 },
+    { "lat": 40.7119273, "lon": -74.0101057 },
+    { "lat": 40.7120580, "lon": -74.0101009 },
+    { "lat": 40.7121407, "lon": -74.0100857 },
+    { "lat": 40.7122552, "lon": -74.0100389 },
+    { "lat": 40.7123741, "lon": -74.0099765 },
+    { "lat": 40.7124741, "lon": -74.0099077 },
+    { "lat": 40.7128138, "lon": -74.0096316 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "A4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 801519260,
+  "bounds": {
+    "minlat": 40.7106710,
+    "minlon": -74.0139955,
+    "maxlat": 40.7126623,
+    "maxlon": -74.0125229
+  },
+  "nodes": [
+    7507629430,
+    4754008129,
+    4754008128,
+    10285341247,
+    5207212338,
+    10285341245,
+    4754008127,
+    10285341246,
+    5207212339,
+    10292457686,
+    4754008126,
+    7507629423,
+    7507629422,
+    7507629421,
+    7507601656,
+    7507601655
+  ],
+  "geometry": [
+    { "lat": 40.7111005, "lon": -74.0139955 },
+    { "lat": 40.7110059, "lon": -74.0139758 },
+    { "lat": 40.7109341, "lon": -74.0139537 },
+    { "lat": 40.7108696, "lon": -74.0139141 },
+    { "lat": 40.7107990, "lon": -74.0138412 },
+    { "lat": 40.7107437, "lon": -74.0137449 },
+    { "lat": 40.7107013, "lon": -74.0136322 },
+    { "lat": 40.7106754, "lon": -74.0135197 },
+    { "lat": 40.7106710, "lon": -74.0133936 },
+    { "lat": 40.7106875, "lon": -74.0132849 },
+    { "lat": 40.7107267, "lon": -74.0131738 },
+    { "lat": 40.7107808, "lon": -74.0130850 },
+    { "lat": 40.7108446, "lon": -74.0130187 },
+    { "lat": 40.7109203, "lon": -74.0129712 },
+    { "lat": 40.7110070, "lon": -74.0129466 },
+    { "lat": 40.7126623, "lon": -74.0125229 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613130,
+  "bounds": {
+    "minlat": 40.7129395,
+    "minlon": -74.0125969,
+    "maxlat": 40.7130275,
+    "maxlon": -74.0123923
+  },
+  "nodes": [
+    7507629399,
+    7507629404
+  ],
+  "geometry": [
+    { "lat": 40.7129395, "lon": -74.0123923 },
+    { "lat": 40.7130275, "lon": -74.0125969 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613131,
+  "bounds": {
+    "minlat": 40.7126050,
+    "minlon": -74.0123923,
+    "maxlat": 40.7129395,
+    "maxlon": -74.0121160
+  },
+  "nodes": [
+    7507629433,
+    7507629392,
+    10292457678,
+    7507629391,
+    10292457677,
+    7507629386,
+    7507629400,
+    7507629399
+  ],
+  "geometry": [
+    { "lat": 40.7126050, "lon": -74.0121236 },
+    { "lat": 40.7126497, "lon": -74.0121160 },
+    { "lat": 40.7126988, "lon": -74.0121172 },
+    { "lat": 40.7127593, "lon": -74.0121360 },
+    { "lat": 40.7128144, "lon": -74.0121731 },
+    { "lat": 40.7128707, "lon": -74.0122407 },
+    { "lat": 40.7129048, "lon": -74.0123117 },
+    { "lat": 40.7129395, "lon": -74.0123923 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613132,
+  "bounds": {
+    "minlat": 40.7126174,
+    "minlon": -74.0123923,
+    "maxlat": 40.7129395,
+    "maxlon": -74.0121773
+  },
+  "nodes": [
+    7507629431,
+    10292457676,
+    7507629385,
+    7507629393,
+    7507622784,
+    7507629390,
+    7507629399
+  ],
+  "geometry": [
+    { "lat": 40.7126174, "lon": -74.0121869 },
+    { "lat": 40.7126702, "lon": -74.0121773 },
+    { "lat": 40.7127258, "lon": -74.0121806 },
+    { "lat": 40.7127834, "lon": -74.0122014 },
+    { "lat": 40.7128323, "lon": -74.0122358 },
+    { "lat": 40.7128857, "lon": -74.0122995 },
+    { "lat": 40.7129395, "lon": -74.0123923 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613133,
+  "bounds": {
+    "minlat": 40.7126341,
+    "minlon": -74.0125969,
+    "maxlat": 40.7130275,
+    "maxlon": -74.0123044
+  },
+  "nodes": [
+    7507629439,
+    7507622781,
+    10292457675,
+    7507629394,
+    7507629389,
+    7507622780,
+    7507629404
+  ],
+  "geometry": [
+    { "lat": 40.7126341, "lon": -74.0123154 },
+    { "lat": 40.7126884, "lon": -74.0123048 },
+    { "lat": 40.7127646, "lon": -74.0123044 },
+    { "lat": 40.7128372, "lon": -74.0123317 },
+    { "lat": 40.7128949, "lon": -74.0123776 },
+    { "lat": 40.7129455, "lon": -74.0124465 },
+    { "lat": 40.7130275, "lon": -74.0125969 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613134,
+  "bounds": {
+    "minlat": 40.7126416,
+    "minlon": -74.0127545,
+    "maxlat": 40.7130392,
+    "maxlon": -74.0123730
+  },
+  "nodes": [
+    7507629441,
+    7507622782,
+    7507629396,
+    7507622783,
+    7507622779,
+    7507629388,
+    4754008122
+  ],
+  "geometry": [
+    { "lat": 40.7126416, "lon": -74.0123800 },
+    { "lat": 40.7127145, "lon": -74.0123730 },
+    { "lat": 40.7127888, "lon": -74.0123844 },
+    { "lat": 40.7128495, "lon": -74.0124161 },
+    { "lat": 40.7129120, "lon": -74.0124777 },
+    { "lat": 40.7129611, "lon": -74.0125671 },
+    { "lat": 40.7130392, "lon": -74.0127545 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613135,
+  "bounds": {
+    "minlat": 40.7126623,
+    "minlon": -74.0127545,
+    "maxlat": 40.7130392,
+    "maxlon": -74.0125139
+  },
+  "nodes": [
+    7507601655,
+    7507629395,
+    10292457683,
+    7507622778,
+    7507629387,
+    4754008122
+  ],
+  "geometry": [
+    { "lat": 40.7126623, "lon": -74.0125229 },
+    { "lat": 40.7127547, "lon": -74.0125139 },
+    { "lat": 40.7128475, "lon": -74.0125308 },
+    { "lat": 40.7129262, "lon": -74.0125817 },
+    { "lat": 40.7129973, "lon": -74.0126757 },
+    { "lat": 40.7130392, "lon": -74.0127545 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613136,
+  "bounds": {
+    "minlat": 40.7130392,
+    "minlon": -74.0134826,
+    "maxlat": 40.7131428,
+    "maxlon": -74.0127545
+  },
+  "nodes": [
+    4754008122,
+    7507629397,
+    7496765308,
+    10292457679,
+    10292457682,
+    5207212340
+  ],
+  "geometry": [
+    { "lat": 40.7130392, "lon": -74.0127545 },
+    { "lat": 40.7131007, "lon": -74.0129021 },
+    { "lat": 40.7131321, "lon": -74.0130252 },
+    { "lat": 40.7131428, "lon": -74.0131404 },
+    { "lat": 40.7131331, "lon": -74.0132799 },
+    { "lat": 40.7131052, "lon": -74.0134826 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613137,
+  "bounds": {
+    "minlat": 40.7130275,
+    "minlon": -74.0134826,
+    "maxlat": 40.7131771,
+    "maxlon": -74.0125969
+  },
+  "nodes": [
+    7507629404,
+    7507629403,
+    7507629398,
+    10292457680,
+    7507629402,
+    5207212340
+  ],
+  "geometry": [
+    { "lat": 40.7130275, "lon": -74.0125969 },
+    { "lat": 40.7131321, "lon": -74.0128400 },
+    { "lat": 40.7131665, "lon": -74.0129640 },
+    { "lat": 40.7131771, "lon": -74.0131042 },
+    { "lat": 40.7131636, "lon": -74.0132271 },
+    { "lat": 40.7131052, "lon": -74.0134826 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613138,
+  "bounds": {
+    "minlat": 40.7130179,
+    "minlon": -74.0140311,
+    "maxlat": 40.7131052,
+    "maxlon": -74.0134826
+  },
+  "nodes": [
+    5207212340,
+    5207212341,
+    10292457681,
+    7507629401,
+    7496765316
+  ],
+  "geometry": [
+    { "lat": 40.7131052, "lon": -74.0134826 },
+    { "lat": 40.7130379, "lon": -74.0137768 },
+    { "lat": 40.7130224, "lon": -74.0138646 },
+    { "lat": 40.7130179, "lon": -74.0139492 },
+    { "lat": 40.7130238, "lon": -74.0140311 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "name": "Hoboken - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "E",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 802613139,
+  "bounds": {
+    "minlat": 40.7108166,
+    "minlon": -74.0128927,
+    "maxlat": 40.7126341,
+    "maxlon": -74.0123154
+  },
+  "nodes": [
+    7507629428,
+    7507629426,
+    10292457684,
+    7507629440,
+    7507629439
+  ],
+  "geometry": [
+    { "lat": 40.7108166, "lon": -74.0128927 },
+    { "lat": 40.7109335, "lon": -74.0127904 },
+    { "lat": 40.7110170, "lon": -74.0127408 },
+    { "lat": 40.7111125, "lon": -74.0127036 },
+    { "lat": 40.7126341, "lon": -74.0123154 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613140,
+  "bounds": {
+    "minlat": 40.7107299,
+    "minlon": -74.0127248,
+    "maxlat": 40.7126050,
+    "maxlon": -74.0121236
+  },
+  "nodes": [
+    7507629420,
+    7507629413,
+    7507629419,
+    7507629434,
+    7507629433
+  ],
+  "geometry": [
+    { "lat": 40.7107299, "lon": -74.0127248 },
+    { "lat": 40.7108530, "lon": -74.0126096 },
+    { "lat": 40.7109118, "lon": -74.0125675 },
+    { "lat": 40.7109769, "lon": -74.0125383 },
+    { "lat": 40.7126050, "lon": -74.0121236 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613141,
+  "bounds": {
+    "minlat": 40.7104879,
+    "minlon": -74.0136091,
+    "maxlat": 40.7107299,
+    "maxlon": -74.0127248
+  },
+  "nodes": [
+    7507629417,
+    7507629409,
+    10292457690,
+    7507629410,
+    10292457691,
+    7507629411,
+    10292457692,
+    10292457693,
+    7507629420
+  ],
+  "geometry": [
+    { "lat": 40.7106453, "lon": -74.0136091 },
+    { "lat": 40.7105295, "lon": -74.0133304 },
+    { "lat": 40.7105020, "lon": -74.0132577 },
+    { "lat": 40.7104879, "lon": -74.0131737 },
+    { "lat": 40.7104911, "lon": -74.0130805 },
+    { "lat": 40.7105137, "lon": -74.0129908 },
+    { "lat": 40.7105621, "lon": -74.0129015 },
+    { "lat": 40.7106156, "lon": -74.0128316 },
+    { "lat": 40.7107299, "lon": -74.0127248 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613142,
+  "bounds": {
+    "minlat": 40.7111005,
+    "minlon": -74.0142780,
+    "maxlat": 40.7116997,
+    "maxlon": -74.0139955
+  },
+  "nodes": [
+    7496765320,
+    7496765307,
+    591989446,
+    4754008121,
+    10292457685,
+    7507629429,
+    7507629430
+  ],
+  "geometry": [
+    { "lat": 40.7116997, "lon": -74.0142780 },
+    { "lat": 40.7116571, "lon": -74.0141936 },
+    { "lat": 40.7116009, "lon": -74.0141165 },
+    { "lat": 40.7115253, "lon": -74.0140525 },
+    { "lat": 40.7114559, "lon": -74.0140195 },
+    { "lat": 40.7113784, "lon": -74.0140054 },
+    { "lat": 40.7111005, "lon": -74.0139955 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 802613143,
+  "bounds": {
+    "minlat": 40.7107299,
+    "minlon": -74.0127248,
+    "maxlat": 40.7126174,
+    "maxlon": -74.0121869
+  },
+  "nodes": [
+    7507629420,
+    7507629412,
+    7507629418,
+    7507629432,
+    7507629431
+  ],
+  "geometry": [
+    { "lat": 40.7107299, "lon": -74.0127248 },
+    { "lat": 40.7108052, "lon": -74.0126770 },
+    { "lat": 40.7108806, "lon": -74.0126398 },
+    { "lat": 40.7109709, "lon": -74.0126070 },
+    { "lat": 40.7126174, "lon": -74.0121869 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613144,
+  "bounds": {
+    "minlat": 40.7106453,
+    "minlon": -74.0139955,
+    "maxlat": 40.7111005,
+    "maxlon": -74.0136091
+  },
+  "nodes": [
+    7507629430,
+    7507629416,
+    10292457694,
+    7507629415,
+    10285341260,
+    7507629414,
+    7507629417
+  ],
+  "geometry": [
+    { "lat": 40.7111005, "lon": -74.0139955 },
+    { "lat": 40.7109990, "lon": -74.0139918 },
+    { "lat": 40.7109260, "lon": -74.0139828 },
+    { "lat": 40.7108558, "lon": -74.0139513 },
+    { "lat": 40.7107736, "lon": -74.0138767 },
+    { "lat": 40.7107128, "lon": -74.0137712 },
+    { "lat": 40.7106453, "lon": -74.0136091 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613147,
+  "bounds": {
+    "minlat": 40.7105921,
+    "minlon": -74.0136091,
+    "maxlat": 40.7108166,
+    "maxlon": -74.0128927
+  },
+  "nodes": [
+    7507629417,
+    10292457688,
+    7507629408,
+    10292457689,
+    7507629407,
+    10292457687,
+    7507629425,
+    7507629424,
+    7507629428
+  ],
+  "geometry": [
+    { "lat": 40.7106453, "lon": -74.0136091 },
+    { "lat": 40.7106200, "lon": -74.0135173 },
+    { "lat": 40.7105975, "lon": -74.0134217 },
+    { "lat": 40.7105921, "lon": -74.0133034 },
+    { "lat": 40.7106086, "lon": -74.0131921 },
+    { "lat": 40.7106389, "lon": -74.0131036 },
+    { "lat": 40.7106865, "lon": -74.0130203 },
+    { "lat": 40.7107454, "lon": -74.0129549 },
+    { "lat": 40.7108166, "lon": -74.0128927 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802613148,
+  "bounds": {
+    "minlat": 40.7108166,
+    "minlon": -74.0128927,
+    "maxlat": 40.7126416,
+    "maxlon": -74.0123800
+  },
+  "nodes": [
+    7507629428,
+    7507629427,
+    7507601652,
+    7507629441
+  ],
+  "geometry": [
+    { "lat": 40.7108166, "lon": -74.0128927 },
+    { "lat": 40.7109437, "lon": -74.0128267 },
+    { "lat": 40.7110618, "lon": -74.0127832 },
+    { "lat": 40.7126416, "lon": -74.0123800 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-4",
+    "level": "-4",
+    "maxspeed": "12 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 813742873,
+  "bounds": {
+    "minlat": 40.7122976,
+    "minlon": -74.0049274,
+    "maxlat": 40.7157869,
+    "maxlon": -74.0028327
+  },
+  "nodes": [
+    1695334111,
+    7630624210,
+    9368823904,
+    1695334043,
+    1695334027,
+    8410411872,
+    1967479506,
+    1695334085,
+    8410411845,
+    1695334119,
+    7630624214,
+    1695334047,
+    1695334029,
+    1695334028,
+    1695334046,
+    7630624218,
+    7630624217,
+    7630624219
+  ],
+  "geometry": [
+    { "lat": 40.7122976, "lon": -74.0049274 },
+    { "lat": 40.7123930, "lon": -74.0047898 },
+    { "lat": 40.7124308, "lon": -74.0047394 },
+    { "lat": 40.7125171, "lon": -74.0046144 },
+    { "lat": 40.7126538, "lon": -74.0044334 },
+    { "lat": 40.7127714, "lon": -74.0042896 },
+    { "lat": 40.7129206, "lon": -74.0041333 },
+    { "lat": 40.7131068, "lon": -74.0039632 },
+    { "lat": 40.7134170, "lon": -74.0037073 },
+    { "lat": 40.7135731, "lon": -74.0035919 },
+    { "lat": 40.7136895, "lon": -74.0035348 },
+    { "lat": 40.7138238, "lon": -74.0034738 },
+    { "lat": 40.7146686, "lon": -74.0031286 },
+    { "lat": 40.7148832, "lon": -74.0030705 },
+    { "lat": 40.7154363, "lon": -74.0029860 },
+    { "lat": 40.7155592, "lon": -74.0029572 },
+    { "lat": 40.7156752, "lon": -74.0029062 },
+    { "lat": 40.7157869, "lon": -74.0028327 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "MM3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813742874,
+  "bounds": {
+    "minlat": 40.7126149,
+    "minlon": -74.0042331,
+    "maxlat": 40.7152491,
+    "maxlon": -74.0020768
+  },
+  "nodes": [
+    2052618431,
+    7638896798,
+    7638896800,
+    9895778346,
+    7638896799,
+    7638896786,
+    4043075288,
+    7639619878,
+    8410411828,
+    7630624216,
+    7638896791
+  ],
+  "geometry": [
+    { "lat": 40.7152491, "lon": -74.0020768 },
+    { "lat": 40.7150872, "lon": -74.0021910 },
+    { "lat": 40.7149303, "lon": -74.0022791 },
+    { "lat": 40.7147188, "lon": -74.0023861 },
+    { "lat": 40.7146230, "lon": -74.0024346 },
+    { "lat": 40.7144688, "lon": -74.0025249 },
+    { "lat": 40.7143179, "lon": -74.0026301 },
+    { "lat": 40.7141816, "lon": -74.0027368 },
+    { "lat": 40.7136750, "lon": -74.0032121 },
+    { "lat": 40.7134552, "lon": -74.0034183 },
+    { "lat": 40.7126149, "lon": -74.0042331 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "J4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817018809,
+  "bounds": {
+    "minlat": 40.7124151,
+    "minlon": -74.0050491,
+    "maxlat": 40.7158378,
+    "maxlon": -74.0029506
+  },
+  "nodes": [
+    7630649288,
+    7630587671,
+    7630587672,
+    7630587673,
+    7630587674,
+    7630587675,
+    7630587676,
+    7630587677,
+    7630587678,
+    8410411846,
+    7630587680,
+    7630587681,
+    8410411873,
+    7630587682,
+    7630587683,
+    7630587684,
+    7630649285
+  ],
+  "geometry": [
+    { "lat": 40.7158378, "lon": -74.0029506 },
+    { "lat": 40.7157146, "lon": -74.0030317 },
+    { "lat": 40.7155845, "lon": -74.0030889 },
+    { "lat": 40.7154512, "lon": -74.0031201 },
+    { "lat": 40.7148995, "lon": -74.0032044 },
+    { "lat": 40.7146933, "lon": -74.0032602 },
+    { "lat": 40.7138548, "lon": -74.0036030 },
+    { "lat": 40.7137277, "lon": -74.0036607 },
+    { "lat": 40.7136285, "lon": -74.0037207 },
+    { "lat": 40.7134872, "lon": -74.0038581 },
+    { "lat": 40.7131883, "lon": -74.0041198 },
+    { "lat": 40.7130093, "lon": -74.0042902 },
+    { "lat": 40.7128632, "lon": -74.0044446 },
+    { "lat": 40.7127487, "lon": -74.0045867 },
+    { "lat": 40.7126235, "lon": -74.0047534 },
+    { "lat": 40.7125068, "lon": -74.0049177 },
+    { "lat": 40.7124151, "lon": -74.0050491 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "MM4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817018812,
+  "bounds": {
+    "minlat": 40.7123722,
+    "minlon": -74.0050009,
+    "maxlat": 40.7158208,
+    "maxlon": -74.0029113
+  },
+  "nodes": [
+    7630633555,
+    7630633536,
+    7630633537,
+    7630633538,
+    7630633539,
+    7630633540,
+    7630633541,
+    9909827202,
+    7630633542,
+    7630633543,
+    7630633544,
+    8410411847,
+    7630633545,
+    7630633546,
+    8410411876,
+    7630633547,
+    7630633548,
+    7630633549,
+    7630633550
+  ],
+  "geometry": [
+    { "lat": 40.7158208, "lon": -74.0029113 },
+    { "lat": 40.7157014, "lon": -74.0029898 },
+    { "lat": 40.7155761, "lon": -74.0030450 },
+    { "lat": 40.7154463, "lon": -74.0030754 },
+    { "lat": 40.7148940, "lon": -74.0031598 },
+    { "lat": 40.7146851, "lon": -74.0032163 },
+    { "lat": 40.7138445, "lon": -74.0035600 },
+    { "lat": 40.7137797, "lon": -74.0035893 },
+    { "lat": 40.7137149, "lon": -74.0036187 },
+    { "lat": 40.7136126, "lon": -74.0036806 },
+    { "lat": 40.7135075, "lon": -74.0037624 },
+    { "lat": 40.7134607, "lon": -74.0038023 },
+    { "lat": 40.7131580, "lon": -74.0040604 },
+    { "lat": 40.7129750, "lon": -74.0042303 },
+    { "lat": 40.7128282, "lon": -74.0043858 },
+    { "lat": 40.7127123, "lon": -74.0045297 },
+    { "lat": 40.7125843, "lon": -74.0046995 },
+    { "lat": 40.7124651, "lon": -74.0048675 },
+    { "lat": 40.7123722, "lon": -74.0050009 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "MM2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817018815,
+  "bounds": {
+    "minlat": 40.7134428,
+    "minlon": -74.0037637,
+    "maxlat": 40.7158039,
+    "maxlon": -74.0028720
+  },
+  "nodes": [
+    8410411844,
+    7630649388,
+    7630649387,
+    7630649386,
+    7630649385,
+    7630633584,
+    7630633583,
+    7630633582,
+    7630633581,
+    7630633580,
+    7630624209
+  ],
+  "geometry": [
+    { "lat": 40.7134428, "lon": -74.0037637 },
+    { "lat": 40.7134890, "lon": -74.0037243 },
+    { "lat": 40.7135968, "lon": -74.0036405 },
+    { "lat": 40.7137022, "lon": -74.0035767 },
+    { "lat": 40.7138342, "lon": -74.0035169 },
+    { "lat": 40.7146769, "lon": -74.0031724 },
+    { "lat": 40.7148886, "lon": -74.0031152 },
+    { "lat": 40.7154413, "lon": -74.0030307 },
+    { "lat": 40.7155676, "lon": -74.0030011 },
+    { "lat": 40.7156883, "lon": -74.0029480 },
+    { "lat": 40.7158039, "lon": -74.0028720 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "15 mph",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "MM1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817415207,
+  "bounds": {
+    "minlat": 40.7111192,
+    "minlon": -74.0106955,
+    "maxlat": 40.7140175,
+    "maxlon": -74.0063710
+  },
+  "nodes": [
+    7636971167,
+    2054217659,
+    7460755755,
+    7460755752,
+    7460755754,
+    2054217663,
+    2054217665,
+    7460755753,
+    7460755756,
+    7460755757,
+    2054217666,
+    2054217664,
+    2054217658,
+    7636971169,
+    7636971166,
+    7636971170,
+    2054217656,
+    2054217657,
+    7636971165,
+    2054217660,
+    2054217662,
+    7460755759,
+    7460755758,
+    8427359601,
+    7656750826
+  ],
+  "geometry": [
+    { "lat": 40.7111192, "lon": -74.0106955 },
+    { "lat": 40.7114923, "lon": -74.0103958 },
+    { "lat": 40.7115679, "lon": -74.0103266 },
+    { "lat": 40.7116339, "lon": -74.0102419 },
+    { "lat": 40.7116883, "lon": -74.0101440 },
+    { "lat": 40.7117299, "lon": -74.0100356 },
+    { "lat": 40.7117573, "lon": -74.0099197 },
+    { "lat": 40.7117699, "lon": -74.0097994 },
+    { "lat": 40.7117673, "lon": -74.0096780 },
+    { "lat": 40.7117496, "lon": -74.0095589 },
+    { "lat": 40.7117173, "lon": -74.0094452 },
+    { "lat": 40.7116712, "lon": -74.0093400 },
+    { "lat": 40.7116234, "lon": -74.0092327 },
+    { "lat": 40.7115868, "lon": -74.0091182 },
+    { "lat": 40.7115637, "lon": -74.0089977 },
+    { "lat": 40.7115547, "lon": -74.0088740 },
+    { "lat": 40.7115601, "lon": -74.0087499 },
+    { "lat": 40.7115797, "lon": -74.0086283 },
+    { "lat": 40.7116130, "lon": -74.0085120 },
+    { "lat": 40.7116593, "lon": -74.0084038 },
+    { "lat": 40.7117175, "lon": -74.0083061 },
+    { "lat": 40.7117863, "lon": -74.0082211 },
+    { "lat": 40.7118640, "lon": -74.0081509 },
+    { "lat": 40.7126113, "lon": -74.0075323 },
+    { "lat": 40.7140175, "lon": -74.0063710 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "name": "BMT Broadway Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "B2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817418712,
+  "bounds": {
+    "minlat": 40.7146795,
+    "minlon": -74.0058775,
+    "maxlat": 40.7152356,
+    "maxlon": -74.0054183
+  },
+  "nodes": [
+    7633968782,
+    7633968768
+  ],
+  "geometry": [
+    { "lat": 40.7152356, "lon": -74.0054183 },
+    { "lat": 40.7146795, "lon": -74.0058775 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "B4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817418713,
+  "bounds": {
+    "minlat": 40.7126415,
+    "minlon": -74.0075073,
+    "maxlat": 40.7146795,
+    "maxlon": -74.0058775
+  },
+  "nodes": [
+    7633968768,
+    7633968766,
+    7633968767
+  ],
+  "geometry": [
+    { "lat": 40.7146795, "lon": -74.0058775 },
+    { "lat": 40.7141200, "lon": -74.0062864 },
+    { "lat": 40.7126415, "lon": -74.0075073 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "B4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817418714,
+  "bounds": {
+    "minlat": 40.7152356,
+    "minlon": -74.0054183,
+    "maxlat": 40.7162234,
+    "maxlon": -74.0045690
+  },
+  "nodes": [
+    7633968784,
+    7633968782
+  ],
+  "geometry": [
+    { "lat": 40.7162234, "lon": -74.0045690 },
+    { "lat": 40.7152356, "lon": -74.0054183 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "B4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817418715,
+  "bounds": {
+    "minlat": 40.7152541,
+    "minlon": -74.0054563,
+    "maxlat": 40.7162420,
+    "maxlon": -74.0046069
+  },
+  "nodes": [
+    7633968781,
+    7633968779
+  ],
+  "geometry": [
+    { "lat": 40.7162420, "lon": -74.0046069 },
+    { "lat": 40.7152541, "lon": -74.0054563 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "B3",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817418719,
+  "bounds": {
+    "minlat": 40.7126960,
+    "minlon": -74.0076221,
+    "maxlat": 40.7152541,
+    "maxlon": -74.0054563
+  },
+  "nodes": [
+    7633968779,
+    7633968769,
+    7633968773,
+    7633968780
+  ],
+  "geometry": [
+    { "lat": 40.7152541, "lon": -74.0054563 },
+    { "lat": 40.7146970, "lon": -74.0059163 },
+    { "lat": 40.7141748, "lon": -74.0064010 },
+    { "lat": 40.7126960, "lon": -74.0076221 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "B3",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817418721,
+  "bounds": {
+    "minlat": 40.7126688,
+    "minlon": -74.0075647,
+    "maxlat": 40.7146795,
+    "maxlon": -74.0058775
+  },
+  "nodes": [
+    7633968768,
+    7633968772,
+    7633968783
+  ],
+  "geometry": [
+    { "lat": 40.7146795, "lon": -74.0058775 },
+    { "lat": 40.7141474, "lon": -74.0063437 },
+    { "lat": 40.7126688, "lon": -74.0075647 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "BM",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817752602,
+  "bounds": {
+    "minlat": 40.7081352,
+    "minlon": -74.0127594,
+    "maxlat": 40.7111397,
+    "maxlon": -74.0107357
+  },
+  "nodes": [
+    7636971153,
+    7636971151,
+    8427333705
+  ],
+  "geometry": [
+    { "lat": 40.7111397, "lon": -74.0107357 },
+    { "lat": 40.7096604, "lon": -74.0117254 },
+    { "lat": 40.7081352, "lon": -74.0127594 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "25 mph",
+    "name": "BMT Broadway Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "B1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817951398,
+  "bounds": {
+    "minlat": 40.7080155,
+    "minlon": -74.0079978,
+    "maxlat": 40.7100045,
+    "maxlon": -74.0060504
+  },
+  "nodes": [
+    7523609877,
+    5106082640,
+    5106082641,
+    7638889983
+  ],
+  "geometry": [
+    { "lat": 40.7100045, "lon": -74.0060504 },
+    { "lat": 40.7098798, "lon": -74.0061993 },
+    { "lat": 40.7088431, "lon": -74.0072098 },
+    { "lat": 40.7080155, "lon": -74.0079978 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "25 mph",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "K4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817951399,
+  "bounds": {
+    "minlat": 40.7079983,
+    "minlon": -74.0079641,
+    "maxlat": 40.7099625,
+    "maxlon": -74.0059857
+  },
+  "nodes": [
+    7638889984,
+    5106075996,
+    5106075995
+  ],
+  "geometry": [
+    { "lat": 40.7079983, "lon": -74.0079641 },
+    { "lat": 40.7087988, "lon": -74.0071198 },
+    { "lat": 40.7099625, "lon": -74.0059857 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "25 mph",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "K3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986662,
+  "bounds": {
+    "minlat": 40.7058268,
+    "minlon": -74.0114142,
+    "maxlat": 40.7085600,
+    "maxlon": -74.0094809
+  },
+  "nodes": [
+    7639625025,
+    7639625024,
+    7639625023,
+    7639625022,
+    8410339695,
+    11051773178,
+    8410339716,
+    8410356017,
+    8410356018,
+    7639625036
+  ],
+  "geometry": [
+    { "lat": 40.7085600, "lon": -74.0094809 },
+    { "lat": 40.7076278, "lon": -74.0103116 },
+    { "lat": 40.7074308, "lon": -74.0104724 },
+    { "lat": 40.7072176, "lon": -74.0106255 },
+    { "lat": 40.7070861, "lon": -74.0107048 },
+    { "lat": 40.7062779, "lon": -74.0111919 },
+    { "lat": 40.7062693, "lon": -74.0111971 },
+    { "lat": 40.7061183, "lon": -74.0112851 },
+    { "lat": 40.7059741, "lon": -74.0113573 },
+    { "lat": 40.7058268, "lon": -74.0114142 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "R1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986668,
+  "bounds": {
+    "minlat": 40.7152657,
+    "minlon": -74.0021164,
+    "maxlat": 40.7156584,
+    "maxlon": -74.0018303
+  },
+  "nodes": [
+    7639619857,
+    7639619367
+  ],
+  "geometry": [
+    { "lat": 40.7156584, "lon": -74.0018303 },
+    { "lat": 40.7152657, "lon": -74.0021164 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "24 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "J2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986669,
+  "bounds": {
+    "minlat": 40.7156584,
+    "minlon": -74.0018303,
+    "maxlat": 40.7160511,
+    "maxlon": -74.0015442
+  },
+  "nodes": [
+    7639619864,
+    11599251877,
+    7639619857
+  ],
+  "geometry": [
+    { "lat": 40.7160511, "lon": -74.0015442 },
+    { "lat": 40.7158573, "lon": -74.0016854 },
+    { "lat": 40.7156584, "lon": -74.0018303 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "24 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "J2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986670,
+  "bounds": {
+    "minlat": 40.7160344,
+    "minlon": -74.0015048,
+    "maxlat": 40.7164271,
+    "maxlon": -74.0012187
+  },
+  "nodes": [
+    7639619860,
+    7639619863
+  ],
+  "geometry": [
+    { "lat": 40.7164271, "lon": -74.0012187 },
+    { "lat": 40.7160344, "lon": -74.0015048 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "J4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986671,
+  "bounds": {
+    "minlat": 40.7160178,
+    "minlon": -74.0014653,
+    "maxlat": 40.7164103,
+    "maxlon": -74.0011793
+  },
+  "nodes": [
+    7639619862,
+    7639619859
+  ],
+  "geometry": [
+    { "lat": 40.7160178, "lon": -74.0014653 },
+    { "lat": 40.7164103, "lon": -74.0011793 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "J3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986672,
+  "bounds": {
+    "minlat": 40.7152161,
+    "minlon": -74.0019978,
+    "maxlat": 40.7156086,
+    "maxlon": -74.0017118
+  },
+  "nodes": [
+    7639619347,
+    7639619854
+  ],
+  "geometry": [
+    { "lat": 40.7152161, "lon": -74.0019978 },
+    { "lat": 40.7156086, "lon": -74.0017118 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "J1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986673,
+  "bounds": {
+    "minlat": 40.7156086,
+    "minlon": -74.0017118,
+    "maxlat": 40.7160178,
+    "maxlon": -74.0014653
+  },
+  "nodes": [
+    7639619854,
+    7639619862
+  ],
+  "geometry": [
+    { "lat": 40.7156086, "lon": -74.0017118 },
+    { "lat": 40.7160178, "lon": -74.0014653 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986674,
+  "bounds": {
+    "minlat": 40.7156584,
+    "minlon": -74.0018303,
+    "maxlat": 40.7160344,
+    "maxlon": -74.0015048
+  },
+  "nodes": [
+    7639619863,
+    7639619852,
+    7639619857
+  ],
+  "geometry": [
+    { "lat": 40.7160344, "lon": -74.0015048 },
+    { "lat": 40.7158420, "lon": -74.0016713 },
+    { "lat": 40.7156584, "lon": -74.0018303 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986675,
+  "bounds": {
+    "minlat": 40.7156418,
+    "minlon": -74.0017908,
+    "maxlat": 40.7160511,
+    "maxlon": -74.0015442
+  },
+  "nodes": [
+    7639619864,
+    7639619852,
+    7639619851
+  ],
+  "geometry": [
+    { "lat": 40.7160511, "lon": -74.0015442 },
+    { "lat": 40.7158420, "lon": -74.0016713 },
+    { "lat": 40.7156418, "lon": -74.0017908 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986676,
+  "bounds": {
+    "minlat": 40.7156418,
+    "minlon": -74.0017908,
+    "maxlat": 40.7160344,
+    "maxlon": -74.0015048
+  },
+  "nodes": [
+    7639619863,
+    7639619851
+  ],
+  "geometry": [
+    { "lat": 40.7160344, "lon": -74.0015048 },
+    { "lat": 40.7156418, "lon": -74.0017908 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "J4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986678,
+  "bounds": {
+    "minlat": 40.7152326,
+    "minlon": -74.0020373,
+    "maxlat": 40.7160178,
+    "maxlon": -74.0014653
+  },
+  "nodes": [
+    7639619862,
+    7639619855,
+    7639619355
+  ],
+  "geometry": [
+    { "lat": 40.7160178, "lon": -74.0014653 },
+    { "lat": 40.7156252, "lon": -74.0017513 },
+    { "lat": 40.7152326, "lon": -74.0020373 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "J3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986682,
+  "bounds": {
+    "minlat": 40.7112803,
+    "minlon": -74.0064137,
+    "maxlat": 40.7118795,
+    "maxlon": -74.0055105
+  },
+  "nodes": [
+    7638896788,
+    2052618423,
+    7639619873,
+    7639619872
+  ],
+  "geometry": [
+    { "lat": 40.7118795, "lon": -74.0055105 },
+    { "lat": 40.7117612, "lon": -74.0057256 },
+    { "lat": 40.7116294, "lon": -74.0059230 },
+    { "lat": 40.7112803, "lon": -74.0064137 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3-4",
+    "railway:track_ref:signals": "R3-4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986683,
+  "bounds": {
+    "minlat": 40.7118795,
+    "minlon": -74.0055105,
+    "maxlat": 40.7125708,
+    "maxlon": -74.0041638
+  },
+  "nodes": [
+    7639625996,
+    7639619868,
+    7639625995,
+    7639625994,
+    7639625993,
+    7639619870,
+    7638896788
+  ],
+  "geometry": [
+    { "lat": 40.7125708, "lon": -74.0041638 },
+    { "lat": 40.7124788, "lon": -74.0042670 },
+    { "lat": 40.7124045, "lon": -74.0043750 },
+    { "lat": 40.7122541, "lon": -74.0046326 },
+    { "lat": 40.7121098, "lon": -74.0049480 },
+    { "lat": 40.7119944, "lon": -74.0052400 },
+    { "lat": 40.7118795, "lon": -74.0055105 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "R4",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986684,
+  "bounds": {
+    "minlat": 40.7118795,
+    "minlon": -74.0055105,
+    "maxlat": 40.7126149,
+    "maxlon": -74.0042331
+  },
+  "nodes": [
+    7638896791,
+    7639619867,
+    2052618424,
+    7638896787,
+    7638896789,
+    7638896788
+  ],
+  "geometry": [
+    { "lat": 40.7126149, "lon": -74.0042331 },
+    { "lat": 40.7125276, "lon": -74.0043354 },
+    { "lat": 40.7124536, "lon": -74.0044380 },
+    { "lat": 40.7123056, "lon": -74.0046777 },
+    { "lat": 40.7121424, "lon": -74.0049681 },
+    { "lat": 40.7118795, "lon": -74.0055105 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "R3",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986685,
+  "bounds": {
+    "minlat": 40.7070723,
+    "minlon": -74.0106634,
+    "maxlat": 40.7110157,
+    "maxlon": -74.0067400
+  },
+  "nodes": [
+    7638896785,
+    7639625027,
+    2052618411,
+    7639625026,
+    2052618412,
+    7639626095,
+    7639619381,
+    2052618414,
+    7523609867,
+    7523609870,
+    7523609868,
+    7523609869,
+    8410339690,
+    8410339691,
+    8410339692,
+    2052618419,
+    7638896790
+  ],
+  "geometry": [
+    { "lat": 40.7070723, "lon": -74.0106634 },
+    { "lat": 40.7072023, "lon": -74.0105851 },
+    { "lat": 40.7074136, "lon": -74.0104334 },
+    { "lat": 40.7076092, "lon": -74.0102738 },
+    { "lat": 40.7085481, "lon": -74.0094314 },
+    { "lat": 40.7086646, "lon": -74.0093146 },
+    { "lat": 40.7090490, "lon": -74.0088758 },
+    { "lat": 40.7095655, "lon": -74.0083539 },
+    { "lat": 40.7096763, "lon": -74.0082441 },
+    { "lat": 40.7098257, "lon": -74.0081103 },
+    { "lat": 40.7099383, "lon": -74.0080080 },
+    { "lat": 40.7100793, "lon": -74.0078798 },
+    { "lat": 40.7103685, "lon": -74.0075785 },
+    { "lat": 40.7104890, "lon": -74.0074384 },
+    { "lat": 40.7106130, "lon": -74.0072844 },
+    { "lat": 40.7108139, "lon": -74.0070103 },
+    { "lat": 40.7110157, "lon": -74.0067400 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "37 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "R2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986686,
+  "bounds": {
+    "minlat": 40.7125708,
+    "minlon": -74.0041638,
+    "maxlat": 40.7152326,
+    "maxlon": -74.0020373
+  },
+  "nodes": [
+    7639619355,
+    7639626002,
+    7639626001,
+    7639626000,
+    7639625999,
+    7639625998,
+    7639619877,
+    8410411827,
+    7639625997,
+    7639625996
+  ],
+  "geometry": [
+    { "lat": 40.7152326, "lon": -74.0020373 },
+    { "lat": 40.7150717, "lon": -74.0021500 },
+    { "lat": 40.7149153, "lon": -74.0022310 },
+    { "lat": 40.7146024, "lon": -74.0023676 },
+    { "lat": 40.7144459, "lon": -74.0024498 },
+    { "lat": 40.7142892, "lon": -74.0025493 },
+    { "lat": 40.7141435, "lon": -74.0026619 },
+    { "lat": 40.7136363, "lon": -74.0031377 },
+    { "lat": 40.7134163, "lon": -74.0033441 },
+    { "lat": 40.7125708, "lon": -74.0041638 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "J3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986687,
+  "bounds": {
+    "minlat": 40.7156086,
+    "minlon": -74.0017118,
+    "maxlat": 40.7174364,
+    "maxlon": -73.9964850
+  },
+  "nodes": [
+    7639625009,
+    7639625010,
+    7639625012,
+    7639625013,
+    7639625014,
+    7639625015,
+    7639625016,
+    7639625017,
+    7639625018,
+    7639625011,
+    7639626005,
+    7639626004,
+    7639626003,
+    7639619858,
+    7639619865,
+    7639619854
+  ],
+  "geometry": [
+    { "lat": 40.7163160, "lon": -73.9964850 },
+    { "lat": 40.7170511, "lon": -73.9985684 },
+    { "lat": 40.7173911, "lon": -73.9995889 },
+    { "lat": 40.7174234, "lon": -73.9997265 },
+    { "lat": 40.7174364, "lon": -73.9998697 },
+    { "lat": 40.7174296, "lon": -74.0000135 },
+    { "lat": 40.7174032, "lon": -74.0001534 },
+    { "lat": 40.7173582, "lon": -74.0002847 },
+    { "lat": 40.7172960, "lon": -74.0004032 },
+    { "lat": 40.7172186, "lon": -74.0005049 },
+    { "lat": 40.7171289, "lon": -74.0005874 },
+    { "lat": 40.7169827, "lon": -74.0007044 },
+    { "lat": 40.7167861, "lon": -74.0008540 },
+    { "lat": 40.7163936, "lon": -74.0011400 },
+    { "lat": 40.7160011, "lon": -74.0014259 },
+    { "lat": 40.7156086, "lon": -74.0017118 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "JH1",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986690,
+  "bounds": {
+    "minlat": 40.7126590,
+    "minlon": -74.0043024,
+    "maxlat": 40.7152657,
+    "maxlon": -74.0021164
+  },
+  "nodes": [
+    7639619367,
+    7639619380,
+    7639619379,
+    7639619378,
+    7639619377,
+    7639619376,
+    7639619880,
+    8410411829,
+    7639619374
+  ],
+  "geometry": [
+    { "lat": 40.7152657, "lon": -74.0021164 },
+    { "lat": 40.7151015, "lon": -74.0022316 },
+    { "lat": 40.7149454, "lon": -74.0023272 },
+    { "lat": 40.7146436, "lon": -74.0025017 },
+    { "lat": 40.7144918, "lon": -74.0026001 },
+    { "lat": 40.7143465, "lon": -74.0027109 },
+    { "lat": 40.7142198, "lon": -74.0028116 },
+    { "lat": 40.7137140, "lon": -74.0032862 },
+    { "lat": 40.7126590, "lon": -74.0043024 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "24 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "J2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 817986692,
+  "bounds": {
+    "minlat": 40.7097029,
+    "minlon": -74.0082411,
+    "maxlat": 40.7116177,
+    "maxlon": -74.0059690
+  },
+  "nodes": [
+    7639619384,
+    7639619383,
+    7639626094,
+    7639626093,
+    7639626092,
+    8410339693,
+    8410339694,
+    7639626088,
+    7639626087
+  ],
+  "geometry": [
+    { "lat": 40.7116177, "lon": -74.0059690 },
+    { "lat": 40.7110464, "lon": -74.0067576 },
+    { "lat": 40.7106282, "lon": -74.0072371 },
+    { "lat": 40.7104976, "lon": -74.0074088 },
+    { "lat": 40.7103724, "lon": -74.0075488 },
+    { "lat": 40.7100806, "lon": -74.0078649 },
+    { "lat": 40.7099589, "lon": -74.0080044 },
+    { "lat": 40.7098476, "lon": -74.0081098 },
+    { "lat": 40.7097029, "lon": -74.0082411 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "25 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "R1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247740,
+  "bounds": {
+    "minlat": 40.7158579,
+    "minlon": -74.0028260,
+    "maxlat": 40.7163187,
+    "maxlon": -74.0023803
+  },
+  "nodes": [
+    7650626581,
+    7650626580,
+    1695334117
+  ],
+  "geometry": [
+    { "lat": 40.7158579, "lon": -74.0028260 },
+    { "lat": 40.7160883, "lon": -74.0026032 },
+    { "lat": 40.7163187, "lon": -74.0023803 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247741,
+  "bounds": {
+    "minlat": 40.7158390,
+    "minlon": -74.0027884,
+    "maxlat": 40.7163377,
+    "maxlon": -74.0024179
+  },
+  "nodes": [
+    7650626584,
+    7650626580,
+    7630633579
+  ],
+  "geometry": [
+    { "lat": 40.7158390, "lon": -74.0027884 },
+    { "lat": 40.7160883, "lon": -74.0026032 },
+    { "lat": 40.7163377, "lon": -74.0024179 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247742,
+  "bounds": {
+    "minlat": 40.7158958,
+    "minlon": -74.0029013,
+    "maxlat": 40.7163567,
+    "maxlon": -74.0024554
+  },
+  "nodes": [
+    7630633535,
+    7650626579,
+    7650626583
+  ],
+  "geometry": [
+    { "lat": 40.7163567, "lon": -74.0024554 },
+    { "lat": 40.7161262, "lon": -74.0026784 },
+    { "lat": 40.7158958, "lon": -74.0029013 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247743,
+  "bounds": {
+    "minlat": 40.7158769,
+    "minlon": -74.0028636,
+    "maxlat": 40.7163757,
+    "maxlon": -74.0024930
+  },
+  "nodes": [
+    7630587670,
+    7650626579,
+    7650626582
+  ],
+  "geometry": [
+    { "lat": 40.7163757, "lon": -74.0024930 },
+    { "lat": 40.7161262, "lon": -74.0026784 },
+    { "lat": 40.7158769, "lon": -74.0028636 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247744,
+  "bounds": {
+    "minlat": 40.7158958,
+    "minlon": -74.0029013,
+    "maxlat": 40.7163757,
+    "maxlon": -74.0024930
+  },
+  "nodes": [
+    7630587670,
+    7650626583
+  ],
+  "geometry": [
+    { "lat": 40.7163757, "lon": -74.0024930 },
+    { "lat": 40.7158958, "lon": -74.0029013 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "MM4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247745,
+  "bounds": {
+    "minlat": 40.7158378,
+    "minlon": -74.0029506,
+    "maxlat": 40.7158958,
+    "maxlon": -74.0029013
+  },
+  "nodes": [
+    7650626583,
+    7630649288
+  ],
+  "geometry": [
+    { "lat": 40.7158958, "lon": -74.0029013 },
+    { "lat": 40.7158378, "lon": -74.0029506 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "MM4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247746,
+  "bounds": {
+    "minlat": 40.7158769,
+    "minlon": -74.0028636,
+    "maxlat": 40.7163567,
+    "maxlon": -74.0024554
+  },
+  "nodes": [
+    7630633535,
+    7650626582
+  ],
+  "geometry": [
+    { "lat": 40.7163567, "lon": -74.0024554 },
+    { "lat": 40.7158769, "lon": -74.0028636 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "MM2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247747,
+  "bounds": {
+    "minlat": 40.7158208,
+    "minlon": -74.0029113,
+    "maxlat": 40.7158769,
+    "maxlon": -74.0028636
+  },
+  "nodes": [
+    7650626582,
+    7630633555
+  ],
+  "geometry": [
+    { "lat": 40.7158769, "lon": -74.0028636 },
+    { "lat": 40.7158208, "lon": -74.0029113 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "MM2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247748,
+  "bounds": {
+    "minlat": 40.7158579,
+    "minlon": -74.0028260,
+    "maxlat": 40.7163377,
+    "maxlon": -74.0024179
+  },
+  "nodes": [
+    7650626581,
+    7630633579
+  ],
+  "geometry": [
+    { "lat": 40.7158579, "lon": -74.0028260 },
+    { "lat": 40.7163377, "lon": -74.0024179 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "MM1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247749,
+  "bounds": {
+    "minlat": 40.7158039,
+    "minlon": -74.0028720,
+    "maxlat": 40.7158579,
+    "maxlon": -74.0028260
+  },
+  "nodes": [
+    7630624209,
+    7650626581
+  ],
+  "geometry": [
+    { "lat": 40.7158039, "lon": -74.0028720 },
+    { "lat": 40.7158579, "lon": -74.0028260 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "MM1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247750,
+  "bounds": {
+    "minlat": 40.7158390,
+    "minlon": -74.0027884,
+    "maxlat": 40.7163187,
+    "maxlon": -74.0023803
+  },
+  "nodes": [
+    7650626584,
+    1695334117
+  ],
+  "geometry": [
+    { "lat": 40.7158390, "lon": -74.0027884 },
+    { "lat": 40.7163187, "lon": -74.0023803 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "MM3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819247751,
+  "bounds": {
+    "minlat": 40.7157869,
+    "minlon": -74.0028327,
+    "maxlat": 40.7158390,
+    "maxlon": -74.0027884
+  },
+  "nodes": [
+    7630624219,
+    7650626584
+  ],
+  "geometry": [
+    { "lat": 40.7157869, "lon": -74.0028327 },
+    { "lat": 40.7158390, "lon": -74.0027884 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "MM3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819562895,
+  "bounds": {
+    "minlat": 40.7152491,
+    "minlon": -74.0020768,
+    "maxlat": 40.7156418,
+    "maxlon": -74.0017908
+  },
+  "nodes": [
+    7639619851,
+    2052618431
+  ],
+  "geometry": [
+    { "lat": 40.7156418, "lon": -74.0017908 },
+    { "lat": 40.7152491, "lon": -74.0020768 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "J4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 821671638,
+  "bounds": {
+    "minlat": 40.7118273,
+    "minlon": -74.0070225,
+    "maxlat": 40.7126065,
+    "maxlon": -74.0049274
+  },
+  "nodes": [
+    7630649285,
+    7630649286,
+    1967476773,
+    1967476772,
+    7630587646,
+    1967476775,
+    1967476784,
+    9634678062,
+    9634678064,
+    1967476792,
+    9634678063,
+    4900467943,
+    9634678071,
+    1967476785,
+    4900466391,
+    9634678070,
+    1967476774,
+    9634678069,
+    4900466388,
+    1967476771,
+    4900466413,
+    9634678068,
+    1967476782,
+    4900466364,
+    1967476781,
+    4900467935,
+    9634678067,
+    1967476791,
+    4900466351,
+    1967476776,
+    1967476794,
+    1967476769,
+    9634678066,
+    1967476790,
+    9634678065,
+    9634678061,
+    7630587643,
+    7630624213,
+    7630624212,
+    7630624211,
+    1695334111
+  ],
+  "geometry": [
+    { "lat": 40.7124151, "lon": -74.0050491 },
+    { "lat": 40.7123483, "lon": -74.0051751 },
+    { "lat": 40.7123110, "lon": -74.0052875 },
+    { "lat": 40.7122943, "lon": -74.0054154 },
+    { "lat": 40.7122999, "lon": -74.0055558 },
+    { "lat": 40.7123218, "lon": -74.0056950 },
+    { "lat": 40.7123680, "lon": -74.0058652 },
+    { "lat": 40.7124234, "lon": -74.0060024 },
+    { "lat": 40.7125093, "lon": -74.0061687 },
+    { "lat": 40.7125502, "lon": -74.0062419 },
+    { "lat": 40.7125807, "lon": -74.0063235 },
+    { "lat": 40.7125997, "lon": -74.0064102 },
+    { "lat": 40.7126060, "lon": -74.0064727 },
+    { "lat": 40.7126065, "lon": -74.0065350 },
+    { "lat": 40.7126013, "lon": -74.0065970 },
+    { "lat": 40.7125904, "lon": -74.0066577 },
+    { "lat": 40.7125739, "lon": -74.0067169 },
+    { "lat": 40.7125519, "lon": -74.0067730 },
+    { "lat": 40.7125250, "lon": -74.0068251 },
+    { "lat": 40.7124930, "lon": -74.0068730 },
+    { "lat": 40.7124406, "lon": -74.0069311 },
+    { "lat": 40.7123809, "lon": -74.0069765 },
+    { "lat": 40.7123160, "lon": -74.0070073 },
+    { "lat": 40.7122481, "lon": -74.0070225 },
+    { "lat": 40.7121791, "lon": -74.0070218 },
+    { "lat": 40.7121114, "lon": -74.0070050 },
+    { "lat": 40.7120469, "lon": -74.0069728 },
+    { "lat": 40.7119877, "lon": -74.0069261 },
+    { "lat": 40.7119357, "lon": -74.0068664 },
+    { "lat": 40.7118925, "lon": -74.0067956 },
+    { "lat": 40.7118594, "lon": -74.0067158 },
+    { "lat": 40.7118374, "lon": -74.0066296 },
+    { "lat": 40.7118273, "lon": -74.0065396 },
+    { "lat": 40.7118294, "lon": -74.0064487 },
+    { "lat": 40.7118693, "lon": -74.0062753 },
+    { "lat": 40.7119010, "lon": -74.0061625 },
+    { "lat": 40.7120347, "lon": -74.0056408 },
+    { "lat": 40.7120961, "lon": -74.0054009 },
+    { "lat": 40.7121529, "lon": -74.0052183 },
+    { "lat": 40.7122279, "lon": -74.0050589 },
+    { "lat": 40.7122976, "lon": -74.0049274 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "name": "IRT City Hall Loop",
+    "note": "return loop for 6 & <6> trains",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "Loop",
+    "railway:track_ref:signals": "MLoop",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 823180889,
+  "bounds": {
+    "minlat": 40.7128138,
+    "minlon": -74.0096316,
+    "maxlat": 40.7177308,
+    "maxlon": -74.0057676
+  },
+  "nodes": [
+    7218038764,
+    7218038829,
+    7218038830,
+    7218038831,
+    7218038832,
+    7218038834,
+    7218038835,
+    7218038836,
+    7218038837,
+    7218038838,
+    7218038839,
+    7218038840,
+    7685372573
+  ],
+  "geometry": [
+    { "lat": 40.7128138, "lon": -74.0096316 },
+    { "lat": 40.7133566, "lon": -74.0092073 },
+    { "lat": 40.7134214, "lon": -74.0091566 },
+    { "lat": 40.7137016, "lon": -74.0089377 },
+    { "lat": 40.7138689, "lon": -74.0088069 },
+    { "lat": 40.7149409, "lon": -74.0079690 },
+    { "lat": 40.7151980, "lon": -74.0077681 },
+    { "lat": 40.7153766, "lon": -74.0076284 },
+    { "lat": 40.7157511, "lon": -74.0073276 },
+    { "lat": 40.7164433, "lon": -74.0067821 },
+    { "lat": 40.7172169, "lon": -74.0061725 },
+    { "lat": 40.7174381, "lon": -74.0059982 },
+    { "lat": 40.7177308, "lon": -74.0057676 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IND Eighth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "4",
+    "railway:track_ref:signals": "A4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 823983330,
+  "bounds": {
+    "minlat": 40.7119130,
+    "minlon": -74.0064098,
+    "maxlat": 40.7123722,
+    "maxlon": -74.0050009
+  },
+  "nodes": [
+    7630633550,
+    7630633551,
+    7630633552,
+    7630633553,
+    7630587645,
+    5105725722
+  ],
+  "geometry": [
+    { "lat": 40.7123722, "lon": -74.0050009 },
+    { "lat": 40.7123044, "lon": -74.0051288 },
+    { "lat": 40.7122334, "lon": -74.0052797 },
+    { "lat": 40.7121725, "lon": -74.0054458 },
+    { "lat": 40.7120998, "lon": -74.0056706 },
+    { "lat": 40.7119130, "lon": -74.0064098 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "M4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 823983331,
+  "bounds": {
+    "minlat": 40.7118805,
+    "minlon": -74.0063955,
+    "maxlat": 40.7123446,
+    "maxlon": -74.0049743
+  },
+  "nodes": [
+    1967476770,
+    7630587644,
+    7630624207,
+    7630624206,
+    7630624205,
+    7630624204
+  ],
+  "geometry": [
+    { "lat": 40.7118805, "lon": -74.0063955 },
+    { "lat": 40.7120672, "lon": -74.0056557 },
+    { "lat": 40.7121404, "lon": -74.0054301 },
+    { "lat": 40.7122028, "lon": -74.0052590 },
+    { "lat": 40.7122758, "lon": -74.0051039 },
+    { "lat": 40.7123446, "lon": -74.0049743 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "M3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 823989241,
+  "bounds": {
+    "minlat": 40.7118890,
+    "minlon": -74.0055352,
+    "maxlat": 40.7126590,
+    "maxlon": -74.0043024
+  },
+  "nodes": [
+    7639619374,
+    7639619866,
+    7639619373,
+    7639619372,
+    7639619371,
+    7639619370
+  ],
+  "geometry": [
+    { "lat": 40.7126590, "lon": -74.0043024 },
+    { "lat": 40.7125632, "lon": -74.0043998 },
+    { "lat": 40.7124852, "lon": -74.0044977 },
+    { "lat": 40.7123295, "lon": -74.0047129 },
+    { "lat": 40.7121705, "lon": -74.0049957 },
+    { "lat": 40.7118890, "lon": -74.0055352 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "R1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 823989242,
+  "bounds": {
+    "minlat": 40.7125267,
+    "minlon": -74.0040945,
+    "maxlat": 40.7152161,
+    "maxlon": -74.0019978
+  },
+  "nodes": [
+    7639625986,
+    7639625987,
+    7639619879,
+    7639625988,
+    7639625989,
+    7639625990,
+    7639625991,
+    7639625992,
+    7639619347
+  ],
+  "geometry": [
+    { "lat": 40.7125267, "lon": -74.0040945 },
+    { "lat": 40.7135971, "lon": -74.0030638 },
+    { "lat": 40.7141053, "lon": -74.0025871 },
+    { "lat": 40.7142606, "lon": -74.0024684 },
+    { "lat": 40.7144230, "lon": -74.0023746 },
+    { "lat": 40.7145817, "lon": -74.0023005 },
+    { "lat": 40.7149003, "lon": -74.0021829 },
+    { "lat": 40.7150563, "lon": -74.0021108 },
+    { "lat": 40.7152161, "lon": -74.0019978 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "15 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "J1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547054521,
+  "bounds": {
+    "minlat": 40.7113394,
+    "minlon": -74.0085522,
+    "maxlat": 40.7118805,
+    "maxlon": -74.0063955
+  },
+  "nodes": [
+    1695334115,
+    1695334089,
+    1967476770
+  ],
+  "geometry": [
+    { "lat": 40.7113394, "lon": -74.0085522 },
+    { "lat": 40.7115529, "lon": -74.0077257 },
+    { "lat": 40.7118805, "lon": -74.0063955 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-1",
+    "maxspeed": "25 mph",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "M3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547054522,
+  "bounds": {
+    "minlat": 40.7110085,
+    "minlon": -74.0090018,
+    "maxlat": 40.7113394,
+    "maxlon": -74.0085522
+  },
+  "nodes": [
+    1695334087,
+    1695334049,
+    1695334048,
+    1695334115
+  ],
+  "geometry": [
+    { "lat": 40.7110085, "lon": -74.0090018 },
+    { "lat": 40.7111776, "lon": -74.0088534 },
+    { "lat": 40.7112639, "lon": -74.0087297 },
+    { "lat": 40.7113394, "lon": -74.0085522 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-1",
+    "maxspeed": "18 mph",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "M3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547054523,
+  "bounds": {
+    "minlat": 40.7123446,
+    "minlon": -74.0049743,
+    "maxlat": 40.7134428,
+    "maxlon": -74.0037637
+  },
+  "nodes": [
+    7630624204,
+    7630649393,
+    7630649392,
+    7630649391,
+    8410411877,
+    7630649390,
+    7630649389,
+    8410411844
+  ],
+  "geometry": [
+    { "lat": 40.7123446, "lon": -74.0049743 },
+    { "lat": 40.7124387, "lon": -74.0048387 },
+    { "lat": 40.7125604, "lon": -74.0046670 },
+    { "lat": 40.7126912, "lon": -74.0044941 },
+    { "lat": 40.7128078, "lon": -74.0043495 },
+    { "lat": 40.7129547, "lon": -74.0041940 },
+    { "lat": 40.7131380, "lon": -74.0040237 },
+    { "lat": 40.7134428, "lon": -74.0037637 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "IRT Lexington Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "MM1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547121850,
+  "bounds": {
+    "minlat": 40.7116997,
+    "minlon": -74.0152016,
+    "maxlat": 40.7120222,
+    "maxlon": -74.0142780
+  },
+  "nodes": [
+    591989069,
+    7496765322,
+    7496765318,
+    7496765320
+  ],
+  "geometry": [
+    { "lat": 40.7120222, "lon": -74.0152016 },
+    { "lat": 40.7119668, "lon": -74.0149585 },
+    { "lat": 40.7118944, "lon": -74.0147363 },
+    { "lat": 40.7116997, "lon": -74.0142780 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "source": "Traced from official subsurface easement GIS data (NYC, Digital Tax Map)",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 1547292481,
+  "bounds": {
+    "minlat": 40.7110157,
+    "minlon": -74.0067400,
+    "maxlat": 40.7125267,
+    "maxlon": -74.0040945
+  },
+  "nodes": [
+    7638896790,
+    11350133497,
+    2052618421,
+    7639619881,
+    7639619882,
+    7639619871,
+    7639619883,
+    7639619884,
+    7639625985,
+    7639619869,
+    7639625986
+  ],
+  "geometry": [
+    { "lat": 40.7110157, "lon": -74.0067400 },
+    { "lat": 40.7112678, "lon": -74.0063921 },
+    { "lat": 40.7116183, "lon": -74.0059083 },
+    { "lat": 40.7117477, "lon": -74.0057126 },
+    { "lat": 40.7118583, "lon": -74.0055115 },
+    { "lat": 40.7119898, "lon": -74.0052366 },
+    { "lat": 40.7121083, "lon": -74.0049405 },
+    { "lat": 40.7122500, "lon": -74.0046150 },
+    { "lat": 40.7123838, "lon": -74.0043094 },
+    { "lat": 40.7124483, "lon": -74.0041932 },
+    { "lat": 40.7125267, "lon": -74.0040945 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "R2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547292487,
+  "bounds": {
+    "minlat": 40.7160511,
+    "minlon": -74.0015442,
+    "maxlat": 40.7174613,
+    "maxlon": -74.0005982
+  },
+  "nodes": [
+    7639619360,
+    7639619359,
+    7639619358,
+    7639619357,
+    7639619861,
+    7639619864
+  ],
+  "geometry": [
+    { "lat": 40.7174613, "lon": -74.0005982 },
+    { "lat": 40.7172593, "lon": -74.0007462 },
+    { "lat": 40.7170477, "lon": -74.0008647 },
+    { "lat": 40.7168366, "lon": -74.0009720 },
+    { "lat": 40.7164438, "lon": -74.0012581 },
+    { "lat": 40.7160511, "lon": -74.0015442 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "24 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "J2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547292488,
+  "bounds": {
+    "minlat": 40.7116177,
+    "minlon": -74.0059690,
+    "maxlat": 40.7118890,
+    "maxlon": -74.0055352
+  },
+  "nodes": [
+    7639619370,
+    9925038272,
+    7639619369,
+    7639619384
+  ],
+  "geometry": [
+    { "lat": 40.7118890, "lon": -74.0055352 },
+    { "lat": 40.7118110, "lon": -74.0056756 },
+    { "lat": 40.7117515, "lon": -74.0057698 },
+    { "lat": 40.7116177, "lon": -74.0059690 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "15 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "R1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547292489,
+  "bounds": {
+    "minlat": 40.7085600,
+    "minlon": -74.0094809,
+    "maxlat": 40.7097029,
+    "maxlon": -74.0082411
+  },
+  "nodes": [
+    7639626087,
+    7639626086,
+    7639619382,
+    7639626085,
+    7639625025
+  ],
+  "geometry": [
+    { "lat": 40.7097029, "lon": -74.0082411 },
+    { "lat": 40.7095962, "lon": -74.0083676 },
+    { "lat": 40.7090824, "lon": -74.0088930 },
+    { "lat": 40.7087000, "lon": -74.0093485 },
+    { "lat": 40.7085600, "lon": -74.0094809 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "20 mph",
+    "name": "BMT Nassau Street Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "R1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547320065,
+  "bounds": {
+    "minlat": 40.7081196,
+    "minlon": -74.0127193,
+    "maxlat": 40.7111192,
+    "maxlon": -74.0106955
+  },
+  "nodes": [
+    7473328366,
+    7633968742,
+    7636971167
+  ],
+  "geometry": [
+    { "lat": 40.7081196, "lon": -74.0127193 },
+    { "lat": 40.7096453, "lon": -74.0116849 },
+    { "lat": 40.7111192, "lon": -74.0106955 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "25 mph",
+    "name": "BMT Broadway Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "B2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547320066,
+  "bounds": {
+    "minlat": 40.7140175,
+    "minlon": -74.0063710,
+    "maxlat": 40.7162048,
+    "maxlon": -74.0045311
+  },
+  "nodes": [
+    7656750826,
+    7633968775,
+    7633968770,
+    7633972485,
+    7601147669
+  ],
+  "geometry": [
+    { "lat": 40.7140175, "lon": -74.0063710 },
+    { "lat": 40.7141197, "lon": -74.0062866 },
+    { "lat": 40.7146620, "lon": -74.0058387 },
+    { "lat": 40.7152172, "lon": -74.0053802 },
+    { "lat": 40.7162048, "lon": -74.0045311 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "10 mph",
+    "name": "BMT Broadway Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "B2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547344935,
+  "bounds": {
+    "minlat": 40.7099625,
+    "minlon": -74.0059857,
+    "maxlat": 40.7107554,
+    "maxlon": -74.0057571
+  },
+  "nodes": [
+    5106075995,
+    5106082656,
+    5106082655,
+    5106082654,
+    5106082653,
+    5106082652,
+    5106082651,
+    5106082650,
+    5106082649,
+    5106082648,
+    5106082647
+  ],
+  "geometry": [
+    { "lat": 40.7099625, "lon": -74.0059857 },
+    { "lat": 40.7100604, "lon": -74.0059048 },
+    { "lat": 40.7101703, "lon": -74.0058283 },
+    { "lat": 40.7102678, "lon": -74.0057862 },
+    { "lat": 40.7103341, "lon": -74.0057684 },
+    { "lat": 40.7104016, "lon": -74.0057571 },
+    { "lat": 40.7104688, "lon": -74.0057666 },
+    { "lat": 40.7105364, "lon": -74.0057914 },
+    { "lat": 40.7105977, "lon": -74.0058221 },
+    { "lat": 40.7106542, "lon": -74.0058612 },
+    { "lat": 40.7107554, "lon": -74.0059508 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "22 mph",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "K3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547344936,
+  "bounds": {
+    "minlat": 40.7100045,
+    "minlon": -74.0060504,
+    "maxlat": 40.7107352,
+    "maxlon": -74.0058002
+  },
+  "nodes": [
+    5106082737,
+    5106082738,
+    5106082739,
+    5106082740,
+    5106082741,
+    5106082742,
+    5106082637,
+    5106082638,
+    5106082639,
+    7523609876,
+    7523609877
+  ],
+  "geometry": [
+    { "lat": 40.7107352, "lon": -74.0059843 },
+    { "lat": 40.7106368, "lon": -74.0058975 },
+    { "lat": 40.7105837, "lon": -74.0058608 },
+    { "lat": 40.7105256, "lon": -74.0058319 },
+    { "lat": 40.7104626, "lon": -74.0058088 },
+    { "lat": 40.7104020, "lon": -74.0058002 },
+    { "lat": 40.7103393, "lon": -74.0058107 },
+    { "lat": 40.7102787, "lon": -74.0058270 },
+    { "lat": 40.7101863, "lon": -74.0058751 },
+    { "lat": 40.7100879, "lon": -74.0059607 },
+    { "lat": 40.7100045, "lon": -74.0060504 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "K4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547344938,
+  "bounds": {
+    "minlat": 40.7127469,
+    "minlon": -74.0102352,
+    "maxlat": 40.7142556,
+    "maxlon": -74.0081531
+  },
+  "nodes": [
+    7523609878,
+    5106075989,
+    5106075988,
+    5106075987,
+    5106075986,
+    5106075985,
+    5106082759,
+    4765053408,
+    4765053407,
+    4464067142
+  ],
+  "geometry": [
+    { "lat": 40.7127469, "lon": -74.0081531 },
+    { "lat": 40.7135486, "lon": -74.0098707 },
+    { "lat": 40.7136382, "lon": -74.0100022 },
+    { "lat": 40.7137450, "lon": -74.0101190 },
+    { "lat": 40.7138614, "lon": -74.0101917 },
+    { "lat": 40.7139670, "lon": -74.0102253 },
+    { "lat": 40.7140435, "lon": -74.0102352 },
+    { "lat": 40.7141244, "lon": -74.0102337 },
+    { "lat": 40.7141886, "lon": -74.0102203 },
+    { "lat": 40.7142556, "lon": -74.0101958 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "maxspeed": "20 mph",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "K3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547344939,
+  "bounds": {
+    "minlat": 40.7126804,
+    "minlon": -74.0102987,
+    "maxlat": 40.7142728,
+    "maxlon": -74.0082074
+  },
+  "nodes": [
+    4464067143,
+    4765053402,
+    4765053406,
+    5106079003,
+    5106082727,
+    5106082728,
+    5106082729,
+    5106082730,
+    5106082731,
+    5106263430
+  ],
+  "geometry": [
+    { "lat": 40.7142728, "lon": -74.0102336 },
+    { "lat": 40.7142187, "lon": -74.0102622 },
+    { "lat": 40.7141471, "lon": -74.0102831 },
+    { "lat": 40.7140532, "lon": -74.0102987 },
+    { "lat": 40.7139555, "lon": -74.0102979 },
+    { "lat": 40.7138404, "lon": -74.0102685 },
+    { "lat": 40.7137042, "lon": -74.0101931 },
+    { "lat": 40.7135802, "lon": -74.0100659 },
+    { "lat": 40.7134828, "lon": -74.0099220 },
+    { "lat": 40.7126804, "lon": -74.0082074 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "level": "-3",
+    "name": "IRT Broadway–Seventh Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "K4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547538612,
+  "bounds": {
+    "minlat": 40.7152725,
+    "minlon": -74.0054944,
+    "maxlat": 40.7162606,
+    "maxlon": -74.0046448
+  },
+  "nodes": [
+    7633968778,
+    7633968776
+  ],
+  "geometry": [
+    { "lat": 40.7162606, "lon": -74.0046448 },
+    { "lat": 40.7152725, "lon": -74.0054944 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "20 mph",
+    "name": "BMT Broadway Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "B1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547538613,
+  "bounds": {
+    "minlat": 40.7126639,
+    "minlon": -74.0076488,
+    "maxlat": 40.7152725,
+    "maxlon": -74.0054944
+  },
+  "nodes": [
+    7633968776,
+    7633968771,
+    7633968774,
+    8427359600,
+    7656750827
+  ],
+  "geometry": [
+    { "lat": 40.7152725, "lon": -74.0054944 },
+    { "lat": 40.7147145, "lon": -74.0059552 },
+    { "lat": 40.7141749, "lon": -74.0064010 },
+    { "lat": 40.7140693, "lon": -74.0064882 },
+    { "lat": 40.7126639, "lon": -74.0076488 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "name": "BMT Broadway Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "B1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1547538614,
+  "bounds": {
+    "minlat": 40.7111397,
+    "minlon": -74.0107357,
+    "maxlat": 40.7126639,
+    "maxlon": -74.0076488
+  },
+  "nodes": [
+    7656750827,
+    7637061545,
+    7637061543,
+    7637061542,
+    7637061541,
+    7637061540,
+    7637061539,
+    7637061538,
+    7637061537,
+    7637061536,
+    7637061535,
+    7637061534,
+    7637061544,
+    7637061533,
+    7637061532,
+    7637061531,
+    7637061530,
+    7637061529,
+    7637061528,
+    7637061527,
+    7637061526,
+    7637061525,
+    7637061524,
+    7637061523,
+    7636971155,
+    7636971153
+  ],
+  "geometry": [
+    { "lat": 40.7126639, "lon": -74.0076488 },
+    { "lat": 40.7118985, "lon": -74.0082835 },
+    { "lat": 40.7118272, "lon": -74.0083479 },
+    { "lat": 40.7117699, "lon": -74.0084188 },
+    { "lat": 40.7117213, "lon": -74.0085002 },
+    { "lat": 40.7116827, "lon": -74.0085905 },
+    { "lat": 40.7116549, "lon": -74.0086874 },
+    { "lat": 40.7116386, "lon": -74.0087888 },
+    { "lat": 40.7116341, "lon": -74.0088923 },
+    { "lat": 40.7116416, "lon": -74.0089954 },
+    { "lat": 40.7116609, "lon": -74.0090959 },
+    { "lat": 40.7116918, "lon": -74.0091927 },
+    { "lat": 40.7117364, "lon": -74.0092927 },
+    { "lat": 40.7118038, "lon": -74.0094247 },
+    { "lat": 40.7118466, "lon": -74.0095219 },
+    { "lat": 40.7118768, "lon": -74.0096271 },
+    { "lat": 40.7118937, "lon": -74.0097373 },
+    { "lat": 40.7118968, "lon": -74.0098496 },
+    { "lat": 40.7118861, "lon": -74.0099612 },
+    { "lat": 40.7118618, "lon": -74.0100690 },
+    { "lat": 40.7118245, "lon": -74.0101701 },
+    { "lat": 40.7117752, "lon": -74.0102619 },
+    { "lat": 40.7117154, "lon": -74.0103419 },
+    { "lat": 40.7116464, "lon": -74.0104081 },
+    { "lat": 40.7115680, "lon": -74.0104596 },
+    { "lat": 40.7111397, "lon": -74.0107357 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "15 mph",
+    "name": "BMT Broadway Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "B1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+}
+
+  ]
+}

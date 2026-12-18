@@ -31,6 +31,7 @@
         ballpark-bayonne = {
           output = "ballpark_bayonne.geojson";
           view = "14/40.650/-74.103";
+          groups = [ "seven-perth-amboy-flushing" ];
         };
         empire-connection = {
           output = "empire_connection.geojson";
@@ -200,6 +201,7 @@
         tottenville-perth-amboy = {
           output = "tottenville_perth_amboy.geojson";
           view = "14.6/40.509/-74.262";
+          groups = [ "seven-perth-amboy-flushing" ];
         };
         university-avenue = {
           output = "university_avenue.geojson";
@@ -246,6 +248,51 @@
           view = "13.6/40.696/-73.765";
           groups = [ "assume-normal-costs" ];
         };
+        seven-hoboken = {
+          output = "seven_hoboken.geojson";
+          view = "14/40.748/-74.016";
+          groups = [ "assume-normal-costs" "seven-perth-amboy-flushing" ];
+        };
+        l-secaucus = {
+          output = "l_secaucus.geojson";
+          view = "13.4/40.752/-74.035";
+          groups = [ "assume-normal-costs" ];
+        };
+        jersey-city-subway = {
+          output = "jersey_city_subway.geojson";
+          view = "14.6/40.716/-74.046";
+          groups = [ "assume-normal-costs" "seven-perth-amboy-flushing" ];
+        };
+        gwb-route-4 = {
+          output = "gwb_route_4.geojson";
+          view = "12/40.89/-74.05";
+          groups = [ "assume-normal-costs" ];
+        };
+        bergenline = {
+          output = "bergenline.geojson";
+          view = "12.4/40.78/-74.02";
+          groups = [ "assume-normal-costs" ];
+        };
+        olive-trunk-nj = {
+          output = "olive_trunk_nj.geojson";
+          view = "12.2/40.85/-74.09";
+          groups = [ "assume-normal-costs" ];
+        };
+        hblr-newark = {
+          output = "hblr_newark.geojson";
+          view = "13.4/40.724/-74.12";
+          groups = [ "assume-normal-costs" ];
+        };
+        hblr-staten-island = {
+          output = "hblr_staten_island.geojson";
+          view = "14.2/40.646/-74.135";
+          groups = [ "assume-normal-costs" ];
+        };
+        six-path = {
+          output = "six_path.geojson";
+          view = "16/40.7125/-74.0085";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
@@ -262,6 +309,13 @@
         a-better-billion = {
           view = "11/40.74/-73.9";
           crayons = members "a-better-billion";
+        };
+        # the 7 from Perth Amboy to Flushing: Alon Levy's 7 to Hoboken and Jersey City (onto the
+        # light rail's Bayonne branch), our Kill Van Kull bridge onto the Staten Island Railway, and
+        # our Arthur Kill bridge to Perth Amboy; between them, existing track
+        seven-perth-amboy-flushing = {
+          view = "10.6/40.62/-74.05";
+          crayons = members "seven-perth-amboy-flushing";
         };
         # Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023)
         assume-normal-costs = {

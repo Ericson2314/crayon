@@ -45,6 +45,15 @@ import NorthernBoulevard50th
 import SevenWhitestone
 import AJamaica
 import CambriaHeights
+import SixPath
+import HblrStatenIsland
+import HblrNewark
+import OliveTrunkNj
+import Bergenline
+import GwbRoute4
+import JerseyCitySubway
+import LSecaucus
+import SevenHoboken
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
 repository root (the crayon's files are under its `dir`). And the tools for drawing a new one:
 `crayon plan <spec.json>` (`Crayon.Plan`), `crayon fetch-osm ...` and `crayon abb ...`
@@ -93,7 +102,16 @@ def crayons : List (String × Crayon.Crayon) := [
   ("northern-boulevard-50th", NorthernBoulevard50th.crayon),
   ("seven-whitestone", SevenWhitestone.crayon),
   ("a-jamaica", AJamaica.crayon),
-  ("cambria-heights", CambriaHeights.crayon)]
+  ("cambria-heights", CambriaHeights.crayon),
+  ("seven-hoboken", SevenHoboken.crayon),
+  ("l-secaucus", LSecaucus.crayon),
+  ("jersey-city-subway", JerseyCitySubway.crayon),
+  ("gwb-route-4", GwbRoute4.crayon),
+  ("bergenline", Bergenline.crayon),
+  ("olive-trunk-nj", OliveTrunkNj.crayon),
+  ("hblr-newark", HblrNewark.crayon),
+  ("hblr-staten-island", HblrStatenIsland.crayon),
+  ("six-path", SixPath.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test|fetch-platforms\n       crayon plan <spec.json>\n       crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]\n       crayon abb fetch|lines|guide|stations ...\n  names: {", ".intercalate (crayons.map (·.1))}"

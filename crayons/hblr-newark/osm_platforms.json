@@ -1,0 +1,558 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:34:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 333415941,
+  "bounds": {
+    "minlat": 40.7334602,
+    "minlon": -74.1655370,
+    "maxlat": 40.7353682,
+    "maxlon": -74.1630150
+  },
+  "nodes": [
+    3405301815,
+    3405290777,
+    3405301848,
+    3405301812,
+    3405301805,
+    3405301816,
+    3405301823,
+    3405301804,
+    3405290759,
+    3405301845,
+    3405301849,
+    3405290767,
+    3405301815
+  ],
+  "geometry": [
+    { "lat": 40.7353682, "lon": -74.1630685 },
+    { "lat": 40.7350955, "lon": -74.1634816 },
+    { "lat": 40.7347912, "lon": -74.1639251 },
+    { "lat": 40.7343944, "lon": -74.1644655 },
+    { "lat": 40.7340141, "lon": -74.1649445 },
+    { "lat": 40.7335035, "lon": -74.1655370 },
+    { "lat": 40.7334602, "lon": -74.1654726 },
+    { "lat": 40.7339685, "lon": -74.1648779 },
+    { "lat": 40.7343480, "lon": -74.1643932 },
+    { "lat": 40.7347356, "lon": -74.1638538 },
+    { "lat": 40.7350451, "lon": -74.1634180 },
+    { "lat": 40.7353151, "lon": -74.1630150 },
+    { "lat": 40.7353682, "lon": -74.1630685 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "height": "4'",
+    "layer": "1",
+    "level": "1",
+    "network": "Amtrak;NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 333415943,
+  "bounds": {
+    "minlat": 40.7333734,
+    "minlon": -74.1653971,
+    "maxlat": 40.7352636,
+    "maxlon": -74.1628975
+  },
+  "nodes": [
+    3405290774,
+    7068284005,
+    7068284004,
+    7068283985,
+    7068257084,
+    3405290768,
+    7068284003,
+    3405301802,
+    3405301843,
+    3405301826,
+    3405301829,
+    3405290764,
+    3405290778,
+    3405290774
+  ],
+  "geometry": [
+    { "lat": 40.7352217, "lon": -74.1628975 },
+    { "lat": 40.7346358, "lon": -74.1637297 },
+    { "lat": 40.7342842, "lon": -74.1642152 },
+    { "lat": 40.7340357, "lon": -74.1645299 },
+    { "lat": 40.7338124, "lon": -74.1648131 },
+    { "lat": 40.7337328, "lon": -74.1649149 },
+    { "lat": 40.7333734, "lon": -74.1653436 },
+    { "lat": 40.7334094, "lon": -74.1653971 },
+    { "lat": 40.7339074, "lon": -74.1648019 },
+    { "lat": 40.7342821, "lon": -74.1643132 },
+    { "lat": 40.7346774, "lon": -74.1637761 },
+    { "lat": 40.7349858, "lon": -74.1633423 },
+    { "lat": 40.7352636, "lon": -74.1629464 },
+    { "lat": 40.7352217, "lon": -74.1628975 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "height": "4'",
+    "level": "0",
+    "network": "Amtrak;NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 333415944,
+  "bounds": {
+    "minlat": 40.7332612,
+    "minlon": -74.1652095,
+    "maxlat": 40.7351030,
+    "maxlon": -74.1627059
+  },
+  "nodes": [
+    3405301839,
+    3405301807,
+    3405301821,
+    3405290785,
+    3405301854,
+    7068283995,
+    7068283994,
+    3405290790,
+    7068283996,
+    3405301801,
+    3405301839
+  ],
+  "geometry": [
+    { "lat": 40.7350577, "lon": -74.1627059 },
+    { "lat": 40.7339136, "lon": -74.1643591 },
+    { "lat": 40.7336095, "lon": -74.1647619 },
+    { "lat": 40.7332612, "lon": -74.1651770 },
+    { "lat": 40.7332831, "lon": -74.1652095 },
+    { "lat": 40.7336268, "lon": -74.1648014 },
+    { "lat": 40.7337206, "lon": -74.1646845 },
+    { "lat": 40.7339439, "lon": -74.1644012 },
+    { "lat": 40.7342448, "lon": -74.1640010 },
+    { "lat": 40.7351030, "lon": -74.1627589 },
+    { "lat": 40.7350577, "lon": -74.1627059 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "height": "4'",
+    "layer": "1",
+    "level": "1",
+    "lit": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 750221008,
+  "bounds": {
+    "minlat": 40.7332150,
+    "minlon": -74.1651083,
+    "maxlat": 40.7349998,
+    "maxlon": -74.1626383
+  },
+  "nodes": [
+    7015004665,
+    7015004664,
+    7015004663,
+    7015004662
+  ],
+  "geometry": [
+    { "lat": 40.7349998, "lon": -74.1626383 },
+    { "lat": 40.7338601, "lon": -74.1642928 },
+    { "lat": 40.7335689, "lon": -74.1646844 },
+    { "lat": 40.7332150, "lon": -74.1651083 }
+  ],
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "height": "4'",
+    "layer": "1",
+    "level": "1",
+    "lit": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 750221009,
+  "bounds": {
+    "minlat": 40.7331213,
+    "minlon": -74.1660578,
+    "maxlat": 40.7354162,
+    "maxlon": -74.1631247
+  },
+  "nodes": [
+    7015004673,
+    7015004672,
+    7015004671,
+    7015004670,
+    7015004669,
+    7015004668,
+    7015004667,
+    7015004666
+  ],
+  "geometry": [
+    { "lat": 40.7354162, "lon": -74.1631247 },
+    { "lat": 40.7351313, "lon": -74.1635628 },
+    { "lat": 40.7348484, "lon": -74.1639902 },
+    { "lat": 40.7344464, "lon": -74.1645387 },
+    { "lat": 40.7340694, "lon": -74.1650173 },
+    { "lat": 40.7337382, "lon": -74.1654146 },
+    { "lat": 40.7335552, "lon": -74.1656137 },
+    { "lat": 40.7331213, "lon": -74.1660578 }
+  ],
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "height": "4'",
+    "layer": "1",
+    "level": "1",
+    "lit": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 756787778,
+  "bounds": {
+    "minlat": 40.7341385,
+    "minlon": -74.1644625,
+    "maxlat": 40.7352607,
+    "maxlon": -74.1628865
+  },
+  "nodes": [
+    7068257075,
+    7068257074,
+    7068257073,
+    7068257072,
+    7068257071,
+    7068257070,
+    7068257069,
+    7068257068,
+    7068257067,
+    7068257066,
+    7068257065,
+    7068257075
+  ],
+  "geometry": [
+    { "lat": 40.7352607, "lon": -74.1629430 },
+    { "lat": 40.7347617, "lon": -74.1636529 },
+    { "lat": 40.7343258, "lon": -74.1642658 },
+    { "lat": 40.7341788, "lon": -74.1644625 },
+    { "lat": 40.7341385, "lon": -74.1644129 },
+    { "lat": 40.7342910, "lon": -74.1642152 },
+    { "lat": 40.7344831, "lon": -74.1639525 },
+    { "lat": 40.7347289, "lon": -74.1636102 },
+    { "lat": 40.7349552, "lon": -74.1632811 },
+    { "lat": 40.7350997, "lon": -74.1630668 },
+    { "lat": 40.7352123, "lon": -74.1628865 },
+    { "lat": 40.7352607, "lon": -74.1629430 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "height": "4'",
+    "layer": "2",
+    "level": "2",
+    "name": "Platform H",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 756787779,
+  "bounds": {
+    "minlat": 40.7337752,
+    "minlon": -74.1648131,
+    "maxlat": 40.7352217,
+    "maxlon": -74.1628370
+  },
+  "nodes": [
+    3405290774,
+    7068284005,
+    7068284004,
+    7068283985,
+    7068257084,
+    7068257083,
+    7068257082,
+    7068257081,
+    7068257080,
+    7068257079,
+    7068257078,
+    7068257077,
+    7068257076,
+    3405290774
+  ],
+  "geometry": [
+    { "lat": 40.7352217, "lon": -74.1628975 },
+    { "lat": 40.7346358, "lon": -74.1637297 },
+    { "lat": 40.7342842, "lon": -74.1642152 },
+    { "lat": 40.7340357, "lon": -74.1645299 },
+    { "lat": 40.7338124, "lon": -74.1648131 },
+    { "lat": 40.7337752, "lon": -74.1647611 },
+    { "lat": 40.7340969, "lon": -74.1643623 },
+    { "lat": 40.7342495, "lon": -74.1641646 },
+    { "lat": 40.7344416, "lon": -74.1639019 },
+    { "lat": 40.7346874, "lon": -74.1635596 },
+    { "lat": 40.7349137, "lon": -74.1632305 },
+    { "lat": 40.7350581, "lon": -74.1630162 },
+    { "lat": 40.7351699, "lon": -74.1628370 },
+    { "lat": 40.7352217, "lon": -74.1628975 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "World Trade Center",
+    "height": "4'",
+    "layer": "1",
+    "level": "1",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 756787780,
+  "bounds": {
+    "minlat": 40.7337206,
+    "minlon": -74.1647317,
+    "maxlat": 40.7351468,
+    "maxlon": -74.1627589
+  },
+  "nodes": [
+    3405301801,
+    7068283996,
+    3405290790,
+    7068283994,
+    7068283993,
+    7068283992,
+    7068283991,
+    7068283986,
+    7068283987,
+    7068283989,
+    7068283988,
+    7068283990,
+    3405301801
+  ],
+  "geometry": [
+    { "lat": 40.7351030, "lon": -74.1627589 },
+    { "lat": 40.7342448, "lon": -74.1640010 },
+    { "lat": 40.7339439, "lon": -74.1644012 },
+    { "lat": 40.7337206, "lon": -74.1646845 },
+    { "lat": 40.7337543, "lon": -74.1647317 },
+    { "lat": 40.7340718, "lon": -74.1643381 },
+    { "lat": 40.7342244, "lon": -74.1641404 },
+    { "lat": 40.7344165, "lon": -74.1638777 },
+    { "lat": 40.7346623, "lon": -74.1635354 },
+    { "lat": 40.7348886, "lon": -74.1632063 },
+    { "lat": 40.7350330, "lon": -74.1629920 },
+    { "lat": 40.7351468, "lon": -74.1628100 },
+    { "lat": 40.7351030, "lon": -74.1627589 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "World Trade Center",
+    "height": "4'",
+    "layer": "1",
+    "level": "1",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 801819341,
+  "bounds": {
+    "minlat": 40.7352938,
+    "minlon": -74.1637639,
+    "maxlat": 40.7353888,
+    "maxlon": -74.1634364
+  },
+  "nodes": [
+    7499874493,
+    7499874492
+  ],
+  "geometry": [
+    { "lat": 40.7352938, "lon": -74.1634364 },
+    { "lat": 40.7353888, "lon": -74.1637639 }
+  ],
+  "tags": {
+    "fixme": "location approximate",
+    "layer": "-2",
+    "level": "-2",
+    "light_rail": "yes",
+    "location": "underground",
+    "public_transport": "platform",
+    "railway": "platform",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 801819342,
+  "bounds": {
+    "minlat": 40.7352336,
+    "minlon": -74.1637913,
+    "maxlat": 40.7353296,
+    "maxlon": -74.1634671
+  },
+  "nodes": [
+    7499874495,
+    7499874494
+  ],
+  "geometry": [
+    { "lat": 40.7352336, "lon": -74.1634671 },
+    { "lat": 40.7353296, "lon": -74.1637913 }
+  ],
+  "tags": {
+    "fixme": "location approximate",
+    "layer": "-2",
+    "level": "-2",
+    "light_rail": "yes",
+    "location": "underground",
+    "public_transport": "platform",
+    "railway": "platform",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 801819343,
+  "bounds": {
+    "minlat": 40.7349513,
+    "minlon": -74.1640498,
+    "maxlat": 40.7351799,
+    "maxlon": -74.1638520
+  },
+  "nodes": [
+    7499874497,
+    7499874496
+  ],
+  "geometry": [
+    { "lat": 40.7349513, "lon": -74.1638520 },
+    { "lat": 40.7351799, "lon": -74.1640498 }
+  ],
+  "tags": {
+    "fixme": "location approximate",
+    "layer": "-2",
+    "level": "-2",
+    "light_rail": "yes",
+    "location": "underground",
+    "public_transport": "platform",
+    "railway": "platform",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 801819344,
+  "bounds": {
+    "minlat": 40.7349163,
+    "minlon": -74.1641203,
+    "maxlat": 40.7351448,
+    "maxlon": -74.1639225
+  },
+  "nodes": [
+    7499874499,
+    7499874498
+  ],
+  "geometry": [
+    { "lat": 40.7349163, "lon": -74.1639225 },
+    { "lat": 40.7351448, "lon": -74.1641203 }
+  ],
+  "tags": {
+    "fixme": "location approximate",
+    "layer": "-2",
+    "level": "-2",
+    "light_rail": "yes",
+    "location": "underground",
+    "public_transport": "platform",
+    "railway": "platform",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 802046708,
+  "bounds": {
+    "minlat": 40.7351701,
+    "minlon": -74.1638356,
+    "maxlat": 40.7352717,
+    "maxlon": -74.1635007
+  },
+  "nodes": [
+    7502098318,
+    7502098317
+  ],
+  "geometry": [
+    { "lat": 40.7351701, "lon": -74.1635007 },
+    { "lat": 40.7352717, "lon": -74.1638356 }
+  ],
+  "tags": {
+    "fixme": "location approximate",
+    "layer": "-2",
+    "level": "-2",
+    "light_rail": "yes",
+    "location": "underground",
+    "public_transport": "platform",
+    "railway": "platform",
+    "tunnel": "yes"
+  }
+}
+
+  ]
+}
