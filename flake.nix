@@ -76,7 +76,7 @@
         queenslink = {
           output = "queenslink.geojson";
           view = "13.4/40.703/-73.851";
-          groups = [ "a-better-billion" "assume-normal-costs" ];
+          groups = [ "a-better-billion" ];
           phase = 1;
         };
         canarsie-pier = {
@@ -291,6 +291,11 @@
         six-path = {
           output = "six_path.geojson";
           view = "16/40.7125/-74.0085";
+          groups = [ "assume-normal-costs" ];
+        };
+        queenslink-alon = {
+          output = "queenslink_alon.geojson";
+          view = "13.6/40.704/-73.848";
           groups = [ "assume-normal-costs" ];
         };
       };

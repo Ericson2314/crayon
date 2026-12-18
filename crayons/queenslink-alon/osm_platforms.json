@@ -1,0 +1,252 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T08:35:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 426287718,
+  "bounds": {
+    "minlat": 40.6813439,
+    "minlon": -73.8387470,
+    "maxlat": 40.6821512,
+    "maxlon": -73.8365168
+  },
+  "nodes": [
+    4255932683,
+    4255932680,
+    4255932675,
+    4255936342,
+    4255936338,
+    4255936334,
+    4255936330,
+    4255936325,
+    4255936320,
+    4255936317,
+    4255936316,
+    4255936314,
+    4255936315,
+    4255936318,
+    4255936323,
+    4255936327,
+    4255936332,
+    4255936336,
+    4255936340,
+    4255936343,
+    4255932677,
+    4255932683
+  ],
+  "geometry": [
+    { "lat": 40.6821512, "lon": -73.8365379 },
+    { "lat": 40.6821275, "lon": -73.8365168 },
+    { "lat": 40.6820172, "lon": -73.8367347 },
+    { "lat": 40.6819496, "lon": -73.8368809 },
+    { "lat": 40.6818779, "lon": -73.8370438 },
+    { "lat": 40.6817548, "lon": -73.8373348 },
+    { "lat": 40.6816455, "lon": -73.8376319 },
+    { "lat": 40.6815738, "lon": -73.8378626 },
+    { "lat": 40.6814944, "lon": -73.8381207 },
+    { "lat": 40.6814207, "lon": -73.8383863 },
+    { "lat": 40.6813821, "lon": -73.8385546 },
+    { "lat": 40.6813439, "lon": -73.8387370 },
+    { "lat": 40.6813678, "lon": -73.8387470 },
+    { "lat": 40.6814472, "lon": -73.8384017 },
+    { "lat": 40.6815199, "lon": -73.8381294 },
+    { "lat": 40.6815972, "lon": -73.8378766 },
+    { "lat": 40.6816790, "lon": -73.8376332 },
+    { "lat": 40.6817848, "lon": -73.8373449 },
+    { "lat": 40.6819023, "lon": -73.8370559 },
+    { "lat": 40.6819885, "lon": -73.8368718 },
+    { "lat": 40.6820500, "lon": -73.8367380 },
+    { "lat": 40.6821512, "lon": -73.8365379 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Lefferts Boulevard",
+    "indoor": "area",
+    "layer": "2",
+    "level": "2",
+    "name": "104th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 426287719,
+  "bounds": {
+    "minlat": 40.6814700,
+    "minlon": -73.8387929,
+    "maxlat": 40.6822653,
+    "maxlon": -73.8366002
+  },
+  "nodes": [
+    4255936319,
+    4255936321,
+    4255936324,
+    4255936328,
+    4255936331,
+    4255936335,
+    4255936341,
+    4255932676,
+    4255932679,
+    4255932686,
+    4255932688,
+    4255932687,
+    4255932685,
+    4255932681,
+    4255932678,
+    4255936344,
+    4255936337,
+    4255936333,
+    4255936329,
+    4255936326,
+    4255936322,
+    4255936319
+  ],
+  "geometry": [
+    { "lat": 40.6814700, "lon": -73.8387862 },
+    { "lat": 40.6814970, "lon": -73.8387929 },
+    { "lat": 40.6815387, "lon": -73.8386059 },
+    { "lat": 40.6816094, "lon": -73.8383215 },
+    { "lat": 40.6816668, "lon": -73.8381137 },
+    { "lat": 40.6817731, "lon": -73.8377784 },
+    { "lat": 40.6819048, "lon": -73.8374203 },
+    { "lat": 40.6820197, "lon": -73.8371441 },
+    { "lat": 40.6821164, "lon": -73.8369275 },
+    { "lat": 40.6822043, "lon": -73.8367444 },
+    { "lat": 40.6822653, "lon": -73.8366257 },
+    { "lat": 40.6822430, "lon": -73.8366002 },
+    { "lat": 40.6821875, "lon": -73.8367042 },
+    { "lat": 40.6821341, "lon": -73.8368074 },
+    { "lat": 40.6820787, "lon": -73.8369288 },
+    { "lat": 40.6820024, "lon": -73.8371038 },
+    { "lat": 40.6818768, "lon": -73.8374076 },
+    { "lat": 40.6817457, "lon": -73.8377603 },
+    { "lat": 40.6816384, "lon": -73.8381029 },
+    { "lat": 40.6815784, "lon": -73.8383162 },
+    { "lat": 40.6815143, "lon": -73.8385730 },
+    { "lat": 40.6814700, "lon": -73.8387862 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Manhattan",
+    "indoor": "area",
+    "layer": "2",
+    "level": "2",
+    "name": "104th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 804714894,
+  "bounds": {
+    "minlat": 40.6951030,
+    "minlon": -73.8452893,
+    "maxlat": 40.6951486,
+    "maxlon": -73.8432987
+  },
+  "nodes": [
+    7527016709,
+    7527016708,
+    7527016710,
+    7527016716,
+    7527016715,
+    7527016714,
+    7527016709
+  ],
+  "geometry": [
+    { "lat": 40.6951266, "lon": -73.8432987 },
+    { "lat": 40.6951086, "lon": -73.8450847 },
+    { "lat": 40.6951030, "lon": -73.8452882 },
+    { "lat": 40.6951249, "lon": -73.8452893 },
+    { "lat": 40.6951305, "lon": -73.8450854 },
+    { "lat": 40.6951486, "lon": -73.8432991 },
+    { "lat": 40.6951266, "lon": -73.8432987 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Jamaica",
+    "gtfs:stop_id": "J14N",
+    "layer": "2",
+    "level": "2",
+    "name": "104th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 804714895,
+  "bounds": {
+    "minlat": 40.6952295,
+    "minlon": -73.8453282,
+    "maxlat": 40.6952721,
+    "maxlon": -73.8433009
+  },
+  "nodes": [
+    7527016717,
+    7527016712,
+    7527016711,
+    7527016713,
+    7527016719,
+    7527016718,
+    7527016717
+  ],
+  "geometry": [
+    { "lat": 40.6952502, "lon": -73.8433009 },
+    { "lat": 40.6952721, "lon": -73.8433013 },
+    { "lat": 40.6952565, "lon": -73.8450855 },
+    { "lat": 40.6952514, "lon": -73.8453282 },
+    { "lat": 40.6952295, "lon": -73.8453274 },
+    { "lat": 40.6952346, "lon": -73.8450850 },
+    { "lat": 40.6952502, "lon": -73.8433009 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bridge": "yes",
+    "destination": "Manhattan",
+    "gtfs:stop_id": "J14S",
+    "layer": "2",
+    "level": "2",
+    "name": "104th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+}
+
+  ]
+}
