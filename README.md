@@ -156,3 +156,9 @@ regional through-running crayons) are drawn once.
   Street, under Hillside Avenue to Springfield Boulevard–Queens Village.
 - `cross-bronx-express` – (in `a-better-billion`) a new line across the north Bronx, in
   tunnel from Broadway at Marble Hill along Fordham Road and Pelham Parkway to Co-op City South.
+
+In `assume-normal-costs` only:
+
+- `seven-hoboken` – the 7 on from its tail tracks under 11th Avenue to 24th Street (shared
+  with the L), under the Hudson to Hoboken (14th Street, 4th Street) and onto PATH at Hoboken
+  Terminal.

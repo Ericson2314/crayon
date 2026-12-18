@@ -158,6 +158,11 @@
           groups = [ "a-better-billion" ];
           phase = 3;
         };
+        seven-hoboken = {
+          output = "seven_hoboken.geojson";
+          view = "14/40.748/-74.016";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
