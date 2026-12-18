@@ -183,6 +183,11 @@
           view = "12.4/40.78/-74.02";
           groups = [ "assume-normal-costs" ];
         };
+        olive-trunk-nj = {
+          output = "olive_trunk_nj.geojson";
+          view = "12.2/40.85/-74.09";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

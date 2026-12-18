@@ -174,3 +174,7 @@ In `assume-normal-costs` only:
   Saddle Brook, Elmwood Park) and Broadway to Paterson station.
 - `bergenline` – a subway from Fort Lee under Anderson and Bergenline Avenues and Summit
   Avenue through Union City and Journal Square to Liberty State Park.
+- `olive-trunk-nj` – the Northern Boulevard–50th Street trunk's New Jersey end: on from the
+  light rail's tracks at Tonnelle Avenue (its tunnel from Port Imperial taken over), elevated
+  through Secaucus to the Meadowlands and up the old Erie Main Line through Passaic and Clifton
+  to Paterson.

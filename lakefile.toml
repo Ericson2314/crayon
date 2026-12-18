@@ -125,3 +125,7 @@ srcDir = "crayons/gwb-route-4"
 [[lean_lib]]
 name = "Bergenline"
 srcDir = "crayons/bergenline"
+
+[[lean_lib]]
+name = "OliveTrunkNj"
+srcDir = "crayons/olive-trunk-nj"
