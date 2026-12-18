@@ -24,7 +24,8 @@ The spec (JSON):
 - `minRadius`: the tightest curve allowed (default 150, a subway's)
 - `cornerRadii`: `{"k": R or [R, ...]}`, the radius (or the radii to try) at corner k, as
   numbered in the output, in place of `radii` (e.g. to keep a platform off a curve)
-- `spiral`: spiral length for curves of 600 m or more (default 60; 40 below)
+- `spiral`: spiral length for curves of 600 m or more (default 60); `spiralShort`: for tighter
+  curves (default 40; a tram's are shorter)
 - `startStraight`: metres of straight kept after the start, where the test measures the
   slope at the tie (default 20)
 - `stations`: `[[name, [lon, lat]], ...]`, reported: how far each is off the line, and how
@@ -164,6 +165,7 @@ def run (specPath : String) : IO Unit := do
   let minR := floatOr spec "minRadius" 150.0
   let radii := ((field? spec "radii" >>= fun r => some (lonLatsAsFloats r)).filter (!·.isEmpty)).getD (defaultRadii.filter (· >= minR))
   let spiralLong := floatOr spec "spiral" 60.0
+  let spiralShort := floatOr spec "spiralShort" 40.0
   let mut chosen : Array Chosen := #[]
   for k in [0:corners.size] do
     let D := corners[k]!.turn
@@ -176,7 +178,7 @@ def run (specPath : String) : IO Unit := do
       | none => radii
     let pick (R : Float) : Chosen :=
       -- whole metres, as printed, so the printed curves turn by D exactly; no negative arc
-      let Ls := Float.floor (min (if R >= 600.0 then spiralLong else 40.0) (R * radians (Float.abs D)))
+      let Ls := Float.floor (min (if R >= 600.0 then spiralLong else spiralShort) (R * radians (Float.abs D)))
       ⟨R, Ls, tangentDistance R Ls D⟩
     match tries.find? fun R => (pick R).T <= budget with
     | some R => chosen := chosen.push (pick R)
