@@ -70,10 +70,10 @@ and its GeoJSON when exported (not committed: the outputs are on the `overlays` 
   Fremont Secondary to a new Jackson Heights station at Roosevelt Avenue, with a
   connection to the Port Washington Branch.
 - `ballpark-bayonne` – (in `seven-perth-amboy-flushing`) the Staten Island Railway's
-  Richmond County Bank Ballpark station double-tracked, and the line on west along the
-  North Shore Branch's right of way through Snug Harbor and West Brighton, north over a new
-  lift bridge across the Kill Van Kull, and onto the Hudson-Bergen Light Rail's Bayonne branch
-  south of 22nd Street, in place of its 8th Street stub.
+  Richmond County Bank Ballpark station double-tracked, then over a new lift bridge across
+  the Kill Van Kull to Constable Hook, on viaduct over the tank farm, beside the Constable
+  Hook Industrial Track west, over Route 440, and onto the Hudson-Bergen Light Rail's Bayonne
+  branch south of 22nd Street (8th Street stays on the branch).
 - `empire-connection` – a double-track Empire Connection: off the West Side Line at 11th
   Avenue, under Bella Abzug Park, the east track onto Penn Station's 10C and the west one
   onto West Side Yard lead L3.
