@@ -23,9 +23,12 @@ the south one off the Jamaica-bound local and the north one off the Manhattan-bo
 passing under the express tracks to join it, both turning south towards the spur planned down
 66th Avenue to the branch. So the tunnel is under 66th Avenue (the MTA's 2018 alignment), not
 QueensLink's own under 67th Avenue (one block east, to keep the Forest Hills Little League
-fields): the bellmouths face 66th Avenue. Its curve onto Queens Boulevard ends at the south
-bellmouth, about halfway between the stations, where track 2 joins the local; track 1 leaves
-the band there and crosses under the express tracks onto the other local.
+fields): the bellmouths face 66th Avenue. The junction is grade-separated, each track joining
+its own side's local: under 66th Avenue the tracks part; the southbound one (`south`) curves
+onto the south local at the south bellmouth, about halfway between the stations; the
+northbound one (`north`) carries on under all four Queens Boulevard tracks, turns west on the
+north side and joins the north local from its own side just east of 63rd Drive's platforms,
+where Lynch marks the north bellmouth's other end.
 
 Choices made without asking: side platforms, 600 ft (183 m), as the old branch had.
 
@@ -42,12 +45,6 @@ def line : Alignment := {
     start := [
       (1, { way := 46892612, node := some ⟨-73.8385261, 40.6775368⟩ }),   -- the reference: Rockaway Line track 4, the last node before the A's ramp bends away
       (2, { way := 60093055 })]                                            -- track 3 beside it
-    -- at the bellmouths: track 2 joins the south local where the curve onto Queens Boulevard
-    -- ends (the band runs on along it to the tie, east of 63rd Drive's platforms); track 1
-    -- leaves the band there, under the express tracks onto the north local
-    «end» := [
-      (2, { way := 818901045, node := some ⟨-73.8605909, 40.7294256⟩ }),                      -- the reference: local track 2
-      (1, { way := 818901105, node := some ⟨-73.8605296, 40.7295172⟩, tail := true, leave := 240 })]   -- local track 1
   }
   elements := [
     .tangent 2056.848,          -- up the branch: Liberty Avenue, Atlantic Avenue, Jamaica Avenue
@@ -56,9 +53,7 @@ def line : Alignment := {
     .curve (-900) 60 353.785,   -- right, onto the bridge over the Lower Montauk and Union Turnpike
     .tangent 1398.431,          -- Metropolitan Avenue; into the tunnel; past Fleet Street
     .curve (-300) 40 121.284,   -- right, off the branch onto 66th Avenue's line
-    .tangent .fit,              -- under 66th Avenue (fit: length so the turn lands on local track 2)
-    .curve 160 40 .fit,         -- left under Queens Boulevard (fit: arc from the bearings)
-    .tangent .fit]              -- along Queens Boulevard to the tails (fit: length to the tie)
+    .tangent 240.0]             -- under 66th Avenue, to where the tracks part (`south`, `north`)
   levels := [
     (⟨-73.83946, 40.67928⟩, .bridge),    -- onto the viaduct past the A's ramp, over Liberty Avenue
     (⟨-73.84490, 40.69050⟩, .surface),   -- the embankment north of Atlantic Avenue
@@ -67,6 +62,43 @@ def line : Alignment := {
     (⟨-73.85566, 40.70620⟩, .bridge),    -- the new bridge over Union Turnpike and the Lower Montauk
     (⟨-73.85684, 40.70810⟩, .surface),   -- the covered section
     (⟨-73.85710, 40.71000⟩, .tunnel)]    -- the portal, south of Metropolitan Avenue
+}
+
+/-- the southbound track from the south (Jamaica-bound) local: at the south bellmouth, a curve
+off the local onto 66th Avenue. Drawn from where the tracks part under 66th Avenue (track 2's
+place in `line`'s band) onto the local. -/
+def south : Alignment := {
+  start := some ⟨-73.85701237, 40.72613262⟩   -- `line`'s track 2 at its end
+  bearing := 25.468              -- `line`'s end bearing
+  tracks := 1
+  ties := {
+    «end» := [(1, { way := 818901045, node := some ⟨-73.8605909, 40.7294256⟩ })]   -- onto local track 2, east of 63rd Drive's platforms
+  }
+  elements := [
+    .tangent .fit,              -- on up 66th Avenue (fit: length so the curve lands on the local)
+    .curve 160 40 .fit,         -- left under Queens Boulevard onto the local: the south bellmouth
+    .tangent .fit]              -- along the local to the tie (fit)
+  levels := [(⟨-73.85699198, 40.72616506⟩, .tunnel)]
+}
+
+/-- the northbound track to the north (Manhattan-bound) local, with no crossing at grade: on
+straight under 66th Avenue beneath all four Queens Boulevard tracks, then round to the west on
+the north side, and onto the local from its own side (the north bellmouth, which bends north
+off the local, drops, and crosses under). -/
+def north : Alignment := {
+  start := some ⟨-73.85696871, 40.72611686⟩   -- `line`'s track 1 at its end
+  bearing := 25.468
+  tracks := 1
+  ties := {
+    «end» := [(1, { way := 818901105, node := some ⟨-73.8605296, 40.7295172⟩ })]   -- onto local track 1, east of 63rd Drive's platforms
+  }
+  elements := [
+    .tangent 70,                -- on under 66th Avenue, under the Queens Boulevard tracks, and up
+    .curve 150 40 221.8,        -- left, round to the west on the north side of the line
+    .tangent .fit,              -- west beside the line (fit: length so the curve lands on the local)
+    .curve (-800) 60 .fit,      -- right, onto the local from the north
+    .tangent .fit]              -- along the local to the tie (fit)
+  levels := [(⟨-73.85694832, 40.72614930⟩, .tunnel)]
 }
 
 /-- two side platforms -/
@@ -142,7 +174,7 @@ def replaced (_ : OsmData) (_ : Frame) (_ : Alignments) : List Nat :=
 def crayon : Crayon := {
   dir := "crayons/queenslink"
   output := "queenslink.geojson"
-  alignments := [("line", line)]
+  alignments := [("line", line), ("south", south), ("north", north)]
   main := "line"
   kind := .subway
   transferRadius := 200   -- grouped with the existing stations whose platforms come this near
