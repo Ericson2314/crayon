@@ -35936,5 +35936,43 @@
     }
    ]
   }
+ },
+ "points_of_interest": {
+  "removed": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "id": "node-2987758034",
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": "node-597712247",
+     "properties": null,
+     "geometry": null
+    }
+   ]
+  }
+ },
+ "railway_signals": {
+  "removed": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "id": 2987758034,
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": 597712247,
+     "properties": null,
+     "geometry": null
+    }
+   ]
+  }
  }
 }

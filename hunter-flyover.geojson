@@ -740,5 +740,28 @@
     }
    ]
   }
+ },
+ "standard_railway_switch_ref": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "flyover"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -74.18336559,
+       40.7160167
+      ]
+     }
+    }
+   ]
+  }
  }
 }

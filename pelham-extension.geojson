@@ -4554,6 +4554,86 @@
    ]
   }
  },
+ "standard_railway_switch_ref": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "line"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.82873685,
+       40.85222552
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "line"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.82868855,
+       40.85216468
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "points_of_interest": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "general/buffer_stop",
+      "type": "train_protection",
+      "minzoom": 16,
+      "railway": "buffer_stop",
+      "crayon": "buffer_stop"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.832816,
+       40.86991079
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "general/buffer_stop",
+      "type": "train_protection",
+      "minzoom": 16,
+      "railway": "buffer_stop",
+      "crayon": "buffer_stop"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.83290362,
+       40.86988543
+      ]
+     }
+    }
+   ]
+  }
+ },
  "standard_railway_platforms": {
   "added": {
    "type": "FeatureCollection",

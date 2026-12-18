@@ -4114,6 +4114,47 @@
    ]
   }
  },
+ "points_of_interest": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "general/buffer_stop",
+      "type": "train_protection",
+      "minzoom": 16,
+      "railway": "buffer_stop",
+      "crayon": "buffer_stop"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.95911543,
+       40.81664228
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "general/buffer_stop",
+      "type": "train_protection",
+      "minzoom": 16,
+      "railway": "buffer_stop",
+      "crayon": "buffer_stop"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.95915277,
+       40.81662313
+      ]
+     }
+    }
+   ]
+  }
+ },
  "standard_railway_platforms": {
   "added": {
    "type": "FeatureCollection",

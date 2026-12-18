@@ -5335,6 +5335,64 @@
    ]
   }
  },
+ "points_of_interest": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "general/buffer_stop",
+      "type": "train_protection",
+      "minzoom": 16,
+      "railway": "buffer_stop",
+      "crayon": "buffer_stop"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.80063969,
+       40.76016099
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "general/buffer_stop",
+      "type": "train_protection",
+      "minzoom": 16,
+      "railway": "buffer_stop",
+      "crayon": "buffer_stop"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.80054571,
+       40.76025026
+      ]
+     }
+    }
+   ]
+  },
+  "removed": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "id": "node-276986218",
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": "node-3282112442",
+     "properties": null,
+     "geometry": null
+    }
+   ]
+  }
+ },
  "standard_railway_platforms": {
   "added": {
    "type": "FeatureCollection",
@@ -9555,6 +9613,25 @@
        ]
       ]
      }
+    }
+   ]
+  }
+ },
+ "railway_signals": {
+  "removed": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "id": 276986218,
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": 3282112442,
+     "properties": null,
+     "geometry": null
     }
    ]
   }

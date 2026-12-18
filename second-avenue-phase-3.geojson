@@ -11774,6 +11774,77 @@
    ]
   }
  },
+ "standard_railway_switch_ref": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "line"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.96145953,
+       40.76461805
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "line"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.96141887,
+       40.76460135
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "connection"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.95945898,
+       40.76180486
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "connection"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.95948122,
+       40.76177414
+      ]
+     }
+    }
+   ]
+  }
+ },
  "standard_railway_platforms": {
   "added": {
    "type": "FeatureCollection",

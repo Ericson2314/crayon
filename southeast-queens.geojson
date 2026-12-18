@@ -19221,6 +19221,118 @@
    ]
   }
  },
+ "standard_railway_switch_ref": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "line"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.79747422,
+       40.69994268
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "line"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.79741978,
+       40.69994472
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "third"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.7854556,
+       40.7056396
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "third"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.74706629,
+       40.6666978
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "points_of_interest": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "general/buffer_stop",
+      "type": "train_protection",
+      "minzoom": 16,
+      "railway": "buffer_stop",
+      "crayon": "buffer_stop"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.75500032,
+       40.66957753
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "general/buffer_stop",
+      "type": "train_protection",
+      "minzoom": 16,
+      "railway": "buffer_stop",
+      "crayon": "buffer_stop"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.75496809,
+       40.66961086
+      ]
+     }
+    }
+   ]
+  }
+ },
  "standard_railway_platforms": {
   "added": {
    "type": "FeatureCollection",

@@ -15638,6 +15638,38 @@
       "railway": "switch",
       "type": "default",
       "crayon": "switch",
+      "alignment": "line"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.83852611,
+       40.6775368
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "line"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.83857149,
+       40.6775242
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
       "alignment": "south"
      },
      "geometry": {

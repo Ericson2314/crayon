@@ -3579,5 +3579,102 @@
     }
    ]
   }
+ },
+ "standard_railway_switch_ref": {
+  "added": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "railway": "switch",
+      "type": "default",
+      "crayon": "switch",
+      "alignment": "link"
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -73.99228044,
+       40.74935999
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "points_of_interest": {
+  "removed": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "id": "node-7099092298",
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": "node-7099092299",
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": "node-5492236436",
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": "node-7097455194",
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": "node-7098828780",
+     "properties": null,
+     "geometry": null
+    }
+   ]
+  }
+ },
+ "railway_signals": {
+  "removed": {
+   "type": "FeatureCollection",
+   "features": [
+    {
+     "type": "Feature",
+     "id": 7099092298,
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": 7099092299,
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": 5492236436,
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": 7097455194,
+     "properties": null,
+     "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": 7098828780,
+     "properties": null,
+     "geometry": null
+    }
+   ]
+  }
  }
 }

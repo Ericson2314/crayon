@@ -99688,7 +99688,85 @@
       "features": [
         {
           "type": "Feature",
+          "id": "node-2987758034",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-5492236436",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
           "id": "node-5492236477",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-597712247",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7097455188",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7097455189",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7097455194",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7098828780",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7099092298",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7099092299",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7099092300",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7099092301",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7520739229",
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": "node-7520740621",
           "properties": null,
           "geometry": null
         }
@@ -99701,9 +99779,254 @@
       "features": [
         {
           "type": "Feature",
+          "id": 597712247,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 2987758034,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 5492236436,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
           "id": 5492236477,
           "properties": null,
           "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7097455188,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7097455189,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7097455194,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7098828780,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7099092298,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7099092299,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7099092300,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7099092301,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7520739229,
+          "properties": null,
+          "geometry": null
+        },
+        {
+          "type": "Feature",
+          "id": 7520740621,
+          "properties": null,
+          "geometry": null
+        }
+      ]
+    }
+  },
+  "standard_railway_switch_ref": {
+    "added": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "link"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -73.97944543,
+              40.74977239
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "link"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -74.04706697,
+              40.737056
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "link"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -74.04708084,
+              40.73701892
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "link"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -74.07313542,
+              40.6438291
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "flyover"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -74.18336559,
+              40.7160167
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "link"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -73.99228044,
+              40.74935999
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "flyover"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -73.6963194,
+              40.7241048
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "flyover"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -73.7146432,
+              40.7227454
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "flyover"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -73.784811,
+              40.9102128
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "railway": "switch",
+            "type": "default",
+            "crayon": "switch",
+            "alignment": "flyover"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -73.7927147,
+              40.9030088
+            ]
+          }
         }
       ]
     }

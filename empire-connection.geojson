@@ -2208,6 +2208,12 @@
      "id": "node-5492236477",
      "properties": null,
      "geometry": null
+    },
+    {
+     "type": "Feature",
+     "id": "node-5492236477",
+     "properties": null,
+     "geometry": null
     }
    ]
   }
@@ -2216,6 +2222,12 @@
   "removed": {
    "type": "FeatureCollection",
    "features": [
+    {
+     "type": "Feature",
+     "id": 5492236477,
+     "properties": null,
+     "geometry": null
+    },
     {
      "type": "Feature",
      "id": 5492236477,
