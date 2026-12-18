@@ -193,6 +193,11 @@
           view = "13.4/40.724/-74.12";
           groups = [ "assume-normal-costs" ];
         };
+        hblr-staten-island = {
+          output = "hblr_staten_island.geojson";
+          view = "14.2/40.646/-74.135";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

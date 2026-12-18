@@ -133,3 +133,7 @@ srcDir = "crayons/olive-trunk-nj"
 [[lean_lib]]
 name = "HblrNewark"
 srcDir = "crayons/hblr-newark"
+
+[[lean_lib]]
+name = "HblrStatenIsland"
+srcDir = "crayons/hblr-staten-island"

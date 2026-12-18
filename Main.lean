@@ -27,6 +27,7 @@ import HillsideAvenue
 import PelhamExtension
 import CrossBronxExpress
 import SoutheastQueens
+import HblrStatenIsland
 import HblrNewark
 import OliveTrunkNj
 import Bergenline
@@ -71,7 +72,8 @@ def crayons : List (String × Crayon.Crayon) := [
   ("gwb-route-4", GwbRoute4.crayon),
   ("bergenline", Bergenline.crayon),
   ("olive-trunk-nj", OliveTrunkNj.crayon),
-  ("hblr-newark", HblrNewark.crayon)]
+  ("hblr-newark", HblrNewark.crayon),
+  ("hblr-staten-island", HblrStatenIsland.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test|fetch-platforms\n       crayon plan <spec.json>\n       crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]\n       crayon abb fetch|lines|guide|stations ...\n  names: {", ".intercalate (crayons.map (·.1))}"

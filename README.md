@@ -180,3 +180,5 @@ In `assume-normal-costs` only:
   to Paterson.
 - `hblr-newark` – the Hudson-Bergen Light Rail's West Side Avenue branch on west in one
   straight, elevated across the Hackensack and Passaic, to Newark Penn Station.
+- `hblr-staten-island` – the Hudson-Bergen Light Rail's Bayonne branch on from 8th Street
+  over the Bayonne Bridge to Port Richmond.
