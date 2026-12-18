@@ -303,6 +303,11 @@
           view = "14.4/40.757/-73.954";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-brooklyn-bridge = {
+          output = "streetcar_brooklyn_bridge.geojson";
+          view = "15/40.7062/-73.9968";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

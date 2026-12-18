@@ -197,6 +197,9 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
     the Central Park transverse to East End Avenue.
   - `streetcar-queensboro-bridge` – from Lexington Avenue along East 60th Street and over the
     Queensboro Bridge's north outer roadway to Queens Plaza, where the Queens lines carry on.
+  - `streetcar-brooklyn-bridge` – the elevated trunk over the Brooklyn Bridge, from a terminal
+    on the Manhattan ramp by Park Row to the foot of the Brooklyn ramps, where the Brooklyn
+    branches part.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
