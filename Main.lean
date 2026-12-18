@@ -46,6 +46,18 @@ import SevenWhitestone
 import AJamaica
 import CambriaHeights
 import SixPath
+import StreetcarKingsbridgeRoad
+import Streetcar149thStreet
+import Streetcar170thStreet
+import Streetcar161stStreet
+import StreetcarWhitestone
+import StreetcarSouthernBoulevard
+import StreetcarThirdAvenueBronx
+import StreetcarGrandConcourse
+import StreetcarWebsterAvenue
+import StreetcarGunHillRoad
+import StreetcarFordhamPelham
+import StreetcarTremontAvenue
 import HblrStatenIsland
 import HblrNewark
 import OliveTrunkNj
@@ -111,7 +123,19 @@ def crayons : List (String × Crayon.Crayon) := [
   ("olive-trunk-nj", OliveTrunkNj.crayon),
   ("hblr-newark", HblrNewark.crayon),
   ("hblr-staten-island", HblrStatenIsland.crayon),
-  ("six-path", SixPath.crayon)]
+  ("six-path", SixPath.crayon),
+  ("streetcar-kingsbridge-road", StreetcarKingsbridgeRoad.crayon),
+  ("streetcar-149th-street", Streetcar149thStreet.crayon),
+  ("streetcar-170th-street", Streetcar170thStreet.crayon),
+  ("streetcar-161st-street", Streetcar161stStreet.crayon),
+  ("streetcar-whitestone", StreetcarWhitestone.crayon),
+  ("streetcar-southern-boulevard", StreetcarSouthernBoulevard.crayon),
+  ("streetcar-third-avenue-bronx", StreetcarThirdAvenueBronx.crayon),
+  ("streetcar-grand-concourse", StreetcarGrandConcourse.crayon),
+  ("streetcar-webster-avenue", StreetcarWebsterAvenue.crayon),
+  ("streetcar-gun-hill-road", StreetcarGunHillRoad.crayon),
+  ("streetcar-fordham-pelham", StreetcarFordhamPelham.crayon),
+  ("streetcar-tremont-avenue", StreetcarTremontAvenue.crayon)]
 
 def usage : String :=
   s!"usage: crayon <name> fit|export|test|fetch-platforms\n       crayon plan <spec.json>\n       crayon fetch-osm <out.json> <south> <west> <north> <east> | <out.json> --around <guide.json> [metres]\n       crayon abb fetch|lines|guide|stations ...\n  names: {", ".intercalate (crayons.map (·.1))}"

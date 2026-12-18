@@ -293,6 +293,66 @@
           view = "16/40.7125/-74.0085";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-kingsbridge-road = {
+          output = "streetcar_kingsbridge_road.geojson";
+          view = "14/40.868/-73.9";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-149th-street = {
+          output = "streetcar_149th_street.geojson";
+          view = "14/40.818/-73.92";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-170th-street = {
+          output = "streetcar_170th_street.geojson";
+          view = "14/40.84/-73.905";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-161st-street = {
+          output = "streetcar_161st_street.geojson";
+          view = "14/40.826/-73.91";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-whitestone = {
+          output = "streetcar_whitestone.geojson";
+          view = "13.2/40.83/-73.845";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-southern-boulevard = {
+          output = "streetcar_southern_boulevard.geojson";
+          view = "13/40.83/-73.885";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-third-avenue-bronx = {
+          output = "streetcar_third_avenue_bronx.geojson";
+          view = "13/40.835/-73.905";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-grand-concourse = {
+          output = "streetcar_grand_concourse.geojson";
+          view = "13/40.85/-73.905";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-webster-avenue = {
+          output = "streetcar_webster_avenue.geojson";
+          view = "13/40.85/-73.895";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-gun-hill-road = {
+          output = "streetcar_gun_hill_road.geojson";
+          view = "13/40.875/-73.86";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-fordham-pelham = {
+          output = "streetcar_fordham_pelham.geojson";
+          view = "12.8/40.86/-73.87";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-tremont-avenue = {
+          output = "streetcar_tremont_avenue.geojson";
+          view = "12.6/40.845/-73.86";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
