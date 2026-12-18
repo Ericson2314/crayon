@@ -323,6 +323,11 @@
           view = "13.6/40.7477/-73.8241";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-kissena-boulevard = {
+          output = "streetcar_kissena_boulevard.geojson";
+          view = "14.1/40.7310/-73.8150";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
