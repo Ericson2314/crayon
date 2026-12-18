@@ -1,0 +1,1374 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T05:56:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 51864932,
+  "bounds": {
+    "minlat": 40.6482317,
+    "minlon": -73.9009607,
+    "maxlat": 40.6542916,
+    "maxlon": -73.8980224
+  },
+  "nodes": [
+    2054217615,
+    2054217614,
+    5242816354,
+    5242816355,
+    5242816356,
+    5242816357,
+    2054217613,
+    10074107235,
+    2054217612,
+    10074107233,
+    10074107232,
+    2054217611,
+    10074107230,
+    2054217609,
+    10074107229,
+    10074107226,
+    10074107225,
+    10074107222,
+    8401289778,
+    661821906,
+    5242816406,
+    661821902,
+    7596226371,
+    661821797
+  ],
+  "geometry": [
+    { "lat": 40.6542916, "lon": -73.8981106 },
+    { "lat": 40.6540942, "lon": -73.8980672 },
+    { "lat": 40.6539706, "lon": -73.8980451 },
+    { "lat": 40.6538626, "lon": -73.8980317 },
+    { "lat": 40.6537565, "lon": -73.8980229 },
+    { "lat": 40.6536519, "lon": -73.8980224 },
+    { "lat": 40.6535583, "lon": -73.8980238 },
+    { "lat": 40.6534595, "lon": -73.8980300 },
+    { "lat": 40.6533511, "lon": -73.8980444 },
+    { "lat": 40.6532496, "lon": -73.8980623 },
+    { "lat": 40.6531398, "lon": -73.8980877 },
+    { "lat": 40.6530079, "lon": -73.8981240 },
+    { "lat": 40.6528893, "lon": -73.8981640 },
+    { "lat": 40.6527611, "lon": -73.8982192 },
+    { "lat": 40.6526192, "lon": -73.8982902 },
+    { "lat": 40.6525068, "lon": -73.8983528 },
+    { "lat": 40.6523797, "lon": -73.8984279 },
+    { "lat": 40.6516940, "lon": -73.8988503 },
+    { "lat": 40.6513911, "lon": -73.8990409 },
+    { "lat": 40.6512443, "lon": -73.8991321 },
+    { "lat": 40.6505656, "lon": -73.8995434 },
+    { "lat": 40.6501107, "lon": -73.8998230 },
+    { "lat": 40.6498539, "lon": -73.8999737 },
+    { "lat": 40.6482317, "lon": -73.9009607 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "name": "BMT Canarsie Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Q1",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864935,
+  "bounds": {
+    "minlat": 40.6464936,
+    "minlon": -73.9009352,
+    "maxlat": 40.6485600,
+    "maxlon": -73.9002958
+  },
+  "nodes": [
+    661821883,
+    5242844026,
+    661821872,
+    5242844027,
+    5242844028,
+    661821851,
+    661821847,
+    5242844029,
+    661821831,
+    5242844021,
+    661821804,
+    661821805,
+    661821772
+  ],
+  "geometry": [
+    { "lat": 40.6485600, "lon": -73.9004435 },
+    { "lat": 40.6484242, "lon": -73.9004384 },
+    { "lat": 40.6482389, "lon": -73.9004096 },
+    { "lat": 40.6480878, "lon": -73.9003812 },
+    { "lat": 40.6480173, "lon": -73.9003653 },
+    { "lat": 40.6479011, "lon": -73.9003238 },
+    { "lat": 40.6478055, "lon": -73.9002983 },
+    { "lat": 40.6477227, "lon": -73.9002958 },
+    { "lat": 40.6476440, "lon": -73.9003014 },
+    { "lat": 40.6474913, "lon": -73.9003407 },
+    { "lat": 40.6473316, "lon": -73.9004190 },
+    { "lat": 40.6472037, "lon": -73.9004952 },
+    { "lat": 40.6464936, "lon": -73.9009352 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864936,
+  "bounds": {
+    "minlat": 40.6464215,
+    "minlon": -73.9010306,
+    "maxlat": 40.6483103,
+    "maxlon": -73.9003558
+  },
+  "nodes": [
+    661821873,
+    5242844025,
+    661821853,
+    661821854,
+    661821849,
+    5242844024,
+    661821834,
+    5242844023,
+    661821807,
+    661821808,
+    661821774
+  ],
+  "geometry": [
+    { "lat": 40.6483103, "lon": -73.9004694 },
+    { "lat": 40.6481400, "lon": -73.9004526 },
+    { "lat": 40.6480221, "lon": -73.9004257 },
+    { "lat": 40.6478574, "lon": -73.9003736 },
+    { "lat": 40.6477465, "lon": -73.9003558 },
+    { "lat": 40.6476295, "lon": -73.9003591 },
+    { "lat": 40.6475206, "lon": -73.9003806 },
+    { "lat": 40.6474230, "lon": -73.9004172 },
+    { "lat": 40.6473397, "lon": -73.9004611 },
+    { "lat": 40.6471759, "lon": -73.9005615 },
+    { "lat": 40.6464215, "lon": -73.9010306 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864937,
+  "bounds": {
+    "minlat": 40.6475583,
+    "minlon": -73.9003623,
+    "maxlat": 40.6484792,
+    "maxlon": -73.8991726
+  },
+  "nodes": [
+    661821878,
+    661821889,
+    5242844036,
+    5242844037,
+    9571808678,
+    661821899
+  ],
+  "geometry": [
+    { "lat": 40.6484792, "lon": -73.9003623 },
+    { "lat": 40.6483083, "lon": -73.9002459 },
+    { "lat": 40.6482463, "lon": -73.9001835 },
+    { "lat": 40.6481745, "lon": -73.9000843 },
+    { "lat": 40.6480169, "lon": -73.8998511 },
+    { "lat": 40.6475583, "lon": -73.8991726 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864938,
+  "bounds": {
+    "minlat": 40.6463590,
+    "minlon": -73.9011272,
+    "maxlat": 40.6490101,
+    "maxlon": -73.9003504
+  },
+  "nodes": [
+    661821890,
+    5242841095,
+    5242841096,
+    661821884,
+    661821883,
+    661821873,
+    661821852,
+    5242841101,
+    5242841102,
+    5242841103,
+    661821848,
+    661821836,
+    5242841104,
+    5242841105,
+    661821832,
+    5242841106,
+    661821833,
+    661821773
+  ],
+  "geometry": [
+    { "lat": 40.6490101, "lon": -73.9003504 },
+    { "lat": 40.6489038, "lon": -73.9004000 },
+    { "lat": 40.6488519, "lon": -73.9004142 },
+    { "lat": 40.6488005, "lon": -73.9004218 },
+    { "lat": 40.6485600, "lon": -73.9004435 },
+    { "lat": 40.6483103, "lon": -73.9004694 },
+    { "lat": 40.6481544, "lon": -73.9004802 },
+    { "lat": 40.6480691, "lon": -73.9004873 },
+    { "lat": 40.6480035, "lon": -73.9004879 },
+    { "lat": 40.6479317, "lon": -73.9004777 },
+    { "lat": 40.6477953, "lon": -73.9004513 },
+    { "lat": 40.6477287, "lon": -73.9004424 },
+    { "lat": 40.6476495, "lon": -73.9004383 },
+    { "lat": 40.6475719, "lon": -73.9004443 },
+    { "lat": 40.6474980, "lon": -73.9004584 },
+    { "lat": 40.6474207, "lon": -73.9004821 },
+    { "lat": 40.6473373, "lon": -73.9005186 },
+    { "lat": 40.6463590, "lon": -73.9011272 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864939,
+  "bounds": {
+    "minlat": 40.6466574,
+    "minlon": -73.9007402,
+    "maxlat": 40.6482389,
+    "maxlon": -73.9002010
+  },
+  "nodes": [
+    661821872,
+    7596226368,
+    5242844022,
+    5242844030,
+    661821846,
+    5242844031,
+    661821829,
+    5242844032,
+    661821830,
+    5242844033,
+    661821803,
+    661821798,
+    661821777
+  ],
+  "geometry": [
+    { "lat": 40.6482389, "lon": -73.9004096 },
+    { "lat": 40.6480856, "lon": -73.9003577 },
+    { "lat": 40.6478500, "lon": -73.9002492 },
+    { "lat": 40.6477684, "lon": -73.9002213 },
+    { "lat": 40.6476840, "lon": -73.9002079 },
+    { "lat": 40.6475893, "lon": -73.9002010 },
+    { "lat": 40.6475155, "lon": -73.9002029 },
+    { "lat": 40.6474435, "lon": -73.9002157 },
+    { "lat": 40.6473655, "lon": -73.9002385 },
+    { "lat": 40.6472984, "lon": -73.9002705 },
+    { "lat": 40.6472150, "lon": -73.9003206 },
+    { "lat": 40.6469882, "lon": -73.9004881 },
+    { "lat": 40.6466574, "lon": -73.9007402 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864940,
+  "bounds": {
+    "minlat": 40.6462316,
+    "minlon": -73.9013154,
+    "maxlat": 40.6479318,
+    "maxlon": -73.9005488
+  },
+  "nodes": [
+    661821770,
+    661821812,
+    5242841115,
+    661821818,
+    5242841114,
+    5242841112,
+    661821822,
+    5242841109,
+    661821850
+  ],
+  "geometry": [
+    { "lat": 40.6462316, "lon": -73.9013154 },
+    { "lat": 40.6472296, "lon": -73.9006896 },
+    { "lat": 40.6473227, "lon": -73.9006317 },
+    { "lat": 40.6474229, "lon": -73.9005886 },
+    { "lat": 40.6474910, "lon": -73.9005728 },
+    { "lat": 40.6475790, "lon": -73.9005598 },
+    { "lat": 40.6477340, "lon": -73.9005506 },
+    { "lat": 40.6477663, "lon": -73.9005488 },
+    { "lat": 40.6479318, "lon": -73.9005628 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864941,
+  "bounds": {
+    "minlat": 40.6460273,
+    "minlon": -73.9015554,
+    "maxlat": 40.6475719,
+    "maxlon": -73.9005936
+  },
+  "nodes": [
+    661821769,
+    661821809,
+    5242841118,
+    661821819
+  ],
+  "geometry": [
+    { "lat": 40.6460273, "lon": -73.9015554 },
+    { "lat": 40.6472395, "lon": -73.9007833 },
+    { "lat": 40.6474332, "lon": -73.9006610 },
+    { "lat": 40.6475719, "lon": -73.9005936 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864942,
+  "bounds": {
+    "minlat": 40.6460380,
+    "minlon": -73.9014930,
+    "maxlat": 40.6477340,
+    "maxlon": -73.9005506
+  },
+  "nodes": [
+    661821771,
+    661821813,
+    5242841117,
+    5242841116,
+    661821819,
+    5242841113,
+    661821822
+  ],
+  "geometry": [
+    { "lat": 40.6460380, "lon": -73.9014930 },
+    { "lat": 40.6472891, "lon": -73.9007014 },
+    { "lat": 40.6473630, "lon": -73.9006637 },
+    { "lat": 40.6474288, "lon": -73.9006368 },
+    { "lat": 40.6475719, "lon": -73.9005936 },
+    { "lat": 40.6476265, "lon": -73.9005758 },
+    { "lat": 40.6477340, "lon": -73.9005506 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864943,
+  "bounds": {
+    "minlat": 40.6460101,
+    "minlon": -73.9016141,
+    "maxlat": 40.6481137,
+    "maxlon": -73.9005871
+  },
+  "nodes": [
+    661821766,
+    661821811,
+    661821820,
+    5242841119,
+    661821823,
+    5242841111,
+    5242841110,
+    661821838,
+    5242841108,
+    661821842
+  ],
+  "geometry": [
+    { "lat": 40.6460101, "lon": -73.9016141 },
+    { "lat": 40.6472828, "lon": -73.9008030 },
+    { "lat": 40.6474469, "lon": -73.9007028 },
+    { "lat": 40.6475283, "lon": -73.9006579 },
+    { "lat": 40.6476051, "lon": -73.9006265 },
+    { "lat": 40.6476646, "lon": -73.9006094 },
+    { "lat": 40.6477486, "lon": -73.9005943 },
+    { "lat": 40.6478342, "lon": -73.9005871 },
+    { "lat": 40.6479406, "lon": -73.9005893 },
+    { "lat": 40.6481137, "lon": -73.9006030 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864944,
+  "bounds": {
+    "minlat": 40.6460261,
+    "minlon": -73.9018101,
+    "maxlat": 40.6477582,
+    "maxlon": -73.9007691
+  },
+  "nodes": [
+    661821761,
+    661821780,
+    661821826,
+    661821840
+  ],
+  "geometry": [
+    { "lat": 40.6460261, "lon": -73.9018101 },
+    { "lat": 40.6472461, "lon": -73.9010648 },
+    { "lat": 40.6475532, "lon": -73.9008794 },
+    { "lat": 40.6477582, "lon": -73.9007691 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864946,
+  "bounds": {
+    "minlat": 40.6460377,
+    "minlon": -73.9018542,
+    "maxlat": 40.6479346,
+    "maxlon": -73.9007095
+  },
+  "nodes": [
+    661821760,
+    661821779,
+    661821787,
+    661821841,
+    661821844
+  ],
+  "geometry": [
+    { "lat": 40.6460377, "lon": -73.9018542 },
+    { "lat": 40.6472675, "lon": -73.9011060 },
+    { "lat": 40.6475842, "lon": -73.9009107 },
+    { "lat": 40.6477277, "lon": -73.9008204 },
+    { "lat": 40.6479346, "lon": -73.9007095 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864947,
+  "bounds": {
+    "minlat": 40.6474422,
+    "minlon": -73.9008180,
+    "maxlat": 40.6485380,
+    "maxlon": -73.9006093
+  },
+  "nodes": [
+    7455315975,
+    661821824,
+    661821827,
+    5242844040,
+    661821839,
+    5242844039,
+    661821843,
+    661821880,
+    5242844038,
+    661821879,
+    7596226367,
+    661821885
+  ],
+  "geometry": [
+    { "lat": 40.6474422, "lon": -73.9008180 },
+    { "lat": 40.6475539, "lon": -73.9007453 },
+    { "lat": 40.6476205, "lon": -73.9007049 },
+    { "lat": 40.6476878, "lon": -73.9006747 },
+    { "lat": 40.6477561, "lon": -73.9006558 },
+    { "lat": 40.6478285, "lon": -73.9006494 },
+    { "lat": 40.6479252, "lon": -73.9006532 },
+    { "lat": 40.6481430, "lon": -73.9006527 },
+    { "lat": 40.6482037, "lon": -73.9006476 },
+    { "lat": 40.6483411, "lon": -73.9006430 },
+    { "lat": 40.6484070, "lon": -73.9006328 },
+    { "lat": 40.6485380, "lon": -73.9006093 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864948,
+  "bounds": {
+    "minlat": 40.6460636,
+    "minlon": -73.9019352,
+    "maxlat": 40.6479841,
+    "maxlon": -73.9007863
+  },
+  "nodes": [
+    661821763,
+    661821782,
+    661821790,
+    5242844045,
+    661821791
+  ],
+  "geometry": [
+    { "lat": 40.6460636, "lon": -73.9019352 },
+    { "lat": 40.6473263, "lon": -73.9011713 },
+    { "lat": 40.6476000, "lon": -73.9010086 },
+    { "lat": 40.6478504, "lon": -73.9008534 },
+    { "lat": 40.6479841, "lon": -73.9007863 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864949,
+  "bounds": {
+    "minlat": 40.6460529,
+    "minlon": -73.9018972,
+    "maxlat": 40.6509717,
+    "maxlon": -73.8991548
+  },
+  "nodes": [
+    661821759,
+    661821778,
+    661821788,
+    5242844043,
+    5242844044,
+    661821791,
+    661821793,
+    661821845,
+    661821885,
+    5242841100,
+    5242841099,
+    5242841098,
+    5242816439,
+    5242816438,
+    661821890,
+    661821897,
+    661821898,
+    661821905,
+    661821907,
+    5242816408
+  ],
+  "geometry": [
+    { "lat": 40.6460529, "lon": -73.9018972 },
+    { "lat": 40.6472890, "lon": -73.9011412 },
+    { "lat": 40.6476390, "lon": -73.9009264 },
+    { "lat": 40.6477556, "lon": -73.9008647 },
+    { "lat": 40.6478704, "lon": -73.9008208 },
+    { "lat": 40.6479841, "lon": -73.9007863 },
+    { "lat": 40.6481677, "lon": -73.9007254 },
+    { "lat": 40.6483398, "lon": -73.9006701 },
+    { "lat": 40.6485380, "lon": -73.9006093 },
+    { "lat": 40.6485626, "lon": -73.9006005 },
+    { "lat": 40.6486395, "lon": -73.9005689 },
+    { "lat": 40.6486881, "lon": -73.9005452 },
+    { "lat": 40.6487493, "lon": -73.9005081 },
+    { "lat": 40.6488396, "lon": -73.9004555 },
+    { "lat": 40.6490101, "lon": -73.9003504 },
+    { "lat": 40.6490324, "lon": -73.9003374 },
+    { "lat": 40.6493885, "lon": -73.9001255 },
+    { "lat": 40.6498170, "lon": -73.8998621 },
+    { "lat": 40.6505925, "lon": -73.8993848 },
+    { "lat": 40.6509717, "lon": -73.8991548 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864950,
+  "bounds": {
+    "minlat": 40.6460813,
+    "minlon": -73.9019734,
+    "maxlat": 40.6481677,
+    "maxlon": -73.9007254
+  },
+  "nodes": [
+    661821764,
+    661821783,
+    661821792,
+    5242844046,
+    661821793
+  ],
+  "geometry": [
+    { "lat": 40.6460813, "lon": -73.9019734 },
+    { "lat": 40.6473479, "lon": -73.9012111 },
+    { "lat": 40.6476179, "lon": -73.9010452 },
+    { "lat": 40.6480093, "lon": -73.9008049 },
+    { "lat": 40.6481677, "lon": -73.9007254 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864951,
+  "bounds": {
+    "minlat": 40.6463336,
+    "minlon": -73.9011988,
+    "maxlat": 40.6483411,
+    "maxlon": -73.9004972
+  },
+  "nodes": [
+    661821775,
+    5242841120,
+    661821810,
+    661821817,
+    661821835,
+    661821837,
+    5242841107,
+    661821850,
+    661821842,
+    661821879
+  ],
+  "geometry": [
+    { "lat": 40.6463336, "lon": -73.9011988 },
+    { "lat": 40.6471753, "lon": -73.9006690 },
+    { "lat": 40.6472984, "lon": -73.9005979 },
+    { "lat": 40.6473919, "lon": -73.9005500 },
+    { "lat": 40.6475082, "lon": -73.9005110 },
+    { "lat": 40.6476108, "lon": -73.9004972 },
+    { "lat": 40.6477268, "lon": -73.9005097 },
+    { "lat": 40.6479318, "lon": -73.9005628 },
+    { "lat": 40.6481137, "lon": -73.9006030 },
+    { "lat": 40.6483411, "lon": -73.9006430 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864952,
+  "bounds": {
+    "minlat": 40.6466827,
+    "minlon": -73.9006659,
+    "maxlat": 40.6488005,
+    "maxlon": -73.9001353
+  },
+  "nodes": [
+    661821884,
+    661821882,
+    661821875,
+    661821876,
+    5242844035,
+    661821855,
+    661821867,
+    661821859,
+    661821860,
+    661821861,
+    661821815,
+    661821801
+  ],
+  "geometry": [
+    { "lat": 40.6488005, "lon": -73.9004218 },
+    { "lat": 40.6486335, "lon": -73.9004131 },
+    { "lat": 40.6484022, "lon": -73.9003734 },
+    { "lat": 40.6482289, "lon": -73.9003455 },
+    { "lat": 40.6480826, "lon": -73.9002965 },
+    { "lat": 40.6479383, "lon": -73.9002273 },
+    { "lat": 40.6477627, "lon": -73.9001628 },
+    { "lat": 40.6476475, "lon": -73.9001365 },
+    { "lat": 40.6475227, "lon": -73.9001353 },
+    { "lat": 40.6473919, "lon": -73.9001711 },
+    { "lat": 40.6472994, "lon": -73.9002183 },
+    { "lat": 40.6466827, "lon": -73.9006659 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864953,
+  "bounds": {
+    "minlat": 40.6467068,
+    "minlon": -73.9005793,
+    "maxlat": 40.6484022,
+    "maxlon": -73.9000657
+  },
+  "nodes": [
+    661821875,
+    5242844034,
+    661821877,
+    661821868,
+    661821869,
+    661821862,
+    661821863,
+    661821864,
+    661821816,
+    661821802
+  ],
+  "geometry": [
+    { "lat": 40.6484022, "lon": -73.9003734 },
+    { "lat": 40.6482290, "lon": -73.9003150 },
+    { "lat": 40.6480899, "lon": -73.9002439 },
+    { "lat": 40.6479047, "lon": -73.9001716 },
+    { "lat": 40.6477710, "lon": -73.9000944 },
+    { "lat": 40.6476598, "lon": -73.9000698 },
+    { "lat": 40.6475238, "lon": -73.9000657 },
+    { "lat": 40.6473925, "lon": -73.9001039 },
+    { "lat": 40.6472551, "lon": -73.9001810 },
+    { "lat": 40.6467068, "lon": -73.9005793 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864954,
+  "bounds": {
+    "minlat": 40.6467250,
+    "minlon": -73.9005038,
+    "maxlat": 40.6486335,
+    "maxlon": -73.8999666
+  },
+  "nodes": [
+    661821800,
+    661821814,
+    661821858,
+    661821857,
+    661821856,
+    661821866,
+    661821865,
+    661821874,
+    661821878,
+    661821882
+  ],
+  "geometry": [
+    { "lat": 40.6467250, "lon": -73.9005038 },
+    { "lat": 40.6472463, "lon": -73.9001214 },
+    { "lat": 40.6473775, "lon": -73.9000217 },
+    { "lat": 40.6475112, "lon": -73.8999745 },
+    { "lat": 40.6476457, "lon": -73.8999666 },
+    { "lat": 40.6477502, "lon": -73.8999805 },
+    { "lat": 40.6478546, "lon": -73.9000267 },
+    { "lat": 40.6482612, "lon": -73.9002627 },
+    { "lat": 40.6484792, "lon": -73.9003623 },
+    { "lat": 40.6486335, "lon": -73.9004131 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864955,
+  "bounds": {
+    "minlat": 40.6459961,
+    "minlon": -73.9017758,
+    "maxlat": 40.6481430,
+    "maxlon": -73.9006527
+  },
+  "nodes": [
+    661821762,
+    661821781,
+    5242844041,
+    661821825,
+    661821828,
+    661821840,
+    661821844,
+    7596226366,
+    661821880
+  ],
+  "geometry": [
+    { "lat": 40.6459961, "lon": -73.9017758 },
+    { "lat": 40.6472347, "lon": -73.9010191 },
+    { "lat": 40.6474608, "lon": -73.9008763 },
+    { "lat": 40.6475459, "lon": -73.9008355 },
+    { "lat": 40.6476304, "lon": -73.9008094 },
+    { "lat": 40.6477582, "lon": -73.9007691 },
+    { "lat": 40.6479346, "lon": -73.9007095 },
+    { "lat": 40.6480374, "lon": -73.9006783 },
+    { "lat": 40.6481430, "lon": -73.9006527 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864956,
+  "bounds": {
+    "minlat": 40.6475876,
+    "minlon": -73.9013498,
+    "maxlat": 40.6482432,
+    "maxlon": -73.9009028
+  },
+  "nodes": [
+    661821795,
+    5242844047,
+    7596226369,
+    5242844048,
+    661821796
+  ],
+  "geometry": [
+    { "lat": 40.6475876, "lon": -73.9013498 },
+    { "lat": 40.6478598, "lon": -73.9011468 },
+    { "lat": 40.6479516, "lon": -73.9010777 },
+    { "lat": 40.6480572, "lon": -73.9010094 },
+    { "lat": 40.6482432, "lon": -73.9009028 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 51864957,
+  "bounds": {
+    "minlat": 40.6476104,
+    "minlon": -73.9012017,
+    "maxlat": 40.6482317,
+    "maxlon": -73.9009607
+  },
+  "nodes": [
+    661821797,
+    5242844049,
+    7596226369,
+    5242844050,
+    591993644
+  ],
+  "geometry": [
+    { "lat": 40.6482317, "lon": -73.9009607 },
+    { "lat": 40.6480845, "lon": -73.9010241 },
+    { "lat": 40.6479516, "lon": -73.9010777 },
+    { "lat": 40.6478639, "lon": -73.9010998 },
+    { "lat": 40.6476104, "lon": -73.9012017 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 87178464,
+  "bounds": {
+    "minlat": 40.6482432,
+    "minlon": -73.9009028,
+    "maxlat": 40.6542944,
+    "maxlon": -73.8979720
+  },
+  "nodes": [
+    661821796,
+    661821894,
+    661821895,
+    7596226370,
+    5242816407,
+    8401289779,
+    661821909,
+    10074107224,
+    10074107223,
+    2054217607,
+    10074107228,
+    10074107227,
+    5242816405,
+    591993682,
+    10074107231,
+    5242816404,
+    2054217610,
+    5242816403,
+    661821911,
+    10074107234,
+    591993671,
+    5242816358,
+    5242816359,
+    5242816360,
+    5242816361,
+    10074107236,
+    5242816363
+  ],
+  "geometry": [
+    { "lat": 40.6482432, "lon": -73.9009028 },
+    { "lat": 40.6490635, "lon": -73.9004011 },
+    { "lat": 40.6494103, "lon": -73.9001852 },
+    { "lat": 40.6495307, "lon": -73.9001110 },
+    { "lat": 40.6498217, "lon": -73.8999209 },
+    { "lat": 40.6500453, "lon": -73.8997774 },
+    { "lat": 40.6513671, "lon": -73.8989734 },
+    { "lat": 40.6515386, "lon": -73.8988711 },
+    { "lat": 40.6517144, "lon": -73.8987682 },
+    { "lat": 40.6522216, "lon": -73.8984702 },
+    { "lat": 40.6523429, "lon": -73.8983982 },
+    { "lat": 40.6524665, "lon": -73.8983242 },
+    { "lat": 40.6525759, "lon": -73.8982660 },
+    { "lat": 40.6527370, "lon": -73.8981833 },
+    { "lat": 40.6528463, "lon": -73.8981368 },
+    { "lat": 40.6529300, "lon": -73.8981049 },
+    { "lat": 40.6530315, "lon": -73.8980718 },
+    { "lat": 40.6531624, "lon": -73.8980326 },
+    { "lat": 40.6532979, "lon": -73.8980038 },
+    { "lat": 40.6534185, "lon": -73.8979869 },
+    { "lat": 40.6535453, "lon": -73.8979755 },
+    { "lat": 40.6536688, "lon": -73.8979720 },
+    { "lat": 40.6537833, "lon": -73.8979775 },
+    { "lat": 40.6538983, "lon": -73.8979841 },
+    { "lat": 40.6540113, "lon": -73.8980020 },
+    { "lat": 40.6540996, "lon": -73.8980212 },
+    { "lat": 40.6542944, "lon": -73.8980671 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "name": "BMT Canarsie Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Q2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 797157485,
+  "bounds": {
+    "minlat": 40.6472786,
+    "minlon": -73.9009167,
+    "maxlat": 40.6474422,
+    "maxlon": -73.9008180
+  },
+  "nodes": [
+    7455315976,
+    7455315975
+  ],
+  "geometry": [
+    { "lat": 40.6472786, "lon": -73.9009167 },
+    { "lat": 40.6474422, "lon": -73.9008180 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "building_passage",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 797157486,
+  "bounds": {
+    "minlat": 40.6460025,
+    "minlon": -73.9017144,
+    "maxlat": 40.6472786,
+    "maxlon": -73.9009167
+  },
+  "nodes": [
+    661821767,
+    661821785,
+    7455315976
+  ],
+  "geometry": [
+    { "lat": 40.6460025, "lon": -73.9017144 },
+    { "lat": 40.6472413, "lon": -73.9009390 },
+    { "lat": 40.6472786, "lon": -73.9009167 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813230932,
+  "bounds": {
+    "minlat": 40.6475876,
+    "minlon": -73.9013498,
+    "maxlat": 40.6482317,
+    "maxlon": -73.9009607
+  },
+  "nodes": [
+    661821797,
+    661821795
+  ],
+  "geometry": [
+    { "lat": 40.6482317, "lon": -73.9009607 },
+    { "lat": 40.6475876, "lon": -73.9013498 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "name": "BMT Canarsie Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Q1",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813230933,
+  "bounds": {
+    "minlat": 40.6476104,
+    "minlon": -73.9012017,
+    "maxlat": 40.6482432,
+    "maxlon": -73.9009028
+  },
+  "nodes": [
+    591993644,
+    661821796
+  ],
+  "geometry": [
+    { "lat": 40.6476104, "lon": -73.9012017 },
+    { "lat": 40.6482432, "lon": -73.9009028 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "name": "BMT Canarsie Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Q2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813230934,
+  "bounds": {
+    "minlat": 40.6457789,
+    "minlon": -73.9024675,
+    "maxlat": 40.6475876,
+    "maxlon": -73.9013498
+  },
+  "nodes": [
+    661821757,
+    661821768,
+    661821786,
+    8401289781,
+    661821795
+  ],
+  "geometry": [
+    { "lat": 40.6457789, "lon": -73.9024675 },
+    { "lat": 40.6465249, "lon": -73.9020232 },
+    { "lat": 40.6470235, "lon": -73.9017223 },
+    { "lat": 40.6474163, "lon": -73.9014607 },
+    { "lat": 40.6475876, "lon": -73.9013498 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "maxspeed": "10 mph",
+    "name": "BMT Canarsie Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "Q1",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813230935,
+  "bounds": {
+    "minlat": 40.6459614,
+    "minlon": -73.9022053,
+    "maxlat": 40.6476104,
+    "maxlon": -73.9012017
+  },
+  "nodes": [
+    591993651,
+    5242844051,
+    8401289780,
+    591993644
+  ],
+  "geometry": [
+    { "lat": 40.6459614, "lon": -73.9022053 },
+    { "lat": 40.6467856, "lon": -73.9017043 },
+    { "lat": 40.6473858, "lon": -73.9013344 },
+    { "lat": 40.6476104, "lon": -73.9012017 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "maxspeed": "10 mph",
+    "name": "BMT Canarsie Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "Q2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 813230963,
+  "bounds": {
+    "minlat": 40.6461020,
+    "minlon": -73.9020140,
+    "maxlat": 40.6483398,
+    "maxlon": -73.9006701
+  },
+  "nodes": [
+    661821765,
+    661821784,
+    661821794,
+    5242844042,
+    661821845
+  ],
+  "geometry": [
+    { "lat": 40.6461020, "lon": -73.9020140 },
+    { "lat": 40.6473626, "lon": -73.9012523 },
+    { "lat": 40.6476414, "lon": -73.9010838 },
+    { "lat": 40.6481798, "lon": -73.9007520 },
+    { "lat": 40.6483398, "lon": -73.9006701 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "level": "0",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "voltage": "625"
+  }
+}
+
+  ]
+}

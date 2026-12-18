@@ -1,0 +1,1550 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:33:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 298198808,
+  "bounds": {
+    "minlat": 40.6967958,
+    "minlon": -73.9364698,
+    "maxlat": 40.6977038,
+    "maxlon": -73.9348694
+  },
+  "nodes": [
+    3020997014,
+    3020997008,
+    3020996814,
+    3020996804,
+    3020996778,
+    3020996780,
+    3020996796,
+    3020996829,
+    3020997012,
+    3020997022,
+    3020997018,
+    3020997014
+  ],
+  "geometry": [
+    { "lat": 40.6976448, "lon": -73.9363949 },
+    { "lat": 40.6976021, "lon": -73.9363230 },
+    { "lat": 40.6969875, "lon": -73.9352261 },
+    { "lat": 40.6969285, "lon": -73.9351222 },
+    { "lat": 40.6967958, "lon": -73.9348824 },
+    { "lat": 40.6968109, "lon": -73.9348694 },
+    { "lat": 40.6969054, "lon": -73.9350058 },
+    { "lat": 40.6970173, "lon": -73.9351971 },
+    { "lat": 40.6976318, "lon": -73.9362939 },
+    { "lat": 40.6977038, "lon": -73.9364521 },
+    { "lat": 40.6976877, "lon": -73.9364698 },
+    { "lat": 40.6976448, "lon": -73.9363949 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "Manhattan",
+    "gtfs:stop_id": "M11S",
+    "layer": "2",
+    "level": "2",
+    "lit": "yes",
+    "name": "Myrtle Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "platform:carlengths": "8",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2;3",
+    "start_date": "1888-09-16",
+    "subway": "yes",
+    "surface": "concrete",
+    "tactile_paving": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 298198818,
+  "bounds": {
+    "minlat": 40.6967732,
+    "minlon": -73.9365029,
+    "maxlat": 40.6976610,
+    "maxlon": -73.9349558
+  },
+  "nodes": [
+    3020996810,
+    3020997006,
+    3020997015,
+    3020997013,
+    3020997007,
+    3020997004,
+    3020996801,
+    3020996787,
+    3020996783,
+    3020996774,
+    3020996779,
+    3020996810
+  ],
+  "geometry": [
+    { "lat": 40.6969601, "lon": -73.9352486 },
+    { "lat": 40.6975804, "lon": -73.9363453 },
+    { "lat": 40.6976610, "lon": -73.9364817 },
+    { "lat": 40.6976432, "lon": -73.9365029 },
+    { "lat": 40.6975959, "lon": -73.9364464 },
+    { "lat": 40.6975478, "lon": -73.9363774 },
+    { "lat": 40.6969250, "lon": -73.9352824 },
+    { "lat": 40.6968759, "lon": -73.9351911 },
+    { "lat": 40.6968400, "lon": -73.9351187 },
+    { "lat": 40.6967732, "lon": -73.9349774 },
+    { "lat": 40.6967965, "lon": -73.9349558 },
+    { "lat": 40.6969601, "lon": -73.9352486 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "bridge": "yes",
+    "covered": "yes",
+    "destination": "Jamaica & Middle Village",
+    "gtfs:stop_id": "M11N",
+    "layer": "2",
+    "level": "2",
+    "lit": "yes",
+    "name": "Myrtle Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "platform:carlengths": "8",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1;3",
+    "start_date": "1888-09-16",
+    "subway": "yes",
+    "surface": "concrete",
+    "tactile_paving": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 514856522,
+  "bounds": {
+    "minlat": 40.7120093,
+    "minlon": -73.9515610,
+    "maxlat": 40.7139029,
+    "maxlon": -73.9512101
+  },
+  "nodes": [
+    5029095597,
+    5029095596,
+    5029095595,
+    5029095594,
+    5029095593,
+    5029095592,
+    5029095591,
+    5029095590,
+    5029095589,
+    5029095588,
+    5029095587,
+    5029095586,
+    5029095585,
+    5029095584,
+    5029095583,
+    5029095582,
+    5029095581,
+    5029095580,
+    5029095579,
+    5029095578,
+    5029095577,
+    5029095576,
+    5029095575,
+    5029095574,
+    5029095573,
+    5029095572,
+    5029095571,
+    5029095570,
+    5029095569,
+    5029095568,
+    5029095567,
+    5029095566,
+    5029095597
+  ],
+  "geometry": [
+    { "lat": 40.7139029, "lon": -73.9515610 },
+    { "lat": 40.7138992, "lon": -73.9515195 },
+    { "lat": 40.7138002, "lon": -73.9515024 },
+    { "lat": 40.7136487, "lon": -73.9514772 },
+    { "lat": 40.7135288, "lon": -73.9514569 },
+    { "lat": 40.7133815, "lon": -73.9514337 },
+    { "lat": 40.7130750, "lon": -73.9513825 },
+    { "lat": 40.7128996, "lon": -73.9513549 },
+    { "lat": 40.7128016, "lon": -73.9513375 },
+    { "lat": 40.7125417, "lon": -73.9512973 },
+    { "lat": 40.7123030, "lon": -73.9512556 },
+    { "lat": 40.7120133, "lon": -73.9512101 },
+    { "lat": 40.7120093, "lon": -73.9512506 },
+    { "lat": 40.7121169, "lon": -73.9512683 },
+    { "lat": 40.7121864, "lon": -73.9512788 },
+    { "lat": 40.7122713, "lon": -73.9512934 },
+    { "lat": 40.7123748, "lon": -73.9513106 },
+    { "lat": 40.7124513, "lon": -73.9513228 },
+    { "lat": 40.7125806, "lon": -73.9513438 },
+    { "lat": 40.7126751, "lon": -73.9513601 },
+    { "lat": 40.7127426, "lon": -73.9513711 },
+    { "lat": 40.7128415, "lon": -73.9513882 },
+    { "lat": 40.7129343, "lon": -73.9514031 },
+    { "lat": 40.7130224, "lon": -73.9514172 },
+    { "lat": 40.7131387, "lon": -73.9514363 },
+    { "lat": 40.7132688, "lon": -73.9514584 },
+    { "lat": 40.7133985, "lon": -73.9514793 },
+    { "lat": 40.7134532, "lon": -73.9514877 },
+    { "lat": 40.7135710, "lon": -73.9515079 },
+    { "lat": 40.7136612, "lon": -73.9515227 },
+    { "lat": 40.7137705, "lon": -73.9515403 },
+    { "lat": 40.7138559, "lon": -73.9515538 },
+    { "lat": 40.7139029, "lon": -73.9515610 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "destination": "Court Square",
+    "direction": "N",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "name": "Metropolitan Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "tunnel": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 514856523,
+  "bounds": {
+    "minlat": 40.7119982,
+    "minlon": -73.9516795,
+    "maxlat": 40.7138900,
+    "maxlon": -73.9513227
+  },
+  "nodes": [
+    5029095826,
+    5029095825,
+    5029095824,
+    5029095823,
+    5029095822,
+    5029095821,
+    5029095620,
+    5029095619,
+    5029095618,
+    5029095617,
+    5029095616,
+    5029095615,
+    5029095614,
+    5029095613,
+    5029095612,
+    5029095611,
+    5029095610,
+    5029095609,
+    5029095608,
+    5029095607,
+    5029095606,
+    5029095605,
+    5029095604,
+    5029095603,
+    5029095602,
+    5029095601,
+    5029095826
+  ],
+  "geometry": [
+    { "lat": 40.7138859, "lon": -73.9516795 },
+    { "lat": 40.7138900, "lon": -73.9516332 },
+    { "lat": 40.7136558, "lon": -73.9515990 },
+    { "lat": 40.7136004, "lon": -73.9515855 },
+    { "lat": 40.7134821, "lon": -73.9515660 },
+    { "lat": 40.7133504, "lon": -73.9515460 },
+    { "lat": 40.7131682, "lon": -73.9515146 },
+    { "lat": 40.7129324, "lon": -73.9514764 },
+    { "lat": 40.7128141, "lon": -73.9514564 },
+    { "lat": 40.7126665, "lon": -73.9514320 },
+    { "lat": 40.7125528, "lon": -73.9514136 },
+    { "lat": 40.7124228, "lon": -73.9513918 },
+    { "lat": 40.7121865, "lon": -73.9513528 },
+    { "lat": 40.7120355, "lon": -73.9513288 },
+    { "lat": 40.7120282, "lon": -73.9513286 },
+    { "lat": 40.7120035, "lon": -73.9513227 },
+    { "lat": 40.7119982, "lon": -73.9513683 },
+    { "lat": 40.7120242, "lon": -73.9513701 },
+    { "lat": 40.7120848, "lon": -73.9513845 },
+    { "lat": 40.7121296, "lon": -73.9513905 },
+    { "lat": 40.7122239, "lon": -73.9514100 },
+    { "lat": 40.7125476, "lon": -73.9514590 },
+    { "lat": 40.7127019, "lon": -73.9514849 },
+    { "lat": 40.7128565, "lon": -73.9515101 },
+    { "lat": 40.7130436, "lon": -73.9515404 },
+    { "lat": 40.7132232, "lon": -73.9515702 },
+    { "lat": 40.7138859, "lon": -73.9516795 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "destination": "Church Avenue",
+    "direction": "S",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "name": "Metropolitan Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "tunnel": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 514856528,
+  "bounds": {
+    "minlat": 40.7139650,
+    "minlon": -73.9510858,
+    "maxlat": 40.7140675,
+    "maxlon": -73.9491525
+  },
+  "nodes": [
+    5029095864,
+    5029095939,
+    5029095863,
+    5029095862,
+    5029095858,
+    5029095857,
+    5029095856,
+    5029096012,
+    5029095855,
+    5029095854,
+    5029095853,
+    5029095852,
+    5029095851,
+    5029095850,
+    5029095849,
+    5029095848,
+    5029095847,
+    5029095846,
+    5029095845,
+    5029095838,
+    5029095864
+  ],
+  "geometry": [
+    { "lat": 40.7140229, "lon": -73.9510858 },
+    { "lat": 40.7139650, "lon": -73.9510829 },
+    { "lat": 40.7139658, "lon": -73.9509455 },
+    { "lat": 40.7139820, "lon": -73.9509428 },
+    { "lat": 40.7139894, "lon": -73.9498900 },
+    { "lat": 40.7140010, "lon": -73.9495949 },
+    { "lat": 40.7139721, "lon": -73.9495905 },
+    { "lat": 40.7139772, "lon": -73.9495190 },
+    { "lat": 40.7140056, "lon": -73.9495218 },
+    { "lat": 40.7140206, "lon": -73.9492617 },
+    { "lat": 40.7140286, "lon": -73.9491525 },
+    { "lat": 40.7140675, "lon": -73.9491555 },
+    { "lat": 40.7140611, "lon": -73.9492292 },
+    { "lat": 40.7140552, "lon": -73.9493143 },
+    { "lat": 40.7140508, "lon": -73.9493770 },
+    { "lat": 40.7140479, "lon": -73.9494344 },
+    { "lat": 40.7140432, "lon": -73.9495234 },
+    { "lat": 40.7140382, "lon": -73.9496151 },
+    { "lat": 40.7140349, "lon": -73.9496918 },
+    { "lat": 40.7140203, "lon": -73.9509775 },
+    { "lat": 40.7140229, "lon": -73.9510858 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "destination": "Canarsie",
+    "direction": "S",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Lorimer Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 514856529,
+  "bounds": {
+    "minlat": 40.7140818,
+    "minlon": -73.9510895,
+    "maxlat": 40.7141682,
+    "maxlon": -73.9492134
+  },
+  "nodes": [
+    5029095897,
+    5029095896,
+    5029095886,
+    5029095884,
+    5029095883,
+    5029095882,
+    5029095881,
+    5029095880,
+    5029095879,
+    5029095878,
+    5029095877,
+    5029095876,
+    5029095875,
+    5029095874,
+    5029095873,
+    5029095872,
+    5029095901,
+    5029095897
+  ],
+  "geometry": [
+    { "lat": 40.7141171, "lon": -73.9510895 },
+    { "lat": 40.7140818, "lon": -73.9510867 },
+    { "lat": 40.7140874, "lon": -73.9500238 },
+    { "lat": 40.7140960, "lon": -73.9497585 },
+    { "lat": 40.7141004, "lon": -73.9496353 },
+    { "lat": 40.7141054, "lon": -73.9495270 },
+    { "lat": 40.7141080, "lon": -73.9494765 },
+    { "lat": 40.7141137, "lon": -73.9493730 },
+    { "lat": 40.7141250, "lon": -73.9492134 },
+    { "lat": 40.7141572, "lon": -73.9492187 },
+    { "lat": 40.7141456, "lon": -73.9494033 },
+    { "lat": 40.7141373, "lon": -73.9495568 },
+    { "lat": 40.7141682, "lon": -73.9495585 },
+    { "lat": 40.7141646, "lon": -73.9496085 },
+    { "lat": 40.7141351, "lon": -73.9496052 },
+    { "lat": 40.7141276, "lon": -73.9497905 },
+    { "lat": 40.7141137, "lon": -73.9509200 },
+    { "lat": 40.7141171, "lon": -73.9510895 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "destination": "Manhattan",
+    "direction": "N",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Lorimer Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "tunnel": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 903249947,
+  "bounds": {
+    "minlat": 40.7510080,
+    "minlon": -73.9770875,
+    "maxlat": 40.7518944,
+    "maxlon": -73.9750424
+  },
+  "nodes": [
+    8389238661,
+    10312331525,
+    10312331523,
+    10312331524,
+    10312331526,
+    8389238662,
+    8389238663,
+    10312331528,
+    10312331527,
+    10312331529,
+    10312331530,
+    8389238664,
+    10312331522,
+    8389238666,
+    8389238661
+  ],
+  "geometry": [
+    { "lat": 40.7510600, "lon": -73.9752107 },
+    { "lat": 40.7510641, "lon": -73.9752077 },
+    { "lat": 40.7510080, "lon": -73.9750751 },
+    { "lat": 40.7510518, "lon": -73.9750424 },
+    { "lat": 40.7511077, "lon": -73.9751752 },
+    { "lat": 40.7511115, "lon": -73.9751726 },
+    { "lat": 40.7518646, "lon": -73.9769549 },
+    { "lat": 40.7518614, "lon": -73.9769573 },
+    { "lat": 40.7518944, "lon": -73.9770349 },
+    { "lat": 40.7518234, "lon": -73.9770875 },
+    { "lat": 40.7517962, "lon": -73.9770043 },
+    { "lat": 40.7517912, "lon": -73.9770074 },
+    { "lat": 40.7516910, "lon": -73.9767228 },
+    { "lat": 40.7515816, "lon": -73.9764436 },
+    { "lat": 40.7510600, "lon": -73.9752107 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "layer": "-4",
+    "level": "-4",
+    "lit": "yes",
+    "location": "underground",
+    "name": "Grand Central–42nd Street (7)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "passenger_information_display": "yes",
+    "passenger_information_display:speech_output": "no",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 904335871,
+  "bounds": {
+    "minlat": 40.6793381,
+    "minlon": -73.9318080,
+    "maxlat": 40.6795088,
+    "maxlon": -73.9293854
+  },
+  "nodes": [
+    8398650623,
+    8398650624,
+    8398650637,
+    8398650625,
+    8398650626,
+    8398650627,
+    8398650628,
+    8398650623
+  ],
+  "geometry": [
+    { "lat": 40.6795088, "lon": -73.9318038 },
+    { "lat": 40.6794727, "lon": -73.9318080 },
+    { "lat": 40.6793573, "lon": -73.9296664 },
+    { "lat": 40.6793381, "lon": -73.9293912 },
+    { "lat": 40.6793802, "lon": -73.9293854 },
+    { "lat": 40.6794103, "lon": -73.9296271 },
+    { "lat": 40.6795085, "lon": -73.9314402 },
+    { "lat": 40.6795088, "lon": -73.9318038 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-3",
+    "level": "-3",
+    "location": "underground",
+    "name": "Utica Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 904335872,
+  "bounds": {
+    "minlat": 40.6792379,
+    "minlon": -73.9318179,
+    "maxlat": 40.6794059,
+    "maxlon": -73.9294010
+  },
+  "nodes": [
+    8398650629,
+    8398650630,
+    8398650631,
+    8398650632,
+    8398650633,
+    8398650634,
+    8398650629
+  ],
+  "geometry": [
+    { "lat": 40.6794059, "lon": -73.9318129 },
+    { "lat": 40.6793666, "lon": -73.9318179 },
+    { "lat": 40.6793404, "lon": -73.9314714 },
+    { "lat": 40.6792418, "lon": -73.9296460 },
+    { "lat": 40.6792379, "lon": -73.9294051 },
+    { "lat": 40.6792757, "lon": -73.9294010 },
+    { "lat": 40.6794059, "lon": -73.9318129 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-3",
+    "level": "-3",
+    "location": "underground",
+    "name": "Utica Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 906962352,
+  "bounds": {
+    "minlat": 40.7071506,
+    "minlon": -73.9399228,
+    "maxlat": 40.7084901,
+    "maxlon": -73.9396580
+  },
+  "nodes": [
+    8421840211,
+    8421869019,
+    8421869017,
+    8421840210,
+    8421840211
+  ],
+  "geometry": [
+    { "lat": 40.7071547, "lon": -73.9396580 },
+    { "lat": 40.7071506, "lon": -73.9397016 },
+    { "lat": 40.7084866, "lon": -73.9399228 },
+    { "lat": 40.7084901, "lon": -73.9398790 },
+    { "lat": 40.7071547, "lon": -73.9396580 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Montrose Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906962353,
+  "bounds": {
+    "minlat": 40.7071377,
+    "minlon": -73.9400569,
+    "maxlat": 40.7084792,
+    "maxlon": -73.9397918
+  },
+  "nodes": [
+    8421840216,
+    8421840215,
+    8421840213,
+    8421869018,
+    8421840216
+  ],
+  "geometry": [
+    { "lat": 40.7084792, "lon": -73.9400131 },
+    { "lat": 40.7084754, "lon": -73.9400569 },
+    { "lat": 40.7071377, "lon": -73.9398353 },
+    { "lat": 40.7071419, "lon": -73.9397918 },
+    { "lat": 40.7084792, "lon": -73.9400131 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Montrose Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906965066,
+  "bounds": {
+    "minlat": 40.7325476,
+    "minlon": -73.9868648,
+    "maxlat": 40.7332379,
+    "maxlon": -73.9852860
+  },
+  "nodes": [
+    8421890920,
+    8421890917,
+    8421886013,
+    8421886015,
+    8421890920
+  ],
+  "geometry": [
+    { "lat": 40.7332101, "lon": -73.9868648 },
+    { "lat": 40.7332379, "lon": -73.9868425 },
+    { "lat": 40.7325769, "lon": -73.9852860 },
+    { "lat": 40.7325476, "lon": -73.9853080 },
+    { "lat": 40.7332101, "lon": -73.9868648 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "3rd Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906965067,
+  "bounds": {
+    "minlat": 40.7324584,
+    "minlon": -73.9869367,
+    "maxlat": 40.7331486,
+    "maxlon": -73.9853520
+  },
+  "nodes": [
+    8421890921,
+    8421890919,
+    8421886014,
+    8421886016,
+    8421890921
+  ],
+  "geometry": [
+    { "lat": 40.7331486, "lon": -73.9869147 },
+    { "lat": 40.7331200, "lon": -73.9869367 },
+    { "lat": 40.7324584, "lon": -73.9853738 },
+    { "lat": 40.7324875, "lon": -73.9853520 },
+    { "lat": 40.7331486, "lon": -73.9869147 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "3rd Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906969835,
+  "bounds": {
+    "minlat": 40.7984810,
+    "minlon": -73.9524976,
+    "maxlat": 40.7996889,
+    "maxlon": -73.9514554
+  },
+  "nodes": [
+    8421937661,
+    8421937662,
+    8421937671,
+    8421937672,
+    8421937667,
+    8421937666,
+    8421937664,
+    8421937665,
+    3099326116,
+    8421937668,
+    8421937669,
+    8421937670,
+    8421937661
+  ],
+  "geometry": [
+    { "lat": 40.7985120, "lon": -73.9524976 },
+    { "lat": 40.7984810, "lon": -73.9524711 },
+    { "lat": 40.7985528, "lon": -73.9523180 },
+    { "lat": 40.7986611, "lon": -73.9521776 },
+    { "lat": 40.7987875, "lon": -73.9520483 },
+    { "lat": 40.7991937, "lon": -73.9517694 },
+    { "lat": 40.7996773, "lon": -73.9514554 },
+    { "lat": 40.7996889, "lon": -73.9514863 },
+    { "lat": 40.7988778, "lon": -73.9520835 },
+    { "lat": 40.7988190, "lon": -73.9521282 },
+    { "lat": 40.7987002, "lon": -73.9522378 },
+    { "lat": 40.7985910, "lon": -73.9523637 },
+    { "lat": 40.7985120, "lon": -73.9524976 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "110th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907158658,
+  "bounds": {
+    "minlat": 40.6688480,
+    "minlon": -73.9338643,
+    "maxlat": 40.6689955,
+    "maxlon": -73.9320052
+  },
+  "nodes": [
+    8423743716,
+    8423755317,
+    8423743714,
+    8423743712,
+    8423743716
+  ],
+  "geometry": [
+    { "lat": 40.6688951, "lon": -73.9320052 },
+    { "lat": 40.6688480, "lon": -73.9320080 },
+    { "lat": 40.6689488, "lon": -73.9338643 },
+    { "lat": 40.6689955, "lon": -73.9338600 },
+    { "lat": 40.6688951, "lon": -73.9320052 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-3",
+    "level": "-3",
+    "location": "underground",
+    "name": "Crown Heights-Utica Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source": "estimated",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907158659,
+  "bounds": {
+    "minlat": 40.6688464,
+    "minlon": -73.9338692,
+    "maxlat": 40.6689928,
+    "maxlon": -73.9320087
+  },
+  "nodes": [
+    8423755319,
+    8423755318,
+    8423743715,
+    8423743713,
+    8423755319
+  ],
+  "geometry": [
+    { "lat": 40.6688929, "lon": -73.9320087 },
+    { "lat": 40.6688464, "lon": -73.9320117 },
+    { "lat": 40.6689472, "lon": -73.9338692 },
+    { "lat": 40.6689928, "lon": -73.9338648 },
+    { "lat": 40.6688929, "lon": -73.9320087 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Crown Heights-Utica Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source": "estimated",
+    "subway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907507583,
+  "bounds": {
+    "minlat": 40.7620235,
+    "minlon": -73.9682726,
+    "maxlat": 40.7632672,
+    "maxlon": -73.9673414
+  },
+  "nodes": [
+    8426680857,
+    8426680852,
+    8426680861,
+    8426680867,
+    8426680857
+  ],
+  "geometry": [
+    { "lat": 40.7632672, "lon": -73.9673760 },
+    { "lat": 40.7632539, "lon": -73.9673414 },
+    { "lat": 40.7620235, "lon": -73.9682380 },
+    { "lat": 40.7620369, "lon": -73.9682726 },
+    { "lat": 40.7632672, "lon": -73.9673760 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "name": "59th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907507584,
+  "bounds": {
+    "minlat": 40.7620217,
+    "minlon": -73.9682723,
+    "maxlat": 40.7632667,
+    "maxlon": -73.9673353
+  },
+  "nodes": [
+    8426680866,
+    8426680848,
+    8426680849,
+    8426680858,
+    8426680866
+  ],
+  "geometry": [
+    { "lat": 40.7620378, "lon": -73.9682723 },
+    { "lat": 40.7620217, "lon": -73.9682309 },
+    { "lat": 40.7632508, "lon": -73.9673353 },
+    { "lat": 40.7632667, "lon": -73.9673765 },
+    { "lat": 40.7620378, "lon": -73.9682723 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "59th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907507585,
+  "bounds": {
+    "minlat": 40.7620629,
+    "minlon": -73.9683758,
+    "maxlat": 40.7633063,
+    "maxlon": -73.9674445
+  },
+  "nodes": [
+    8426680863,
+    8426680865,
+    8426680855,
+    8426680854,
+    8426680863
+  ],
+  "geometry": [
+    { "lat": 40.7620761, "lon": -73.9683758 },
+    { "lat": 40.7620629, "lon": -73.9683411 },
+    { "lat": 40.7632930, "lon": -73.9674445 },
+    { "lat": 40.7633063, "lon": -73.9674789 },
+    { "lat": 40.7620761, "lon": -73.9683758 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "name": "59th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907507586,
+  "bounds": {
+    "minlat": 40.7620640,
+    "minlon": -73.9683818,
+    "maxlat": 40.7633084,
+    "maxlon": -73.9674453
+  },
+  "nodes": [
+    8426680856,
+    8426680851,
+    8426680862,
+    8426680864,
+    8426680856
+  ],
+  "geometry": [
+    { "lat": 40.7632926, "lon": -73.9674453 },
+    { "lat": 40.7633084, "lon": -73.9674863 },
+    { "lat": 40.7620797, "lon": -73.9683818 },
+    { "lat": 40.7620640, "lon": -73.9683408 },
+    { "lat": 40.7632926, "lon": -73.9674453 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "59th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907507587,
+  "bounds": {
+    "minlat": 40.7620996,
+    "minlon": -73.9678789,
+    "maxlat": 40.7629410,
+    "maxlon": -73.9659276
+  },
+  "nodes": [
+    8426680871,
+    8426680872,
+    8426680870,
+    8426680869,
+    8426680871
+  ],
+  "geometry": [
+    { "lat": 40.7629410, "lon": -73.9678424 },
+    { "lat": 40.7628940, "lon": -73.9678789 },
+    { "lat": 40.7620996, "lon": -73.9659630 },
+    { "lat": 40.7621472, "lon": -73.9659276 },
+    { "lat": 40.7629410, "lon": -73.9678424 }
+  ],
+  "tags": {
+    "area": "yes",
+    "gtfs:stop_id": "R11N;R11S",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Lexington Avenue-59th Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907542972,
+  "bounds": {
+    "minlat": 40.7564747,
+    "minlon": -73.9723157,
+    "maxlat": 40.7577234,
+    "maxlon": -73.9713773
+  },
+  "nodes": [
+    8427049934,
+    8427049929,
+    8427049930,
+    8427049932,
+    8427049934
+  ],
+  "geometry": [
+    { "lat": 40.7577234, "lon": -73.9714168 },
+    { "lat": 40.7577080, "lon": -73.9713773 },
+    { "lat": 40.7564747, "lon": -73.9722764 },
+    { "lat": 40.7564898, "lon": -73.9723157 },
+    { "lat": 40.7577234, "lon": -73.9714168 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "51st Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907542973,
+  "bounds": {
+    "minlat": 40.7565160,
+    "minlon": -73.9724230,
+    "maxlat": 40.7577651,
+    "maxlon": -73.9714851
+  },
+  "nodes": [
+    8427049933,
+    8427049926,
+    8427049927,
+    8427049931,
+    8427049933
+  ],
+  "geometry": [
+    { "lat": 40.7577498, "lon": -73.9714851 },
+    { "lat": 40.7577651, "lon": -73.9715243 },
+    { "lat": 40.7565320, "lon": -73.9724230 },
+    { "lat": 40.7565160, "lon": -73.9723843 },
+    { "lat": 40.7577498, "lon": -73.9714851 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "51st Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907542974,
+  "bounds": {
+    "minlat": 40.7573079,
+    "minlon": -73.9704389,
+    "maxlat": 40.7581580,
+    "maxlon": -73.9684905
+  },
+  "nodes": [
+    8427049939,
+    8427049940,
+    8427049938,
+    8427049937,
+    8427049939
+  ],
+  "geometry": [
+    { "lat": 40.7581580, "lon": -73.9704089 },
+    { "lat": 40.7581164, "lon": -73.9704389 },
+    { "lat": 40.7573079, "lon": -73.9685207 },
+    { "lat": 40.7573483, "lon": -73.9684905 },
+    { "lat": 40.7581580, "lon": -73.9704089 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-3",
+    "level": "-3",
+    "location": "underground",
+    "name": "Lexington Avenue-53rd Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907544335,
+  "bounds": {
+    "minlat": 40.7516317,
+    "minlon": -73.9777574,
+    "maxlat": 40.7520425,
+    "maxlon": -73.9759470
+  },
+  "nodes": [
+    8427066920,
+    8427066921,
+    8427059015,
+    8427059014,
+    10312395873,
+    8427066920
+  ],
+  "geometry": [
+    { "lat": 40.7520425, "lon": -73.9759678 },
+    { "lat": 40.7519785, "lon": -73.9759470 },
+    { "lat": 40.7516317, "lon": -73.9777346 },
+    { "lat": 40.7516919, "lon": -73.9777574 },
+    { "lat": 40.7517481, "lon": -73.9774979 },
+    { "lat": 40.7520425, "lon": -73.9759678 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "no",
+    "bin": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Grand Central–42nd Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907544336,
+  "bounds": {
+    "minlat": 40.7514925,
+    "minlon": -73.9777086,
+    "maxlat": 40.7519123,
+    "maxlon": -73.9759074
+  },
+  "nodes": [
+    8427059016,
+    8427066917,
+    10312395872,
+    10312395868,
+    8427066919,
+    8427066918,
+    10312395871,
+    8427059016
+  ],
+  "geometry": [
+    { "lat": 40.7515590, "lon": -73.9777086 },
+    { "lat": 40.7514925, "lon": -73.9776839 },
+    { "lat": 40.7517710, "lon": -73.9762906 },
+    { "lat": 40.7518009, "lon": -73.9761679 },
+    { "lat": 40.7518684, "lon": -73.9759074 },
+    { "lat": 40.7519123, "lon": -73.9759219 },
+    { "lat": 40.7516013, "lon": -73.9775160 },
+    { "lat": 40.7515590, "lon": -73.9777086 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "no",
+    "bin": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "lit": "yes",
+    "location": "underground",
+    "name": "Grand Central–42nd Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "passenger_information_display": "yes",
+    "passenger_information_display:speech_output": "no",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "subway": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907561796,
+  "bounds": {
+    "minlat": 40.7297522,
+    "minlon": -73.9914118,
+    "maxlat": 40.7309286,
+    "maxlon": -73.9903426
+  },
+  "nodes": [
+    8427216136,
+    8427216137,
+    8427216138,
+    8427216139,
+    8427216140,
+    8427216141,
+    8427216142,
+    8427216143,
+    8427216126,
+    8427216127,
+    8427216128,
+    8427216129,
+    8427216134,
+    8427216135,
+    8427216125,
+    8427216144,
+    8427216124,
+    8427216136
+  ],
+  "geometry": [
+    { "lat": 40.7297784, "lon": -73.9914118 },
+    { "lat": 40.7300518, "lon": -73.9909958 },
+    { "lat": 40.7301608, "lon": -73.9908630 },
+    { "lat": 40.7302856, "lon": -73.9907543 },
+    { "lat": 40.7305821, "lon": -73.9905372 },
+    { "lat": 40.7307250, "lon": -73.9904554 },
+    { "lat": 40.7308826, "lon": -73.9903993 },
+    { "lat": 40.7309286, "lon": -73.9903879 },
+    { "lat": 40.7309223, "lon": -73.9903426 },
+    { "lat": 40.7308763, "lon": -73.9903539 },
+    { "lat": 40.7307136, "lon": -73.9904111 },
+    { "lat": 40.7305672, "lon": -73.9904954 },
+    { "lat": 40.7302677, "lon": -73.9907148 },
+    { "lat": 40.7301407, "lon": -73.9908255 },
+    { "lat": 40.7300274, "lon": -73.9909629 },
+    { "lat": 40.7299683, "lon": -73.9910526 },
+    { "lat": 40.7297522, "lon": -73.9913804 },
+    { "lat": 40.7297784, "lon": -73.9914118 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Astor Place",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907561797,
+  "bounds": {
+    "minlat": 40.7291729,
+    "minlon": -73.9921829,
+    "maxlat": 40.7302540,
+    "maxlon": -73.9909935
+  },
+  "nodes": [
+    8427216151,
+    8427216160,
+    8427216159,
+    8427216158,
+    8427216157,
+    8427216154,
+    8427216149,
+    8427216148,
+    8427216147,
+    8427216150,
+    8427216161,
+    8427216146,
+    8427216145,
+    8427216153,
+    8427216152,
+    8427216151
+  ],
+  "geometry": [
+    { "lat": 40.7302398, "lon": -73.9909935 },
+    { "lat": 40.7301435, "lon": -73.9911108 },
+    { "lat": 40.7299898, "lon": -73.9913482 },
+    { "lat": 40.7298678, "lon": -73.9915299 },
+    { "lat": 40.7297340, "lon": -73.9916785 },
+    { "lat": 40.7291729, "lon": -73.9921585 },
+    { "lat": 40.7291847, "lon": -73.9921829 },
+    { "lat": 40.7297549, "lon": -73.9917156 },
+    { "lat": 40.7298927, "lon": -73.9915631 },
+    { "lat": 40.7300226, "lon": -73.9913840 },
+    { "lat": 40.7301817, "lon": -73.9911682 },
+    { "lat": 40.7301847, "lon": -73.9911641 },
+    { "lat": 40.7302540, "lon": -73.9910744 },
+    { "lat": 40.7302246, "lon": -73.9910332 },
+    { "lat": 40.7302471, "lon": -73.9910041 },
+    { "lat": 40.7302398, "lon": -73.9909935 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Astor Place",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907929300,
+  "bounds": {
+    "minlat": 40.7230916,
+    "minlon": -73.9910566,
+    "maxlat": 40.7237560,
+    "maxlon": -73.9889915
+  },
+  "nodes": [
+    8430511701,
+    8430511702,
+    8430511691,
+    8430511690,
+    8430511701
+  ],
+  "geometry": [
+    { "lat": 40.7237560, "lon": -73.9910373 },
+    { "lat": 40.7237149, "lon": -73.9910566 },
+    { "lat": 40.7230916, "lon": -73.9890140 },
+    { "lat": 40.7231320, "lon": -73.9889915 },
+    { "lat": 40.7237560, "lon": -73.9910373 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "2nd Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907929301,
+  "bounds": {
+    "minlat": 40.7229888,
+    "minlon": -73.9911097,
+    "maxlat": 40.7236571,
+    "maxlon": -73.9890455
+  },
+  "nodes": [
+    8430511692,
+    8430511693,
+    8430511699,
+    8430511700,
+    8430511692
+  ],
+  "geometry": [
+    { "lat": 40.7230340, "lon": -73.9890455 },
+    { "lat": 40.7229888, "lon": -73.9890697 },
+    { "lat": 40.7236126, "lon": -73.9911097 },
+    { "lat": 40.7236571, "lon": -73.9910856 },
+    { "lat": 40.7230340, "lon": -73.9890455 }
+  ],
+  "tags": {
+    "area": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "2nd Avenue",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+}
+
+  ]
+}

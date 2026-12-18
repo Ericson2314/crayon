@@ -1,0 +1,59 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:21:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 450631738,
+  "bounds": {
+    "minlat": 40.6026653,
+    "minlon": -74.0844604,
+    "maxlat": 40.6035828,
+    "maxlon": -74.0837167
+  },
+  "nodes": [
+    4475507902,
+    4475507895,
+    4475507891,
+    4475507883,
+    4475507882,
+    4475507889,
+    4475507894,
+    4475507898,
+    4475507900,
+    4475507901,
+    4475507902
+  ],
+  "geometry": [
+    { "lat": 40.6035828, "lon": -74.0837442 },
+    { "lat": 40.6033063, "lon": -74.0839628 },
+    { "lat": 40.6030248, "lon": -74.0841854 },
+    { "lat": 40.6026801, "lon": -74.0844604 },
+    { "lat": 40.6026653, "lon": -74.0844315 },
+    { "lat": 40.6029296, "lon": -74.0842216 },
+    { "lat": 40.6032187, "lon": -74.0839896 },
+    { "lat": 40.6034952, "lon": -74.0837764 },
+    { "lat": 40.6035700, "lon": -74.0837167 },
+    { "lat": 40.6035759, "lon": -74.0837294 },
+    { "lat": 40.6035828, "lon": -74.0837442 }
+  ],
+  "tags": {
+    "area": "yes",
+    "name": "Grasmere",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+}
+
+  ]
+}

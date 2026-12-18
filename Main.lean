@@ -14,6 +14,12 @@ import GctStatenIsland
 import GcmHoboken
 import QueensLink
 import UticaAvenue
+import UticaThirdAvenue
+import RStatenIsland
+import RedHook
+import NostrandSheepshead
+import GatewayCenter
+import CanarsiePier
 import SecondAvenuePhase2
 import Crosstown125thStreet
 import SecondAvenuePhase3
@@ -45,6 +51,12 @@ def crayons : List (String × Crayon.Crayon) := [
   ("gcm-hoboken", GcmHoboken.crayon),
   ("queenslink", QueensLink.crayon),
   ("utica-avenue", UticaAvenue.crayon),
+  ("utica-third-avenue", UticaThirdAvenue.crayon),
+  ("r-staten-island", RStatenIsland.crayon),
+  ("red-hook", RedHook.crayon),
+  ("nostrand-sheepshead", NostrandSheepshead.crayon),
+  ("gateway-center", GatewayCenter.crayon),
+  ("canarsie-pier", CanarsiePier.crayon),
   ("second-avenue-phase-2", SecondAvenuePhase2.crayon),
   ("crosstown-125th-street", Crosstown125thStreet.crayon),
   ("second-avenue-phase-3", SecondAvenuePhase3.crayon),

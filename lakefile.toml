@@ -105,3 +105,27 @@ srcDir = "crayons/cross-bronx-express"
 [[lean_lib]]
 name = "SoutheastQueens"
 srcDir = "crayons/southeast-queens"
+
+[[lean_lib]]
+name = "CanarsiePier"
+srcDir = "crayons/canarsie-pier"
+
+[[lean_lib]]
+name = "GatewayCenter"
+srcDir = "crayons/gateway-center"
+
+[[lean_lib]]
+name = "NostrandSheepshead"
+srcDir = "crayons/nostrand-sheepshead"
+
+[[lean_lib]]
+name = "RedHook"
+srcDir = "crayons/red-hook"
+
+[[lean_lib]]
+name = "RStatenIsland"
+srcDir = "crayons/r-staten-island"
+
+[[lean_lib]]
+name = "UticaThirdAvenue"
+srcDir = "crayons/utica-third-avenue"

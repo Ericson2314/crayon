@@ -74,6 +74,36 @@
           groups = [ "a-better-billion" "assume-normal-costs" ];
           phase = 1;
         };
+        canarsie-pier = {
+          output = "canarsie_pier.geojson";
+          view = "14.6/40.638/-73.895";
+          groups = [ "assume-normal-costs" ];
+        };
+        gateway-center = {
+          output = "gateway_center.geojson";
+          view = "15/40.659/-73.876";
+          groups = [ "assume-normal-costs" ];
+        };
+        nostrand-sheepshead = {
+          output = "nostrand_sheepshead.geojson";
+          view = "13.4/40.606/-73.943";
+          groups = [ "assume-normal-costs" ];
+        };
+        red-hook = {
+          output = "red_hook.geojson";
+          view = "14/40.687/-74.006";
+          groups = [ "assume-normal-costs" ];
+        };
+        r-staten-island = {
+          output = "r_staten_island.geojson";
+          view = "13.8/40.609/-74.057";
+          groups = [ "assume-normal-costs" ];
+        };
+        utica-third-avenue = {
+          output = "utica_third_avenue.geojson";
+          view = "12.2/40.722/-73.955";
+          groups = [ "assume-normal-costs" ];
+        };
         utica-avenue = {
           output = "utica_avenue.geojson";
           view = "13.3/40.639/-73.929";

@@ -1,0 +1,90 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:01:46Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 591993651,
+  "lat": 40.6459614,
+  "lon": -73.9022053,
+  "tags": {
+    "name": "Canarsie–Rockaway Parkway",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 661821757,
+  "lat": 40.6457789,
+  "lon": -73.9024675,
+  "tags": {
+    "name": "Canarsie–Rockaway Parkway",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 661821759,
+  "lat": 40.6460529,
+  "lon": -73.9018972,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 661821763,
+  "lat": 40.6460636,
+  "lon": -73.9019352,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 661821764,
+  "lat": 40.6460813,
+  "lon": -73.9019734,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 661821765,
+  "lat": 40.6461020,
+  "lon": -73.9020140,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+}
+
+  ]
+}
