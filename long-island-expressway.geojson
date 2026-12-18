@@ -14,6 +14,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 4171.1
      },
      "geometry": {
@@ -4212,6 +4213,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 881.2
      },
      "geometry": {
@@ -5119,6 +5121,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 5064.7
      },
      "geometry": {
@@ -10214,6 +10217,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 75,
+      "speed_label": "75",
       "way_length": 55.4
      },
      "geometry": {
@@ -10293,6 +10297,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 80,
+      "speed_label": "80",
       "way_length": 1102.6
      },
      "geometry": {
@@ -11420,6 +11425,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 2509.6
      },
      "geometry": {
@@ -13955,6 +13961,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 4170.6
      },
      "geometry": {
@@ -18153,6 +18160,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 881.2
      },
      "geometry": {
@@ -19060,6 +19068,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 80,
+      "speed_label": "80",
       "way_length": 5119.5
      },
      "geometry": {
@@ -24211,6 +24220,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 1015.2
      },
      "geometry": {
@@ -25250,6 +25260,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 75,
+      "speed_label": "75",
       "way_length": 90
      },
      "geometry": {
@@ -25365,6 +25376,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 2503.6
      },
      "geometry": {

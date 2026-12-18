@@ -15,6 +15,7 @@
       "alignment": "link",
       "track": 1,
       "maxspeed": 160,
+      "speed_label": "160",
       "way_length": 14627.6
      },
      "geometry": {
@@ -14671,6 +14672,7 @@
       "alignment": "link",
       "track": 2,
       "maxspeed": 160,
+      "speed_label": "160",
       "way_length": 14628.2
      },
      "geometry": {

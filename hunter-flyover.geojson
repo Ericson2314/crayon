@@ -14,6 +14,7 @@
       "alignment": "flyover",
       "track": 1,
       "maxspeed": 155,
+      "speed_label": "155",
       "way_length": 118.3
      },
      "geometry": {
@@ -157,6 +158,7 @@
       "alignment": "flyover",
       "track": 1,
       "maxspeed": 100,
+      "speed_label": "100",
       "way_length": 48
      },
      "geometry": {
@@ -229,6 +231,7 @@
       "alignment": "flyover",
       "track": 1,
       "maxspeed": 95,
+      "speed_label": "95",
       "way_length": 226.2
      },
      "geometry": {
@@ -481,6 +484,7 @@
       "alignment": "flyover",
       "track": 1,
       "maxspeed": 160,
+      "speed_label": "160",
       "way_length": 102
      },
      "geometry": {
@@ -608,6 +612,7 @@
       "alignment": "flyover",
       "track": 1,
       "maxspeed": 160,
+      "speed_label": "160",
       "way_length": 166
      },
      "geometry": {

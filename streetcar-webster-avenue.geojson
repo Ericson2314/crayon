@@ -13,6 +13,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 6345.8
      },
      "geometry": {
@@ -6411,6 +6412,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 40,
+      "speed_label": "40",
       "way_length": 101
      },
      "geometry": {
@@ -6537,6 +6539,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 65,
+      "speed_label": "65",
       "way_length": 386.7
      },
      "geometry": {
@@ -6951,6 +6954,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 25,
+      "speed_label": "25",
       "way_length": 193.8
      },
      "geometry": {
@@ -7173,6 +7177,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 55,
+      "speed_label": "55",
       "way_length": 55.4
      },
      "geometry": {
@@ -7251,6 +7256,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 960.4
      },
      "geometry": {
@@ -8237,6 +8243,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 25,
+      "speed_label": "25",
       "way_length": 77.9
      },
      "geometry": {
@@ -8339,6 +8346,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 149.4
      },
      "geometry": {
@@ -8513,6 +8521,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 6345.8
      },
      "geometry": {
@@ -14911,6 +14920,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 40,
+      "speed_label": "40",
       "way_length": 100.9
      },
      "geometry": {
@@ -15037,6 +15047,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 65,
+      "speed_label": "65",
       "way_length": 384.7
      },
      "geometry": {
@@ -15451,6 +15462,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 45,
+      "speed_label": "45",
       "way_length": 80.2
      },
      "geometry": {
@@ -15557,6 +15569,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 25,
+      "speed_label": "25",
       "way_length": 113.3
      },
      "geometry": {
@@ -15695,6 +15708,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 55,
+      "speed_label": "55",
       "way_length": 56.6
      },
      "geometry": {
@@ -15773,6 +15787,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 961.6
      },
      "geometry": {
@@ -16759,6 +16774,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 20,
+      "speed_label": "20",
       "way_length": 72.9
      },
      "geometry": {
@@ -16861,6 +16877,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 149.4
      },
      "geometry": {

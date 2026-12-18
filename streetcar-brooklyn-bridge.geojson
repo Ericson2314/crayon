@@ -14,6 +14,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 1664.1
      },
      "geometry": {
@@ -1704,6 +1705,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 91.8
      },
      "geometry": {
@@ -1819,6 +1821,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 1664
      },
      "geometry": {
@@ -3509,6 +3512,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 91.8
      },
      "geometry": {

@@ -14,6 +14,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 639.2
      },
      "geometry": {
@@ -677,6 +678,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 378.1
      },
      "geometry": {
@@ -1084,6 +1086,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 2191
      },
      "geometry": {
@@ -3295,6 +3298,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 762.1
      },
      "geometry": {
@@ -4082,6 +4086,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 215.3
      },
      "geometry": {
@@ -4325,6 +4330,7 @@
       "alignment": "line",
       "track": 1,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 657.9
      },
      "geometry": {
@@ -5008,6 +5014,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 1025.2
      },
      "geometry": {
@@ -6051,6 +6058,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 85,
+      "speed_label": "85",
       "way_length": 1895
      },
      "geometry": {
@@ -7970,6 +7978,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 290.9
      },
      "geometry": {
@@ -8289,6 +8298,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 762.1
      },
      "geometry": {
@@ -9076,6 +9086,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 70,
+      "speed_label": "70",
       "way_length": 222
      },
      "geometry": {
@@ -9319,6 +9330,7 @@
       "alignment": "line",
       "track": 2,
       "maxspeed": 90,
+      "speed_label": "90",
       "way_length": 658.2
      },
      "geometry": {
