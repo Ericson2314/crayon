@@ -259,7 +259,7 @@
             pkgs: name: view: geojson:
             pkgs.runCommand "${name}.link" { nativeBuildInputs = [ pkgs.jq ]; } ''
               packed=$(gzip -c -n ${geojson} | base64 -w0 | jq -sRr @uri)
-              printf 'https://openrailwaymap.app/#view=${view}&overlay-base64=%s' "$packed" > $out
+              printf 'https://openrailwaymap.app/?overlay-base64=%s#view=${view}' "$packed" > $out
             '';
           perCrayonPackages = lib.concatMapAttrs perCrayon crayons;
           # a group's combined overlay: its crayons' overlays merged per tile layer, their
