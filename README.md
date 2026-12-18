@@ -178,3 +178,5 @@ In `assume-normal-costs` only:
   light rail's tracks at Tonnelle Avenue (its tunnel from Port Imperial taken over), elevated
   through Secaucus to the Meadowlands and up the old Erie Main Line through Passaic and Clifton
   to Paterson.
+- `hblr-newark` – the Hudson-Bergen Light Rail's West Side Avenue branch on west in one
+  straight, elevated across the Hackensack and Passaic, to Newark Penn Station.

@@ -188,6 +188,11 @@
           view = "12.2/40.85/-74.09";
           groups = [ "assume-normal-costs" ];
         };
+        hblr-newark = {
+          output = "hblr_newark.geojson";
+          view = "13.4/40.724/-74.12";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
