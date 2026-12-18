@@ -621,9 +621,11 @@ def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
     acc ++ (levelPieces ctx as t name line).flatMap fun (piece, level) =>
       (speedPieces (kindOf ctx as name).topSpeed piece).map fun (sp, speed) =>
-      -- the style's bridge layers cull short ways by `way_length` at low zoom, so every piece says how long it is
+      -- the style's bridge layers cull short ways by `way_length` at low zoom, so every piece says how long it is;
+      -- the map's popup shows `speed_label`, not `maxspeed`
       feature "railway_line_high" (proposedTrack (kindOf ctx as name) level ++ [("alignment", .str name), ("track", J.nat n),
-          ("maxspeed", J.float speed 0), ("way_length", J.float (lineLength sp) 1)])
+          ("maxspeed", J.float speed 0), ("speed_label", .str (toString speed.toUInt64)),
+          ("way_length", J.float (lineLength sp) 1)])
         (lineString ((thin sp).map (coord ctx.fr)))) []) []
 
 /-- a tie way that is removed whole (it runs on into the replaced stretch) has its kept part
