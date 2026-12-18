@@ -233,3 +233,31 @@ srcDir = "crayons/streetcar-brooklyn-bridge"
 [[lean_lib]]
 name = "Streetcar14thStreet"
 srcDir = "crayons/streetcar-14th-street"
+
+[[lean_lib]]
+name = "StreetcarPennsylvaniaAvenue"
+srcDir = "crayons/streetcar-pennsylvania-avenue"
+
+[[lean_lib]]
+name = "StreetcarKingsHighway"
+srcDir = "crayons/streetcar-kings-highway"
+
+[[lean_lib]]
+name = "StreetcarChurchAvenue"
+srcDir = "crayons/streetcar-church-avenue"
+
+[[lean_lib]]
+name = "StreetcarFlatbushAvenue"
+srcDir = "crayons/streetcar-flatbush-avenue"
+
+[[lean_lib]]
+name = "StreetcarFlushingAvenue"
+srcDir = "crayons/streetcar-flushing-avenue"
+
+[[lean_lib]]
+name = "StreetcarBayRidge86thStreet"
+srcDir = "crayons/streetcar-bay-ridge-86th-street"
+
+[[lean_lib]]
+name = "StreetcarRedHook"
+srcDir = "crayons/streetcar-red-hook"

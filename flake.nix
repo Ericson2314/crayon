@@ -318,6 +318,41 @@
           view = "14/40.731/-73.990";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-pennsylvania-avenue = {
+          output = "streetcar_pennsylvania_avenue.geojson";
+          view = "14/40.663/-73.891";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-kings-highway = {
+          output = "streetcar_kings_highway.geojson";
+          view = "12.6/40.625/-73.955";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-church-avenue = {
+          output = "streetcar_church_avenue.geojson";
+          view = "12.8/40.655/-73.92";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-flatbush-avenue = {
+          output = "streetcar_flatbush_avenue.geojson";
+          view = "12.8/40.66/-73.96";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-flushing-avenue = {
+          output = "streetcar_flushing_avenue.geojson";
+          view = "12.8/40.71/-73.94";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-bay-ridge-86th-street = {
+          output = "streetcar_bay_ridge_86th_street.geojson";
+          view = "12.8/40.605/-73.97";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-red-hook = {
+          output = "streetcar_red_hook.geojson";
+          view = "14.3/40.687/-73.997";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

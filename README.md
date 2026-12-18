@@ -207,7 +207,8 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
 - `red-hook` – the 1 on from South Ferry under the harbour to Red Hook.
 - `r-staten-island` – the R on from Bay Ridge–95th Street under the Narrows to Grasmere on
   the Staten Island Railway.
-- Streetcars, in dedicated lanes along the streets:
+- Streetcars, in their own lanes down the middle of the street (`kind := .tram`; the
+  map's black-and-white dotted lines), with stops about every 400 m:
   - `streetcar-86th-street` – Manhattan's 86th Street crosstown, from Riverside Drive through
     the Central Park transverse to East End Avenue.
   - `streetcar-queensboro-bridge` – from Lexington Avenue along East 60th Street and over the
@@ -217,6 +218,21 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
     branches part.
   - `streetcar-14th-street` – from Tenth Avenue along 14th Street and down Avenue D to a
     terminal loop by Columbia Street, Delancey Street and Baruch Drive on the Lower East Side.
+  - `streetcar-pennsylvania-avenue` – from Broadway Junction along Atlantic Avenue and
+    down Pennsylvania Avenue to Gateway Center.
+  - `streetcar-red-hook` – a branch of the Brooklyn Bridge trunk: from the bridge down
+    Adams Street and Boerum Place, along Atlantic Avenue and down Columbia Street to Red
+    Hook.
+  - `streetcar-bay-ridge-86th-street` – from Bay Ridge along 86th Street and Avenue U to Kings Plaza.
+  - `streetcar-flushing-avenue` – a branch of the Brooklyn Bridge trunk: from the bridge
+    along Sands Street and Flushing Avenue, and along Grand Avenue in Queens to Queens
+    Boulevard.
+  - `streetcar-flatbush-avenue` – a branch of the Brooklyn Bridge trunk: from the bridge
+    down Flatbush Avenue Extension and Flatbush Avenue to Kings Plaza.
+  - `streetcar-church-avenue` – from 4th Avenue along 39th Street, Church Avenue and Linden
+    Boulevard, and North Conduit Avenue into Queens to Howard Beach–JFK Airport.
+  - `streetcar-kings-highway` – from Shore Road along Bay Ridge Parkway, Kings Highway and
+    Flatlands Avenue, up Fountain Avenue to Linden Boulevard.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
