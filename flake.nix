@@ -163,6 +163,11 @@
           view = "13.6/40.852/-73.915";
           groups = [ "assume-normal-costs" ];
         };
+        one-city-line = {
+          output = "one_city_line.geojson";
+          view = "14.6/40.900/-73.897";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

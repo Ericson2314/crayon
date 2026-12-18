@@ -162,3 +162,5 @@ In `assume-normal-costs` only:
 - `university-avenue` – a branch of the 4 off the Jerome Avenue el north of 161st Street, in
   tunnel under Ogden and University Avenues to Fordham Road, north to Kingsbridge Road and west
   to Marble Hill–225th Street.
+- `one-city-line` – the 1 on from Van Cortlandt Park–242nd Street, elevated up Broadway to
+  the Yonkers city line.
