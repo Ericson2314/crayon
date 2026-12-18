@@ -2,8 +2,8 @@ import Crayon.Spec
 /-! The proposal: QueensLink (thequeenslink.org), the M train extended from the Queens
 Boulevard Line down the abandoned LIRR Rockaway Beach Branch to the IND Rockaway Line, the
 first north–south subway through central Queens. From the Queens Boulevard local tracks east
-of 63rd Drive–Rego Park, a new two-tube tunnel under 66th Avenue reaches the branch north of
-Fleet Street and runs under it to Metropolitan Avenue; the tracks come out south
+of 63rd Drive–Rego Park, a new two-tube tunnel under 67th Avenue reaches the branch at Fleet
+Street and runs under it to Metropolitan Avenue; the tracks come out south
 of the station, cross the LIRR Lower Montauk Branch (the NYAR freight tracks) and Union
 Turnpike on a new bridge, run through Forest Park in the old cut, on the embankment through
 Woodhaven and on a new viaduct in place of the old one through Ozone Park, and join the
@@ -13,24 +13,23 @@ Avenue–Woodhaven (the LIRR Atlantic Branch below), Liberty Avenue–Rockaway B
 
 The route is laid out by tangent points on the branch's own straights (the start straight is
 the Rockaway Line's, which is the branch's to within 3 m as far as Jamaica Avenue), with the
-66th Avenue straight and the turn onto Queens Boulevard solved by the fit onto local track 2.
+67th Avenue straight; the two tracks' last straights onto the locals solved by the fit.
 Drawn from the south: it starts on the Rockaway Line's tracks 4 and 3 where they are still
 straight, south of the A's ramp up to the Fulton Street Line.
 
-The junction with Queens Boulevard is where the line was provided for when it was built
-(1933): bellmouths between 63rd Drive and 67th Avenue (Andrew Lynch's NYC track map, note 35),
-the south one off the Jamaica-bound local and the north one off the Manhattan-bound local,
-passing under the express tracks to join it, both turning south towards the spur planned down
-66th Avenue to the branch. So the tunnel is under 66th Avenue (the MTA's 2018 alignment), not
-QueensLink's own under 67th Avenue (one block east, to keep the Forest Hills Little League
-fields): the bellmouths face 66th Avenue. The junction is grade-separated, each track joining
-its own side's local: under 66th Avenue the tracks part; the southbound one (`south`) curves
-onto the south local at the south bellmouth, about halfway between the stations; the
-northbound one (`north`) carries on under all four Queens Boulevard tracks, turns west on the
-north side and joins the north local from its own side just east of 63rd Drive's platforms,
-where Lynch marks the north bellmouth's other end. Each joins its local as a switch does: in
-at a #8 turnout's angle (7.2°), on its lead curve (about 230 m, no spiral), with the switch
-drawn where that curve meets the local.
+The junction with Queens Boulevard uses the line's provision for it (1933): bellmouths off
+both locals between 63rd Drive and 67th Avenue (Andrew Lynch's NYC track map, note 35). From
+front-window rides (WTAE's R to Forest Hills and to Bay Ridge), the south one leaves the
+Jamaica-bound local about 450 m east of 63rd Drive's platforms, by 66th Avenue, and the north
+one the Manhattan-bound local just east of the platforms; on Lynch's map each is a switch, a
+tighter curve, then a tube beside the line, descending, the north one crossing under it to
+meet the south one. So the spur turns off the branch under 67th Avenue (QueensLink's own
+alignment, which keeps the Forest Hills Little League fields), and the tracks part beneath
+Queens Boulevard: the southbound one (`south`) curves into a tube beside the south local and
+joins it at the south bellmouth; the northbound one (`north`) crosses under all four tracks,
+runs west in a tube beside the north local and joins it at the north bellmouth. Each joins as
+a switch does: a tight curve in at a #8 turnout's angle (7.2°), then the turnout's lead curve
+(about 230 m, no spiral), the switch drawn where it meets the local.
 
 Choices made without asking: side platforms, 600 ft (183 m), as the old branch had.
 
@@ -53,9 +52,9 @@ def line : Alignment := {
     .curve 1800 60 303.395,     -- left, onto the branch's line through Forest Park
     .tangent 998.280,           -- through Forest Park
     .curve (-900) 60 353.785,   -- right, onto the bridge over the Lower Montauk and Union Turnpike
-    .tangent 1398.431,          -- Metropolitan Avenue; into the tunnel; past Fleet Street
-    .curve (-300) 40 121.284,   -- right, off the branch onto 66th Avenue's line
-    .tangent 240.0]             -- under 66th Avenue, to where the tracks part (`south`, `north`)
+    .tangent 1011.052,          -- Metropolitan Avenue; into the tunnel
+    .curve (-300) 40 122.476,   -- right at Fleet Street, off the branch and under 67th Avenue
+    .tangent 583.5]             -- under 67th Avenue, to where the tracks part (`south`, `north`)
   levels := [
     (⟨-73.83946, 40.67928⟩, .bridge),    -- onto the viaduct past the A's ramp, over Liberty Avenue
     (⟨-73.84490, 40.69050⟩, .surface),   -- the embankment north of Atlantic Avenue
@@ -71,18 +70,20 @@ off the local onto 66th Avenue. Drawn from where the tracks part under 66th Aven
 place in `line`'s band) onto the local. -/
 def south : Alignment := {
   switchAtEnd := true
-  start := some ⟨-73.85701237, 40.72613262⟩   -- `line`'s track 2 at its end
-  bearing := 25.468              -- `line`'s end bearing
+  start := some ⟨-73.85480433, 40.72545406⟩   -- `line`'s track 2 at its end
+  bearing := 25.6954             -- `line`'s end bearing
   tracks := 1
   ties := {
-    «end» := [(1, { way := 818901045, node := some ⟨-73.8605909, 40.7294256⟩ })]   -- onto local track 2, east of 63rd Drive's platforms
+    «end» := [(1, { way := 818901045, node := some ⟨-73.8605909, 40.7294256⟩ })]   -- onto local track 2 (the tie is east of 63rd Drive's platforms; the switch is at the bellmouth)
   }
   elements := [
-    .curve 160 40 190.6,       -- left, round towards Queens Boulevard, approaching the local at a #8 turnout's angle (7.2°)
+    .curve 160 40 211.271,      -- left, round into a tube beside the south local, 6 m south of it
+    .tangent 20,                -- beside the local, rising
+    .curve (-150) 0 18.85,      -- right, the tight curve in towards the local (7.2°)
     .tangent .fit,              -- in towards the local (fit: length so the turnout lands on it)
-    .curve 230 0 .fit,          -- the turnout onto the local: a #8's lead curve (about 230 m, no spiral), the south bellmouth
+    .curve 230 0 .fit,          -- the turnout onto the local: a #8's lead curve (about 230 m, no spiral), at the south bellmouth by 66th Avenue
     .tangent .fit]              -- along the local to the tie (fit)
-  levels := [(⟨-73.85699198, 40.72616506⟩, .tunnel)]
+  levels := [(⟨-73.85478377, 40.72548644⟩, .tunnel)]
 }
 
 /-- the northbound track to the north (Manhattan-bound) local, with no crossing at grade: on
@@ -91,19 +92,21 @@ the north side, and onto the local from its own side (the north bellmouth, which
 off the local, drops, and crosses under). -/
 def north : Alignment := {
   switchAtEnd := true
-  start := some ⟨-73.85696871, 40.72611686⟩   -- `line`'s track 1 at its end
-  bearing := 25.468
+  start := some ⟨-73.85476075, 40.72543817⟩   -- `line`'s track 1 at its end
+  bearing := 25.6954
   tracks := 1
   ties := {
     «end» := [(1, { way := 818901105, node := some ⟨-73.8605296, 40.7295172⟩ })]   -- onto local track 1, east of 63rd Drive's platforms
   }
   elements := [
-    .tangent 70,                -- on under 66th Avenue, under the Queens Boulevard tracks, and up
-    .curve 150 40 213.9,        -- left, round to the west on the north side of the line, approaching the local at a #8 turnout's angle (7.2°)
+    .tangent 33.4,              -- on under 67th Avenue, under the Queens Boulevard tracks
+    .curve 150 40 195.567,      -- left, round into a tube beside the north local, 6 m north of it
+    .tangent 365,               -- west beside the local, rising: the north bellmouth's long tube
+    .curve 150 0 18.85,         -- left, the tight curve in towards the local (7.2°)
     .tangent .fit,              -- in towards the local (fit: length so the turnout lands on it)
-    .curve (-230) 0 .fit,       -- the turnout onto the local from the north: a #8's lead curve (about 230 m, no spiral)
+    .curve (-230) 0 .fit,       -- the turnout onto the local from the north: a #8's lead curve, just east of 63rd Drive's platforms
     .tangent .fit]              -- along the local to the tie (fit)
-  levels := [(⟨-73.85694832, 40.72614930⟩, .tunnel)]
+  levels := [(⟨-73.85474019, 40.72547055⟩, .tunnel)]
 }
 
 /-- two side platforms -/
