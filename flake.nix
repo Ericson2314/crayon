@@ -168,6 +168,11 @@
           view = "14/40.775/-73.828";
           groups = [ "assume-normal-costs" ];
         };
+        a-jamaica = {
+          output = "a_jamaica.geojson";
+          view = "15/40.692/-73.815";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

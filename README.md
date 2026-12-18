@@ -125,6 +125,9 @@ regional through-running crayons) are drawn once.
 - `seven-whitestone` – (in `assume-normal-costs`) the 7 on from its tail tracks east of
   Flushing–Main Street, north under Flushing and through the old Flushing Airport in a trench,
   then east under 14th Avenue to Whitestone at 154th Street.
+- `a-jamaica` – (in `assume-normal-costs`) the A on from its tail tracks past Ozone
+  Park–Lefferts Boulevard, down into a tunnel under Liberty Avenue and up the Van Wyck to a
+  terminal at Sutphin Boulevard, by the Archer Avenue line's station.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

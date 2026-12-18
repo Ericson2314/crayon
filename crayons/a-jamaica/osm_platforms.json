@@ -1,0 +1,466 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:14:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 294900002,
+  "bounds": {
+    "minlat": 40.6991489,
+    "minlon": -73.8105100,
+    "maxlat": 40.7001776,
+    "maxlon": -73.8070657
+  },
+  "nodes": [
+    2985446578,
+    2985446555,
+    2985446535,
+    2985446426,
+    2985446578
+  ],
+  "geometry": [
+    { "lat": 40.7001776, "lon": -73.8071019 },
+    { "lat": 40.7001016, "lon": -73.8070657 },
+    { "lat": 40.6991489, "lon": -73.8104750 },
+    { "lat": 40.6992228, "lon": -73.8105100 },
+    { "lat": 40.7001776, "lon": -73.8071019 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "level": "1",
+    "lit": "yes",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "platform:carlengths": "12",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "B",
+    "shelter": "yes",
+    "surface": "concrete",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 294900009,
+  "bounds": {
+    "minlat": 40.6989181,
+    "minlon": -73.8103962,
+    "maxlat": 40.6999473,
+    "maxlon": -73.8069560
+  },
+  "nodes": [
+    2985446415,
+    2985446560,
+    2985446576,
+    12136029025,
+    12136029024,
+    2985446402,
+    2985446409,
+    2985446420,
+    2985446415
+  ],
+  "geometry": [
+    { "lat": 40.6998777, "lon": -73.8069560 },
+    { "lat": 40.6999473, "lon": -73.8069896 },
+    { "lat": 40.6990862, "lon": -73.8100685 },
+    { "lat": 40.6990584, "lon": -73.8101646 },
+    { "lat": 40.6990265, "lon": -73.8102718 },
+    { "lat": 40.6989863, "lon": -73.8103962 },
+    { "lat": 40.6989181, "lon": -73.8103640 },
+    { "lat": 40.6998097, "lon": -73.8071778 },
+    { "lat": 40.6998777, "lon": -73.8069560 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "level": "1",
+    "lit": "yes",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "platform:carlengths": "12",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "D",
+    "shelter": "yes",
+    "surface": "concrete",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 294900011,
+  "bounds": {
+    "minlat": 40.6988488,
+    "minlon": -73.8103599,
+    "maxlat": 40.6998642,
+    "maxlon": -73.8069243
+  },
+  "nodes": [
+    2985446557,
+    2985446570,
+    2985446410,
+    2985446425,
+    2985446427,
+    12136028386,
+    12136028387,
+    2985446552,
+    2985446557
+  ],
+  "geometry": [
+    { "lat": 40.6989101, "lon": -73.8103599 },
+    { "lat": 40.6998642, "lon": -73.8069497 },
+    { "lat": 40.6998077, "lon": -73.8069243 },
+    { "lat": 40.6997060, "lon": -73.8072161 },
+    { "lat": 40.6990141, "lon": -73.8096812 },
+    { "lat": 40.6989176, "lon": -73.8100317 },
+    { "lat": 40.6988811, "lon": -73.8101782 },
+    { "lat": 40.6988488, "lon": -73.8103303 },
+    { "lat": 40.6989101, "lon": -73.8103599 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "level": "1",
+    "lit": "yes",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "platform:carlengths": "12",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "E",
+    "shelter": "yes",
+    "surface": "concrete",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 294900034,
+  "bounds": {
+    "minlat": 40.6990383,
+    "minlon": -73.8104547,
+    "maxlat": 40.7000622,
+    "maxlon": -73.8070160
+  },
+  "nodes": [
+    2985446563,
+    12136029027,
+    12136029028,
+    2985446418,
+    2985446416,
+    2985446544,
+    2985446432,
+    12136029026,
+    2985446567,
+    2985446563
+  ],
+  "geometry": [
+    { "lat": 40.6999069, "lon": -73.8073069 },
+    { "lat": 40.6999362, "lon": -73.8072101 },
+    { "lat": 40.6999710, "lon": -73.8071083 },
+    { "lat": 40.7000051, "lon": -73.8070160 },
+    { "lat": 40.7000622, "lon": -73.8070440 },
+    { "lat": 40.6991072, "lon": -73.8104547 },
+    { "lat": 40.6990383, "lon": -73.8104216 },
+    { "lat": 40.6990650, "lon": -73.8103069 },
+    { "lat": 40.6990912, "lon": -73.8102098 },
+    { "lat": 40.6999069, "lon": -73.8073069 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "level": "1",
+    "lit": "yes",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "platform:carlengths": "12",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "C",
+    "shelter": "yes",
+    "surface": "concrete",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 294900038,
+  "bounds": {
+    "minlat": 40.6992329,
+    "minlon": -73.8105504,
+    "maxlat": 40.7002432,
+    "maxlon": -73.8071072
+  },
+  "nodes": [
+    2985446558,
+    2985446573,
+    2985446559,
+    2985446421,
+    12136029031,
+    2985446422,
+    3331085520,
+    3331085517,
+    2985446558
+  ],
+  "geometry": [
+    { "lat": 40.6993077, "lon": -73.8105504 },
+    { "lat": 40.6992329, "lon": -73.8105155 },
+    { "lat": 40.7001879, "lon": -73.8071072 },
+    { "lat": 40.7002432, "lon": -73.8071332 },
+    { "lat": 40.7002085, "lon": -73.8072873 },
+    { "lat": 40.7001738, "lon": -73.8074389 },
+    { "lat": 40.6995685, "lon": -73.8096261 },
+    { "lat": 40.6995261, "lon": -73.8097760 },
+    { "lat": 40.6993077, "lon": -73.8105504 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "level": "1",
+    "lit": "yes",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "platform:carlengths": "12",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "A",
+    "shelter": "yes",
+    "surface": "concrete",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 326464535,
+  "bounds": {
+    "minlat": 40.6986218,
+    "minlon": -73.8091521,
+    "maxlat": 40.6989443,
+    "maxlon": -73.8084393
+  },
+  "nodes": [
+    3331085528,
+    3331085529,
+    3331085530,
+    3331085535,
+    3331085531,
+    3331085528
+  ],
+  "geometry": [
+    { "lat": 40.6986908, "lon": -73.8091521 },
+    { "lat": 40.6986218, "lon": -73.8091065 },
+    { "lat": 40.6988791, "lon": -73.8084393 },
+    { "lat": 40.6989153, "lon": -73.8084645 },
+    { "lat": 40.6989443, "lon": -73.8084847 },
+    { "lat": 40.6986908, "lon": -73.8091521 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "no",
+    "bin": "yes",
+    "bridge": "yes",
+    "layer": "2",
+    "level": "2",
+    "light_rail": "yes",
+    "lit": "yes",
+    "network": "AirTrain JFK",
+    "network:wikidata": "Q406683",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 814031298,
+  "bounds": {
+    "minlat": 40.6986145,
+    "minlon": -73.8104888,
+    "maxlat": 40.6995145,
+    "maxlon": -73.8075078
+  },
+  "nodes": [
+    7604112029,
+    7604112019,
+    7604112028,
+    7604112027,
+    7604112026,
+    7604112025,
+    7604112024,
+    7604112023,
+    7604112022,
+    7604112021,
+    7604112018,
+    7604112020,
+    11691953521,
+    7604112029
+  ],
+  "geometry": [
+    { "lat": 40.6995145, "lon": -73.8075256 },
+    { "lat": 40.6989683, "lon": -73.8092774 },
+    { "lat": 40.6988531, "lon": -73.8096862 },
+    { "lat": 40.6987713, "lon": -73.8099939 },
+    { "lat": 40.6986986, "lon": -73.8102555 },
+    { "lat": 40.6986350, "lon": -73.8104888 },
+    { "lat": 40.6986145, "lon": -73.8104808 },
+    { "lat": 40.6986728, "lon": -73.8102409 },
+    { "lat": 40.6987352, "lon": -73.8099738 },
+    { "lat": 40.6988191, "lon": -73.8096627 },
+    { "lat": 40.6989259, "lon": -73.8092566 },
+    { "lat": 40.6994712, "lon": -73.8075078 },
+    { "lat": 40.6994927, "lon": -73.8075166 },
+    { "lat": 40.6995145, "lon": -73.8075256 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "level": "1",
+    "lit": "yes",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "F",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906412444,
+  "bounds": {
+    "minlat": 40.7001755,
+    "minlon": -73.8088537,
+    "maxlat": 40.7008034,
+    "maxlon": -73.8068054
+  },
+  "nodes": [
+    8416937210,
+    8416937209,
+    8416937213,
+    8416952935,
+    8416937211,
+    8416937212,
+    8416937214,
+    8416937215,
+    8416937216,
+    8416952917,
+    8416937210
+  ],
+  "geometry": [
+    { "lat": 40.7008034, "lon": -73.8068186 },
+    { "lat": 40.7007718, "lon": -73.8068054 },
+    { "lat": 40.7002583, "lon": -73.8085782 },
+    { "lat": 40.7002372, "lon": -73.8086470 },
+    { "lat": 40.7001755, "lon": -73.8088479 },
+    { "lat": 40.7001865, "lon": -73.8088537 },
+    { "lat": 40.7002906, "lon": -73.8085947 },
+    { "lat": 40.7004216, "lon": -73.8082137 },
+    { "lat": 40.7005554, "lon": -73.8078006 },
+    { "lat": 40.7006533, "lon": -73.8074233 },
+    { "lat": 40.7008034, "lon": -73.8068186 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "departures_board": "realtime",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Sutphin Boulevard-Archer Avenue JFK Station (E)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906412445,
+  "bounds": {
+    "minlat": 40.7001758,
+    "minlon": -73.8088547,
+    "maxlat": 40.7008039,
+    "maxlon": -73.8068063
+  },
+  "nodes": [
+    8416952939,
+    8416952940,
+    8416952941,
+    8416952942,
+    8416952943,
+    8416952944,
+    8416952945,
+    8416952946,
+    8416952939
+  ],
+  "geometry": [
+    { "lat": 40.7001865, "lon": -73.8088547 },
+    { "lat": 40.7001758, "lon": -73.8088488 },
+    { "lat": 40.7002588, "lon": -73.8085793 },
+    { "lat": 40.7007720, "lon": -73.8068063 },
+    { "lat": 40.7008039, "lon": -73.8068195 },
+    { "lat": 40.7005557, "lon": -73.8078017 },
+    { "lat": 40.7004217, "lon": -73.8082152 },
+    { "lat": 40.7002907, "lon": -73.8085961 },
+    { "lat": 40.7001865, "lon": -73.8088547 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "departures_board": "realtime",
+    "gtfs:stop_id": "G06N;G06S",
+    "layer": "-3",
+    "level": "-3",
+    "location": "underground",
+    "name": "Sutphin Boulevard-Archer Avenue JFK Station (J,Z)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}
