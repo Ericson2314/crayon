@@ -594,7 +594,11 @@ def speedPieces (top : Float) (line : Line) : List (Line × Float) := Id.run do
   let mut runs : Array (Nat × Nat × Float) := #[]
   for i in [0:line.size] do
     match runs.back? with
-    | some (s, _, sp) => if sp == v[i]! then runs := runs.pop.push (s, i, sp) else runs := runs.push (i - 1, i, v[i]!)
+    -- a new run starts at an even index (the cut is shared with the run before), so each piece
+    -- thins (`thin`) to the same points as the uncut track would, and its ends stay as they were
+    | some (s, _, sp) =>
+      if sp == v[i]! || (i - 1) % 2 == 1 then runs := runs.pop.push (s, i, if sp == v[i]! then sp else min sp v[i]!)
+      else runs := runs.push (i - 1, i, v[i]!)
     | none => runs := runs.push (0, 0, v[i]!)
   -- merge the short runs into the slower of their neighbours, until none is short
   let len (r : Nat × Nat × Float) : Float := lineLength (line.extract r.1 (r.2.1 + 1))
@@ -681,6 +685,14 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List Feature) := do
         chain := if i <= j then chain.extract i (j + 1) else (chain.extract j (i + 1)).reverse
       | none => pure ()
       out := out ++ [feature "railway_line_high" (proposedTrack ctx.c.kind ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
+    | .nonRevenue name ways service =>
+      -- each way on its own geometry; the style colours service tracks (black, thin) only for
+      -- `feature` rail with no `usage`, so that is what they are drawn as, whatever their kind
+      for w in ways do
+        out := out ++ [feature "railway_line_high" [("feature", .str "rail"), ("service", .str service),
+          ("state", .str "present"), ("highspeed", .bool false), ("crayon", .str "non-revenue"),
+          ("track", .str s!"extra-{k + 1}-{w}"), ("name", .str name), ("way_length", J.float (lineLength ((osm.wayNodes w).map toXY)) 1)]
+          (lineString ((osm.wayNodes w).toList.map coordLL))]
   return out
 
 /-- a platform beside an existing way: `length` metres of it about the node nearest `centre`,

@@ -1,7 +1,7 @@
 import Crayon.Spec
 /-! Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023): the 7 to
-Hoboken. From the end of the 7's tail tracks under 11th Avenue the line carries on south to a
-station at 24th Street, shared with the L to Secaucus, turns west under the Hudson, comes
+Hoboken. From the end of the 7's tail tracks under 11th Avenue the line carries on south
+under 11th Avenue, turns west under the Hudson, comes
 round under the north end of Hoboken and runs south under the blocks between Hudson Street and
 the waterfront (14th Street, 4th Street), then swings west onto the PATH tracks at the east
 end of their Hoboken Terminal station, and the 7 takes over PATH's Hoboken–Newport–Exchange
@@ -10,6 +10,13 @@ Place service.
 Laid out by `crayon plan` along a line drawn from the plan's map (their line ignores which way
 PATH's Hoboken station faces: its tracks end at bumpers at the east end, so the line comes
 down the Hoboken waterfront and turns west into it, not down Bloomfield Street).
+
+No station at 11th Avenue and 24th Street, where the plan has one shared with the L to
+Secaucus: the two lines meet there going opposite ways (the 7 from the north, the L from the
+south, both turning west), so a shared station would need them on separate levels crossing in
+the station, too hard for what it gives. They pass without a stop; their tunnels cross twice,
+by the Manhattan shore and under north Hoboken, one beneath the other, never at grade and on no
+shared track.
 
 Choices made without asking: the stations' names (the map does not label new stations);
 side platforms of 171 m, an 11-car 7 train; the Hoboken stops at 14th and 4th Streets, as
@@ -34,7 +41,7 @@ def line : Alignment := {
   elements := [
     .tangent 90.309,
     .curve 3000 43 0.756,       -- the tail tracks' slight bend
-    .tangent 611.959,           -- down 11th Avenue; 24th Street
+    .tangent 611.959,           -- down 11th Avenue, no stop (see the module comment)
     .curve (-200) 40 338.267,   -- right, west under the Hudson
     .tangent 1255.282,          -- under the Hudson
     .curve 150 40 308.772,      -- left, round under the north end of Hoboken
@@ -53,7 +60,6 @@ def station (name : String) (near : LonLat) (groupedWith : List LonLat := []) : 
   { name, on := "line", near, length := 171, platforms := sides, edgeGap := 1.6, groupedWith }
 
 def stations : List Station := [
-  station "11th Avenue–24th Street" ⟨-74.0066, 40.7495⟩ [⟨-74.0076, 40.7497⟩],   -- with the L's, beside it
   station "14th Street" ⟨-74.0252, 40.7528⟩,
   station "4th Street" ⟨-74.0259, 40.7418⟩]
 

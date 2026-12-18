@@ -1,0 +1,516 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T08:49:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 515665870,
+  "bounds": {
+    "minlat": 40.7126946,
+    "minlon": -74.0099116,
+    "maxlat": 40.7135346,
+    "maxlon": -74.0081642
+  },
+  "nodes": [
+    5035490052,
+    6883044176,
+    5035490044,
+    5035490043,
+    5035490052
+  ],
+  "geometry": [
+    { "lat": 40.7134950, "lon": -74.0099116 },
+    { "lat": 40.7135346, "lon": -74.0098794 },
+    { "lat": 40.7127344, "lon": -74.0081642 },
+    { "lat": 40.7126946, "lon": -74.0081965 },
+    { "lat": 40.7134950, "lon": -74.0099116 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-3",
+    "level": "-3",
+    "location": "underground",
+    "name": "Park Place (2,3)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 515665874,
+  "bounds": {
+    "minlat": 40.7120059,
+    "minlon": -74.0101888,
+    "maxlat": 40.7134725,
+    "maxlon": -74.0090114
+  },
+  "nodes": [
+    7218038741,
+    7218038719,
+    7218038742,
+    5035490134,
+    7218038720,
+    7218038731,
+    7218038730,
+    7218038729,
+    7218038728,
+    7218038727,
+    7218038726,
+    7218038725,
+    7218038724,
+    7218038723,
+    7218038722,
+    5035490123,
+    5035490099,
+    7218038732,
+    7218038733,
+    7218038734,
+    7218038735,
+    7218038736,
+    7218038737,
+    7218038738,
+    7218038739,
+    7218038740,
+    7218038741
+  ],
+  "geometry": [
+    { "lat": 40.7133307, "lon": -74.0091497 },
+    { "lat": 40.7133955, "lon": -74.0090990 },
+    { "lat": 40.7134725, "lon": -74.0090389 },
+    { "lat": 40.7134601, "lon": -74.0090114 },
+    { "lat": 40.7133832, "lon": -74.0090715 },
+    { "lat": 40.7133184, "lon": -74.0091222 },
+    { "lat": 40.7127753, "lon": -74.0095466 },
+    { "lat": 40.7127132, "lon": -74.0095908 },
+    { "lat": 40.7126444, "lon": -74.0096385 },
+    { "lat": 40.7125628, "lon": -74.0096942 },
+    { "lat": 40.7124661, "lon": -74.0097653 },
+    { "lat": 40.7123907, "lon": -74.0098204 },
+    { "lat": 40.7123356, "lon": -74.0098628 },
+    { "lat": 40.7122653, "lon": -74.0099177 },
+    { "lat": 40.7121781, "lon": -74.0099858 },
+    { "lat": 40.7120059, "lon": -74.0101205 },
+    { "lat": 40.7120366, "lon": -74.0101888 },
+    { "lat": 40.7122088, "lon": -74.0100541 },
+    { "lat": 40.7122960, "lon": -74.0099860 },
+    { "lat": 40.7123663, "lon": -74.0099310 },
+    { "lat": 40.7124212, "lon": -74.0098881 },
+    { "lat": 40.7124940, "lon": -74.0098273 },
+    { "lat": 40.7125879, "lon": -74.0097499 },
+    { "lat": 40.7126644, "lon": -74.0096830 },
+    { "lat": 40.7127288, "lon": -74.0096258 },
+    { "lat": 40.7127876, "lon": -74.0095742 },
+    { "lat": 40.7133307, "lon": -74.0091497 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "destination": "Uptown & Queens",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "World Trade Center",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 515665875,
+  "bounds": {
+    "minlat": 40.7133642,
+    "minlon": -74.0092710,
+    "maxlat": 40.7149695,
+    "maxlon": -74.0079858
+  },
+  "nodes": [
+    5035490154,
+    5035490155,
+    5035490153,
+    7218038765,
+    7218038766,
+    7218038767,
+    7218038768,
+    5035490143,
+    5035490142,
+    7218038772,
+    7218038771,
+    7218038770,
+    7218038769,
+    5035490154
+  ],
+  "geometry": [
+    { "lat": 40.7133852, "lon": -74.0092710 },
+    { "lat": 40.7133747, "lon": -74.0092477 },
+    { "lat": 40.7133642, "lon": -74.0092241 },
+    { "lat": 40.7134290, "lon": -74.0091735 },
+    { "lat": 40.7137091, "lon": -74.0089545 },
+    { "lat": 40.7138765, "lon": -74.0088237 },
+    { "lat": 40.7144263, "lon": -74.0083939 },
+    { "lat": 40.7149484, "lon": -74.0079858 },
+    { "lat": 40.7149695, "lon": -74.0080327 },
+    { "lat": 40.7144474, "lon": -74.0084408 },
+    { "lat": 40.7138975, "lon": -74.0088706 },
+    { "lat": 40.7137302, "lon": -74.0090014 },
+    { "lat": 40.7134500, "lon": -74.0092204 },
+    { "lat": 40.7133852, "lon": -74.0092710 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Chambers Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 802613145,
+  "bounds": {
+    "minlat": 40.7112225,
+    "minlon": -74.0124372,
+    "maxlat": 40.7125986,
+    "maxlon": -74.0120861
+  },
+  "nodes": [
+    7507629436,
+    11301575775,
+    7507629435
+  ],
+  "geometry": [
+    { "lat": 40.7112225, "lon": -74.0124372 },
+    { "lat": 40.7121946, "lon": -74.0121892 },
+    { "lat": 40.7125986, "lon": -74.0120861 }
+  ],
+  "tags": {
+    "destination": "Hoboken",
+    "fixme": "location approximate",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 802613146,
+  "bounds": {
+    "minlat": 40.7112483,
+    "minlon": -74.0126031,
+    "maxlat": 40.7126245,
+    "maxlon": -74.0122520
+  },
+  "nodes": [
+    7507629438,
+    7507629437
+  ],
+  "geometry": [
+    { "lat": 40.7112483, "lon": -74.0126031 },
+    { "lat": 40.7126245, "lon": -74.0122520 }
+  ],
+  "tags": {
+    "destination": "Hoboken",
+    "fixme": "location approximate",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 802613149,
+  "bounds": {
+    "minlat": 40.7112792,
+    "minlon": -74.0128051,
+    "maxlat": 40.7126554,
+    "maxlon": -74.0124538
+  },
+  "nodes": [
+    7507601654,
+    7507601653
+  ],
+  "geometry": [
+    { "lat": 40.7112792, "lon": -74.0128051 },
+    { "lat": 40.7126554, "lon": -74.0124538 }
+  ],
+  "tags": {
+    "destination": "Newark Penn Station",
+    "fixme": "location approximate",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 804753833,
+  "bounds": {
+    "minlat": 40.7112959,
+    "minlon": -74.0129096,
+    "maxlat": 40.7126721,
+    "maxlon": -74.0125584
+  },
+  "nodes": [
+    7527362163,
+    7527362162
+  ],
+  "geometry": [
+    { "lat": 40.7112959, "lon": -74.0129096 },
+    { "lat": 40.7126721, "lon": -74.0125584 }
+  ],
+  "tags": {
+    "destination": "Newark Penn Station",
+    "fixme": "location approximate",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907110754,
+  "bounds": {
+    "minlat": 40.7110243,
+    "minlon": -74.0123844,
+    "maxlat": 40.7123811,
+    "maxlon": -74.0117741
+  },
+  "nodes": [
+    8423325124,
+    8423325122,
+    8423325119,
+    8423325118,
+    8423287915,
+    8423287913,
+    8423325124
+  ],
+  "geometry": [
+    { "lat": 40.7123691, "lon": -74.0117741 },
+    { "lat": 40.7121238, "lon": -74.0119075 },
+    { "lat": 40.7110243, "lon": -74.0123467 },
+    { "lat": 40.7110340, "lon": -74.0123844 },
+    { "lat": 40.7121337, "lon": -74.0119451 },
+    { "lat": 40.7123811, "lon": -74.0118107 },
+    { "lat": 40.7123691, "lon": -74.0117741 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "WTC-Cortlandt",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source": "estimated",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907110755,
+  "bounds": {
+    "minlat": 40.7109980,
+    "minlon": -74.0122747,
+    "maxlat": 40.7123470,
+    "maxlon": -74.0116674
+  },
+  "nodes": [
+    8423325123,
+    8423287912,
+    8423287914,
+    8423325125,
+    8423287916,
+    8423325120,
+    8423325121,
+    8423325123
+  ],
+  "geometry": [
+    { "lat": 40.7123470, "lon": -74.0117044 },
+    { "lat": 40.7123357, "lon": -74.0116674 },
+    { "lat": 40.7120947, "lon": -74.0117984 },
+    { "lat": 40.7117247, "lon": -74.0119462 },
+    { "lat": 40.7109980, "lon": -74.0122367 },
+    { "lat": 40.7110068, "lon": -74.0122747 },
+    { "lat": 40.7121047, "lon": -74.0118362 },
+    { "lat": 40.7123470, "lon": -74.0117044 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "WTC-Cortlandt",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source": "estimated",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907577403,
+  "bounds": {
+    "minlat": 40.7096665,
+    "minlon": -74.0117810,
+    "maxlat": 40.7111603,
+    "maxlon": -74.0107521
+  },
+  "nodes": [
+    8427359662,
+    8427359658,
+    8427359659,
+    8427359660,
+    8427359662
+  ],
+  "geometry": [
+    { "lat": 40.7111458, "lon": -74.0107521 },
+    { "lat": 40.7111603, "lon": -74.0107912 },
+    { "lat": 40.7096810, "lon": -74.0117810 },
+    { "lat": 40.7096665, "lon": -74.0117420 },
+    { "lat": 40.7111458, "lon": -74.0107521 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "gtfs:stop_id": "R25S",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Cortlandt Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907577404,
+  "bounds": {
+    "minlat": 40.7096241,
+    "minlon": -74.0116687,
+    "maxlat": 40.7111132,
+    "maxlon": -74.0106397
+  },
+  "nodes": [
+    8427359663,
+    8427359656,
+    10299839456,
+    8427359657,
+    8427359661,
+    8427359663
+  ],
+  "geometry": [
+    { "lat": 40.7111132, "lon": -74.0106791 },
+    { "lat": 40.7110989, "lon": -74.0106397 },
+    { "lat": 40.7109931, "lon": -74.0107107 },
+    { "lat": 40.7096241, "lon": -74.0116301 },
+    { "lat": 40.7096390, "lon": -74.0116687 },
+    { "lat": 40.7111132, "lon": -74.0106791 }
+  ],
+  "tags": {
+    "area": "yes",
+    "gtfs:stop_id": "R25N",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Cortlandt Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+}
+
+  ]
+}
