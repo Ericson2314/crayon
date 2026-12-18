@@ -201,6 +201,9 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
   every 500 m), in Queens:
   - `streetcar-union-turnpike` – Union Turnpike from Kew Gardens to Lakeville Road at the
     city line.
+  - `streetcar-queens-boulevard` – the Queensboro Bridge streetcar on from Queens Plaza, under
+    the 7 and down Queens Boulevard to Briarwood and along Hillside Avenue to Sutphin
+    Boulevard, Jamaica.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
