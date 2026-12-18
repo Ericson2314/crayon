@@ -196,6 +196,8 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
   map's black-and-white dotted lines), with stops about every 400 m:
   - `streetcar-pennsylvania-avenue` – from Broadway Junction along Atlantic Avenue and
     down Pennsylvania Avenue to Gateway Center.
+  - `streetcar-kings-highway` – from Shore Road along Bay Ridge Parkway, Kings Highway and
+    Flatlands Avenue, up Fountain Avenue to Linden Boulevard.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

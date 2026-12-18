@@ -298,6 +298,11 @@
           view = "14/40.663/-73.891";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-kings-highway = {
+          output = "streetcar_kings_highway.geojson";
+          view = "12.6/40.625/-73.955";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
