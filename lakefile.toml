@@ -217,3 +217,19 @@ srcDir = "crayons/hblr-staten-island"
 [[lean_lib]]
 name = "SixPath"
 srcDir = "crayons/six-path"
+
+[[lean_lib]]
+name = "Streetcar86thStreet"
+srcDir = "crayons/streetcar-86th-street"
+
+[[lean_lib]]
+name = "StreetcarQueensboroBridge"
+srcDir = "crayons/streetcar-queensboro-bridge"
+
+[[lean_lib]]
+name = "StreetcarBrooklynBridge"
+srcDir = "crayons/streetcar-brooklyn-bridge"
+
+[[lean_lib]]
+name = "Streetcar14thStreet"
+srcDir = "crayons/streetcar-14th-street"

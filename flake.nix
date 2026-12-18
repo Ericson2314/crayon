@@ -298,6 +298,26 @@
           view = "13.6/40.704/-73.848";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-86th-street = {
+          output = "streetcar_86th_street.geojson";
+          view = "14.2/40.783/-73.963";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-queensboro-bridge = {
+          output = "streetcar_queensboro_bridge.geojson";
+          view = "14.4/40.757/-73.954";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-brooklyn-bridge = {
+          output = "streetcar_brooklyn_bridge.geojson";
+          view = "15/40.7062/-73.9968";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-14th-street = {
+          output = "streetcar_14th_street.geojson";
+          view = "14/40.731/-73.990";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
