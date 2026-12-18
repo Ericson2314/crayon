@@ -120,8 +120,22 @@ Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023: fou
 lines, the IBX, about two dozen subway extensions in the city and New Jersey, regional
 through-running tunnels and 278 km of streetcars) is the `assume-normal-costs` overlay. A crayon
 can be in several groups (`groups` in `flake.nix`), so the lines their plan shares with the others
-(Second Avenue Phase 2 and the 125th Street crosstown, QueensLink, Hillside Avenue, the IBX, the
-regional through-running crayons) are drawn once.
+(Second Avenue Phase 2 and the 125th Street crosstown, QueensLink, Hillside Avenue, the N to
+LaGuardia, the IBX, the regional through-running crayons) are drawn once.
+
+- `northern-boulevard-50th` – (in `assume-normal-costs`) the Northern Boulevard–50th Street
+  trunk's New York part: from Port Imperial under the Hudson, under 50th Street, the East
+  River and 44th Drive to Queens Plaza, then along Northern Boulevard (elevated past Citi Field
+  and over Flushing Creek) to the LIRR's Broadway station.
+- `seven-whitestone` – (in `assume-normal-costs`) the 7 on from its tail tracks east of
+  Flushing–Main Street, north under Flushing and through the old Flushing Airport in a trench,
+  then east under 14th Avenue to Whitestone at 154th Street.
+- `a-jamaica` – (in `assume-normal-costs`) the A on from its tail tracks past Ozone
+  Park–Lefferts Boulevard, down into a tunnel under Liberty Avenue and up the Van Wyck to a
+  terminal at Sutphin Boulevard, by the Archer Avenue line's station.
+- `cambria-heights` – (in `assume-normal-costs`) the E on from the Archer Avenue line's
+  lower-level tail tracks east of Jamaica Center, down Merrick Boulevard and east under Linden
+  Boulevard through St. Albans to Cambria Heights at 229th Street.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

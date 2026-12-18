@@ -1,0 +1,2110 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:05:54Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 25338909,
+  "bounds": {
+    "minlat": 40.7578562,
+    "minlon": -73.8362651,
+    "maxlat": 40.7581248,
+    "maxlon": -73.8347106
+  },
+  "nodes": [
+    276016929,
+    3282112425
+  ],
+  "geometry": [
+    { "lat": 40.7578562, "lon": -73.8362651 },
+    { "lat": 40.7581248, "lon": -73.8347106 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 25414987,
+  "bounds": {
+    "minlat": 40.7580873,
+    "minlon": -73.8346994,
+    "maxlat": 40.7589922,
+    "maxlon": -73.8317216
+  },
+  "nodes": [
+    276016930,
+    276986216,
+    3282112429,
+    3282112432,
+    3282112435,
+    3650922655
+  ],
+  "geometry": [
+    { "lat": 40.7580873, "lon": -73.8346994 },
+    { "lat": 40.7581652, "lon": -73.8342755 },
+    { "lat": 40.7582625, "lon": -73.8338684 },
+    { "lat": 40.7583782, "lon": -73.8334606 },
+    { "lat": 40.7588161, "lon": -73.8321915 },
+    { "lat": 40.7589922, "lon": -73.8317216 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "C3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 49175599,
+  "bounds": {
+    "minlat": 40.7594141,
+    "minlon": -73.8279726,
+    "maxlat": 40.7627746,
+    "maxlon": -73.8076337
+  },
+  "nodes": [
+    623813222,
+    3350849007,
+    274304200,
+    274304223,
+    274304222,
+    3350849016,
+    7089950930,
+    274304221,
+    3350849012,
+    3350849008,
+    274304220,
+    3350849001,
+    5370771860,
+    3350848377,
+    3350848375,
+    42937234,
+    8324985154
+  ],
+  "geometry": [
+    { "lat": 40.7622111, "lon": -73.8076337 },
+    { "lat": 40.7624547, "lon": -73.8101688 },
+    { "lat": 40.7626779, "lon": -73.8122902 },
+    { "lat": 40.7627722, "lon": -73.8134955 },
+    { "lat": 40.7627746, "lon": -73.8143021 },
+    { "lat": 40.7627515, "lon": -73.8148078 },
+    { "lat": 40.7627344, "lon": -73.8150564 },
+    { "lat": 40.7627067, "lon": -73.8154303 },
+    { "lat": 40.7626316, "lon": -73.8159552 },
+    { "lat": 40.7625217, "lon": -73.8165221 },
+    { "lat": 40.7624025, "lon": -73.8170210 },
+    { "lat": 40.7620216, "lon": -73.8184468 },
+    { "lat": 40.7613499, "lon": -73.8209545 },
+    { "lat": 40.7610524, "lon": -73.8219795 },
+    { "lat": 40.7603376, "lon": -73.8243580 },
+    { "lat": 40.7598116, "lon": -73.8263565 },
+    { "lat": 40.7594141, "lon": -73.8279726 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175628,
+  "bounds": {
+    "minlat": 40.7566933,
+    "minlon": -73.8339598,
+    "maxlat": 40.7568503,
+    "maxlon": -73.8336524
+  },
+  "nodes": [
+    42937226,
+    623813206
+  ],
+  "geometry": [
+    { "lat": 40.7568503, "lon": -73.8336524 },
+    { "lat": 40.7566933, "lon": -73.8339598 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175629,
+  "bounds": {
+    "minlat": 40.7568503,
+    "minlon": -73.8336524,
+    "maxlat": 40.7585910,
+    "maxlon": -73.8299244
+  },
+  "nodes": [
+    276092540,
+    7089950963,
+    42937226
+  ],
+  "geometry": [
+    { "lat": 40.7585910, "lon": -73.8299244 },
+    { "lat": 40.7573799, "lon": -73.8325294 },
+    { "lat": 40.7568503, "lon": -73.8336524 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175630,
+  "bounds": {
+    "minlat": 40.7585910,
+    "minlon": -73.8299244,
+    "maxlat": 40.7587882,
+    "maxlon": -73.8295405
+  },
+  "nodes": [
+    623813208,
+    276092540
+  ],
+  "geometry": [
+    { "lat": 40.7587882, "lon": -73.8295405 },
+    { "lat": 40.7585910, "lon": -73.8299244 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175642,
+  "bounds": {
+    "minlat": 40.7618655,
+    "minlon": -73.8074036,
+    "maxlat": 40.7621901,
+    "maxlon": -73.8038984
+  },
+  "nodes": [
+    42937261,
+    623813223
+  ],
+  "geometry": [
+    { "lat": 40.7618655, "lon": -73.8038984 },
+    { "lat": 40.7621901, "lon": -73.8074036 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175647,
+  "bounds": {
+    "minlat": 40.7621901,
+    "minlon": -73.8076337,
+    "maxlat": 40.7622111,
+    "maxlon": -73.8074036
+  },
+  "nodes": [
+    623813223,
+    623813222
+  ],
+  "geometry": [
+    { "lat": 40.7621901, "lon": -73.8074036 },
+    { "lat": 40.7622111, "lon": -73.8076337 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175655,
+  "bounds": {
+    "minlat": 40.7612318,
+    "minlon": -73.8029269,
+    "maxlat": 40.7617770,
+    "maxlon": -73.7965403
+  },
+  "nodes": [
+    8324985161,
+    42937271,
+    12005579802,
+    42791407,
+    42841858,
+    7089950939,
+    42937262
+  ],
+  "geometry": [
+    { "lat": 40.7612318, "lon": -73.7965403 },
+    { "lat": 40.7613710, "lon": -73.7981967 },
+    { "lat": 40.7614495, "lon": -73.7990951 },
+    { "lat": 40.7614563, "lon": -73.7991725 },
+    { "lat": 40.7616850, "lon": -73.8018943 },
+    { "lat": 40.7617740, "lon": -73.8028977 },
+    { "lat": 40.7617770, "lon": -73.8029269 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 49175656,
+  "bounds": {
+    "minlat": 40.7617770,
+    "minlon": -73.8038984,
+    "maxlat": 40.7618655,
+    "maxlon": -73.8029269
+  },
+  "nodes": [
+    42937262,
+    42937261
+  ],
+  "geometry": [
+    { "lat": 40.7617770, "lon": -73.8029269 },
+    { "lat": 40.7618655, "lon": -73.8038984 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 321469951,
+  "bounds": {
+    "minlat": 40.7578918,
+    "minlon": -73.8362778,
+    "maxlat": 40.7581563,
+    "maxlon": -73.8347200
+  },
+  "nodes": [
+    3282112426,
+    3282112424
+  ],
+  "geometry": [
+    { "lat": 40.7581563, "lon": -73.8347200 },
+    { "lat": 40.7578918, "lon": -73.8362778 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "C4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321469954,
+  "bounds": {
+    "minlat": 40.7578218,
+    "minlon": -73.8362562,
+    "maxlat": 40.7580873,
+    "maxlon": -73.8346994
+  },
+  "nodes": [
+    3282112422,
+    276016930
+  ],
+  "geometry": [
+    { "lat": 40.7578218, "lon": -73.8362562 },
+    { "lat": 40.7580873, "lon": -73.8346994 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "C3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321469959,
+  "bounds": {
+    "minlat": 40.7554125,
+    "minlon": -73.8429943,
+    "maxlat": 40.7578562,
+    "maxlon": -73.8362651
+  },
+  "nodes": [
+    3282112388,
+    8392733269,
+    3282112391,
+    8395507058,
+    3282112394,
+    3282112397,
+    592001585,
+    592001594,
+    6212097909,
+    6212097915,
+    3282112411,
+    3282112414,
+    8395507060,
+    3282112419,
+    592001538,
+    276016929
+  ],
+  "geometry": [
+    { "lat": 40.7554125, "lon": -73.8429943 },
+    { "lat": 40.7556379, "lon": -73.8422374 },
+    { "lat": 40.7557149, "lon": -73.8419826 },
+    { "lat": 40.7557785, "lon": -73.8417751 },
+    { "lat": 40.7558212, "lon": -73.8416511 },
+    { "lat": 40.7559175, "lon": -73.8413899 },
+    { "lat": 40.7560198, "lon": -73.8411417 },
+    { "lat": 40.7562173, "lon": -73.8406512 },
+    { "lat": 40.7565537, "lon": -73.8398108 },
+    { "lat": 40.7572203, "lon": -73.8381612 },
+    { "lat": 40.7573694, "lon": -73.8377965 },
+    { "lat": 40.7575822, "lon": -73.8372636 },
+    { "lat": 40.7576636, "lon": -73.8370409 },
+    { "lat": 40.7577435, "lon": -73.8367887 },
+    { "lat": 40.7578092, "lon": -73.8365148 },
+    { "lat": 40.7578562, "lon": -73.8362651 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "3",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321469960,
+  "bounds": {
+    "minlat": 40.7553264,
+    "minlon": -73.8434129,
+    "maxlat": 40.7578918,
+    "maxlon": -73.8362778
+  },
+  "nodes": [
+    3282112424,
+    3282112423,
+    3282112421,
+    3282112417,
+    3282112415,
+    3282112412,
+    6212097913,
+    6212097911,
+    8392733270,
+    3282112402,
+    3282112400,
+    3282112398,
+    3282112395,
+    8395507059,
+    8395507055,
+    3282112392,
+    3282112389,
+    3282112386
+  ],
+  "geometry": [
+    { "lat": 40.7578918, "lon": -73.8362778 },
+    { "lat": 40.7578489, "lon": -73.8365289 },
+    { "lat": 40.7577834, "lon": -73.8368084 },
+    { "lat": 40.7577034, "lon": -73.8370564 },
+    { "lat": 40.7576162, "lon": -73.8372782 },
+    { "lat": 40.7574004, "lon": -73.8378147 },
+    { "lat": 40.7572483, "lon": -73.8381883 },
+    { "lat": 40.7565850, "lon": -73.8398326 },
+    { "lat": 40.7564092, "lon": -73.8402641 },
+    { "lat": 40.7562462, "lon": -73.8406699 },
+    { "lat": 40.7560466, "lon": -73.8411643 },
+    { "lat": 40.7559501, "lon": -73.8414085 },
+    { "lat": 40.7558518, "lon": -73.8416716 },
+    { "lat": 40.7558113, "lon": -73.8417898 },
+    { "lat": 40.7557838, "lon": -73.8418781 },
+    { "lat": 40.7557244, "lon": -73.8420763 },
+    { "lat": 40.7554194, "lon": -73.8430992 },
+    { "lat": 40.7553264, "lon": -73.8434129 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "3",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "C4",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321469978,
+  "bounds": {
+    "minlat": 40.7551233,
+    "minlon": -73.8438314,
+    "maxlat": 40.7578218,
+    "maxlon": -73.8362562
+  },
+  "nodes": [
+    3282112385,
+    3282112387,
+    3282112390,
+    8395507056,
+    8395507057,
+    3282112393,
+    3282112396,
+    3282112399,
+    3282112401,
+    6212097907,
+    6212097897,
+    3282112410,
+    3282112413,
+    3282112416,
+    3282112418,
+    3282112420,
+    3282112422
+  ],
+  "geometry": [
+    { "lat": 40.7551233, "lon": -73.8438314 },
+    { "lat": 40.7553526, "lon": -73.8430641 },
+    { "lat": 40.7556577, "lon": -73.8420415 },
+    { "lat": 40.7557023, "lon": -73.8418955 },
+    { "lat": 40.7557492, "lon": -73.8417455 },
+    { "lat": 40.7557874, "lon": -73.8416354 },
+    { "lat": 40.7558855, "lon": -73.8413713 },
+    { "lat": 40.7559846, "lon": -73.8411194 },
+    { "lat": 40.7561848, "lon": -73.8406235 },
+    { "lat": 40.7565202, "lon": -73.8397939 },
+    { "lat": 40.7571868, "lon": -73.8381400 },
+    { "lat": 40.7573377, "lon": -73.8377742 },
+    { "lat": 40.7575484, "lon": -73.8372430 },
+    { "lat": 40.7576296, "lon": -73.8370139 },
+    { "lat": 40.7577055, "lon": -73.8367671 },
+    { "lat": 40.7577746, "lon": -73.8365017 },
+    { "lat": 40.7578218, "lon": -73.8362562 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "3",
+    "level": "2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "C3",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321470022,
+  "bounds": {
+    "minlat": 40.7581248,
+    "minlon": -73.8347106,
+    "maxlat": 40.7590147,
+    "maxlon": -73.8317534
+  },
+  "nodes": [
+    3282112425,
+    3282112427,
+    3282112430,
+    3282112433,
+    3282112436,
+    3650922656
+  ],
+  "geometry": [
+    { "lat": 40.7581248, "lon": -73.8347106 },
+    { "lat": 40.7581969, "lon": -73.8342872 },
+    { "lat": 40.7582881, "lon": -73.8338797 },
+    { "lat": 40.7584031, "lon": -73.8334742 },
+    { "lat": 40.7588457, "lon": -73.8322063 },
+    { "lat": 40.7590147, "lon": -73.8317534 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 321470024,
+  "bounds": {
+    "minlat": 40.7581563,
+    "minlon": -73.8347200,
+    "maxlat": 40.7589694,
+    "maxlon": -73.8319698
+  },
+  "nodes": [
+    3650922654,
+    3282112437,
+    3282112434,
+    3282112431,
+    3282112428,
+    3282112426
+  ],
+  "geometry": [
+    { "lat": 40.7589694, "lon": -73.8319698 },
+    { "lat": 40.7588743, "lon": -73.8322303 },
+    { "lat": 40.7584322, "lon": -73.8334901 },
+    { "lat": 40.7583180, "lon": -73.8338929 },
+    { "lat": 40.7582273, "lon": -73.8342976 },
+    { "lat": 40.7581563, "lon": -73.8347200 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "C4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 328266397,
+  "bounds": {
+    "minlat": 40.7593808,
+    "minlon": -73.8279516,
+    "maxlat": 40.7626631,
+    "maxlon": -73.8076351
+  },
+  "nodes": [
+    3350848372,
+    3350848373,
+    3350848374,
+    3350848376,
+    5370771864,
+    3350849000,
+    3350849005,
+    3350849009,
+    3350849011,
+    7089950934,
+    3350849015,
+    7089950929,
+    3350849014,
+    3350849013,
+    3350849010,
+    3350849006,
+    3350849003
+  ],
+  "geometry": [
+    { "lat": 40.7593808, "lon": -73.8279516 },
+    { "lat": 40.7597656, "lon": -73.8263402 },
+    { "lat": 40.7602863, "lon": -73.8243285 },
+    { "lat": 40.7610136, "lon": -73.8219628 },
+    { "lat": 40.7613189, "lon": -73.8209313 },
+    { "lat": 40.7620470, "lon": -73.8182058 },
+    { "lat": 40.7623442, "lon": -73.8169903 },
+    { "lat": 40.7625535, "lon": -73.8159331 },
+    { "lat": 40.7626016, "lon": -73.8153929 },
+    { "lat": 40.7626407, "lon": -73.8148507 },
+    { "lat": 40.7626631, "lon": -73.8142862 },
+    { "lat": 40.7626625, "lon": -73.8138375 },
+    { "lat": 40.7626564, "lon": -73.8135201 },
+    { "lat": 40.7626324, "lon": -73.8127558 },
+    { "lat": 40.7625883, "lon": -73.8121024 },
+    { "lat": 40.7624059, "lon": -73.8101780 },
+    { "lat": 40.7621708, "lon": -73.8076351 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 328266398,
+  "bounds": {
+    "minlat": 40.7618281,
+    "minlon": -73.8074017,
+    "maxlat": 40.7621510,
+    "maxlon": -73.8039056
+  },
+  "nodes": [
+    3350849002,
+    3350848997
+  ],
+  "geometry": [
+    { "lat": 40.7621510, "lon": -73.8074017 },
+    { "lat": 40.7618281, "lon": -73.8039056 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 328266399,
+  "bounds": {
+    "minlat": 40.7566518,
+    "minlon": -73.8339472,
+    "maxlat": 40.7568096,
+    "maxlon": -73.8336390
+  },
+  "nodes": [
+    3350848366,
+    3350848367
+  ],
+  "geometry": [
+    { "lat": 40.7566518, "lon": -73.8339472 },
+    { "lat": 40.7568096, "lon": -73.8336390 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:preferred_direction": "forward",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "branch",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 328266400,
+  "bounds": {
+    "minlat": 40.7617392,
+    "minlon": -73.8039056,
+    "maxlat": 40.7618281,
+    "maxlon": -73.8029330
+  },
+  "nodes": [
+    3350848997,
+    3350848994
+  ],
+  "geometry": [
+    { "lat": 40.7618281, "lon": -73.8039056 },
+    { "lat": 40.7617392, "lon": -73.8029330 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 328266401,
+  "bounds": {
+    "minlat": 40.7585648,
+    "minlon": -73.8299035,
+    "maxlat": 40.7587523,
+    "maxlon": -73.8295259
+  },
+  "nodes": [
+    3350848368,
+    3350848369
+  ],
+  "geometry": [
+    { "lat": 40.7585648, "lon": -73.8299035 },
+    { "lat": 40.7587523, "lon": -73.8295259 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 328266404,
+  "bounds": {
+    "minlat": 40.7621510,
+    "minlon": -73.8076351,
+    "maxlat": 40.7621708,
+    "maxlon": -73.8074017
+  },
+  "nodes": [
+    3350849003,
+    3350849002
+  ],
+  "geometry": [
+    { "lat": 40.7621708, "lon": -73.8076351 },
+    { "lat": 40.7621510, "lon": -73.8074017 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 328266405,
+  "bounds": {
+    "minlat": 40.7568096,
+    "minlon": -73.8336390,
+    "maxlat": 40.7585648,
+    "maxlon": -73.8299035
+  },
+  "nodes": [
+    3350848367,
+    7089950964,
+    3350848368
+  ],
+  "geometry": [
+    { "lat": 40.7568096, "lon": -73.8336390 },
+    { "lat": 40.7585432, "lon": -73.8299505 },
+    { "lat": 40.7585648, "lon": -73.8299035 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 328266407,
+  "bounds": {
+    "minlat": 40.7611896,
+    "minlon": -73.8029330,
+    "maxlat": 40.7617392,
+    "maxlon": -73.7965456
+  },
+  "nodes": [
+    3350848994,
+    3350848390,
+    3350848389,
+    8324985163,
+    8324985162
+  ],
+  "geometry": [
+    { "lat": 40.7617392, "lon": -73.8029330 },
+    { "lat": 40.7614725, "lon": -73.7998788 },
+    { "lat": 40.7614106, "lon": -73.7991831 },
+    { "lat": 40.7611898, "lon": -73.7965485 },
+    { "lat": 40.7611896, "lon": -73.7965456 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 328266411,
+  "bounds": {
+    "minlat": 40.7539795,
+    "minlon": -73.8395876,
+    "maxlat": 40.7566933,
+    "maxlon": -73.8339598
+  },
+  "nodes": [
+    623813206,
+    7089954992,
+    42937224,
+    42937221,
+    106185645,
+    6212296112,
+    3350848360,
+    3350848358
+  ],
+  "geometry": [
+    { "lat": 40.7566933, "lon": -73.8339598 },
+    { "lat": 40.7563588, "lon": -73.8345697 },
+    { "lat": 40.7554176, "lon": -73.8361610 },
+    { "lat": 40.7550347, "lon": -73.8368631 },
+    { "lat": 40.7547624, "lon": -73.8374316 },
+    { "lat": 40.7545989, "lon": -73.8378361 },
+    { "lat": 40.7543763, "lon": -73.8384608 },
+    { "lat": 40.7539795, "lon": -73.8395876 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 360576297,
+  "bounds": {
+    "minlat": 40.7589694,
+    "minlon": -73.8319698,
+    "maxlat": 40.7590147,
+    "maxlon": -73.8317534
+  },
+  "nodes": [
+    3650922656,
+    3650922654
+  ],
+  "geometry": [
+    { "lat": 40.7590147, "lon": -73.8317534 },
+    { "lat": 40.7589694, "lon": -73.8319698 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 360576298,
+  "bounds": {
+    "minlat": 40.7591947,
+    "minlon": -73.8312309,
+    "maxlat": 40.7592500,
+    "maxlon": -73.8309560
+  },
+  "nodes": [
+    3650922660,
+    3650922658
+  ],
+  "geometry": [
+    { "lat": 40.7592500, "lon": -73.8309560 },
+    { "lat": 40.7591947, "lon": -73.8312309 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 360576300,
+  "bounds": {
+    "minlat": 40.7589922,
+    "minlon": -73.8317216,
+    "maxlat": 40.7591009,
+    "maxlon": -73.8315047
+  },
+  "nodes": [
+    3650922655,
+    3650922657
+  ],
+  "geometry": [
+    { "lat": 40.7589922, "lon": -73.8317216 },
+    { "lat": 40.7591009, "lon": -73.8315047 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 360576301,
+  "bounds": {
+    "minlat": 40.7592783,
+    "minlon": -73.8311246,
+    "maxlat": 40.7593449,
+    "maxlon": -73.8308431
+  },
+  "nodes": [
+    3282112438,
+    4254162122,
+    3650922661
+  ],
+  "geometry": [
+    { "lat": 40.7593449, "lon": -73.8308431 },
+    { "lat": 40.7593134, "lon": -73.8309787 },
+    { "lat": 40.7592783, "lon": -73.8311246 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 360576304,
+  "bounds": {
+    "minlat": 40.7592397,
+    "minlon": -73.8311025,
+    "maxlat": 40.7593870,
+    "maxlon": -73.8308677
+  },
+  "nodes": [
+    3650922662,
+    4254162122,
+    3650922659
+  ],
+  "geometry": [
+    { "lat": 40.7593870, "lon": -73.8308677 },
+    { "lat": 40.7593134, "lon": -73.8309787 },
+    { "lat": 40.7592397, "lon": -73.8311025 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 759072989,
+  "bounds": {
+    "minlat": 40.7538018,
+    "minlon": -73.8399888,
+    "maxlat": 40.7566518,
+    "maxlon": -73.8339472
+  },
+  "nodes": [
+    42937212,
+    3350848357,
+    3350848359,
+    6212296111,
+    3350848364,
+    3350848365,
+    7089946403,
+    7089954991,
+    3350848366
+  ],
+  "geometry": [
+    { "lat": 40.7538018, "lon": -73.8399888 },
+    { "lat": 40.7539433, "lon": -73.8395669 },
+    { "lat": 40.7543451, "lon": -73.8384496 },
+    { "lat": 40.7545703, "lon": -73.8378129 },
+    { "lat": 40.7547331, "lon": -73.8374055 },
+    { "lat": 40.7550036, "lon": -73.8368451 },
+    { "lat": 40.7553890, "lon": -73.8361249 },
+    { "lat": 40.7563286, "lon": -73.8345412 },
+    { "lat": 40.7566518, "lon": -73.8339472 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "60 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR:Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 819288485,
+  "bounds": {
+    "minlat": 40.7590147,
+    "minlon": -73.8317534,
+    "maxlat": 40.7591009,
+    "maxlon": -73.8315047
+  },
+  "nodes": [
+    3650922656,
+    3650922657
+  ],
+  "geometry": [
+    { "lat": 40.7590147, "lon": -73.8317534 },
+    { "lat": 40.7591009, "lon": -73.8315047 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288486,
+  "bounds": {
+    "minlat": 40.7589922,
+    "minlon": -73.8317216,
+    "maxlat": 40.7592500,
+    "maxlon": -73.8309560
+  },
+  "nodes": [
+    3650922655,
+    3650922660
+  ],
+  "geometry": [
+    { "lat": 40.7589922, "lon": -73.8317216 },
+    { "lat": 40.7592500, "lon": -73.8309560 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "C3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288487,
+  "bounds": {
+    "minlat": 40.7589694,
+    "minlon": -73.8319698,
+    "maxlat": 40.7592783,
+    "maxlon": -73.8311246
+  },
+  "nodes": [
+    3650922661,
+    3650922654
+  ],
+  "geometry": [
+    { "lat": 40.7592783, "lon": -73.8311246 },
+    { "lat": 40.7589694, "lon": -73.8319698 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "C4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288488,
+  "bounds": {
+    "minlat": 40.7592500,
+    "minlon": -73.8309560,
+    "maxlat": 40.7597820,
+    "maxlon": -73.8290629
+  },
+  "nodes": [
+    3650922660,
+    8395459094,
+    8395459097,
+    8395459092,
+    276986041
+  ],
+  "geometry": [
+    { "lat": 40.7592500, "lon": -73.8309560 },
+    { "lat": 40.7593256, "lon": -73.8307147 },
+    { "lat": 40.7594475, "lon": -73.8303452 },
+    { "lat": 40.7595201, "lon": -73.8301036 },
+    { "lat": 40.7597820, "lon": -73.8290629 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "C3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288489,
+  "bounds": {
+    "minlat": 40.7593870,
+    "minlon": -73.8308677,
+    "maxlat": 40.7598910,
+    "maxlon": -73.8291080
+  },
+  "nodes": [
+    3650922662,
+    3282112439,
+    8395459090,
+    8395459091,
+    3282112440
+  ],
+  "geometry": [
+    { "lat": 40.7593870, "lon": -73.8308677 },
+    { "lat": 40.7594199, "lon": -73.8307885 },
+    { "lat": 40.7595452, "lon": -73.8304234 },
+    { "lat": 40.7596225, "lon": -73.8301621 },
+    { "lat": 40.7598910, "lon": -73.8291080 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "C4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288490,
+  "bounds": {
+    "minlat": 40.7592783,
+    "minlon": -73.8311246,
+    "maxlat": 40.7593870,
+    "maxlon": -73.8308677
+  },
+  "nodes": [
+    3650922662,
+    3650922661
+  ],
+  "geometry": [
+    { "lat": 40.7593870, "lon": -73.8308677 },
+    { "lat": 40.7592783, "lon": -73.8311246 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "C4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288491,
+  "bounds": {
+    "minlat": 40.7592397,
+    "minlon": -73.8311025,
+    "maxlat": 40.7593449,
+    "maxlon": -73.8308431
+  },
+  "nodes": [
+    3650922659,
+    3282112438
+  ],
+  "geometry": [
+    { "lat": 40.7592397, "lon": -73.8311025 },
+    { "lat": 40.7593449, "lon": -73.8308431 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288492,
+  "bounds": {
+    "minlat": 40.7591947,
+    "minlon": -73.8312309,
+    "maxlat": 40.7592397,
+    "maxlon": -73.8311025
+  },
+  "nodes": [
+    3650922658,
+    3650922659
+  ],
+  "geometry": [
+    { "lat": 40.7591947, "lon": -73.8312309 },
+    { "lat": 40.7592397, "lon": -73.8311025 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288493,
+  "bounds": {
+    "minlat": 40.7593449,
+    "minlon": -73.8308431,
+    "maxlat": 40.7598331,
+    "maxlon": -73.8290829
+  },
+  "nodes": [
+    3282112438,
+    8395459095,
+    8395459096,
+    8395459093,
+    3282109733
+  ],
+  "geometry": [
+    { "lat": 40.7593449, "lon": -73.8308431 },
+    { "lat": 40.7593750, "lon": -73.8307560 },
+    { "lat": 40.7594943, "lon": -73.8303938 },
+    { "lat": 40.7595710, "lon": -73.8301326 },
+    { "lat": 40.7598331, "lon": -73.8290829 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819288494,
+  "bounds": {
+    "minlat": 40.7591009,
+    "minlon": -73.8315047,
+    "maxlat": 40.7591947,
+    "maxlon": -73.8312309
+  },
+  "nodes": [
+    3650922657,
+    3650922658
+  ],
+  "geometry": [
+    { "lat": 40.7591009, "lon": -73.8315047 },
+    { "lat": 40.7591947, "lon": -73.8312309 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "35 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 821671634,
+  "bounds": {
+    "minlat": 40.7598910,
+    "minlon": -73.8291080,
+    "maxlat": 40.7599052,
+    "maxlon": -73.8290433
+  },
+  "nodes": [
+    3282112440,
+    3282112442
+  ],
+  "geometry": [
+    { "lat": 40.7598910, "lon": -73.8291080 },
+    { "lat": 40.7599052, "lon": -73.8290433 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "C4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 821671635,
+  "bounds": {
+    "minlat": 40.7598331,
+    "minlon": -73.8290829,
+    "maxlat": 40.7598490,
+    "maxlon": -73.8290179
+  },
+  "nodes": [
+    3282109733,
+    3282112441
+  ],
+  "geometry": [
+    { "lat": 40.7598331, "lon": -73.8290829 },
+    { "lat": 40.7598490, "lon": -73.8290179 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "M",
+    "railway:track_ref:signals": "C1-2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 821671636,
+  "bounds": {
+    "minlat": 40.7597820,
+    "minlon": -73.8290629,
+    "maxlat": 40.7597974,
+    "maxlon": -73.8289956
+  },
+  "nodes": [
+    276986041,
+    276986218
+  ],
+  "geometry": [
+    { "lat": 40.7597820, "lon": -73.8290629 },
+    { "lat": 40.7597974, "lon": -73.8289956 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "name": "IRT Flushing Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:cbtc": "sto",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "C3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 895607094,
+  "bounds": {
+    "minlat": 40.7587523,
+    "minlon": -73.8295259,
+    "maxlat": 40.7593808,
+    "maxlon": -73.8279516
+  },
+  "nodes": [
+    3350848369,
+    8324985160,
+    3350848370,
+    3350848371,
+    8324985159,
+    8324985157,
+    8324985155,
+    3350848372
+  ],
+  "geometry": [
+    { "lat": 40.7587523, "lon": -73.8295259 },
+    { "lat": 40.7588890, "lon": -73.8292590 },
+    { "lat": 40.7590018, "lon": -73.8290265 },
+    { "lat": 40.7591200, "lon": -73.8287542 },
+    { "lat": 40.7592028, "lon": -73.8285421 },
+    { "lat": 40.7592517, "lon": -73.8283925 },
+    { "lat": 40.7592921, "lon": -73.8282623 },
+    { "lat": 40.7593808, "lon": -73.8279516 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "2",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Abandoned Railroad LIRR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 895607095,
+  "bounds": {
+    "minlat": 40.7587882,
+    "minlon": -73.8295405,
+    "maxlat": 40.7594141,
+    "maxlon": -73.8279726
+  },
+  "nodes": [
+    8324985154,
+    276092542,
+    8324985156,
+    2355592143,
+    8324985158,
+    276092541,
+    623813208
+  ],
+  "geometry": [
+    { "lat": 40.7594141, "lon": -73.8279726 },
+    { "lat": 40.7593551, "lon": -73.8281793 },
+    { "lat": 40.7592952, "lon": -73.8283756 },
+    { "lat": 40.7592234, "lon": -73.8285814 },
+    { "lat": 40.7591446, "lon": -73.8287826 },
+    { "lat": 40.7590306, "lon": -73.8290438 },
+    { "lat": 40.7587882, "lon": -73.8295405 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "50 mph",
+    "name": "Port Washington Branch",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "owner": "Long Island Rail Road",
+    "owner:wikidata": "Q125943",
+    "railway": "rail",
+    "railway:acses": "yes",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "yes",
+    "railway:track_ref": "1",
+    "ref": "PWS",
+    "reporting_marks": "LI",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Queens, NY",
+    "tiger:name_base": "Port Washighton Branch",
+    "usage": "main",
+    "voltage": "750"
+  }
+}
+
+  ]
+}

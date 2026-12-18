@@ -137,3 +137,19 @@ srcDir = "crayons/six-dyre"
 [[lean_lib]]
 name = "IbxBronx"
 srcDir = "crayons/ibx-bronx"
+
+[[lean_lib]]
+name = "NorthernBoulevard50th"
+srcDir = "crayons/northern-boulevard-50th"
+
+[[lean_lib]]
+name = "SevenWhitestone"
+srcDir = "crayons/seven-whitestone"
+
+[[lean_lib]]
+name = "AJamaica"
+srcDir = "crayons/a-jamaica"
+
+[[lean_lib]]
+name = "CambriaHeights"
+srcDir = "crayons/cambria-heights"

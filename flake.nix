@@ -129,7 +129,7 @@
         astoria-laguardia = {
           output = "astoria_laguardia.geojson";
           view = "13.8/40.774/-73.890";
-          groups = [ "a-better-billion" ];
+          groups = [ "a-better-billion" "assume-normal-costs" ];
           phase = 2;
         };
         flushing-extension = {
@@ -194,6 +194,26 @@
         ibx-bronx = {
           output = "ibx_bronx.geojson";
           view = "12.8/40.788/-73.912";
+          groups = [ "assume-normal-costs" ];
+        };
+        northern-boulevard-50th = {
+          output = "northern_boulevard_50th.geojson";
+          view = "12.4/40.760/-73.905";
+          groups = [ "assume-normal-costs" ];
+        };
+        seven-whitestone = {
+          output = "seven_whitestone.geojson";
+          view = "14/40.775/-73.828";
+          groups = [ "assume-normal-costs" ];
+        };
+        a-jamaica = {
+          output = "a_jamaica.geojson";
+          view = "15/40.692/-73.815";
+          groups = [ "assume-normal-costs" ];
+        };
+        cambria-heights = {
+          output = "cambria_heights.geojson";
+          view = "13.6/40.696/-73.765";
           groups = [ "assume-normal-costs" ];
         };
       };
