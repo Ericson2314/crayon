@@ -199,7 +199,7 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
   - `streetcar-red-hook` – a branch of the Brooklyn Bridge trunk: from the bridge down
     Adams Street and Boerum Place, along Atlantic Avenue and down Columbia Street to Red
     Hook.
-  - `streetcar-86th-street` – from Bay Ridge along 86th Street and Avenue U to Kings Plaza.
+  - `streetcar-bay-ridge-86th-street` – from Bay Ridge along 86th Street and Avenue U to Kings Plaza.
   - `streetcar-flushing-avenue` – a branch of the Brooklyn Bridge trunk: from the bridge
     along Sands Street and Flushing Avenue, and along Grand Avenue in Queens to Queens
     Boulevard.

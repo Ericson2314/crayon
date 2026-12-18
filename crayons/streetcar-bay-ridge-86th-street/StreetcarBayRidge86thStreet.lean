@@ -11,7 +11,7 @@ curve keeps within about 4 m of its street corner.
 
 Choices made without asking: the stops (the map marks only transfers), about every 400 m at
 cross streets, with 40 m side platforms; tracks 3.2 m apart in the middle of the street. -/
-namespace Streetcar86thStreet
+namespace StreetcarBayRidge86thStreet
 open Crayon
 
 def line : Alignment := {
@@ -69,8 +69,8 @@ def stations : List Station := [
   stop "Kings Plaza" ⟨-73.923453, 40.609327⟩]
 
 def crayon : Crayon := {
-  dir := "crayons/streetcar-86th-street"
-  output := "streetcar_86th_street.geojson"
+  dir := "crayons/streetcar-bay-ridge-86th-street"
+  output := "streetcar_bay_ridge_86th_street.geojson"
   alignments := [("line", line)]
   main := "line"
   kind := .tram
@@ -82,4 +82,4 @@ def crayon : Crayon := {
   replaced := fun _ _ _ => []
 }
 
-end Streetcar86thStreet
+end StreetcarBayRidge86thStreet

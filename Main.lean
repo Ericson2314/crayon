@@ -59,7 +59,7 @@ import StreetcarKingsHighway
 import StreetcarChurchAvenue
 import StreetcarFlatbushAvenue
 import StreetcarFlushingAvenue
-import Streetcar86thStreet
+import StreetcarBayRidge86thStreet
 import StreetcarRedHook
 /-! `crayon <name> fit|export|test`: run one step of the pipeline on one crayon, from the
 repository root (the crayon's files are under its `dir`). And the tools for drawing a new one:
@@ -124,7 +124,7 @@ def crayons : List (String × Crayon.Crayon) := [
   ("streetcar-church-avenue", StreetcarChurchAvenue.crayon),
   ("streetcar-flatbush-avenue", StreetcarFlatbushAvenue.crayon),
   ("streetcar-flushing-avenue", StreetcarFlushingAvenue.crayon),
-  ("streetcar-86th-street", Streetcar86thStreet.crayon),
+  ("streetcar-bay-ridge-86th-street", StreetcarBayRidge86thStreet.crayon),
   ("streetcar-red-hook", StreetcarRedHook.crayon)]
 
 def usage : String :=
