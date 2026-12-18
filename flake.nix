@@ -125,7 +125,7 @@
         astoria-laguardia = {
           output = "astoria_laguardia.geojson";
           view = "13.8/40.774/-73.890";
-          groups = [ "a-better-billion" ];
+          groups = [ "a-better-billion" "assume-normal-costs" ];
           phase = 2;
         };
         flushing-extension = {

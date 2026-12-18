@@ -115,7 +115,7 @@ Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023: fou
 lines, the IBX, about two dozen subway extensions in the city and New Jersey, regional
 through-running tunnels and 278 km of streetcars) is the `assume-normal-costs` overlay. A crayon
 can be in several groups (`groups` in `flake.nix`), so the lines their plan shares with the others
-(Second Avenue Phase 2 and the 125th Street crosstown, QueensLink, Hillside Avenue, the IBX, the
+(Second Avenue Phase 2 and the 125th Street crosstown, QueensLink, Hillside Avenue, the N to LaGuardia, the IBX, the
 regional through-running crayons) are drawn once.
 
 - `northern-boulevard-50th` – (in `assume-normal-costs`) the Northern Boulevard–50th Street
