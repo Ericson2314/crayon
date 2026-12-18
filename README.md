@@ -196,6 +196,8 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
   map's black-and-white dotted lines), with stops about every 400 m:
   - `streetcar-pennsylvania-avenue` – from Broadway Junction along Atlantic Avenue and
     down Pennsylvania Avenue to Gateway Center.
+  - `streetcar-flatbush-avenue` – a branch of the Brooklyn Bridge trunk: from the bridge
+    down Flatbush Avenue Extension and Flatbush Avenue to Kings Plaza.
   - `streetcar-church-avenue` – from 4th Avenue along 39th Street, Church Avenue and Linden
     Boulevard, and North Conduit Avenue into Queens to Howard Beach–JFK Airport.
   - `streetcar-kings-highway` – from Shore Road along Bay Ridge Parkway, Kings Highway and
