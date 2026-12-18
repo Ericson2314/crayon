@@ -2,9 +2,8 @@ import Crayon.Spec
 /-! The proposal: QueensLink (thequeenslink.org), the M train extended from the Queens
 Boulevard Line down the abandoned LIRR Rockaway Beach Branch to the IND Rockaway Line, the
 first north–south subway through central Queens. From the Queens Boulevard local tracks east
-of 63rd Drive–Rego Park, a new two-tube tunnel under 67th Avenue (QueensLink's alignment, one
-block east of the MTA's 66th Avenue one, so the Forest Hills Little League fields stay) reaches
-the branch at Fleet Street and runs under it to Metropolitan Avenue; the tracks come out south
+of 63rd Drive–Rego Park, a new two-tube tunnel under 66th Avenue reaches the branch north of
+Fleet Street and runs under it to Metropolitan Avenue; the tracks come out south
 of the station, cross the LIRR Lower Montauk Branch (the NYAR freight tracks) and Union
 Turnpike on a new bridge, run through Forest Park in the old cut, on the embankment through
 Woodhaven and on a new viaduct in place of the old one through Ozone Park, and join the
@@ -14,13 +13,21 @@ Avenue–Woodhaven (the LIRR Atlantic Branch below), Liberty Avenue–Rockaway B
 
 The route is laid out by tangent points on the branch's own straights (the start straight is
 the Rockaway Line's, which is the branch's to within 3 m as far as Jamaica Avenue), with the
-67th Avenue straight and the turn onto Queens Boulevard solved by the fit onto local track 2.
+66th Avenue straight and the turn onto Queens Boulevard solved by the fit onto local track 2.
 Drawn from the south: it starts on the Rockaway Line's tracks 4 and 3 where they are still
 straight, south of the A's ramp up to the Fulton Street Line.
 
-Choices made without asking: side platforms, 600 ft (183 m), as the old branch had; the
-junction with the Queens Boulevard locals just east of 63rd Drive's platforms, the tunnels
-running beside the line's box and the north one passing under the express tracks.
+The junction with Queens Boulevard is where the line was provided for when it was built
+(1933): bellmouths between 63rd Drive and 67th Avenue (Andrew Lynch's NYC track map, note 35),
+the south one off the Jamaica-bound local and the north one off the Manhattan-bound local,
+passing under the express tracks to join it, both turning south towards the spur planned down
+66th Avenue to the branch. So the tunnel is under 66th Avenue (the MTA's 2018 alignment), not
+QueensLink's own under 67th Avenue (one block east, to keep the Forest Hills Little League
+fields): the bellmouths face 66th Avenue. Its curve onto Queens Boulevard ends at the south
+bellmouth, about halfway between the stations, where track 2 joins the local; track 1 leaves
+the band there and crosses under the express tracks onto the other local.
+
+Choices made without asking: side platforms, 600 ft (183 m), as the old branch had.
 
 The M takes all the Rockaway service, to Far Rockaway and Rockaway Park (the plan leaves the
 split open; the Rockaway Park shuttle goes either way), so the A's connection down from the
@@ -35,21 +42,21 @@ def line : Alignment := {
     start := [
       (1, { way := 46892612, node := some ⟨-73.8385261, 40.6775368⟩ }),   -- the reference: Rockaway Line track 4, the last node before the A's ramp bends away
       (2, { way := 60093055 })]                                            -- track 3 beside it
-    -- the tunnels come along Queens Boulevard beside the line's box, south of it, and each
-    -- tails onto its local track east of 63rd Drive's platforms: the south one onto track 2,
-    -- the north one under the express tracks onto track 1
+    -- at the bellmouths: track 2 joins the south local where the curve onto Queens Boulevard
+    -- ends (the band runs on along it to the tie, east of 63rd Drive's platforms); track 1
+    -- leaves the band there, under the express tracks onto the north local
     «end» := [
-      (2, { way := 818901045, node := some ⟨-73.8605909, 40.7294256⟩, tail := true, offset := 8.16 }),   -- the reference: local track 2
-      (1, { way := 818901105, node := some ⟨-73.8605296, 40.7295172⟩, tail := true })]                  -- local track 1
+      (2, { way := 818901045, node := some ⟨-73.8605909, 40.7294256⟩ }),                      -- the reference: local track 2
+      (1, { way := 818901105, node := some ⟨-73.8605296, 40.7295172⟩, tail := true, leave := 240 })]   -- local track 1
   }
   elements := [
     .tangent 2056.848,          -- up the branch: Liberty Avenue, Atlantic Avenue, Jamaica Avenue
     .curve 1800 60 303.395,     -- left, onto the branch's line through Forest Park
     .tangent 998.280,           -- through Forest Park
     .curve (-900) 60 353.785,   -- right, onto the bridge over the Lower Montauk and Union Turnpike
-    .tangent 1011.052,          -- Metropolitan Avenue; into the tunnel
-    .curve (-300) 40 122.476,   -- right at Fleet Street, off the branch and under 67th Avenue
-    .tangent .fit,              -- under 67th Avenue (fit: length so the turn lands beside the locals)
+    .tangent 1398.431,          -- Metropolitan Avenue; into the tunnel; past Fleet Street
+    .curve (-300) 40 121.284,   -- right, off the branch onto 66th Avenue's line
+    .tangent .fit,              -- under 66th Avenue (fit: length so the turn lands on local track 2)
     .curve 160 40 .fit,         -- left under Queens Boulevard (fit: arc from the bearings)
     .tangent .fit]              -- along Queens Boulevard to the tails (fit: length to the tie)
   levels := [
