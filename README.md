@@ -128,6 +128,9 @@ regional through-running crayons) are drawn once.
 - `a-jamaica` – (in `assume-normal-costs`) the A on from its tail tracks past Ozone
   Park–Lefferts Boulevard, down into a tunnel under Liberty Avenue and up the Van Wyck to a
   terminal at Sutphin Boulevard, by the Archer Avenue line's station.
+- `cambria-heights` – (in `assume-normal-costs`) the E on from the Archer Avenue line's
+  lower-level tail tracks east of Jamaica Center, down Merrick Boulevard and east under Linden
+  Boulevard through St. Albans to Cambria Heights at 229th Street.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

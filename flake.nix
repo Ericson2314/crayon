@@ -173,6 +173,11 @@
           view = "15/40.692/-73.815";
           groups = [ "assume-normal-costs" ];
         };
+        cambria-heights = {
+          output = "cambria_heights.geojson";
+          view = "13.6/40.696/-73.765";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
