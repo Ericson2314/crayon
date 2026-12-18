@@ -1,0 +1,6940 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:09:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 11629982,
+  "bounds": {
+    "minlat": 40.7127621,
+    "minlon": -74.0448625,
+    "maxlat": 40.7205939,
+    "maxlon": -74.0338125
+  },
+  "nodes": [
+    1112485501,
+    7681854793,
+    7467171062,
+    103857853,
+    7450040866,
+    1112485452,
+    1112485528,
+    1112485629,
+    1112485506,
+    1112485615,
+    1112485484,
+    1112485598,
+    1112485618,
+    1112485490,
+    1112485601,
+    1112485465,
+    7450040889,
+    1112485551,
+    7450040886,
+    1112485617,
+    1112485486,
+    6821273374,
+    7448905615,
+    1112485599,
+    7448729794,
+    7448729788,
+    1112485620,
+    7448729791,
+    5482740281,
+    5482740280,
+    7448729773,
+    1112485644,
+    7448729858,
+    7681854794,
+    7448729866,
+    1112485625,
+    1112485539,
+    9897824762,
+    1112485611,
+    7448729873,
+    1112485469,
+    1112485708,
+    1112485454,
+    1112485475,
+    1112485596,
+    1112485503,
+    1112485573,
+    7448901310,
+    7448901318,
+    7448901327,
+    1112485649,
+    7448901338,
+    7448901348,
+    1112485470,
+    7448901362,
+    7448901374,
+    1112485541,
+    7444996861,
+    7681854797,
+    1112485564,
+    7444996809,
+    12153285364,
+    1112485473,
+    1112485543,
+    5217019874,
+    1112485613,
+    7444996801,
+    1112485527,
+    1112485597,
+    1112485504,
+    1112485575,
+    7444996797,
+    1112485483,
+    1112485513,
+    1112485537,
+    1112485645,
+    1112485521,
+    7419640177,
+    1112485623,
+    1112485651,
+    1112485561,
+    1112485471,
+    1112485588,
+    1112485621,
+    1112485495,
+    1112485605,
+    1112485523,
+    5248729206,
+    1112485624,
+    7681854799,
+    5474285042,
+    1112485497,
+    1112485610,
+    1112485628,
+    1112485505,
+    1112485614,
+    7409172071,
+    1112485600,
+    1112485508,
+    1112485579,
+    1112485487
+  ],
+  "geometry": [
+    { "lat": 40.7146212, "lon": -74.0448625 },
+    { "lat": 40.7144607, "lon": -74.0434197 },
+    { "lat": 40.7144197, "lon": -74.0430531 },
+    { "lat": 40.7144109, "lon": -74.0429680 },
+    { "lat": 40.7144009, "lon": -74.0428891 },
+    { "lat": 40.7143707, "lon": -74.0426272 },
+    { "lat": 40.7143452, "lon": -74.0424823 },
+    { "lat": 40.7143044, "lon": -74.0423451 },
+    { "lat": 40.7142530, "lon": -74.0422241 },
+    { "lat": 40.7141866, "lon": -74.0421056 },
+    { "lat": 40.7141243, "lon": -74.0420190 },
+    { "lat": 40.7140453, "lon": -74.0419387 },
+    { "lat": 40.7138837, "lon": -74.0418196 },
+    { "lat": 40.7137205, "lon": -74.0417347 },
+    { "lat": 40.7136449, "lon": -74.0416820 },
+    { "lat": 40.7135833, "lon": -74.0416179 },
+    { "lat": 40.7135456, "lon": -74.0415502 },
+    { "lat": 40.7135161, "lon": -74.0414776 },
+    { "lat": 40.7134919, "lon": -74.0413958 },
+    { "lat": 40.7134857, "lon": -74.0413657 },
+    { "lat": 40.7134670, "lon": -74.0412341 },
+    { "lat": 40.7134092, "lon": -74.0407004 },
+    { "lat": 40.7133164, "lon": -74.0398995 },
+    { "lat": 40.7133060, "lon": -74.0398121 },
+    { "lat": 40.7132953, "lon": -74.0397206 },
+    { "lat": 40.7131245, "lon": -74.0382312 },
+    { "lat": 40.7131124, "lon": -74.0381299 },
+    { "lat": 40.7131010, "lon": -74.0380240 },
+    { "lat": 40.7130118, "lon": -74.0372686 },
+    { "lat": 40.7130047, "lon": -74.0372097 },
+    { "lat": 40.7129279, "lon": -74.0365381 },
+    { "lat": 40.7129183, "lon": -74.0364629 },
+    { "lat": 40.7128968, "lon": -74.0362700 },
+    { "lat": 40.7128316, "lon": -74.0357091 },
+    { "lat": 40.7127790, "lon": -74.0352646 },
+    { "lat": 40.7127750, "lon": -74.0352242 },
+    { "lat": 40.7127645, "lon": -74.0351177 },
+    { "lat": 40.7127621, "lon": -74.0350605 },
+    { "lat": 40.7127632, "lon": -74.0350063 },
+    { "lat": 40.7127684, "lon": -74.0349651 },
+    { "lat": 40.7127752, "lon": -74.0349326 },
+    { "lat": 40.7127856, "lon": -74.0348897 },
+    { "lat": 40.7128171, "lon": -74.0348151 },
+    { "lat": 40.7128469, "lon": -74.0347722 },
+    { "lat": 40.7128869, "lon": -74.0347279 },
+    { "lat": 40.7129424, "lon": -74.0346859 },
+    { "lat": 40.7130122, "lon": -74.0346564 },
+    { "lat": 40.7133927, "lon": -74.0345804 },
+    { "lat": 40.7135429, "lon": -74.0345505 },
+    { "lat": 40.7140973, "lon": -74.0344390 },
+    { "lat": 40.7141849, "lon": -74.0344214 },
+    { "lat": 40.7142571, "lon": -74.0344073 },
+    { "lat": 40.7148325, "lon": -74.0342949 },
+    { "lat": 40.7149131, "lon": -74.0342786 },
+    { "lat": 40.7150038, "lon": -74.0342616 },
+    { "lat": 40.7155752, "lon": -74.0341504 },
+    { "lat": 40.7156396, "lon": -74.0341382 },
+    { "lat": 40.7156998, "lon": -74.0341259 },
+    { "lat": 40.7160107, "lon": -74.0340649 },
+    { "lat": 40.7162525, "lon": -74.0340168 },
+    { "lat": 40.7163186, "lon": -74.0340051 },
+    { "lat": 40.7163782, "lon": -74.0339948 },
+    { "lat": 40.7164020, "lon": -74.0339907 },
+    { "lat": 40.7164314, "lon": -74.0339893 },
+    { "lat": 40.7164716, "lon": -74.0339939 },
+    { "lat": 40.7165217, "lon": -74.0339962 },
+    { "lat": 40.7165431, "lon": -74.0339966 },
+    { "lat": 40.7165825, "lon": -74.0339973 },
+    { "lat": 40.7166728, "lon": -74.0339847 },
+    { "lat": 40.7168803, "lon": -74.0339446 },
+    { "lat": 40.7169437, "lon": -74.0339423 },
+    { "lat": 40.7169646, "lon": -74.0339435 },
+    { "lat": 40.7170028, "lon": -74.0339458 },
+    { "lat": 40.7170599, "lon": -74.0339667 },
+    { "lat": 40.7171191, "lon": -74.0340076 },
+    { "lat": 40.7171747, "lon": -74.0340626 },
+    { "lat": 40.7172962, "lon": -74.0342367 },
+    { "lat": 40.7173021, "lon": -74.0342426 },
+    { "lat": 40.7173532, "lon": -74.0342937 },
+    { "lat": 40.7174152, "lon": -74.0343295 },
+    { "lat": 40.7174803, "lon": -74.0343570 },
+    { "lat": 40.7175411, "lon": -74.0343628 },
+    { "lat": 40.7176114, "lon": -74.0343524 },
+    { "lat": 40.7182418, "lon": -74.0342230 },
+    { "lat": 40.7184155, "lon": -74.0341795 },
+    { "lat": 40.7187463, "lon": -74.0340993 },
+    { "lat": 40.7189373, "lon": -74.0340592 },
+    { "lat": 40.7190967, "lon": -74.0340324 },
+    { "lat": 40.7192707, "lon": -74.0339973 },
+    { "lat": 40.7196360, "lon": -74.0339221 },
+    { "lat": 40.7200579, "lon": -74.0338347 },
+    { "lat": 40.7201147, "lon": -74.0338232 },
+    { "lat": 40.7201989, "lon": -74.0338125 },
+    { "lat": 40.7202727, "lon": -74.0338163 },
+    { "lat": 40.7203404, "lon": -74.0338335 },
+    { "lat": 40.7204101, "lon": -74.0338806 },
+    { "lat": 40.7204569, "lon": -74.0339287 },
+    { "lat": 40.7204646, "lon": -74.0339366 },
+    { "lat": 40.7205089, "lon": -74.0340145 },
+    { "lat": 40.7205375, "lon": -74.0340924 },
+    { "lat": 40.7205939, "lon": -74.0342568 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "15 mph",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 11632174,
+  "bounds": {
+    "minlat": 40.7235256,
+    "minlon": -74.0597313,
+    "maxlat": 40.7249919,
+    "maxlon": -74.0558377
+  },
+  "nodes": [
+    4552966042,
+    4552966029,
+    4552966010,
+    4552966035,
+    4552966027,
+    4552966032,
+    4552966011,
+    4552966028,
+    4552966026,
+    4552966025,
+    4552966018,
+    4552966017,
+    4552966024,
+    103875496,
+    103875498
+  ],
+  "geometry": [
+    { "lat": 40.7235256, "lon": -74.0558377 },
+    { "lat": 40.7236395, "lon": -74.0561918 },
+    { "lat": 40.7237950, "lon": -74.0567228 },
+    { "lat": 40.7241954, "lon": -74.0579996 },
+    { "lat": 40.7242900, "lon": -74.0582436 },
+    { "lat": 40.7243723, "lon": -74.0584663 },
+    { "lat": 40.7244831, "lon": -74.0587962 },
+    { "lat": 40.7245593, "lon": -74.0590027 },
+    { "lat": 40.7246072, "lon": -74.0591246 },
+    { "lat": 40.7246580, "lon": -74.0592389 },
+    { "lat": 40.7247169, "lon": -74.0593610 },
+    { "lat": 40.7247759, "lon": -74.0594549 },
+    { "lat": 40.7248307, "lon": -74.0595378 },
+    { "lat": 40.7249182, "lon": -74.0596519 },
+    { "lat": 40.7249919, "lon": -74.0597313 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "gauge": "1435",
+    "railway": "abandoned",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 46340184,
+  "bounds": {
+    "minlat": 40.7189539,
+    "minlon": -74.0369730,
+    "maxlat": 40.7225178,
+    "maxlon": -74.0362954
+  },
+  "nodes": [
+    14072019115,
+    7507872323
+  ],
+  "geometry": [
+    { "lat": 40.7225178, "lon": -74.0362954 },
+    { "lat": 40.7189539, "lon": -74.0369730 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "40 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 46340186,
+  "bounds": {
+    "minlat": 40.7173253,
+    "minlon": -74.0403895,
+    "maxlat": 40.7187278,
+    "maxlon": -74.0356718
+  },
+  "nodes": [
+    7496763935,
+    7496763936,
+    7496763937,
+    7496763938,
+    7496763939,
+    7496763940,
+    7496763962,
+    591990226
+  ],
+  "geometry": [
+    { "lat": 40.7173253, "lon": -74.0356718 },
+    { "lat": 40.7173851, "lon": -74.0359825 },
+    { "lat": 40.7174302, "lon": -74.0361815 },
+    { "lat": 40.7174780, "lon": -74.0363721 },
+    { "lat": 40.7175249, "lon": -74.0365262 },
+    { "lat": 40.7175769, "lon": -74.0366785 },
+    { "lat": 40.7178257, "lon": -74.0374037 },
+    { "lat": 40.7187278, "lon": -74.0403895 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 46340188,
+  "bounds": {
+    "minlat": 40.7180012,
+    "minlon": -74.0403895,
+    "maxlat": 40.7187278,
+    "maxlon": -74.0373057
+  },
+  "nodes": [
+    591990249,
+    591990212,
+    7507872315,
+    591990221,
+    7507872316,
+    591990226
+  ],
+  "geometry": [
+    { "lat": 40.7180850, "lon": -74.0373057 },
+    { "lat": 40.7180051, "lon": -74.0375304 },
+    { "lat": 40.7180012, "lon": -74.0377455 },
+    { "lat": 40.7180369, "lon": -74.0379818 },
+    { "lat": 40.7186094, "lon": -74.0398477 },
+    { "lat": 40.7187278, "lon": -74.0403895 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "K",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 46340189,
+  "bounds": {
+    "minlat": 40.7170707,
+    "minlon": -74.0369981,
+    "maxlat": 40.7185659,
+    "maxlon": -74.0338133
+  },
+  "nodes": [
+    591990310,
+    7496763923,
+    7496763922,
+    7496763924,
+    7496763925,
+    7496763926,
+    7496763927,
+    591990307,
+    7496763941,
+    7496763942,
+    7496763943,
+    591990306,
+    7507872310,
+    7507872313,
+    591990262,
+    7507872332
+  ],
+  "geometry": [
+    { "lat": 40.7170707, "lon": -74.0338133 },
+    { "lat": 40.7170995, "lon": -74.0340012 },
+    { "lat": 40.7171326, "lon": -74.0341590 },
+    { "lat": 40.7171703, "lon": -74.0343471 },
+    { "lat": 40.7172549, "lon": -74.0348034 },
+    { "lat": 40.7174361, "lon": -74.0357343 },
+    { "lat": 40.7175346, "lon": -74.0362149 },
+    { "lat": 40.7175661, "lon": -74.0363350 },
+    { "lat": 40.7176404, "lon": -74.0364928 },
+    { "lat": 40.7177167, "lon": -74.0366215 },
+    { "lat": 40.7177829, "lon": -74.0367125 },
+    { "lat": 40.7178987, "lon": -74.0368247 },
+    { "lat": 40.7180321, "lon": -74.0369204 },
+    { "lat": 40.7181705, "lon": -74.0369805 },
+    { "lat": 40.7182837, "lon": -74.0369981 },
+    { "lat": 40.7185659, "lon": -74.0369874 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "layer": "-2",
+    "level": "-2",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "E",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 46340190,
+  "bounds": {
+    "minlat": 40.7170818,
+    "minlon": -74.0370938,
+    "maxlat": 40.7185714,
+    "maxlon": -74.0359358
+  },
+  "nodes": [
+    591990282,
+    7507872314,
+    7507872312,
+    7507872311,
+    591990275,
+    7496763960,
+    591990305,
+    7228340647,
+    591990304,
+    7496763959,
+    7496763958,
+    591990303
+  ],
+  "geometry": [
+    { "lat": 40.7185714, "lon": -74.0370411 },
+    { "lat": 40.7182804, "lon": -74.0370910 },
+    { "lat": 40.7181338, "lon": -74.0370938 },
+    { "lat": 40.7179636, "lon": -74.0370674 },
+    { "lat": 40.7177992, "lon": -74.0370004 },
+    { "lat": 40.7175884, "lon": -74.0368381 },
+    { "lat": 40.7174283, "lon": -74.0366726 },
+    { "lat": 40.7173341, "lon": -74.0365415 },
+    { "lat": 40.7172576, "lon": -74.0364113 },
+    { "lat": 40.7171827, "lon": -74.0362604 },
+    { "lat": 40.7171238, "lon": -74.0361002 },
+    { "lat": 40.7170818, "lon": -74.0359358 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "layer": "-3",
+    "maxspeed": "20 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 46340191,
+  "bounds": {
+    "minlat": 40.7187278,
+    "minlon": -74.0433766,
+    "maxlat": 40.7196811,
+    "maxlon": -74.0403895
+  },
+  "nodes": [
+    591990226,
+    7519139254,
+    7519139258,
+    591990185
+  ],
+  "geometry": [
+    { "lat": 40.7187278, "lon": -74.0403895 },
+    { "lat": 40.7189787, "lon": -74.0411682 },
+    { "lat": 40.7191570, "lon": -74.0416921 },
+    { "lat": 40.7196811, "lon": -74.0433766 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "55 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 84635112,
+  "bounds": {
+    "minlat": 40.7082201,
+    "minlon": -74.0634473,
+    "maxlat": 40.7088010,
+    "maxlon": -74.0585407
+  },
+  "nodes": [
+    103885707,
+    3923547952,
+    103885720,
+    103885722,
+    103885724,
+    103870840,
+    103885725,
+    983186566,
+    103885726,
+    103885727,
+    983193891,
+    983193892,
+    3923021729
+  ],
+  "geometry": [
+    { "lat": 40.7086974, "lon": -74.0634473 },
+    { "lat": 40.7085295, "lon": -74.0627446 },
+    { "lat": 40.7083524, "lon": -74.0619750 },
+    { "lat": 40.7082811, "lon": -74.0616235 },
+    { "lat": 40.7082435, "lon": -74.0613432 },
+    { "lat": 40.7082202, "lon": -74.0610041 },
+    { "lat": 40.7082201, "lon": -74.0606525 },
+    { "lat": 40.7082459, "lon": -74.0603279 },
+    { "lat": 40.7082975, "lon": -74.0599874 },
+    { "lat": 40.7083787, "lon": -74.0596333 },
+    { "lat": 40.7085088, "lon": -74.0592310 },
+    { "lat": 40.7086500, "lon": -74.0588965 },
+    { "lat": 40.7088010, "lon": -74.0585407 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "old_railway_operator": "CNJ",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 95348039,
+  "bounds": {
+    "minlat": 40.7201973,
+    "minlon": -74.0550153,
+    "maxlat": 40.7242736,
+    "maxlon": -74.0450829
+  },
+  "nodes": [
+    7507872307,
+    591988447,
+    6814193236,
+    6814193229,
+    6814193214,
+    6814193239,
+    6814193215,
+    6814193237,
+    6814193238,
+    6814193252,
+    591988425,
+    6814193232,
+    6814193249,
+    6814193250,
+    6814193213,
+    6814193251,
+    6814193212,
+    591988433,
+    6814193211,
+    6814193210,
+    591988414,
+    6814193248,
+    6814193209,
+    6814193206,
+    6814193208,
+    6814193207,
+    591988419,
+    6814193242,
+    6814193247,
+    6814193243,
+    6814193246,
+    591988469
+  ],
+  "geometry": [
+    { "lat": 40.7201973, "lon": -74.0450829 },
+    { "lat": 40.7224697, "lon": -74.0523992 },
+    { "lat": 40.7225266, "lon": -74.0525763 },
+    { "lat": 40.7225736, "lon": -74.0527135 },
+    { "lat": 40.7226183, "lon": -74.0528363 },
+    { "lat": 40.7226389, "lon": -74.0528937 },
+    { "lat": 40.7226723, "lon": -74.0529799 },
+    { "lat": 40.7227102, "lon": -74.0530686 },
+    { "lat": 40.7227395, "lon": -74.0531330 },
+    { "lat": 40.7227905, "lon": -74.0532437 },
+    { "lat": 40.7228303, "lon": -74.0533228 },
+    { "lat": 40.7228763, "lon": -74.0534150 },
+    { "lat": 40.7229122, "lon": -74.0534870 },
+    { "lat": 40.7229444, "lon": -74.0535461 },
+    { "lat": 40.7229891, "lon": -74.0536211 },
+    { "lat": 40.7230175, "lon": -74.0536664 },
+    { "lat": 40.7230533, "lon": -74.0537225 },
+    { "lat": 40.7230946, "lon": -74.0537834 },
+    { "lat": 40.7231474, "lon": -74.0538567 },
+    { "lat": 40.7232380, "lon": -74.0539776 },
+    { "lat": 40.7233501, "lon": -74.0541180 },
+    { "lat": 40.7234623, "lon": -74.0542437 },
+    { "lat": 40.7235265, "lon": -74.0543132 },
+    { "lat": 40.7235874, "lon": -74.0543745 },
+    { "lat": 40.7236977, "lon": -74.0544894 },
+    { "lat": 40.7237707, "lon": -74.0545661 },
+    { "lat": 40.7238783, "lon": -74.0546679 },
+    { "lat": 40.7239669, "lon": -74.0547542 },
+    { "lat": 40.7240382, "lon": -74.0548196 },
+    { "lat": 40.7241418, "lon": -74.0549080 },
+    { "lat": 40.7242158, "lon": -74.0549695 },
+    { "lat": 40.7242736, "lon": -74.0550153 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "55 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 95348044,
+  "bounds": {
+    "minlat": 40.7249404,
+    "minlon": -74.0565786,
+    "maxlat": 40.7267648,
+    "maxlon": -74.0553549
+  },
+  "nodes": [
+    1105799407,
+    1105799473,
+    1105799298,
+    1105799237,
+    1105799437,
+    1105799375,
+    1105799255,
+    1105799176,
+    1105799392
+  ],
+  "geometry": [
+    { "lat": 40.7267648, "lon": -74.0565786 },
+    { "lat": 40.7266026, "lon": -74.0564315 },
+    { "lat": 40.7264915, "lon": -74.0563332 },
+    { "lat": 40.7264107, "lon": -74.0562739 },
+    { "lat": 40.7263065, "lon": -74.0562062 },
+    { "lat": 40.7260686, "lon": -74.0560618 },
+    { "lat": 40.7257239, "lon": -74.0558518 },
+    { "lat": 40.7252994, "lon": -74.0555888 },
+    { "lat": 40.7249404, "lon": -74.0553549 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "name": "Waldo Running Track",
+    "old_railway_operator": "PRR",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "railway": "rail",
+    "railway:track_ref": "RT",
+    "railway:traffic_mode": "freight",
+    "source:maxspeed": "Conrail ETT 2013-10-17",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 95348047,
+  "bounds": {
+    "minlat": 40.7248165,
+    "minlon": -74.0553549,
+    "maxlat": 40.7249404,
+    "maxlon": -74.0552677
+  },
+  "nodes": [
+    1105799392,
+    1105799274
+  ],
+  "geometry": [
+    { "lat": 40.7249404, "lon": -74.0553549 },
+    { "lat": 40.7248165, "lon": -74.0552677 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "name": "Waldo Running Track",
+    "old_railway_operator": "PRR",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "railway": "rail",
+    "railway:track_ref": "RT",
+    "railway:traffic_mode": "freight",
+    "source:maxspeed": "Conrail ETT 2013-10-17",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 95348051,
+  "bounds": {
+    "minlat": 40.7235529,
+    "minlon": -74.0561142,
+    "maxlat": 40.7246617,
+    "maxlon": -74.0554160
+  },
+  "nodes": [
+    295580443,
+    103877984
+  ],
+  "geometry": [
+    { "lat": 40.7246617, "lon": -74.0554160 },
+    { "lat": 40.7235529, "lon": -74.0561142 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "-1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "tunnel": "yes",
+    "tunnel:name": "Waldo Tunnel",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95348055,
+  "bounds": {
+    "minlat": 40.7225988,
+    "minlon": -74.0552677,
+    "maxlat": 40.7248165,
+    "maxlon": -74.0529140
+  },
+  "nodes": [
+    1105799274,
+    12876464594,
+    1105799316,
+    1105799197,
+    4552605786,
+    1105799458,
+    1105799344,
+    1105799818,
+    1105799814,
+    1105799812,
+    1105799819,
+    1105799816,
+    1105799813,
+    1105799811,
+    1105799817,
+    1105799815
+  ],
+  "geometry": [
+    { "lat": 40.7248165, "lon": -74.0552677 },
+    { "lat": 40.7247514, "lon": -74.0552157 },
+    { "lat": 40.7246187, "lon": -74.0551097 },
+    { "lat": 40.7242727, "lon": -74.0548626 },
+    { "lat": 40.7240280, "lon": -74.0546722 },
+    { "lat": 40.7239007, "lon": -74.0545732 },
+    { "lat": 40.7236065, "lon": -74.0543562 },
+    { "lat": 40.7232421, "lon": -74.0540475 },
+    { "lat": 40.7231183, "lon": -74.0539275 },
+    { "lat": 40.7230486, "lon": -74.0538410 },
+    { "lat": 40.7229883, "lon": -74.0537447 },
+    { "lat": 40.7228767, "lon": -74.0535508 },
+    { "lat": 40.7227497, "lon": -74.0532955 },
+    { "lat": 40.7227051, "lon": -74.0531992 },
+    { "lat": 40.7226574, "lon": -74.0530821 },
+    { "lat": 40.7225988, "lon": -74.0529140 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Waldo Running Track",
+    "old_railway_operator": "PRR",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "RT",
+    "railway:traffic_mode": "freight",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 95466091,
+  "bounds": {
+    "minlat": 40.6989027,
+    "minlon": -74.0777031,
+    "maxlat": 40.7085583,
+    "maxlon": -74.0580424
+  },
+  "nodes": [
+    103871887,
+    1106916938,
+    1106916434,
+    1106916679,
+    1106916801,
+    1106916416,
+    11360365182,
+    1106916511,
+    1106916751,
+    1106916910,
+    1106926744,
+    1106916480,
+    1106916630,
+    1106916883,
+    1106916985,
+    1106916575,
+    1106916921,
+    11887192598,
+    1106916488,
+    1106916645,
+    1106916524,
+    1106916772,
+    1106916924,
+    1106916490,
+    1106916659,
+    1106916896,
+    1106917007,
+    1106916592,
+    1106916729,
+    1106916967,
+    11887192599,
+    1106916464,
+    11887192600,
+    11887192601,
+    1106916710,
+    11887192602,
+    1106916863,
+    11887192604,
+    1106916440,
+    11360352194,
+    1106916548,
+    1106916818,
+    1106916944,
+    6125790145,
+    11887192622,
+    6125790148,
+    1106916516,
+    1106916682,
+    1106916915,
+    1106916419
+  ],
+  "geometry": [
+    { "lat": 40.6989027, "lon": -74.0777031 },
+    { "lat": 40.6991368, "lon": -74.0774577 },
+    { "lat": 40.6992412, "lon": -74.0773312 },
+    { "lat": 40.6993747, "lon": -74.0771575 },
+    { "lat": 40.6994979, "lon": -74.0769702 },
+    { "lat": 40.6996418, "lon": -74.0767458 },
+    { "lat": 40.6998831, "lon": -74.0763389 },
+    { "lat": 40.6999887, "lon": -74.0761567 },
+    { "lat": 40.7001420, "lon": -74.0758652 },
+    { "lat": 40.7003263, "lon": -74.0754932 },
+    { "lat": 40.7004940, "lon": -74.0751305 },
+    { "lat": 40.7007738, "lon": -74.0745258 },
+    { "lat": 40.7012693, "lon": -74.0734518 },
+    { "lat": 40.7018654, "lon": -74.0721557 },
+    { "lat": 40.7024465, "lon": -74.0709068 },
+    { "lat": 40.7031300, "lon": -74.0694248 },
+    { "lat": 40.7040930, "lon": -74.0673955 },
+    { "lat": 40.7042785, "lon": -74.0670021 },
+    { "lat": 40.7044849, "lon": -74.0665728 },
+    { "lat": 40.7046243, "lon": -74.0662774 },
+    { "lat": 40.7047202, "lon": -74.0660794 },
+    { "lat": 40.7048098, "lon": -74.0659124 },
+    { "lat": 40.7049173, "lon": -74.0657333 },
+    { "lat": 40.7050751, "lon": -74.0655031 },
+    { "lat": 40.7052411, "lon": -74.0652722 },
+    { "lat": 40.7054898, "lon": -74.0649369 },
+    { "lat": 40.7056208, "lon": -74.0647468 },
+    { "lat": 40.7057067, "lon": -74.0646154 },
+    { "lat": 40.7057861, "lon": -74.0644684 },
+    { "lat": 40.7058993, "lon": -74.0642426 },
+    { "lat": 40.7062690, "lon": -74.0634241 },
+    { "lat": 40.7063571, "lon": -74.0632369 },
+    { "lat": 40.7064707, "lon": -74.0629973 },
+    { "lat": 40.7067029, "lon": -74.0624930 },
+    { "lat": 40.7069336, "lon": -74.0619929 },
+    { "lat": 40.7073998, "lon": -74.0609869 },
+    { "lat": 40.7074781, "lon": -74.0608219 },
+    { "lat": 40.7077237, "lon": -74.0602810 },
+    { "lat": 40.7077941, "lon": -74.0601260 },
+    { "lat": 40.7078276, "lon": -74.0600555 },
+    { "lat": 40.7079019, "lon": -74.0598788 },
+    { "lat": 40.7079911, "lon": -74.0596276 },
+    { "lat": 40.7080712, "lon": -74.0593883 },
+    { "lat": 40.7081230, "lon": -74.0592169 },
+    { "lat": 40.7081827, "lon": -74.0590370 },
+    { "lat": 40.7082708, "lon": -74.0587715 },
+    { "lat": 40.7083286, "lon": -74.0586002 },
+    { "lat": 40.7084063, "lon": -74.0583942 },
+    { "lat": 40.7084869, "lon": -74.0581974 },
+    { "lat": 40.7085583, "lon": -74.0580424 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "25 mph",
+    "maxspeed:freight": "25 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "2",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "reporting_marks": "CRCX",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95466095,
+  "bounds": {
+    "minlat": 40.7107170,
+    "minlon": -74.0551385,
+    "maxlat": 40.7110064,
+    "maxlon": -74.0550790
+  },
+  "nodes": [
+    1106916769,
+    1106916642,
+    6127329138,
+    103885745
+  ],
+  "geometry": [
+    { "lat": 40.7110064, "lon": -74.0550790 },
+    { "lat": 40.7109180, "lon": -74.0550939 },
+    { "lat": 40.7108164, "lon": -74.0551148 },
+    { "lat": 40.7107170, "lon": -74.0551385 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95466096,
+  "bounds": {
+    "minlat": 40.7159141,
+    "minlon": -74.0570844,
+    "maxlat": 40.7172614,
+    "maxlon": -74.0566137
+  },
+  "nodes": [
+    1106916619,
+    1106916500,
+    1106916744
+  ],
+  "geometry": [
+    { "lat": 40.7172614, "lon": -74.0570844 },
+    { "lat": 40.7167264, "lon": -74.0568994 },
+    { "lat": 40.7159141, "lon": -74.0566137 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95466106,
+  "bounds": {
+    "minlat": 40.7229902,
+    "minlon": -74.0564416,
+    "maxlat": 40.7235529,
+    "maxlon": -74.0561142
+  },
+  "nodes": [
+    103877984,
+    1106916683,
+    1106916525
+  ],
+  "geometry": [
+    { "lat": 40.7235529, "lon": -74.0561142 },
+    { "lat": 40.7232295, "lon": -74.0563072 },
+    { "lat": 40.7229902, "lon": -74.0564416 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95466107,
+  "bounds": {
+    "minlat": 40.7194431,
+    "minlon": -74.0579412,
+    "maxlat": 40.7229902,
+    "maxlon": -74.0564416
+  },
+  "nodes": [
+    1106916525,
+    1106916423,
+    1106916833,
+    1106916692,
+    11360365175,
+    1106916453,
+    1106916953,
+    1106916721,
+    1106916565,
+    1106916984,
+    1106916882,
+    1106916629,
+    1106916477,
+    1106916909,
+    1106916749
+  ],
+  "geometry": [
+    { "lat": 40.7229902, "lon": -74.0564416 },
+    { "lat": 40.7222333, "lon": -74.0568503 },
+    { "lat": 40.7216783, "lon": -74.0571538 },
+    { "lat": 40.7212076, "lon": -74.0574053 },
+    { "lat": 40.7207751, "lon": -74.0576408 },
+    { "lat": 40.7206996, "lon": -74.0576818 },
+    { "lat": 40.7205311, "lon": -74.0577699 },
+    { "lat": 40.7204020, "lon": -74.0578330 },
+    { "lat": 40.7202988, "lon": -74.0578741 },
+    { "lat": 40.7201507, "lon": -74.0579142 },
+    { "lat": 40.7200338, "lon": -74.0579332 },
+    { "lat": 40.7198971, "lon": -74.0579412 },
+    { "lat": 40.7197513, "lon": -74.0579332 },
+    { "lat": 40.7196002, "lon": -74.0579082 },
+    { "lat": 40.7194431, "lon": -74.0578641 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95466113,
+  "bounds": {
+    "minlat": 40.7153589,
+    "minlon": -74.0566137,
+    "maxlat": 40.7159141,
+    "maxlon": -74.0564185
+  },
+  "nodes": [
+    1106916744,
+    1106916675
+  ],
+  "geometry": [
+    { "lat": 40.7159141, "lon": -74.0566137 },
+    { "lat": 40.7153589, "lon": -74.0564185 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95466114,
+  "bounds": {
+    "minlat": 40.7093647,
+    "minlon": -74.0565748,
+    "maxlat": 40.7107170,
+    "maxlon": -74.0551385
+  },
+  "nodes": [
+    103885745,
+    1106916446,
+    1106916868,
+    1106916713,
+    1106916468,
+    1106916972,
+    1106916734,
+    1106916601,
+    1106917014,
+    1106916901,
+    1106916665,
+    1106916776,
+    1106916527
+  ],
+  "geometry": [
+    { "lat": 40.7107170, "lon": -74.0551385 },
+    { "lat": 40.7105516, "lon": -74.0551964 },
+    { "lat": 40.7104149, "lon": -74.0552615 },
+    { "lat": 40.7102881, "lon": -74.0553366 },
+    { "lat": 40.7101985, "lon": -74.0553997 },
+    { "lat": 40.7101256, "lon": -74.0554598 },
+    { "lat": 40.7100367, "lon": -74.0555410 },
+    { "lat": 40.7099570, "lon": -74.0556221 },
+    { "lat": 40.7098750, "lon": -74.0557233 },
+    { "lat": 40.7097998, "lon": -74.0558235 },
+    { "lat": 40.7097125, "lon": -74.0559577 },
+    { "lat": 40.7095879, "lon": -74.0561781 },
+    { "lat": 40.7093647, "lon": -74.0565748 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95466124,
+  "bounds": {
+    "minlat": 40.7092389,
+    "minlon": -74.0568009,
+    "maxlat": 40.7093647,
+    "maxlon": -74.0565748
+  },
+  "nodes": [
+    1106916527,
+    103885733
+  ],
+  "geometry": [
+    { "lat": 40.7093647, "lon": -74.0565748 },
+    { "lat": 40.7092389, "lon": -74.0568009 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95466136,
+  "bounds": {
+    "minlat": 40.7110064,
+    "minlon": -74.0564185,
+    "maxlat": 40.7153589,
+    "maxlon": -74.0550681
+  },
+  "nodes": [
+    1106916675,
+    1106916431,
+    1106916934,
+    1106916699,
+    1106916537,
+    1106916959,
+    1106916839,
+    1106916581,
+    1106916457,
+    1106916889,
+    1106917004,
+    1106916769
+  ],
+  "geometry": [
+    { "lat": 40.7153589, "lon": -74.0564185 },
+    { "lat": 40.7140787, "lon": -74.0559627 },
+    { "lat": 40.7133019, "lon": -74.0556892 },
+    { "lat": 40.7125023, "lon": -74.0554057 },
+    { "lat": 40.7120391, "lon": -74.0552404 },
+    { "lat": 40.7118053, "lon": -74.0551643 },
+    { "lat": 40.7116822, "lon": -74.0551252 },
+    { "lat": 40.7115197, "lon": -74.0550922 },
+    { "lat": 40.7113838, "lon": -74.0550731 },
+    { "lat": 40.7112555, "lon": -74.0550681 },
+    { "lat": 40.7111272, "lon": -74.0550701 },
+    { "lat": 40.7110064, "lon": -74.0550790 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95487176,
+  "bounds": {
+    "minlat": 40.7246617,
+    "minlon": -74.0554160,
+    "maxlat": 40.7262430,
+    "maxlon": -74.0544651
+  },
+  "nodes": [
+    1105799395,
+    1105799180,
+    1105799259,
+    1105799252,
+    295580443
+  ],
+  "geometry": [
+    { "lat": 40.7262430, "lon": -74.0544651 },
+    { "lat": 40.7260499, "lon": -74.0545686 },
+    { "lat": 40.7258341, "lon": -74.0547008 },
+    { "lat": 40.7251980, "lon": -74.0551030 },
+    { "lat": 40.7246617, "lon": -74.0554160 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 95973694,
+  "bounds": {
+    "minlat": 40.7249919,
+    "minlon": -74.0601955,
+    "maxlat": 40.7267656,
+    "maxlon": -74.0597313
+  },
+  "nodes": [
+    103875498,
+    4552605787,
+    7502297168,
+    7502297169,
+    7502297170,
+    103875503,
+    103874730,
+    103875505,
+    103875507,
+    103860503,
+    103875509,
+    4500638043
+  ],
+  "geometry": [
+    { "lat": 40.7249919, "lon": -74.0597313 },
+    { "lat": 40.7252099, "lon": -74.0599012 },
+    { "lat": 40.7253440, "lon": -74.0599778 },
+    { "lat": 40.7254162, "lon": -74.0600207 },
+    { "lat": 40.7255412, "lon": -74.0600690 },
+    { "lat": 40.7257079, "lon": -74.0601204 },
+    { "lat": 40.7259689, "lon": -74.0601750 },
+    { "lat": 40.7261193, "lon": -74.0601955 },
+    { "lat": 40.7263300, "lon": -74.0601916 },
+    { "lat": 40.7265112, "lon": -74.0601635 },
+    { "lat": 40.7267032, "lon": -74.0600893 },
+    { "lat": 40.7267656, "lon": -74.0600506 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "fixme": "disused?",
+    "gauge": "1435",
+    "old_railway_operator": "PRR",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "spur",
+    "tiger:reviewed": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 96017146,
+  "bounds": {
+    "minlat": 40.7172614,
+    "minlon": -74.0578641,
+    "maxlat": 40.7194431,
+    "maxlon": -74.0570844
+  },
+  "nodes": [
+    1106916749,
+    1106916879,
+    5487036726,
+    1106916619
+  ],
+  "geometry": [
+    { "lat": 40.7194431, "lon": -74.0578641 },
+    { "lat": 40.7184522, "lon": -74.0575095 },
+    { "lat": 40.7176087, "lon": -74.0572084 },
+    { "lat": 40.7172614, "lon": -74.0570844 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 96021655,
+  "bounds": {
+    "minlat": 40.7127987,
+    "minlon": -74.0442418,
+    "maxlat": 40.7206626,
+    "maxlon": -74.0339251
+  },
+  "nodes": [
+    1112485466,
+    1112485582,
+    7486842608,
+    1112485648,
+    1112485560,
+    1112485626,
+    1112485540,
+    7409172072,
+    1112485565,
+    1112485472,
+    1112485549,
+    1112485481,
+    1112485555,
+    1112485461,
+    5474285041,
+    1112485636,
+    7681854798,
+    1112485512,
+    5248729207,
+    1112485584,
+    1112485612,
+    1112485525,
+    1112485593,
+    1112485499,
+    1112485570,
+    1112485476,
+    1112485552,
+    1112485457,
+    1112485574,
+    1112485482,
+    7419640178,
+    1112485510,
+    1112485583,
+    1112485491,
+    103867026,
+    1112485550,
+    7444996798,
+    1112485458,
+    1112485571,
+    1112485638,
+    7444996802,
+    12153285361,
+    5217019873,
+    7444996810,
+    7681854796,
+    7444996862,
+    1112485578,
+    1112485604,
+    1112485514,
+    1112485542,
+    1112485650,
+    1112485526,
+    7448901363,
+    1112485627,
+    7448901349,
+    7448901339,
+    1112485455,
+    7448901328,
+    7448901319,
+    7448901311,
+    1112485548,
+    1112485456,
+    1112485567,
+    1112485634,
+    1112485632,
+    1112485462,
+    1112485576,
+    7448729874,
+    1112485642,
+    1112485556,
+    1112485585,
+    7448729865,
+    7681854795,
+    7448729857,
+    1112485493,
+    7448729772,
+    1112485707,
+    5482740284,
+    5482740292,
+    7448729790,
+    1112485522,
+    7448729787,
+    7448729793,
+    1112485544,
+    7448905614,
+    6821273362,
+    1112485609,
+    1112485474,
+    1112485592,
+    1112485545,
+    1112485518,
+    1112485607,
+    1112485535,
+    1112485622,
+    1112485557,
+    1112485643,
+    1112485577,
+    1112485463,
+    9884081501,
+    1112485554,
+    1112485639,
+    1112485572,
+    1112485459,
+    7450040865,
+    1112485524,
+    7467171063,
+    7681854792,
+    1112485488
+  ],
+  "geometry": [
+    { "lat": 40.7206626, "lon": -74.0347030 },
+    { "lat": 40.7205427, "lon": -74.0342596 },
+    { "lat": 40.7205310, "lon": -74.0342110 },
+    { "lat": 40.7205106, "lon": -74.0341531 },
+    { "lat": 40.7204785, "lon": -74.0340855 },
+    { "lat": 40.7204420, "lon": -74.0340328 },
+    { "lat": 40.7204056, "lon": -74.0339950 },
+    { "lat": 40.7203667, "lon": -74.0339660 },
+    { "lat": 40.7203595, "lon": -74.0339606 },
+    { "lat": 40.7203248, "lon": -74.0339446 },
+    { "lat": 40.7202797, "lon": -74.0339322 },
+    { "lat": 40.7202232, "lon": -74.0339251 },
+    { "lat": 40.7201789, "lon": -74.0339263 },
+    { "lat": 40.7201322, "lon": -74.0339333 },
+    { "lat": 40.7200486, "lon": -74.0339481 },
+    { "lat": 40.7199706, "lon": -74.0339629 },
+    { "lat": 40.7196475, "lon": -74.0340265 },
+    { "lat": 40.7194496, "lon": -74.0340649 },
+    { "lat": 40.7191087, "lon": -74.0341329 },
+    { "lat": 40.7188340, "lon": -74.0341852 },
+    { "lat": 40.7184111, "lon": -74.0342493 },
+    { "lat": 40.7181984, "lon": -74.0342894 },
+    { "lat": 40.7179110, "lon": -74.0343410 },
+    { "lat": 40.7176175, "lon": -74.0343971 },
+    { "lat": 40.7175628, "lon": -74.0344086 },
+    { "lat": 40.7175012, "lon": -74.0344109 },
+    { "lat": 40.7174473, "lon": -74.0344006 },
+    { "lat": 40.7173909, "lon": -74.0343765 },
+    { "lat": 40.7173483, "lon": -74.0343490 },
+    { "lat": 40.7173006, "lon": -74.0343041 },
+    { "lat": 40.7172916, "lon": -74.0342920 },
+    { "lat": 40.7172546, "lon": -74.0342425 },
+    { "lat": 40.7171695, "lon": -74.0341164 },
+    { "lat": 40.7171321, "lon": -74.0340752 },
+    { "lat": 40.7170670, "lon": -74.0340252 },
+    { "lat": 40.7170106, "lon": -74.0340007 },
+    { "lat": 40.7169696, "lon": -74.0339945 },
+    { "lat": 40.7169420, "lon": -74.0339904 },
+    { "lat": 40.7168742, "lon": -74.0339962 },
+    { "lat": 40.7166824, "lon": -74.0340317 },
+    { "lat": 40.7165505, "lon": -74.0340594 },
+    { "lat": 40.7164799, "lon": -74.0340753 },
+    { "lat": 40.7163952, "lon": -74.0340944 },
+    { "lat": 40.7163264, "lon": -74.0341054 },
+    { "lat": 40.7160232, "lon": -74.0341687 },
+    { "lat": 40.7157107, "lon": -74.0342324 },
+    { "lat": 40.7156517, "lon": -74.0342451 },
+    { "lat": 40.7155845, "lon": -74.0342534 },
+    { "lat": 40.7155214, "lon": -74.0342505 },
+    { "lat": 40.7153703, "lon": -74.0342390 },
+    { "lat": 40.7153095, "lon": -74.0342413 },
+    { "lat": 40.7152349, "lon": -74.0342551 },
+    { "lat": 40.7150080, "lon": -74.0343018 },
+    { "lat": 40.7149178, "lon": -74.0343213 },
+    { "lat": 40.7148382, "lon": -74.0343363 },
+    { "lat": 40.7142617, "lon": -74.0344521 },
+    { "lat": 40.7141897, "lon": -74.0344666 },
+    { "lat": 40.7141023, "lon": -74.0344838 },
+    { "lat": 40.7135480, "lon": -74.0345929 },
+    { "lat": 40.7133973, "lon": -74.0346225 },
+    { "lat": 40.7130440, "lon": -74.0346915 },
+    { "lat": 40.7129769, "lon": -74.0347202 },
+    { "lat": 40.7129248, "lon": -74.0347558 },
+    { "lat": 40.7128898, "lon": -74.0347909 },
+    { "lat": 40.7128652, "lon": -74.0348170 },
+    { "lat": 40.7128302, "lon": -74.0348863 },
+    { "lat": 40.7128108, "lon": -74.0349567 },
+    { "lat": 40.7128045, "lon": -74.0349796 },
+    { "lat": 40.7127993, "lon": -74.0350234 },
+    { "lat": 40.7127987, "lon": -74.0351051 },
+    { "lat": 40.7128053, "lon": -74.0351941 },
+    { "lat": 40.7128130, "lon": -74.0352567 },
+    { "lat": 40.7128650, "lon": -74.0357031 },
+    { "lat": 40.7129301, "lon": -74.0362617 },
+    { "lat": 40.7129514, "lon": -74.0364567 },
+    { "lat": 40.7129604, "lon": -74.0365310 },
+    { "lat": 40.7129723, "lon": -74.0366272 },
+    { "lat": 40.7130365, "lon": -74.0372036 },
+    { "lat": 40.7130430, "lon": -74.0372630 },
+    { "lat": 40.7131318, "lon": -74.0380177 },
+    { "lat": 40.7131441, "lon": -74.0381237 },
+    { "lat": 40.7131555, "lon": -74.0382249 },
+    { "lat": 40.7133252, "lon": -74.0397149 },
+    { "lat": 40.7133361, "lon": -74.0398060 },
+    { "lat": 40.7133466, "lon": -74.0398935 },
+    { "lat": 40.7134396, "lon": -74.0406934 },
+    { "lat": 40.7135062, "lon": -74.0412638 },
+    { "lat": 40.7135258, "lon": -74.0413742 },
+    { "lat": 40.7135457, "lon": -74.0414537 },
+    { "lat": 40.7135784, "lon": -74.0415269 },
+    { "lat": 40.7136102, "lon": -74.0415801 },
+    { "lat": 40.7136623, "lon": -74.0416305 },
+    { "lat": 40.7137491, "lon": -74.0416901 },
+    { "lat": 40.7139193, "lon": -74.0417852 },
+    { "lat": 40.7140036, "lon": -74.0418367 },
+    { "lat": 40.7140972, "lon": -74.0419185 },
+    { "lat": 40.7141681, "lon": -74.0419979 },
+    { "lat": 40.7142392, "lon": -74.0421036 },
+    { "lat": 40.7142746, "lon": -74.0421668 },
+    { "lat": 40.7143072, "lon": -74.0422340 },
+    { "lat": 40.7143542, "lon": -74.0423594 },
+    { "lat": 40.7143831, "lon": -74.0424594 },
+    { "lat": 40.7144092, "lon": -74.0426078 },
+    { "lat": 40.7144398, "lon": -74.0428823 },
+    { "lat": 40.7144486, "lon": -74.0429608 },
+    { "lat": 40.7144589, "lon": -74.0430439 },
+    { "lat": 40.7144998, "lon": -74.0434084 },
+    { "lat": 40.7145911, "lon": -74.0442418 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 96021656,
+  "bounds": {
+    "minlat": 40.7146374,
+    "minlon": -74.0456121,
+    "maxlat": 40.7147425,
+    "maxlon": -74.0450019
+  },
+  "nodes": [
+    1112485586,
+    1112485633
+  ],
+  "geometry": [
+    { "lat": 40.7147425, "lon": -74.0456121 },
+    { "lat": 40.7146374, "lon": -74.0450019 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 96021658,
+  "bounds": {
+    "minlat": 40.7230845,
+    "minlon": -74.0371518,
+    "maxlat": 40.7244975,
+    "maxlon": -74.0368992
+  },
+  "nodes": [
+    103857934,
+    103857449,
+    103857936,
+    103857938,
+    7393902789,
+    4172352115
+  ],
+  "geometry": [
+    { "lat": 40.7230845, "lon": -74.0371518 },
+    { "lat": 40.7232133, "lon": -74.0371417 },
+    { "lat": 40.7243441, "lon": -74.0369690 },
+    { "lat": 40.7244292, "lon": -74.0369332 },
+    { "lat": 40.7244423, "lon": -74.0369267 },
+    { "lat": 40.7244975, "lon": -74.0368992 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey;Norfolk Southern Railway",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 96021659,
+  "bounds": {
+    "minlat": 40.7205939,
+    "minlon": -74.0347030,
+    "maxlat": 40.7206626,
+    "maxlon": -74.0342568
+  },
+  "nodes": [
+    1112485466,
+    1112485487
+  ],
+  "geometry": [
+    { "lat": 40.7206626, "lon": -74.0347030 },
+    { "lat": 40.7205939, "lon": -74.0342568 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 96021660,
+  "bounds": {
+    "minlat": 40.7206959,
+    "minlon": -74.0352347,
+    "maxlat": 40.7208420,
+    "maxlon": -74.0348289
+  },
+  "nodes": [
+    1112485492,
+    1112485603
+  ],
+  "geometry": [
+    { "lat": 40.7206959, "lon": -74.0348289 },
+    { "lat": 40.7208420, "lon": -74.0352347 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 96021663,
+  "bounds": {
+    "minlat": 40.7145911,
+    "minlon": -74.0448625,
+    "maxlat": 40.7146212,
+    "maxlon": -74.0442418
+  },
+  "nodes": [
+    1112485501,
+    1112485488
+  ],
+  "geometry": [
+    { "lat": 40.7146212, "lon": -74.0448625 },
+    { "lat": 40.7145911, "lon": -74.0442418 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "service": "crossover"
+  }
+},
+{
+  "type": "way",
+  "id": 148157045,
+  "bounds": {
+    "minlat": 40.7246906,
+    "minlon": -74.0554116,
+    "maxlat": 40.7248303,
+    "maxlon": -74.0553171
+  },
+  "nodes": [
+    1105799308,
+    591988460
+  ],
+  "geometry": [
+    { "lat": 40.7246906, "lon": -74.0553171 },
+    { "lat": 40.7248303, "lon": -74.0554116 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "55 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "service": "siding",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 148157049,
+  "bounds": {
+    "minlat": 40.7242736,
+    "minlon": -74.0553171,
+    "maxlat": 40.7246906,
+    "maxlon": -74.0550153
+  },
+  "nodes": [
+    591988469,
+    1105799308
+  ],
+  "geometry": [
+    { "lat": 40.7242736, "lon": -74.0550153 },
+    { "lat": 40.7246906, "lon": -74.0553171 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 267704820,
+  "bounds": {
+    "minlat": 40.7254827,
+    "minlon": -74.0363661,
+    "maxlat": 40.7281871,
+    "maxlon": -74.0359170
+  },
+  "nodes": [
+    2731261276,
+    11365624182,
+    11365624181,
+    11365624183,
+    11365624180,
+    11365624184,
+    4473386385,
+    2731261270,
+    10723062056,
+    5740004048,
+    7681854802,
+    4473386383,
+    2731261263,
+    2731261261
+  ],
+  "geometry": [
+    { "lat": 40.7281871, "lon": -74.0359170 },
+    { "lat": 40.7280925, "lon": -74.0359305 },
+    { "lat": 40.7280019, "lon": -74.0359457 },
+    { "lat": 40.7279044, "lon": -74.0359636 },
+    { "lat": 40.7278167, "lon": -74.0359828 },
+    { "lat": 40.7276324, "lon": -74.0360219 },
+    { "lat": 40.7274462, "lon": -74.0360569 },
+    { "lat": 40.7274155, "lon": -74.0360637 },
+    { "lat": 40.7273562, "lon": -74.0360729 },
+    { "lat": 40.7271469, "lon": -74.0361054 },
+    { "lat": 40.7268247, "lon": -74.0361554 },
+    { "lat": 40.7264975, "lon": -74.0362061 },
+    { "lat": 40.7255439, "lon": -74.0363546 },
+    { "lat": 40.7254827, "lon": -74.0363661 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey;Norfolk Southern Railway",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 389200413,
+  "bounds": {
+    "minlat": 40.7082595,
+    "minlon": -74.0627263,
+    "maxlat": 40.7090645,
+    "maxlon": -74.0580426
+  },
+  "nodes": [
+    3923021666,
+    3923547941,
+    3923547956,
+    3923549267,
+    3923547931,
+    3923547916,
+    3923549262,
+    3923547920,
+    3923547940,
+    3923547953,
+    3923547930,
+    3923547918,
+    3923547907
+  ],
+  "geometry": [
+    { "lat": 40.7090645, "lon": -74.0580426 },
+    { "lat": 40.7088347, "lon": -74.0585678 },
+    { "lat": 40.7086839, "lon": -74.0589231 },
+    { "lat": 40.7085438, "lon": -74.0592549 },
+    { "lat": 40.7084155, "lon": -74.0596516 },
+    { "lat": 40.7083356, "lon": -74.0600000 },
+    { "lat": 40.7082849, "lon": -74.0603352 },
+    { "lat": 40.7082595, "lon": -74.0606541 },
+    { "lat": 40.7082596, "lon": -74.0610001 },
+    { "lat": 40.7082825, "lon": -74.0613343 },
+    { "lat": 40.7083195, "lon": -74.0616097 },
+    { "lat": 40.7083901, "lon": -74.0619579 },
+    { "lat": 40.7085670, "lon": -74.0627263 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "old_railway_operator": "CNJ",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 389284737,
+  "bounds": {
+    "minlat": 40.7090718,
+    "minlon": -74.0579385,
+    "maxlat": 40.7093767,
+    "maxlon": -74.0574464
+  },
+  "nodes": [
+    3924449757,
+    3924449718,
+    3924449746
+  ],
+  "geometry": [
+    { "lat": 40.7090718, "lon": -74.0579385 },
+    { "lat": 40.7092410, "lon": -74.0576698 },
+    { "lat": 40.7093767, "lon": -74.0574464 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "service": "crossover",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 416293624,
+  "bounds": {
+    "minlat": 40.7254730,
+    "minlon": -74.0362735,
+    "maxlat": 40.7281834,
+    "maxlon": -74.0358642
+  },
+  "nodes": [
+    103857947,
+    4170696084,
+    4170696082,
+    103857948,
+    4473386382,
+    7681854803,
+    5740004047,
+    2731261267,
+    4473386384,
+    11365624190,
+    11365624189,
+    11365624185,
+    11365624187,
+    11365624186,
+    11365624188,
+    295575212
+  ],
+  "geometry": [
+    { "lat": 40.7254730, "lon": -74.0362735 },
+    { "lat": 40.7255302, "lon": -74.0362541 },
+    { "lat": 40.7255952, "lon": -74.0362358 },
+    { "lat": 40.7256605, "lon": -74.0362209 },
+    { "lat": 40.7264874, "lon": -74.0360934 },
+    { "lat": 40.7268157, "lon": -74.0360443 },
+    { "lat": 40.7271368, "lon": -74.0359924 },
+    { "lat": 40.7273453, "lon": -74.0359630 },
+    { "lat": 40.7274343, "lon": -74.0359491 },
+    { "lat": 40.7275219, "lon": -74.0359380 },
+    { "lat": 40.7276232, "lon": -74.0359279 },
+    { "lat": 40.7278090, "lon": -74.0359068 },
+    { "lat": 40.7279025, "lon": -74.0358990 },
+    { "lat": 40.7279960, "lon": -74.0358881 },
+    { "lat": 40.7280905, "lon": -74.0358776 },
+    { "lat": 40.7281834, "lon": -74.0358642 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey;Norfolk Southern Railway",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 416293625,
+  "bounds": {
+    "minlat": 40.7230869,
+    "minlon": -74.0371956,
+    "maxlat": 40.7253071,
+    "maxlon": -74.0364338
+  },
+  "nodes": [
+    4170696086,
+    4170696081,
+    2731261256,
+    7316426630,
+    2731261254,
+    4172352116,
+    7393902790,
+    2731261251,
+    2731261248,
+    2731261246,
+    2731261242
+  ],
+  "geometry": [
+    { "lat": 40.7253071, "lon": -74.0364338 },
+    { "lat": 40.7252392, "lon": -74.0364702 },
+    { "lat": 40.7246742, "lon": -74.0368590 },
+    { "lat": 40.7246534, "lon": -74.0368725 },
+    { "lat": 40.7246077, "lon": -74.0369021 },
+    { "lat": 40.7245022, "lon": -74.0369537 },
+    { "lat": 40.7244466, "lon": -74.0369803 },
+    { "lat": 40.7244392, "lon": -74.0369838 },
+    { "lat": 40.7243543, "lon": -74.0370168 },
+    { "lat": 40.7232172, "lon": -74.0371914 },
+    { "lat": 40.7230869, "lon": -74.0371956 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey;Norfolk Southern Railway",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 416293626,
+  "bounds": {
+    "minlat": 40.7253071,
+    "minlon": -74.0364338,
+    "maxlat": 40.7254827,
+    "maxlon": -74.0363661
+  },
+  "nodes": [
+    2731261261,
+    4170696085,
+    2731261258,
+    4170696086
+  ],
+  "geometry": [
+    { "lat": 40.7254827, "lon": -74.0363661 },
+    { "lat": 40.7254265, "lon": -74.0363852 },
+    { "lat": 40.7253693, "lon": -74.0364079 },
+    { "lat": 40.7253071, "lon": -74.0364338 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey;Norfolk Southern Railway",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 416293627,
+  "bounds": {
+    "minlat": 40.7252966,
+    "minlon": -74.0363679,
+    "maxlat": 40.7254730,
+    "maxlon": -74.0362735
+  },
+  "nodes": [
+    103857945,
+    4170696087,
+    4170696088,
+    103857947
+  ],
+  "geometry": [
+    { "lat": 40.7252966, "lon": -74.0363679 },
+    { "lat": 40.7253505, "lon": -74.0363369 },
+    { "lat": 40.7254150, "lon": -74.0363022 },
+    { "lat": 40.7254730, "lon": -74.0362735 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey;Norfolk Southern Railway",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 459396084,
+  "bounds": {
+    "minlat": 40.7252487,
+    "minlon": -74.0601589,
+    "maxlat": 40.7297694,
+    "maxlon": -74.0557355
+  },
+  "nodes": [
+    4552876042,
+    4552876054,
+    4552876079,
+    4552876059,
+    4552932698,
+    4552876062,
+    4552876068,
+    4552932690,
+    4552932695,
+    4552932699,
+    4552876060,
+    4552876064,
+    4552876081
+  ],
+  "geometry": [
+    { "lat": 40.7252487, "lon": -74.0557355 },
+    { "lat": 40.7256388, "lon": -74.0560136 },
+    { "lat": 40.7257699, "lon": -74.0561115 },
+    { "lat": 40.7259884, "lon": -74.0562657 },
+    { "lat": 40.7262516, "lon": -74.0564427 },
+    { "lat": 40.7266021, "lon": -74.0567068 },
+    { "lat": 40.7267607, "lon": -74.0568395 },
+    { "lat": 40.7270331, "lon": -74.0570702 },
+    { "lat": 40.7272639, "lon": -74.0572930 },
+    { "lat": 40.7274936, "lon": -74.0575465 },
+    { "lat": 40.7282761, "lon": -74.0584329 },
+    { "lat": 40.7294621, "lon": -74.0598047 },
+    { "lat": 40.7297694, "lon": -74.0601589 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "old_railway_operator": "PRR",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "siding",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459400781,
+  "bounds": {
+    "minlat": 40.7242528,
+    "minlon": -74.0553447,
+    "maxlat": 40.7246512,
+    "maxlon": -74.0550577
+  },
+  "nodes": [
+    4553277684,
+    4553277686,
+    4553277683
+  ],
+  "geometry": [
+    { "lat": 40.7246512, "lon": -74.0553447 },
+    { "lat": 40.7244069, "lon": -74.0551741 },
+    { "lat": 40.7242528, "lon": -74.0550577 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459402802,
+  "bounds": {
+    "minlat": 40.7241576,
+    "minlon": -74.0552773,
+    "maxlat": 40.7247576,
+    "maxlon": -74.0548177
+  },
+  "nodes": [
+    4552624510,
+    4552624507,
+    4552605779,
+    4552624496,
+    4552605777,
+    4552605769
+  ],
+  "geometry": [
+    { "lat": 40.7241576, "lon": -74.0548177 },
+    { "lat": 40.7242094, "lon": -74.0548606 },
+    { "lat": 40.7243161, "lon": -74.0549491 },
+    { "lat": 40.7244374, "lon": -74.0550480 },
+    { "lat": 40.7245543, "lon": -74.0551258 },
+    { "lat": 40.7247576, "lon": -74.0552773 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "spur",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459402805,
+  "bounds": {
+    "minlat": 40.7251984,
+    "minlon": -74.0561032,
+    "maxlat": 40.7259845,
+    "maxlon": -74.0556497
+  },
+  "nodes": [
+    4552605782,
+    4552605776,
+    4552624491,
+    4552624498
+  ],
+  "geometry": [
+    { "lat": 40.7251984, "lon": -74.0556497 },
+    { "lat": 40.7255260, "lon": -74.0558406 },
+    { "lat": 40.7256937, "lon": -74.0559318 },
+    { "lat": 40.7259845, "lon": -74.0561032 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "siding",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459402807,
+  "bounds": {
+    "minlat": 40.7251984,
+    "minlon": -74.0603026,
+    "maxlat": 40.7299997,
+    "maxlon": -74.0556497
+  },
+  "nodes": [
+    4552605782,
+    591988474,
+    4552605774,
+    4552624505,
+    591988537,
+    4552605771,
+    4552624492,
+    591988554,
+    4552624497,
+    4552624490
+  ],
+  "geometry": [
+    { "lat": 40.7251984, "lon": -74.0556497 },
+    { "lat": 40.7257170, "lon": -74.0559780 },
+    { "lat": 40.7259047, "lon": -74.0560993 },
+    { "lat": 40.7262555, "lon": -74.0563362 },
+    { "lat": 40.7265655, "lon": -74.0565602 },
+    { "lat": 40.7267688, "lon": -74.0567198 },
+    { "lat": 40.7270375, "lon": -74.0569567 },
+    { "lat": 40.7271968, "lon": -74.0571046 },
+    { "lat": 40.7275915, "lon": -74.0575298 },
+    { "lat": 40.7299997, "lon": -74.0603026 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459402813,
+  "bounds": {
+    "minlat": 40.7240280,
+    "minlon": -74.0548177,
+    "maxlat": 40.7241576,
+    "maxlon": -74.0546722
+  },
+  "nodes": [
+    4552624510,
+    4552605786
+  ],
+  "geometry": [
+    { "lat": 40.7241576, "lon": -74.0548177 },
+    { "lat": 40.7240280, "lon": -74.0546722 }
+  ],
+  "tags": {
+    "abandoned:railway": "rail",
+    "railway": "abandoned",
+    "service": "spur"
+  }
+},
+{
+  "type": "way",
+  "id": 459402814,
+  "bounds": {
+    "minlat": 40.7247576,
+    "minlon": -74.0553779,
+    "maxlat": 40.7248928,
+    "maxlon": -74.0552773
+  },
+  "nodes": [
+    4552605769,
+    4552605781
+  ],
+  "geometry": [
+    { "lat": 40.7247576, "lon": -74.0552773 },
+    { "lat": 40.7248928, "lon": -74.0553779 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "spur",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459402815,
+  "bounds": {
+    "minlat": 40.7259845,
+    "minlon": -74.0598887,
+    "maxlat": 40.7296923,
+    "maxlon": -74.0561032
+  },
+  "nodes": [
+    4552624498,
+    4552605775,
+    4552605770,
+    4552605773,
+    4552605772,
+    4552605780,
+    4552605788,
+    4552605783,
+    4552605778,
+    4552624495,
+    4552624502,
+    4552624493
+  ],
+  "geometry": [
+    { "lat": 40.7259845, "lon": -74.0561032 },
+    { "lat": 40.7262079, "lon": -74.0562496 },
+    { "lat": 40.7264478, "lon": -74.0564159 },
+    { "lat": 40.7266053, "lon": -74.0565393 },
+    { "lat": 40.7267954, "lon": -74.0566922 },
+    { "lat": 40.7269956, "lon": -74.0568638 },
+    { "lat": 40.7272334, "lon": -74.0570838 },
+    { "lat": 40.7274566, "lon": -74.0573202 },
+    { "lat": 40.7276178, "lon": -74.0574978 },
+    { "lat": 40.7281836, "lon": -74.0581486 },
+    { "lat": 40.7291786, "lon": -74.0592939 },
+    { "lat": 40.7296923, "lon": -74.0598887 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "25 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "siding",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459445372,
+  "bounds": {
+    "minlat": 40.7243042,
+    "minlon": -74.0563420,
+    "maxlat": 40.7253012,
+    "maxlon": -74.0560161
+  },
+  "nodes": [
+    4552958136,
+    4552959450,
+    4552958130,
+    4552958135,
+    4552958174,
+    4552958166,
+    4552959431,
+    4552958103
+  ],
+  "geometry": [
+    { "lat": 40.7243042, "lon": -74.0560161 },
+    { "lat": 40.7246243, "lon": -74.0560362 },
+    { "lat": 40.7247290, "lon": -74.0560509 },
+    { "lat": 40.7248012, "lon": -74.0560764 },
+    { "lat": 40.7248815, "lon": -74.0561126 },
+    { "lat": 40.7249852, "lon": -74.0561676 },
+    { "lat": 40.7251844, "lon": -74.0562749 },
+    { "lat": 40.7253012, "lon": -74.0563420 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459445374,
+  "bounds": {
+    "minlat": 40.7235328,
+    "minlon": -74.0566370,
+    "maxlat": 40.7241060,
+    "maxlon": -74.0550518
+  },
+  "nodes": [
+    4552958137,
+    4552959435,
+    4552966037,
+    4552966012,
+    4552966022,
+    4552966003,
+    4552966009,
+    4552966015
+  ],
+  "geometry": [
+    { "lat": 40.7241060, "lon": -74.0566370 },
+    { "lat": 40.7238936, "lon": -74.0559530 },
+    { "lat": 40.7237858, "lon": -74.0556003 },
+    { "lat": 40.7237493, "lon": -74.0554971 },
+    { "lat": 40.7237015, "lon": -74.0553844 },
+    { "lat": 40.7236293, "lon": -74.0552610 },
+    { "lat": 40.7235948, "lon": -74.0552020 },
+    { "lat": 40.7235328, "lon": -74.0550518 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "service": "spur"
+  }
+},
+{
+  "type": "way",
+  "id": 459445377,
+  "bounds": {
+    "minlat": 40.7236181,
+    "minlon": -74.0568530,
+    "maxlat": 40.7243450,
+    "maxlon": -74.0548547
+  },
+  "nodes": [
+    4552958140,
+    4552959402,
+    4552959421,
+    4552959415,
+    4552959446,
+    4552958147,
+    4552958118,
+    4552959445,
+    4552958111,
+    4552959448,
+    7504967994
+  ],
+  "geometry": [
+    { "lat": 40.7236181, "lon": -74.0548547 },
+    { "lat": 40.7236822, "lon": -74.0549405 },
+    { "lat": 40.7237340, "lon": -74.0550317 },
+    { "lat": 40.7238275, "lon": -74.0552127 },
+    { "lat": 40.7238824, "lon": -74.0553428 },
+    { "lat": 40.7239413, "lon": -74.0554930 },
+    { "lat": 40.7239962, "lon": -74.0556714 },
+    { "lat": 40.7240745, "lon": -74.0559410 },
+    { "lat": 40.7241934, "lon": -74.0563621 },
+    { "lat": 40.7243398, "lon": -74.0568368 },
+    { "lat": 40.7243450, "lon": -74.0568530 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 459445378,
+  "bounds": {
+    "minlat": 40.7245258,
+    "minlon": -74.0568408,
+    "maxlat": 40.7251112,
+    "maxlon": -74.0565243
+  },
+  "nodes": [
+    4552958177,
+    4552958141,
+    4552958102,
+    4552958121,
+    4552959424
+  ],
+  "geometry": [
+    { "lat": 40.7245258, "lon": -74.0568408 },
+    { "lat": 40.7249313, "lon": -74.0566370 },
+    { "lat": 40.7249933, "lon": -74.0565995 },
+    { "lat": 40.7250360, "lon": -74.0565686 },
+    { "lat": 40.7251112, "lon": -74.0565243 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 459445379,
+  "bounds": {
+    "minlat": 40.7239041,
+    "minlon": -74.0566826,
+    "maxlat": 40.7240084,
+    "maxlon": -74.0562103
+  },
+  "nodes": [
+    4552958186,
+    4552958110,
+    4552959451,
+    4552958106,
+    4552958165
+  ],
+  "geometry": [
+    { "lat": 40.7239041, "lon": -74.0562103 },
+    { "lat": 40.7239292, "lon": -74.0563339 },
+    { "lat": 40.7239352, "lon": -74.0564010 },
+    { "lat": 40.7239495, "lon": -74.0564694 },
+    { "lat": 40.7240084, "lon": -74.0566826 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "service": "spur"
+  }
+},
+{
+  "type": "way",
+  "id": 459445380,
+  "bounds": {
+    "minlat": 40.7226974,
+    "minlon": -74.0566772,
+    "maxlat": 40.7240410,
+    "maxlon": -74.0532348
+  },
+  "nodes": [
+    4552959417,
+    4552958186,
+    4552958108,
+    4552966048,
+    4552966015,
+    4552966023,
+    4552966041,
+    4552966031,
+    4552966001,
+    4552966007,
+    4552966036,
+    4552966033,
+    4552966005
+  ],
+  "geometry": [
+    { "lat": 40.7240410, "lon": -74.0566772 },
+    { "lat": 40.7239041, "lon": -74.0562103 },
+    { "lat": 40.7238570, "lon": -74.0560496 },
+    { "lat": 40.7236100, "lon": -74.0552758 },
+    { "lat": 40.7235328, "lon": -74.0550518 },
+    { "lat": 40.7234321, "lon": -74.0547970 },
+    { "lat": 40.7233113, "lon": -74.0544807 },
+    { "lat": 40.7231780, "lon": -74.0541788 },
+    { "lat": 40.7230591, "lon": -74.0539736 },
+    { "lat": 40.7228630, "lon": -74.0536289 },
+    { "lat": 40.7228021, "lon": -74.0535097 },
+    { "lat": 40.7227593, "lon": -74.0534036 },
+    { "lat": 40.7226974, "lon": -74.0532348 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "operator": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "service": "spur"
+  }
+},
+{
+  "type": "way",
+  "id": 459445381,
+  "bounds": {
+    "minlat": 40.7246614,
+    "minlon": -74.0576965,
+    "maxlat": 40.7255685,
+    "maxlon": -74.0558767
+  },
+  "nodes": [
+    4552959412,
+    4552958125,
+    4552958167,
+    4552959442,
+    4552958166,
+    4552958162,
+    4552958129,
+    4552959432,
+    7912344642,
+    5512565475,
+    4552958173,
+    4552959411,
+    4552959395,
+    5512565472,
+    4552958115,
+    4552958138
+  ],
+  "geometry": [
+    { "lat": 40.7246614, "lon": -74.0558767 },
+    { "lat": 40.7248389, "lon": -74.0560163 },
+    { "lat": 40.7249019, "lon": -74.0560713 },
+    { "lat": 40.7249496, "lon": -74.0561220 },
+    { "lat": 40.7249852, "lon": -74.0561676 },
+    { "lat": 40.7250217, "lon": -74.0562226 },
+    { "lat": 40.7250543, "lon": -74.0562736 },
+    { "lat": 40.7251122, "lon": -74.0563768 },
+    { "lat": 40.7251217, "lon": -74.0563969 },
+    { "lat": 40.7251409, "lon": -74.0564374 },
+    { "lat": 40.7251732, "lon": -74.0565056 },
+    { "lat": 40.7252270, "lon": -74.0566316 },
+    { "lat": 40.7252870, "lon": -74.0568046 },
+    { "lat": 40.7253017, "lon": -74.0568510 },
+    { "lat": 40.7254344, "lon": -74.0572687 },
+    { "lat": 40.7255685, "lon": -74.0576965 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 459445382,
+  "bounds": {
+    "minlat": 40.7260350,
+    "minlon": -74.0565986,
+    "maxlat": 40.7264281,
+    "maxlon": -74.0565311
+  },
+  "nodes": [
+    4552959406,
+    4552959436,
+    4552959426,
+    4552959396,
+    4552959427
+  ],
+  "geometry": [
+    { "lat": 40.7264281, "lon": -74.0565986 },
+    { "lat": 40.7263258, "lon": -74.0565634 },
+    { "lat": 40.7262131, "lon": -74.0565395 },
+    { "lat": 40.7261387, "lon": -74.0565311 },
+    { "lat": 40.7260350, "lon": -74.0565378 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459445383,
+  "bounds": {
+    "minlat": 40.7233579,
+    "minlon": -74.0558767,
+    "maxlat": 40.7246614,
+    "maxlon": -74.0544738
+  },
+  "nodes": [
+    4552959412,
+    4552958164,
+    4552959416,
+    4552958149,
+    4552958181,
+    4552959397,
+    4552959430,
+    4552959393,
+    4552958140,
+    4552958183,
+    4552958122,
+    4552959418,
+    4552958163
+  ],
+  "geometry": [
+    { "lat": 40.7246614, "lon": -74.0558767 },
+    { "lat": 40.7246123, "lon": -74.0558454 },
+    { "lat": 40.7244659, "lon": -74.0557521 },
+    { "lat": 40.7243987, "lon": -74.0556996 },
+    { "lat": 40.7243448, "lon": -74.0556499 },
+    { "lat": 40.7242971, "lon": -74.0556017 },
+    { "lat": 40.7241202, "lon": -74.0554018 },
+    { "lat": 40.7238550, "lon": -74.0551135 },
+    { "lat": 40.7236181, "lon": -74.0548547 },
+    { "lat": 40.7235135, "lon": -74.0547286 },
+    { "lat": 40.7234657, "lon": -74.0546602 },
+    { "lat": 40.7234138, "lon": -74.0545757 },
+    { "lat": 40.7233579, "lon": -74.0544738 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 459445384,
+  "bounds": {
+    "minlat": 40.7245095,
+    "minlon": -74.0568073,
+    "maxlat": 40.7259505,
+    "maxlon": -74.0564828
+  },
+  "nodes": [
+    4552958131,
+    4552959419,
+    4552959407,
+    4552959424,
+    4552958173,
+    4552959440,
+    4552959410,
+    4552958107,
+    4552959444,
+    4552958143,
+    4552958182
+  ],
+  "geometry": [
+    { "lat": 40.7245095, "lon": -74.0568073 },
+    { "lat": 40.7248734, "lon": -74.0566196 },
+    { "lat": 40.7249628, "lon": -74.0565793 },
+    { "lat": 40.7251112, "lon": -74.0565243 },
+    { "lat": 40.7251732, "lon": -74.0565056 },
+    { "lat": 40.7252321, "lon": -74.0564922 },
+    { "lat": 40.7252839, "lon": -74.0564866 },
+    { "lat": 40.7253988, "lon": -74.0564828 },
+    { "lat": 40.7255899, "lon": -74.0564935 },
+    { "lat": 40.7258148, "lon": -74.0565138 },
+    { "lat": 40.7259505, "lon": -74.0565398 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 459445385,
+  "bounds": {
+    "minlat": 40.7233936,
+    "minlon": -74.0564385,
+    "maxlat": 40.7256552,
+    "maxlon": -74.0544955
+  },
+  "nodes": [
+    4552958157,
+    4552958139,
+    4552959434,
+    4552959438,
+    4552959404,
+    4552959401,
+    4552958184,
+    4552958185,
+    4552959389,
+    4552958175
+  ],
+  "geometry": [
+    { "lat": 40.7233936, "lon": -74.0544955 },
+    { "lat": 40.7237188, "lon": -74.0548734 },
+    { "lat": 40.7241070, "lon": -74.0553080 },
+    { "lat": 40.7243225, "lon": -74.0555520 },
+    { "lat": 40.7244231, "lon": -74.0556499 },
+    { "lat": 40.7245543, "lon": -74.0557507 },
+    { "lat": 40.7253999, "lon": -74.0562979 },
+    { "lat": 40.7255280, "lon": -74.0563811 },
+    { "lat": 40.7255666, "lon": -74.0563998 },
+    { "lat": 40.7256552, "lon": -74.0564385 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459445387,
+  "bounds": {
+    "minlat": 40.7243377,
+    "minlon": -74.0564830,
+    "maxlat": 40.7261886,
+    "maxlon": -74.0562333
+  },
+  "nodes": [
+    4552958099,
+    4552958100,
+    4552959394,
+    4552958172,
+    4552959449,
+    4552958175,
+    4552959443,
+    4552958103,
+    4552958129,
+    4552958096,
+    4552959433,
+    4552958116,
+    4552958128,
+    4552958154,
+    4552958160
+  ],
+  "geometry": [
+    { "lat": 40.7261886, "lon": -74.0564830 },
+    { "lat": 40.7260814, "lon": -74.0564729 },
+    { "lat": 40.7259914, "lon": -74.0564696 },
+    { "lat": 40.7259132, "lon": -74.0564682 },
+    { "lat": 40.7257739, "lon": -74.0564655 },
+    { "lat": 40.7256552, "lon": -74.0564385 },
+    { "lat": 40.7254924, "lon": -74.0563945 },
+    { "lat": 40.7253012, "lon": -74.0563420 },
+    { "lat": 40.7250543, "lon": -74.0562736 },
+    { "lat": 40.7249343, "lon": -74.0562427 },
+    { "lat": 40.7248601, "lon": -74.0562333 },
+    { "lat": 40.7247951, "lon": -74.0562414 },
+    { "lat": 40.7247311, "lon": -74.0562588 },
+    { "lat": 40.7244953, "lon": -74.0563661 },
+    { "lat": 40.7243377, "lon": -74.0564358 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459445388,
+  "bounds": {
+    "minlat": 40.7241639,
+    "minlon": -74.0563621,
+    "maxlat": 40.7246123,
+    "maxlon": -74.0557760
+  },
+  "nodes": [
+    4552958164,
+    4552959413,
+    4552958142,
+    4552958156,
+    4552958146,
+    4552958134,
+    4552959403,
+    4552959405,
+    4552958168,
+    4552959399,
+    4552958150,
+    4552959414,
+    4552959420,
+    4552958180,
+    4552958111
+  ],
+  "geometry": [
+    { "lat": 40.7246123, "lon": -74.0558454 },
+    { "lat": 40.7244883, "lon": -74.0557910 },
+    { "lat": 40.7244211, "lon": -74.0557774 },
+    { "lat": 40.7243733, "lon": -74.0557760 },
+    { "lat": 40.7243408, "lon": -74.0557854 },
+    { "lat": 40.7243093, "lon": -74.0558002 },
+    { "lat": 40.7242666, "lon": -74.0558350 },
+    { "lat": 40.7242351, "lon": -74.0558699 },
+    { "lat": 40.7242087, "lon": -74.0559088 },
+    { "lat": 40.7241863, "lon": -74.0559557 },
+    { "lat": 40.7241710, "lon": -74.0560000 },
+    { "lat": 40.7241639, "lon": -74.0560670 },
+    { "lat": 40.7241639, "lon": -74.0561207 },
+    { "lat": 40.7241700, "lon": -74.0562078 },
+    { "lat": 40.7241934, "lon": -74.0563621 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 459445389,
+  "bounds": {
+    "minlat": 40.7231070,
+    "minlon": -74.0556581,
+    "maxlat": 40.7245535,
+    "maxlon": -74.0539791
+  },
+  "nodes": [
+    7504956984,
+    4552959408,
+    4552958098,
+    4552958169,
+    4552959422,
+    4552958124,
+    4552958144,
+    4552958179,
+    4552958178,
+    4552959392
+  ],
+  "geometry": [
+    { "lat": 40.7245535, "lon": -74.0556581 },
+    { "lat": 40.7244700, "lon": -74.0556046 },
+    { "lat": 40.7243601, "lon": -74.0555212 },
+    { "lat": 40.7242981, "lon": -74.0554595 },
+    { "lat": 40.7242351, "lon": -74.0553884 },
+    { "lat": 40.7241370, "lon": -74.0552764 },
+    { "lat": 40.7239617, "lon": -74.0550773 },
+    { "lat": 40.7237604, "lon": -74.0548439 },
+    { "lat": 40.7236316, "lon": -74.0546708 },
+    { "lat": 40.7231070, "lon": -74.0539791 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459445390,
+  "bounds": {
+    "minlat": 40.7253378,
+    "minlon": -74.0565780,
+    "maxlat": 40.7260350,
+    "maxlon": -74.0565378
+  },
+  "nodes": [
+    4552959427,
+    4552958182,
+    4552958104
+  ],
+  "geometry": [
+    { "lat": 40.7260350, "lon": -74.0565378 },
+    { "lat": 40.7259505, "lon": -74.0565398 },
+    { "lat": 40.7253378, "lon": -74.0565780 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 459445391,
+  "bounds": {
+    "minlat": 40.7246614,
+    "minlon": -74.0563945,
+    "maxlat": 40.7254924,
+    "maxlon": -74.0558767
+  },
+  "nodes": [
+    4552959443,
+    4552958126,
+    4552958097,
+    4552959412
+  ],
+  "geometry": [
+    { "lat": 40.7254924, "lon": -74.0563945 },
+    { "lat": 40.7253602, "lon": -74.0563339 },
+    { "lat": 40.7252048, "lon": -74.0562376 },
+    { "lat": 40.7246614, "lon": -74.0558767 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459445392,
+  "bounds": {
+    "minlat": 40.7237340,
+    "minlon": -74.0568813,
+    "maxlat": 40.7242933,
+    "maxlon": -74.0550317
+  },
+  "nodes": [
+    4552959421,
+    4552959429,
+    4552958170,
+    4552958188,
+    4552958112,
+    4552958117,
+    7504967993
+  ],
+  "geometry": [
+    { "lat": 40.7237340, "lon": -74.0550317 },
+    { "lat": 40.7238143, "lon": -74.0552651 },
+    { "lat": 40.7238728, "lon": -74.0554397 },
+    { "lat": 40.7239993, "lon": -74.0558860 },
+    { "lat": 40.7240979, "lon": -74.0562521 },
+    { "lat": 40.7242178, "lon": -74.0566450 },
+    { "lat": 40.7242933, "lon": -74.0568813 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 459446161,
+  "bounds": {
+    "minlat": 40.7257547,
+    "minlon": -74.0567068,
+    "maxlat": 40.7266021,
+    "maxlon": -74.0562578
+  },
+  "nodes": [
+    7504956981,
+    4552966043,
+    4552966014,
+    4552966040,
+    4552966039,
+    4552958099,
+    4552958127,
+    4552958133,
+    4552959406,
+    4552876062
+  ],
+  "geometry": [
+    { "lat": 40.7257547, "lon": -74.0562578 },
+    { "lat": 40.7257943, "lon": -74.0562832 },
+    { "lat": 40.7259223, "lon": -74.0563663 },
+    { "lat": 40.7259935, "lon": -74.0564079 },
+    { "lat": 40.7260533, "lon": -74.0564358 },
+    { "lat": 40.7261886, "lon": -74.0564830 },
+    { "lat": 40.7262323, "lon": -74.0564964 },
+    { "lat": 40.7263115, "lon": -74.0565284 },
+    { "lat": 40.7264281, "lon": -74.0565986 },
+    { "lat": 40.7266021, "lon": -74.0567068 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459446162,
+  "bounds": {
+    "minlat": 40.7257298,
+    "minlon": -74.0564729,
+    "maxlat": 40.7260814,
+    "maxlon": -74.0563240
+  },
+  "nodes": [
+    4552958100,
+    4552966044,
+    4552966038,
+    4552966030,
+    4552966013,
+    7504956982
+  ],
+  "geometry": [
+    { "lat": 40.7260814, "lon": -74.0564729 },
+    { "lat": 40.7259823, "lon": -74.0564494 },
+    { "lat": 40.7259111, "lon": -74.0564253 },
+    { "lat": 40.7258583, "lon": -74.0564065 },
+    { "lat": 40.7258013, "lon": -74.0563715 },
+    { "lat": 40.7257298, "lon": -74.0563240 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459446163,
+  "bounds": {
+    "minlat": 40.7225988,
+    "minlon": -74.0558377,
+    "maxlat": 40.7235256,
+    "maxlon": -74.0529140
+  },
+  "nodes": [
+    1105799815,
+    4552966005,
+    4552966021,
+    4552966004,
+    4552966016,
+    4552966020,
+    4552966042
+  ],
+  "geometry": [
+    { "lat": 40.7225988, "lon": -74.0529140 },
+    { "lat": 40.7226974, "lon": -74.0532348 },
+    { "lat": 40.7228326, "lon": -74.0536425 },
+    { "lat": 40.7229576, "lon": -74.0540489 },
+    { "lat": 40.7230155, "lon": -74.0542380 },
+    { "lat": 40.7232085, "lon": -74.0548413 },
+    { "lat": 40.7235256, "lon": -74.0558377 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "service": "spur"
+  }
+},
+{
+  "type": "way",
+  "id": 459447338,
+  "bounds": {
+    "minlat": 40.7221988,
+    "minlon": -74.0529140,
+    "maxlat": 40.7225988,
+    "maxlon": -74.0515623
+  },
+  "nodes": [
+    1105799815,
+    1107261159
+  ],
+  "geometry": [
+    { "lat": 40.7225988, "lon": -74.0529140 },
+    { "lat": 40.7221988, "lon": -74.0515623 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Waldo Running Track",
+    "old_railway_operator": "PRR",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "RT",
+    "railway:traffic_mode": "freight",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 459486452,
+  "bounds": {
+    "minlat": 40.7252487,
+    "minlon": -74.0605631,
+    "maxlat": 40.7301752,
+    "maxlon": -74.0557355
+  },
+  "nodes": [
+    592297892,
+    4552876065,
+    4552876074,
+    4552932700,
+    4552932689,
+    4552876039,
+    4552876077,
+    4552876051,
+    4552876046,
+    4552876043,
+    4552876066,
+    4552876049,
+    4552876058,
+    4552876053,
+    4552876084,
+    4552876055,
+    4552876042
+  ],
+  "geometry": [
+    { "lat": 40.7301752, "lon": -74.0605631 },
+    { "lat": 40.7297791, "lon": -74.0601038 },
+    { "lat": 40.7292101, "lon": -74.0594468 },
+    { "lat": 40.7286705, "lon": -74.0588259 },
+    { "lat": 40.7281796, "lon": -74.0582613 },
+    { "lat": 40.7276897, "lon": -74.0577020 },
+    { "lat": 40.7274590, "lon": -74.0574378 },
+    { "lat": 40.7271877, "lon": -74.0571616 },
+    { "lat": 40.7270290, "lon": -74.0570085 },
+    { "lat": 40.7268969, "lon": -74.0568891 },
+    { "lat": 40.7268166, "lon": -74.0568221 },
+    { "lat": 40.7266804, "lon": -74.0567148 },
+    { "lat": 40.7265118, "lon": -74.0565809 },
+    { "lat": 40.7263186, "lon": -74.0564345 },
+    { "lat": 40.7261336, "lon": -74.0563044 },
+    { "lat": 40.7256073, "lon": -74.0559640 },
+    { "lat": 40.7252487, "lon": -74.0557355 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459486453,
+  "bounds": {
+    "minlat": 40.7246512,
+    "minlon": -74.0554399,
+    "maxlat": 40.7247905,
+    "maxlon": -74.0553447
+  },
+  "nodes": [
+    4553277685,
+    4553277684
+  ],
+  "geometry": [
+    { "lat": 40.7247905, "lon": -74.0554399 },
+    { "lat": 40.7246512, "lon": -74.0553447 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "55 mph",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 459486454,
+  "bounds": {
+    "minlat": 40.7238550,
+    "minlon": -74.0557788,
+    "maxlat": 40.7242992,
+    "maxlon": -74.0551135
+  },
+  "nodes": [
+    4552959393,
+    4553277688,
+    7504967988,
+    4553277687,
+    7504967992,
+    7504967991,
+    7504967990
+  ],
+  "geometry": [
+    { "lat": 40.7238550, "lon": -74.0551135 },
+    { "lat": 40.7239947, "lon": -74.0552870 },
+    { "lat": 40.7240520, "lon": -74.0553707 },
+    { "lat": 40.7241715, "lon": -74.0555445 },
+    { "lat": 40.7242296, "lon": -74.0556333 },
+    { "lat": 40.7242697, "lon": -74.0557111 },
+    { "lat": 40.7242992, "lon": -74.0557788 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 556416273,
+  "bounds": {
+    "minlat": 40.7201541,
+    "minlon": -74.0550577,
+    "maxlat": 40.7242528,
+    "maxlon": -74.0451075
+  },
+  "nodes": [
+    4553277683,
+    6814193244,
+    6814193240,
+    6814193245,
+    6814193228,
+    5367549150,
+    6814193241,
+    6814193227,
+    6814193226,
+    6814193217,
+    6814193218,
+    6814193225,
+    5367549151,
+    6814193224,
+    6814193223,
+    6814193231,
+    6814193216,
+    6814193230,
+    6814193205,
+    6814193233,
+    5367549152,
+    6814193234,
+    6814193219,
+    6814193235,
+    6814193220,
+    6814193222,
+    6814193221,
+    5367549153,
+    5367549154,
+    5367549155,
+    7507872309
+  ],
+  "geometry": [
+    { "lat": 40.7242528, "lon": -74.0550577 },
+    { "lat": 40.7241813, "lon": -74.0550000 },
+    { "lat": 40.7241251, "lon": -74.0549539 },
+    { "lat": 40.7240538, "lon": -74.0548931 },
+    { "lat": 40.7239780, "lon": -74.0548254 },
+    { "lat": 40.7238640, "lon": -74.0547214 },
+    { "lat": 40.7237332, "lon": -74.0545940 },
+    { "lat": 40.7236395, "lon": -74.0544977 },
+    { "lat": 40.7235379, "lon": -74.0543894 },
+    { "lat": 40.7234243, "lon": -74.0542682 },
+    { "lat": 40.7232789, "lon": -74.0540980 },
+    { "lat": 40.7231978, "lon": -74.0539983 },
+    { "lat": 40.7231245, "lon": -74.0538981 },
+    { "lat": 40.7230448, "lon": -74.0537802 },
+    { "lat": 40.7229558, "lon": -74.0536403 },
+    { "lat": 40.7229132, "lon": -74.0535665 },
+    { "lat": 40.7228753, "lon": -74.0534987 },
+    { "lat": 40.7228313, "lon": -74.0534134 },
+    { "lat": 40.7227676, "lon": -74.0532793 },
+    { "lat": 40.7227156, "lon": -74.0531685 },
+    { "lat": 40.7226728, "lon": -74.0530753 },
+    { "lat": 40.7226254, "lon": -74.0529680 },
+    { "lat": 40.7225999, "lon": -74.0529034 },
+    { "lat": 40.7225727, "lon": -74.0528324 },
+    { "lat": 40.7225369, "lon": -74.0527326 },
+    { "lat": 40.7224900, "lon": -74.0525924 },
+    { "lat": 40.7224430, "lon": -74.0524469 },
+    { "lat": 40.7222978, "lon": -74.0519955 },
+    { "lat": 40.7217279, "lon": -74.0501726 },
+    { "lat": 40.7210165, "lon": -74.0478954 },
+    { "lat": 40.7201541, "lon": -74.0451075 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "55 mph",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 556416274,
+  "bounds": {
+    "minlat": 40.7168390,
+    "minlon": -74.0363870,
+    "maxlat": 40.7173901,
+    "maxlon": -74.0343814
+  },
+  "nodes": [
+    591990301,
+    7496763952,
+    7496763953,
+    591990300,
+    7496763951,
+    7496763950,
+    7496763949,
+    7496763948,
+    7496763947,
+    7496763916
+  ],
+  "geometry": [
+    { "lat": 40.7173901, "lon": -74.0363870 },
+    { "lat": 40.7172761, "lon": -74.0360863 },
+    { "lat": 40.7171712, "lon": -74.0357732 },
+    { "lat": 40.7171219, "lon": -74.0355998 },
+    { "lat": 40.7170848, "lon": -74.0354163 },
+    { "lat": 40.7170148, "lon": -74.0350474 },
+    { "lat": 40.7169652, "lon": -74.0348144 },
+    { "lat": 40.7169376, "lon": -74.0346687 },
+    { "lat": 40.7168971, "lon": -74.0345328 },
+    { "lat": 40.7168390, "lon": -74.0343814 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 556416275,
+  "bounds": {
+    "minlat": 40.7179015,
+    "minlon": -74.0393524,
+    "maxlat": 40.7183448,
+    "maxlon": -74.0372612
+  },
+  "nodes": [
+    7507923110,
+    7507872322,
+    7507872319,
+    5367549157,
+    5367549158
+  ],
+  "geometry": [
+    { "lat": 40.7183448, "lon": -74.0393524 },
+    { "lat": 40.7179396, "lon": -74.0380491 },
+    { "lat": 40.7179015, "lon": -74.0377740 },
+    { "lat": 40.7179056, "lon": -74.0375080 },
+    { "lat": 40.7179950, "lon": -74.0372612 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "J",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 800487211,
+  "bounds": {
+    "minlat": 40.7072861,
+    "minlon": -74.0619037,
+    "maxlat": 40.7086133,
+    "maxlon": -74.0588933
+  },
+  "nodes": [
+    3923021775,
+    3923021691,
+    3923021739,
+    3923021766,
+    3923021701,
+    3923021790,
+    3923021796,
+    3923021692,
+    3923021759,
+    3923021769
+  ],
+  "geometry": [
+    { "lat": 40.7072861, "lon": -74.0619037 },
+    { "lat": 40.7073288, "lon": -74.0617642 },
+    { "lat": 40.7073908, "lon": -74.0615563 },
+    { "lat": 40.7074457, "lon": -74.0613914 },
+    { "lat": 40.7075137, "lon": -74.0612306 },
+    { "lat": 40.7078666, "lon": -74.0604806 },
+    { "lat": 40.7081113, "lon": -74.0599714 },
+    { "lat": 40.7083805, "lon": -74.0594142 },
+    { "lat": 40.7084583, "lon": -74.0592443 },
+    { "lat": 40.7086133, "lon": -74.0588933 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Communipaw Yard",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "no",
+    "railway:atp": "no",
+    "railway:ctc": "no",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "service": "yard",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487214,
+  "bounds": {
+    "minlat": 40.7088010,
+    "minlon": -74.0585407,
+    "maxlat": 40.7090645,
+    "maxlon": -74.0580426
+  },
+  "nodes": [
+    3923021666,
+    3923021729
+  ],
+  "geometry": [
+    { "lat": 40.7090645, "lon": -74.0580426 },
+    { "lat": 40.7088010, "lon": -74.0585407 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "old_railway_operator": "CNJ",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487215,
+  "bounds": {
+    "minlat": 40.7088010,
+    "minlon": -74.0585407,
+    "maxlat": 40.7090328,
+    "maxlon": -74.0580135
+  },
+  "nodes": [
+    3923021729,
+    103858279
+  ],
+  "geometry": [
+    { "lat": 40.7088010, "lon": -74.0585407 },
+    { "lat": 40.7090328, "lon": -74.0580135 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "old_railway_operator": "CNJ",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487254,
+  "bounds": {
+    "minlat": 40.7206626,
+    "minlon": -74.0348289,
+    "maxlat": 40.7206959,
+    "maxlon": -74.0347030
+  },
+  "nodes": [
+    1112485492,
+    1112485466
+  ],
+  "geometry": [
+    { "lat": 40.7206959, "lon": -74.0348289 },
+    { "lat": 40.7206626, "lon": -74.0347030 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487255,
+  "bounds": {
+    "minlat": 40.7206959,
+    "minlon": -74.0372657,
+    "maxlat": 40.7230869,
+    "maxlon": -74.0348289
+  },
+  "nodes": [
+    2731261242,
+    7409172110,
+    1112485532,
+    7681854801,
+    7409172111,
+    1112485467,
+    7409172164,
+    1112485536,
+    1112485608,
+    1112485519,
+    1112485590,
+    1112485496,
+    1112485529,
+    1112485630,
+    1112485507,
+    1112485616,
+    7409172183,
+    1112485485,
+    7423838456,
+    1112485511,
+    1112485619,
+    1112485533,
+    7409172159,
+    1112485640,
+    7409172074,
+    1112485492
+  ],
+  "geometry": [
+    { "lat": 40.7230869, "lon": -74.0371956 },
+    { "lat": 40.7230359, "lon": -74.0371991 },
+    { "lat": 40.7228853, "lon": -74.0372096 },
+    { "lat": 40.7226638, "lon": -74.0372186 },
+    { "lat": 40.7219811, "lon": -74.0372454 },
+    { "lat": 40.7219176, "lon": -74.0372479 },
+    { "lat": 40.7218625, "lon": -74.0372504 },
+    { "lat": 40.7215265, "lon": -74.0372657 },
+    { "lat": 40.7214258, "lon": -74.0372611 },
+    { "lat": 40.7213650, "lon": -74.0372474 },
+    { "lat": 40.7212999, "lon": -74.0372142 },
+    { "lat": 40.7212486, "lon": -74.0371649 },
+    { "lat": 40.7212009, "lon": -74.0370985 },
+    { "lat": 40.7211653, "lon": -74.0370251 },
+    { "lat": 40.7211479, "lon": -74.0369541 },
+    { "lat": 40.7211332, "lon": -74.0368659 },
+    { "lat": 40.7211092, "lon": -74.0366303 },
+    { "lat": 40.7210986, "lon": -74.0365269 },
+    { "lat": 40.7210864, "lon": -74.0364225 },
+    { "lat": 40.7210776, "lon": -74.0363469 },
+    { "lat": 40.7210585, "lon": -74.0362221 },
+    { "lat": 40.7210272, "lon": -74.0360892 },
+    { "lat": 40.7209019, "lon": -74.0356086 },
+    { "lat": 40.7208716, "lon": -74.0354926 },
+    { "lat": 40.7208356, "lon": -74.0353565 },
+    { "lat": 40.7206959, "lon": -74.0348289 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487256,
+  "bounds": {
+    "minlat": 40.7208420,
+    "minlon": -74.0372119,
+    "maxlat": 40.7230845,
+    "maxlon": -74.0352347
+  },
+  "nodes": [
+    1112485603,
+    7409172075,
+    1112485538,
+    7409172160,
+    1112485606,
+    1112485517,
+    1112485589,
+    7423838455,
+    1112485646,
+    7409172182,
+    1112485515,
+    1112485587,
+    1112485494,
+    1112485563,
+    1112485468,
+    1112485546,
+    1112485453,
+    1112485479,
+    1112485595,
+    7409172163,
+    1112485460,
+    7409172109,
+    7681854800,
+    1112485602,
+    7409172108,
+    103857934
+  ],
+  "geometry": [
+    { "lat": 40.7208420, "lon": -74.0352347 },
+    { "lat": 40.7208848, "lon": -74.0353984 },
+    { "lat": 40.7209201, "lon": -74.0355332 },
+    { "lat": 40.7209514, "lon": -74.0356508 },
+    { "lat": 40.7210776, "lon": -74.0361258 },
+    { "lat": 40.7211036, "lon": -74.0362553 },
+    { "lat": 40.7211227, "lon": -74.0363905 },
+    { "lat": 40.7211255, "lon": -74.0364158 },
+    { "lat": 40.7211370, "lon": -74.0365187 },
+    { "lat": 40.7211476, "lon": -74.0366248 },
+    { "lat": 40.7211670, "lon": -74.0368189 },
+    { "lat": 40.7211826, "lon": -74.0369129 },
+    { "lat": 40.7212043, "lon": -74.0369988 },
+    { "lat": 40.7212347, "lon": -74.0370641 },
+    { "lat": 40.7212825, "lon": -74.0371294 },
+    { "lat": 40.7213381, "lon": -74.0371752 },
+    { "lat": 40.7214058, "lon": -74.0372004 },
+    { "lat": 40.7214787, "lon": -74.0372119 },
+    { "lat": 40.7215490, "lon": -74.0372096 },
+    { "lat": 40.7218566, "lon": -74.0371969 },
+    { "lat": 40.7219130, "lon": -74.0371946 },
+    { "lat": 40.7219752, "lon": -74.0371923 },
+    { "lat": 40.7226628, "lon": -74.0371670 },
+    { "lat": 40.7228905, "lon": -74.0371580 },
+    { "lat": 40.7230349, "lon": -74.0371534 },
+    { "lat": 40.7230845, "lon": -74.0371518 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487257,
+  "bounds": {
+    "minlat": 40.7205939,
+    "minlon": -74.0352347,
+    "maxlat": 40.7208420,
+    "maxlon": -74.0342568
+  },
+  "nodes": [
+    1112485487,
+    1112485603
+  ],
+  "geometry": [
+    { "lat": 40.7205939, "lon": -74.0342568 },
+    { "lat": 40.7208420, "lon": -74.0352347 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487258,
+  "bounds": {
+    "minlat": 40.7135890,
+    "minlon": -74.0545226,
+    "maxlat": 40.7151544,
+    "maxlon": -74.0456121
+  },
+  "nodes": [
+    1112485586,
+    1112485580,
+    3924449715,
+    3924449729,
+    3924449750,
+    3924449747,
+    3924449743,
+    4002839162,
+    3924449724,
+    3924449759,
+    3924449751,
+    3924449739,
+    3924449720,
+    3924449758,
+    3924449713,
+    3924449736,
+    3924449708,
+    3924449709,
+    3924449740,
+    10065306961,
+    3924449741,
+    3924449733,
+    3924449755,
+    10065306944,
+    3924449732,
+    7392805328,
+    3924449727,
+    3924449705,
+    3924449721,
+    3924449706,
+    3924449704,
+    3924449748,
+    3924449702,
+    3924449707,
+    3924449756,
+    3924449728,
+    3924449714,
+    3924449723,
+    3924449765
+  ],
+  "geometry": [
+    { "lat": 40.7147425, "lon": -74.0456121 },
+    { "lat": 40.7148302, "lon": -74.0464558 },
+    { "lat": 40.7149144, "lon": -74.0471314 },
+    { "lat": 40.7149337, "lon": -74.0472910 },
+    { "lat": 40.7149613, "lon": -74.0474793 },
+    { "lat": 40.7150064, "lon": -74.0477968 },
+    { "lat": 40.7150848, "lon": -74.0484749 },
+    { "lat": 40.7151311, "lon": -74.0488783 },
+    { "lat": 40.7151544, "lon": -74.0490818 },
+    { "lat": 40.7151477, "lon": -74.0492419 },
+    { "lat": 40.7151226, "lon": -74.0493534 },
+    { "lat": 40.7150735, "lon": -74.0494544 },
+    { "lat": 40.7150107, "lon": -74.0495458 },
+    { "lat": 40.7149126, "lon": -74.0496204 },
+    { "lat": 40.7142838, "lon": -74.0499586 },
+    { "lat": 40.7141865, "lon": -74.0500119 },
+    { "lat": 40.7140883, "lon": -74.0500802 },
+    { "lat": 40.7139722, "lon": -74.0501715 },
+    { "lat": 40.7138522, "lon": -74.0502938 },
+    { "lat": 40.7138405, "lon": -74.0503080 },
+    { "lat": 40.7137562, "lon": -74.0504105 },
+    { "lat": 40.7137129, "lon": -74.0504744 },
+    { "lat": 40.7136725, "lon": -74.0505334 },
+    { "lat": 40.7136355, "lon": -74.0506229 },
+    { "lat": 40.7136318, "lon": -74.0506318 },
+    { "lat": 40.7136262, "lon": -74.0506504 },
+    { "lat": 40.7136011, "lon": -74.0507334 },
+    { "lat": 40.7135890, "lon": -74.0508352 },
+    { "lat": 40.7135947, "lon": -74.0509793 },
+    { "lat": 40.7136225, "lon": -74.0511138 },
+    { "lat": 40.7143060, "lon": -74.0532119 },
+    { "lat": 40.7143614, "lon": -74.0533863 },
+    { "lat": 40.7143980, "lon": -74.0535311 },
+    { "lat": 40.7144133, "lon": -74.0536612 },
+    { "lat": 40.7144185, "lon": -74.0537986 },
+    { "lat": 40.7144093, "lon": -74.0539448 },
+    { "lat": 40.7143910, "lon": -74.0540749 },
+    { "lat": 40.7143676, "lon": -74.0541875 },
+    { "lat": 40.7142667, "lon": -74.0545226 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487259,
+  "bounds": {
+    "minlat": 40.7145911,
+    "minlon": -74.0456121,
+    "maxlat": 40.7147425,
+    "maxlon": -74.0442418
+  },
+  "nodes": [
+    1112485488,
+    1112485586
+  ],
+  "geometry": [
+    { "lat": 40.7145911, "lon": -74.0442418 },
+    { "lat": 40.7147425, "lon": -74.0456121 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487260,
+  "bounds": {
+    "minlat": 40.7146212,
+    "minlon": -74.0450019,
+    "maxlat": 40.7146374,
+    "maxlon": -74.0448625
+  },
+  "nodes": [
+    1112485633,
+    1112485501
+  ],
+  "geometry": [
+    { "lat": 40.7146374, "lon": -74.0450019 },
+    { "lat": 40.7146212, "lon": -74.0448625 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487261,
+  "bounds": {
+    "minlat": 40.7135496,
+    "minlon": -74.0544974,
+    "maxlat": 40.7150746,
+    "maxlon": -74.0450019
+  },
+  "nodes": [
+    8258870485,
+    103871943,
+    103871941,
+    103871939,
+    977435360,
+    103871937,
+    977435363,
+    103871935,
+    103871930,
+    103871929,
+    103871928,
+    103871927,
+    7392805329,
+    10065306946,
+    977435380,
+    103860171,
+    103857844,
+    10065306962,
+    977435387,
+    977435388,
+    977435389,
+    977435392,
+    103857845,
+    103857846,
+    977435888,
+    103857848,
+    977435896,
+    103857849,
+    103857850,
+    4002839161,
+    295870189,
+    977435900,
+    9895767217,
+    598796578,
+    1112485566,
+    1112485633
+  ],
+  "geometry": [
+    { "lat": 40.7142242, "lon": -74.0544974 },
+    { "lat": 40.7143029, "lon": -74.0542601 },
+    { "lat": 40.7143407, "lon": -74.0541150 },
+    { "lat": 40.7143669, "lon": -74.0539609 },
+    { "lat": 40.7143771, "lon": -74.0538141 },
+    { "lat": 40.7143742, "lon": -74.0536685 },
+    { "lat": 40.7143471, "lon": -74.0534999 },
+    { "lat": 40.7142706, "lon": -74.0532214 },
+    { "lat": 40.7135854, "lon": -74.0511311 },
+    { "lat": 40.7135558, "lon": -74.0509876 },
+    { "lat": 40.7135496, "lon": -74.0508325 },
+    { "lat": 40.7135630, "lon": -74.0507196 },
+    { "lat": 40.7135752, "lon": -74.0506792 },
+    { "lat": 40.7135835, "lon": -74.0506517 },
+    { "lat": 40.7135963, "lon": -74.0506097 },
+    { "lat": 40.7136378, "lon": -74.0505129 },
+    { "lat": 40.7137283, "lon": -74.0503741 },
+    { "lat": 40.7137446, "lon": -74.0503542 },
+    { "lat": 40.7138269, "lon": -74.0502542 },
+    { "lat": 40.7139501, "lon": -74.0501287 },
+    { "lat": 40.7140691, "lon": -74.0500350 },
+    { "lat": 40.7141698, "lon": -74.0499650 },
+    { "lat": 40.7142688, "lon": -74.0499108 },
+    { "lat": 40.7148547, "lon": -74.0495905 },
+    { "lat": 40.7149454, "lon": -74.0495217 },
+    { "lat": 40.7150018, "lon": -74.0494395 },
+    { "lat": 40.7150461, "lon": -74.0493483 },
+    { "lat": 40.7150684, "lon": -74.0492496 },
+    { "lat": 40.7150746, "lon": -74.0491009 },
+    { "lat": 40.7150508, "lon": -74.0488934 },
+    { "lat": 40.7150055, "lon": -74.0484990 },
+    { "lat": 40.7149267, "lon": -74.0477532 },
+    { "lat": 40.7148977, "lon": -74.0473553 },
+    { "lat": 40.7148595, "lon": -74.0469642 },
+    { "lat": 40.7147938, "lon": -74.0464627 },
+    { "lat": 40.7146374, "lon": -74.0450019 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487262,
+  "bounds": {
+    "minlat": 40.7090645,
+    "minlon": -74.0580426,
+    "maxlat": 40.7093767,
+    "maxlon": -74.0574464
+  },
+  "nodes": [
+    3924449746,
+    3923021666
+  ],
+  "geometry": [
+    { "lat": 40.7093767, "lon": -74.0574464 },
+    { "lat": 40.7090645, "lon": -74.0580426 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487263,
+  "bounds": {
+    "minlat": 40.7090328,
+    "minlon": -74.0580135,
+    "maxlat": 40.7090718,
+    "maxlon": -74.0579385
+  },
+  "nodes": [
+    103858279,
+    3924449757
+  ],
+  "geometry": [
+    { "lat": 40.7090328, "lon": -74.0580135 },
+    { "lat": 40.7090718, "lon": -74.0579385 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487265,
+  "bounds": {
+    "minlat": 40.7036021,
+    "minlon": -74.0703949,
+    "maxlat": 40.7088010,
+    "maxlon": -74.0585407
+  },
+  "nodes": [
+    3923021729,
+    3923021769,
+    3923021687,
+    3923021718,
+    3923021730,
+    3923021688,
+    3923021748,
+    3923021669,
+    3923021720,
+    3923021676,
+    3923021714,
+    3923021772,
+    3923021686,
+    3923021768
+  ],
+  "geometry": [
+    { "lat": 40.7088010, "lon": -74.0585407 },
+    { "lat": 40.7086133, "lon": -74.0588933 },
+    { "lat": 40.7080702, "lon": -74.0599333 },
+    { "lat": 40.7078270, "lon": -74.0604468 },
+    { "lat": 40.7054751, "lon": -74.0655502 },
+    { "lat": 40.7052686, "lon": -74.0660349 },
+    { "lat": 40.7050822, "lon": -74.0665344 },
+    { "lat": 40.7049129, "lon": -74.0670451 },
+    { "lat": 40.7046220, "lon": -74.0679447 },
+    { "lat": 40.7044480, "lon": -74.0684493 },
+    { "lat": 40.7042435, "lon": -74.0689875 },
+    { "lat": 40.7040200, "lon": -74.0694867 },
+    { "lat": 40.7037297, "lon": -74.0701175 },
+    { "lat": 40.7036021, "lon": -74.0703949 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "name": "Hudson-Bergen Light Rail",
+    "old_railway_operator": "CNJ",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 800487267,
+  "bounds": {
+    "minlat": 40.7032821,
+    "minlon": -74.0709885,
+    "maxlat": 40.7090328,
+    "maxlon": -74.0580135
+  },
+  "nodes": [
+    5937635750,
+    983189129,
+    103860013,
+    103870946,
+    983189144,
+    983189146,
+    983189150,
+    103870947,
+    103870949,
+    103870953,
+    103858270,
+    983189160,
+    983189163,
+    103858279
+  ],
+  "geometry": [
+    { "lat": 40.7032821, "lon": -74.0709885 },
+    { "lat": 40.7037103, "lon": -74.0700617 },
+    { "lat": 40.7039868, "lon": -74.0694605 },
+    { "lat": 40.7042096, "lon": -74.0689631 },
+    { "lat": 40.7044132, "lon": -74.0684273 },
+    { "lat": 40.7045865, "lon": -74.0679243 },
+    { "lat": 40.7048733, "lon": -74.0670201 },
+    { "lat": 40.7050441, "lon": -74.0664997 },
+    { "lat": 40.7052271, "lon": -74.0660116 },
+    { "lat": 40.7054386, "lon": -74.0655127 },
+    { "lat": 40.7077912, "lon": -74.0604144 },
+    { "lat": 40.7080380, "lon": -74.0599051 },
+    { "lat": 40.7085169, "lon": -74.0589913 },
+    { "lat": 40.7090328, "lon": -74.0580135 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "name": "Hudson-Bergen Light Rail",
+    "old_railway_operator": "CNJ",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey;Norfolk Southern Railway",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 801519248,
+  "bounds": {
+    "minlat": 40.7170707,
+    "minlon": -74.0342227,
+    "maxlat": 40.7170856,
+    "maxlon": -74.0338133
+  },
+  "nodes": [
+    591990310,
+    7496763932,
+    7496763928
+  ],
+  "geometry": [
+    { "lat": 40.7170707, "lon": -74.0338133 },
+    { "lat": 40.7170856, "lon": -74.0340064 },
+    { "lat": 40.7170852, "lon": -74.0342227 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 801519251,
+  "bounds": {
+    "minlat": 40.7166982,
+    "minlon": -74.0359358,
+    "maxlat": 40.7170818,
+    "maxlon": -74.0339032
+  },
+  "nodes": [
+    591990303,
+    7496763957,
+    591990302,
+    7496763956,
+    7496763955,
+    7496763954,
+    7496763931
+  ],
+  "geometry": [
+    { "lat": 40.7170818, "lon": -74.0359358 },
+    { "lat": 40.7169859, "lon": -74.0354352 },
+    { "lat": 40.7168564, "lon": -74.0347377 },
+    { "lat": 40.7168198, "lon": -74.0345547 },
+    { "lat": 40.7167775, "lon": -74.0343241 },
+    { "lat": 40.7167426, "lon": -74.0341444 },
+    { "lat": 40.7166982, "lon": -74.0339032 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 801519252,
+  "bounds": {
+    "minlat": 40.7166982,
+    "minlon": -74.0343814,
+    "maxlat": 40.7168390,
+    "maxlon": -74.0339032
+  },
+  "nodes": [
+    7496763916,
+    7496763901,
+    7496763931
+  ],
+  "geometry": [
+    { "lat": 40.7168390, "lon": -74.0343814 },
+    { "lat": 40.7167391, "lon": -74.0340931 },
+    { "lat": 40.7166982, "lon": -74.0339032 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 801519253,
+  "bounds": {
+    "minlat": 40.7170784,
+    "minlon": -74.0350199,
+    "maxlat": 40.7171041,
+    "maxlon": -74.0349041
+  },
+  "nodes": [
+    7496763902,
+    7496763915
+  ],
+  "geometry": [
+    { "lat": 40.7171041, "lon": -74.0350199 },
+    { "lat": 40.7170784, "lon": -74.0349041 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "railway:track_ref": "L",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 801519254,
+  "bounds": {
+    "minlat": 40.7170392,
+    "minlon": -74.0349041,
+    "maxlat": 40.7170852,
+    "maxlon": -74.0342227
+  },
+  "nodes": [
+    7496763928,
+    7496763909,
+    7496763914,
+    7496763910,
+    7496763911,
+    7496763915
+  ],
+  "geometry": [
+    { "lat": 40.7170852, "lon": -74.0342227 },
+    { "lat": 40.7170696, "lon": -74.0343283 },
+    { "lat": 40.7170554, "lon": -74.0344265 },
+    { "lat": 40.7170392, "lon": -74.0345686 },
+    { "lat": 40.7170411, "lon": -74.0346900 },
+    { "lat": 40.7170784, "lon": -74.0349041 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 801519255,
+  "bounds": {
+    "minlat": 40.7168390,
+    "minlon": -74.0349041,
+    "maxlat": 40.7170784,
+    "maxlon": -74.0343814
+  },
+  "nodes": [
+    7496763915,
+    7496763908,
+    7496763907,
+    7496763917,
+    7496763916
+  ],
+  "geometry": [
+    { "lat": 40.7170784, "lon": -74.0349041 },
+    { "lat": 40.7170451, "lon": -74.0347827 },
+    { "lat": 40.7170175, "lon": -74.0347026 },
+    { "lat": 40.7169901, "lon": -74.0346534 },
+    { "lat": 40.7168390, "lon": -74.0343814 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "L",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 801519256,
+  "bounds": {
+    "minlat": 40.7171041,
+    "minlon": -74.0356718,
+    "maxlat": 40.7173253,
+    "maxlon": -74.0350199
+  },
+  "nodes": [
+    7496763902,
+    7496763903,
+    7496763904,
+    7496763918,
+    7496763919,
+    7496763905,
+    7496763935
+  ],
+  "geometry": [
+    { "lat": 40.7171041, "lon": -74.0350199 },
+    { "lat": 40.7171326, "lon": -74.0351412 },
+    { "lat": 40.7171593, "lon": -74.0352274 },
+    { "lat": 40.7171946, "lon": -74.0352951 },
+    { "lat": 40.7172357, "lon": -74.0353767 },
+    { "lat": 40.7172826, "lon": -74.0355077 },
+    { "lat": 40.7173253, "lon": -74.0356718 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 801519257,
+  "bounds": {
+    "minlat": 40.7171041,
+    "minlon": -74.0363870,
+    "maxlat": 40.7173901,
+    "maxlon": -74.0350199
+  },
+  "nodes": [
+    591990301,
+    7496763913,
+    7496763912,
+    7496763921,
+    7496763920,
+    7496763902
+  ],
+  "geometry": [
+    { "lat": 40.7173901, "lon": -74.0363870 },
+    { "lat": 40.7173248, "lon": -74.0361785 },
+    { "lat": 40.7172844, "lon": -74.0360037 },
+    { "lat": 40.7172338, "lon": -74.0357145 },
+    { "lat": 40.7171972, "lon": -74.0355164 },
+    { "lat": 40.7171041, "lon": -74.0350199 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "L",
+    "service": "siding",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 801519258,
+  "bounds": {
+    "minlat": 40.7143549,
+    "minlon": -74.0322385,
+    "maxlat": 40.7165079,
+    "maxlon": -74.0243363
+  },
+  "nodes": [
+    7496763964,
+    7496763983,
+    7496763974,
+    7496763975,
+    7496763976,
+    591990309,
+    7496763977,
+    591990337,
+    7496763978,
+    7496763979,
+    7496763980,
+    7496763982,
+    7496765317
+  ],
+  "geometry": [
+    { "lat": 40.7165079, "lon": -74.0322385 },
+    { "lat": 40.7164896, "lon": -74.0320751 },
+    { "lat": 40.7164857, "lon": -74.0320423 },
+    { "lat": 40.7164738, "lon": -74.0319486 },
+    { "lat": 40.7164534, "lon": -74.0318015 },
+    { "lat": 40.7164243, "lon": -74.0316082 },
+    { "lat": 40.7163859, "lon": -74.0313760 },
+    { "lat": 40.7163379, "lon": -74.0311121 },
+    { "lat": 40.7162799, "lon": -74.0308240 },
+    { "lat": 40.7162115, "lon": -74.0305189 },
+    { "lat": 40.7161324, "lon": -74.0302042 },
+    { "lat": 40.7160421, "lon": -74.0298870 },
+    { "lat": 40.7143549, "lon": -74.0243363 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "40 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 801519259,
+  "bounds": {
+    "minlat": 40.7150563,
+    "minlon": -74.0337737,
+    "maxlat": 40.7170663,
+    "maxlon": -74.0241723
+  },
+  "nodes": [
+    7496765309,
+    7496763981,
+    7496763973,
+    7496763972,
+    7496763971,
+    7496763970,
+    7496763969,
+    7496763968,
+    7496763967,
+    7496763966,
+    7496763965,
+    7496763984,
+    591990319,
+    7505002414
+  ],
+  "geometry": [
+    { "lat": 40.7150563, "lon": -74.0241723 },
+    { "lat": 40.7167262, "lon": -74.0311733 },
+    { "lat": 40.7167533, "lon": -74.0312932 },
+    { "lat": 40.7167775, "lon": -74.0314114 },
+    { "lat": 40.7167988, "lon": -74.0315254 },
+    { "lat": 40.7168172, "lon": -74.0316325 },
+    { "lat": 40.7168327, "lon": -74.0317303 },
+    { "lat": 40.7168453, "lon": -74.0318161 },
+    { "lat": 40.7168551, "lon": -74.0318873 },
+    { "lat": 40.7168621, "lon": -74.0319414 },
+    { "lat": 40.7168663, "lon": -74.0319757 },
+    { "lat": 40.7168677, "lon": -74.0319877 },
+    { "lat": 40.7168858, "lon": -74.0321510 },
+    { "lat": 40.7170663, "lon": -74.0337737 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "40 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "E",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 802327451,
+  "bounds": {
+    "minlat": 40.7248303,
+    "minlon": -74.0556497,
+    "maxlat": 40.7251984,
+    "maxlon": -74.0554116
+  },
+  "nodes": [
+    591988460,
+    4552605782
+  ],
+  "geometry": [
+    { "lat": 40.7248303, "lon": -74.0554116 },
+    { "lat": 40.7251984, "lon": -74.0556497 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802327452,
+  "bounds": {
+    "minlat": 40.7247905,
+    "minlon": -74.0557355,
+    "maxlat": 40.7252487,
+    "maxlon": -74.0554399
+  },
+  "nodes": [
+    4552876042,
+    4553277685
+  ],
+  "geometry": [
+    { "lat": 40.7252487, "lon": -74.0557355 },
+    { "lat": 40.7247905, "lon": -74.0554399 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "55 mph",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802327463,
+  "bounds": {
+    "minlat": 40.7248928,
+    "minlon": -74.0561032,
+    "maxlat": 40.7259845,
+    "maxlon": -74.0553779
+  },
+  "nodes": [
+    4552605781,
+    4552624501,
+    4552624500,
+    5512565477,
+    4552624498
+  ],
+  "geometry": [
+    { "lat": 40.7248928, "lon": -74.0553779 },
+    { "lat": 40.7249619, "lon": -74.0554248 },
+    { "lat": 40.7252759, "lon": -74.0556434 },
+    { "lat": 40.7253510, "lon": -74.0556923 },
+    { "lat": 40.7259845, "lon": -74.0561032 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "spur",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802328766,
+  "bounds": {
+    "minlat": 40.7245535,
+    "minlon": -74.0559787,
+    "maxlat": 40.7250534,
+    "maxlon": -74.0556581
+  },
+  "nodes": [
+    4552958145,
+    7504956984
+  ],
+  "geometry": [
+    { "lat": 40.7250534, "lon": -74.0559787 },
+    { "lat": 40.7245535, "lon": -74.0556581 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "tunnel": "building_passage",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802328767,
+  "bounds": {
+    "minlat": 40.7250534,
+    "minlon": -74.0564682,
+    "maxlat": 40.7259132,
+    "maxlon": -74.0559787
+  },
+  "nodes": [
+    4552958172,
+    4552959447,
+    4552959398,
+    4552959400,
+    4552958187,
+    4552958155,
+    4552958145
+  ],
+  "geometry": [
+    { "lat": 40.7259132, "lon": -74.0564682 },
+    { "lat": 40.7258166, "lon": -74.0564508 },
+    { "lat": 40.7257718, "lon": -74.0564345 },
+    { "lat": 40.7256712, "lon": -74.0563835 },
+    { "lat": 40.7255463, "lon": -74.0563086 },
+    { "lat": 40.7252658, "lon": -74.0561236 },
+    { "lat": 40.7250534, "lon": -74.0559787 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802328768,
+  "bounds": {
+    "minlat": 40.7246852,
+    "minlon": -74.0562578,
+    "maxlat": 40.7257547,
+    "maxlon": -74.0555716
+  },
+  "nodes": [
+    4552966046,
+    7504956981
+  ],
+  "geometry": [
+    { "lat": 40.7246852, "lon": -74.0555716 },
+    { "lat": 40.7257547, "lon": -74.0562578 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "tunnel": "building_passage",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802328769,
+  "bounds": {
+    "minlat": 40.7239617,
+    "minlon": -74.0555716,
+    "maxlat": 40.7246852,
+    "maxlon": -74.0550773
+  },
+  "nodes": [
+    4552958144,
+    4552966034,
+    4552966047,
+    4552966045,
+    4552966046
+  ],
+  "geometry": [
+    { "lat": 40.7239617, "lon": -74.0550773 },
+    { "lat": 40.7240857, "lon": -74.0551779 },
+    { "lat": 40.7242005, "lon": -74.0552516 },
+    { "lat": 40.7244678, "lon": -74.0554260 },
+    { "lat": 40.7246852, "lon": -74.0555716 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802328770,
+  "bounds": {
+    "minlat": 40.7241370,
+    "minlon": -74.0556333,
+    "maxlat": 40.7246620,
+    "maxlon": -74.0552764
+  },
+  "nodes": [
+    7504956983,
+    4552966002,
+    4552966049,
+    4552966019,
+    4552966006,
+    4552958124
+  ],
+  "geometry": [
+    { "lat": 40.7246620, "lon": -74.0556333 },
+    { "lat": 40.7246172, "lon": -74.0556044 },
+    { "lat": 40.7243601, "lon": -74.0554394 },
+    { "lat": 40.7242534, "lon": -74.0553683 },
+    { "lat": 40.7242005, "lon": -74.0553321 },
+    { "lat": 40.7241370, "lon": -74.0552764 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802328771,
+  "bounds": {
+    "minlat": 40.7246620,
+    "minlon": -74.0563240,
+    "maxlat": 40.7257298,
+    "maxlon": -74.0556333
+  },
+  "nodes": [
+    7504956982,
+    4552966008,
+    7504956983
+  ],
+  "geometry": [
+    { "lat": 40.7257298, "lon": -74.0563240 },
+    { "lat": 40.7256661, "lon": -74.0562816 },
+    { "lat": 40.7246620, "lon": -74.0556333 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "tunnel": "building_passage",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802328772,
+  "bounds": {
+    "minlat": 40.7240520,
+    "minlon": -74.0557919,
+    "maxlat": 40.7242609,
+    "maxlon": -74.0553707
+  },
+  "nodes": [
+    7504967988,
+    7504967987,
+    7504967986,
+    7504967985,
+    7504967989
+  ],
+  "geometry": [
+    { "lat": 40.7240520, "lon": -74.0553707 },
+    { "lat": 40.7241100, "lon": -74.0554705 },
+    { "lat": 40.7242029, "lon": -74.0556544 },
+    { "lat": 40.7242367, "lon": -74.0557321 },
+    { "lat": 40.7242609, "lon": -74.0557919 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard"
+  }
+},
+{
+  "type": "way",
+  "id": 802328773,
+  "bounds": {
+    "minlat": 40.7243450,
+    "minlon": -74.0572915,
+    "maxlat": 40.7244841,
+    "maxlon": -74.0568530
+  },
+  "nodes": [
+    7504967994,
+    4552959439
+  ],
+  "geometry": [
+    { "lat": 40.7243450, "lon": -74.0568530 },
+    { "lat": 40.7244841, "lon": -74.0572915 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "tunnel": "building_passage"
+  }
+},
+{
+  "type": "way",
+  "id": 802328774,
+  "bounds": {
+    "minlat": 40.7242933,
+    "minlon": -74.0573130,
+    "maxlat": 40.7244312,
+    "maxlon": -74.0568813
+  },
+  "nodes": [
+    7504967993,
+    4552958176
+  ],
+  "geometry": [
+    { "lat": 40.7242933, "lon": -74.0568813 },
+    { "lat": 40.7244312, "lon": -74.0573130 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "yard",
+    "tunnel": "building_passage"
+  }
+},
+{
+  "type": "way",
+  "id": 802332972,
+  "bounds": {
+    "minlat": 40.7170852,
+    "minlon": -74.0356718,
+    "maxlat": 40.7173253,
+    "maxlon": -74.0342227
+  },
+  "nodes": [
+    7496763928,
+    7496763929,
+    7496763930,
+    7496763933,
+    7496763934,
+    7496763935
+  ],
+  "geometry": [
+    { "lat": 40.7170852, "lon": -74.0342227 },
+    { "lat": 40.7170917, "lon": -74.0343696 },
+    { "lat": 40.7171096, "lon": -74.0344852 },
+    { "lat": 40.7171351, "lon": -74.0346496 },
+    { "lat": 40.7172271, "lon": -74.0351375 },
+    { "lat": 40.7173253, "lon": -74.0356718 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802332973,
+  "bounds": {
+    "minlat": 40.7173901,
+    "minlon": -74.0397380,
+    "maxlat": 40.7184647,
+    "maxlon": -74.0363870
+  },
+  "nodes": [
+    5367549156,
+    7507872321,
+    7507872320,
+    591990301
+  ],
+  "geometry": [
+    { "lat": 40.7184647, "lon": -74.0397380 },
+    { "lat": 40.7183043, "lon": -74.0393770 },
+    { "lat": 40.7179019, "lon": -74.0380622 },
+    { "lat": 40.7173901, "lon": -74.0363870 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633283,
+  "bounds": {
+    "minlat": 40.7198151,
+    "minlon": -74.0450829,
+    "maxlat": 40.7201973,
+    "maxlon": -74.0438565
+  },
+  "nodes": [
+    7507872308,
+    7507872307
+  ],
+  "geometry": [
+    { "lat": 40.7198151, "lon": -74.0438565 },
+    { "lat": 40.7201973, "lon": -74.0450829 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "55 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633284,
+  "bounds": {
+    "minlat": 40.7196811,
+    "minlon": -74.0438565,
+    "maxlat": 40.7198151,
+    "maxlon": -74.0433766
+  },
+  "nodes": [
+    591990185,
+    7507872308
+  ],
+  "geometry": [
+    { "lat": 40.7196811, "lon": -74.0433766 },
+    { "lat": 40.7198151, "lon": -74.0438565 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "55 mph",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "G",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633285,
+  "bounds": {
+    "minlat": 40.7184647,
+    "minlon": -74.0438814,
+    "maxlat": 40.7197706,
+    "maxlon": -74.0397380
+  },
+  "nodes": [
+    7507872306,
+    7519139256,
+    7519139257,
+    7519139255,
+    5367549156
+  ],
+  "geometry": [
+    { "lat": 40.7197706, "lon": -74.0438814 },
+    { "lat": 40.7195967, "lon": -74.0434178 },
+    { "lat": 40.7190688, "lon": -74.0417302 },
+    { "lat": 40.7189298, "lon": -74.0411992 },
+    { "lat": 40.7184647, "lon": -74.0397380 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "55 mph",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633286,
+  "bounds": {
+    "minlat": 40.7197706,
+    "minlon": -74.0451075,
+    "maxlat": 40.7201541,
+    "maxlon": -74.0438814
+  },
+  "nodes": [
+    7507872309,
+    7507872306
+  ],
+  "geometry": [
+    { "lat": 40.7201541, "lon": -74.0451075 },
+    { "lat": 40.7197706, "lon": -74.0438814 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "55 mph",
+    "name": "Newark - World Trade Center",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "H",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633287,
+  "bounds": {
+    "minlat": 40.7197706,
+    "minlon": -74.0450829,
+    "maxlat": 40.7201973,
+    "maxlon": -74.0438814
+  },
+  "nodes": [
+    7507872307,
+    7507872305,
+    7507872306
+  ],
+  "geometry": [
+    { "lat": 40.7201973, "lon": -74.0450829 },
+    { "lat": 40.7199868, "lon": -74.0444902 },
+    { "lat": 40.7197706, "lon": -74.0438814 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633288,
+  "bounds": {
+    "minlat": 40.7198151,
+    "minlon": -74.0451075,
+    "maxlat": 40.7201541,
+    "maxlon": -74.0438565
+  },
+  "nodes": [
+    7507872309,
+    7507872305,
+    7507872308
+  ],
+  "geometry": [
+    { "lat": 40.7201541, "lon": -74.0451075 },
+    { "lat": 40.7199868, "lon": -74.0444902 },
+    { "lat": 40.7198151, "lon": -74.0438565 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "fixme": "location approximate",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:ptc": "yes",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633289,
+  "bounds": {
+    "minlat": 40.7185714,
+    "minlon": -74.0370411,
+    "maxlat": 40.7189539,
+    "maxlon": -74.0369730
+  },
+  "nodes": [
+    7507872323,
+    591990282
+  ],
+  "geometry": [
+    { "lat": 40.7189539, "lon": -74.0369730 },
+    { "lat": 40.7185714, "lon": -74.0370411 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "maxspeed": "20 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633290,
+  "bounds": {
+    "minlat": 40.7179950,
+    "minlon": -74.0372612,
+    "maxlat": 40.7185659,
+    "maxlon": -74.0369874
+  },
+  "nodes": [
+    5367549158,
+    7507872318,
+    5367549159,
+    7507872332
+  ],
+  "geometry": [
+    { "lat": 40.7179950, "lon": -74.0372612 },
+    { "lat": 40.7181330, "lon": -74.0371210 },
+    { "lat": 40.7183061, "lon": -74.0370465 },
+    { "lat": 40.7185659, "lon": -74.0369874 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "J",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633291,
+  "bounds": {
+    "minlat": 40.7180850,
+    "minlon": -74.0373057,
+    "maxlat": 40.7185714,
+    "maxlon": -74.0370411
+  },
+  "nodes": [
+    591990282,
+    591990239,
+    7507872317,
+    591990249
+  ],
+  "geometry": [
+    { "lat": 40.7185714, "lon": -74.0370411 },
+    { "lat": 40.7183477, "lon": -74.0371104 },
+    { "lat": 40.7182270, "lon": -74.0371702 },
+    { "lat": 40.7180850, "lon": -74.0373057 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-3",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "K",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802633292,
+  "bounds": {
+    "minlat": 40.7185659,
+    "minlon": -74.0369874,
+    "maxlat": 40.7225142,
+    "maxlon": -74.0362398
+  },
+  "nodes": [
+    7507872332,
+    14078728594
+  ],
+  "geometry": [
+    { "lat": 40.7185659, "lon": -74.0369874 },
+    { "lat": 40.7225142, "lon": -74.0362398 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "40 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "E",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 802636510,
+  "bounds": {
+    "minlat": 40.7183448,
+    "minlon": -74.0397380,
+    "maxlat": 40.7184647,
+    "maxlon": -74.0393524
+  },
+  "nodes": [
+    5367549156,
+    7507923110
+  ],
+  "geometry": [
+    { "lat": 40.7184647, "lon": -74.0397380 },
+    { "lat": 40.7183448, "lon": -74.0393524 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "J",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 888316577,
+  "bounds": {
+    "minlat": 40.7093767,
+    "minlon": -74.0574464,
+    "maxlat": 40.7141249,
+    "maxlon": -74.0547460
+  },
+  "nodes": [
+    3924449719,
+    3924449754,
+    3924449764,
+    3924449703,
+    3924449716,
+    3924449761,
+    3924449712,
+    3924449734,
+    3924449738,
+    3924449701,
+    3924449722,
+    3924449731,
+    11134377927,
+    3924449725,
+    3924449752,
+    3924449730,
+    3924449763,
+    3924449742,
+    3924449710,
+    3924449749,
+    7503730304,
+    3924449744,
+    7503711726,
+    3924449711,
+    3924449762,
+    3924449760,
+    3924449735,
+    5223239446,
+    7681854790,
+    5223239448,
+    3924449737,
+    3924449745,
+    6127373092,
+    3924449717,
+    2819610979,
+    3924449753,
+    5603684146,
+    3924449746
+  ],
+  "geometry": [
+    { "lat": 40.7141249, "lon": -74.0549311 },
+    { "lat": 40.7140533, "lon": -74.0550708 },
+    { "lat": 40.7139687, "lon": -74.0551889 },
+    { "lat": 40.7138616, "lon": -74.0552752 },
+    { "lat": 40.7137706, "lon": -74.0553271 },
+    { "lat": 40.7136606, "lon": -74.0553554 },
+    { "lat": 40.7135480, "lon": -74.0553596 },
+    { "lat": 40.7134095, "lon": -74.0553393 },
+    { "lat": 40.7119210, "lon": -74.0548192 },
+    { "lat": 40.7117897, "lon": -74.0547803 },
+    { "lat": 40.7116702, "lon": -74.0547568 },
+    { "lat": 40.7115661, "lon": -74.0547493 },
+    { "lat": 40.7115399, "lon": -74.0547488 },
+    { "lat": 40.7113865, "lon": -74.0547460 },
+    { "lat": 40.7112643, "lon": -74.0547561 },
+    { "lat": 40.7111462, "lon": -74.0547753 },
+    { "lat": 40.7110598, "lon": -74.0548006 },
+    { "lat": 40.7109965, "lon": -74.0548416 },
+    { "lat": 40.7109474, "lon": -74.0549025 },
+    { "lat": 40.7109061, "lon": -74.0549901 },
+    { "lat": 40.7108953, "lon": -74.0550273 },
+    { "lat": 40.7108701, "lon": -74.0551144 },
+    { "lat": 40.7108431, "lon": -74.0552188 },
+    { "lat": 40.7108145, "lon": -74.0553295 },
+    { "lat": 40.7107735, "lon": -74.0554407 },
+    { "lat": 40.7107079, "lon": -74.0555539 },
+    { "lat": 40.7106267, "lon": -74.0556499 },
+    { "lat": 40.7106016, "lon": -74.0556765 },
+    { "lat": 40.7103383, "lon": -74.0559830 },
+    { "lat": 40.7100813, "lon": -74.0562818 },
+    { "lat": 40.7099831, "lon": -74.0563950 },
+    { "lat": 40.7098993, "lon": -74.0565031 },
+    { "lat": 40.7098208, "lon": -74.0566191 },
+    { "lat": 40.7097460, "lon": -74.0567508 },
+    { "lat": 40.7096903, "lon": -74.0568545 },
+    { "lat": 40.7096377, "lon": -74.0569555 },
+    { "lat": 40.7095868, "lon": -74.0570511 },
+    { "lat": 40.7093767, "lon": -74.0574464 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 888316578,
+  "bounds": {
+    "minlat": 40.7090718,
+    "minlon": -74.0579385,
+    "maxlat": 40.7140905,
+    "maxlon": -74.0546944
+  },
+  "nodes": [
+    3924449757,
+    7556708447,
+    6127328964,
+    8925444951,
+    5603684148,
+    598796539,
+    4598085944,
+    6127373093,
+    977433385,
+    977433387,
+    103885681,
+    5223239449,
+    7681854791,
+    5223239445,
+    103885678,
+    977433077,
+    598796552,
+    598796553,
+    7503711725,
+    103886648,
+    7503730303,
+    598796558,
+    598796561,
+    598796563,
+    977437121,
+    598796569,
+    977437123,
+    977437124,
+    11134377928,
+    598796570,
+    977432448,
+    103860790,
+    103860792,
+    103860794,
+    103860796,
+    103860798,
+    977432459,
+    977432462,
+    103860800,
+    103860802,
+    103871945
+  ],
+  "geometry": [
+    { "lat": 40.7090718, "lon": -74.0579385 },
+    { "lat": 40.7091883, "lon": -74.0577175 },
+    { "lat": 40.7093443, "lon": -74.0574214 },
+    { "lat": 40.7094216, "lon": -74.0572750 },
+    { "lat": 40.7095646, "lon": -74.0570040 },
+    { "lat": 40.7096046, "lon": -74.0569282 },
+    { "lat": 40.7096554, "lon": -74.0568320 },
+    { "lat": 40.7097143, "lon": -74.0567202 },
+    { "lat": 40.7097893, "lon": -74.0565881 },
+    { "lat": 40.7098686, "lon": -74.0564725 },
+    { "lat": 40.7099526, "lon": -74.0563646 },
+    { "lat": 40.7100561, "lon": -74.0562442 },
+    { "lat": 40.7103138, "lon": -74.0559448 },
+    { "lat": 40.7105769, "lon": -74.0556397 },
+    { "lat": 40.7106230, "lon": -74.0555875 },
+    { "lat": 40.7106861, "lon": -74.0555099 },
+    { "lat": 40.7107380, "lon": -74.0554182 },
+    { "lat": 40.7107795, "lon": -74.0553128 },
+    { "lat": 40.7108117, "lon": -74.0551809 },
+    { "lat": 40.7108377, "lon": -74.0550747 },
+    { "lat": 40.7108640, "lon": -74.0549895 },
+    { "lat": 40.7108711, "lon": -74.0549666 },
+    { "lat": 40.7109169, "lon": -74.0548695 },
+    { "lat": 40.7109740, "lon": -74.0547987 },
+    { "lat": 40.7110467, "lon": -74.0547516 },
+    { "lat": 40.7111395, "lon": -74.0547244 },
+    { "lat": 40.7112607, "lon": -74.0547047 },
+    { "lat": 40.7113856, "lon": -74.0546944 },
+    { "lat": 40.7115160, "lon": -74.0546968 },
+    { "lat": 40.7115674, "lon": -74.0546977 },
+    { "lat": 40.7116742, "lon": -74.0547054 },
+    { "lat": 40.7117969, "lon": -74.0547295 },
+    { "lat": 40.7119303, "lon": -74.0547690 },
+    { "lat": 40.7134167, "lon": -74.0552884 },
+    { "lat": 40.7135496, "lon": -74.0553079 },
+    { "lat": 40.7136563, "lon": -74.0553040 },
+    { "lat": 40.7137589, "lon": -74.0552776 },
+    { "lat": 40.7138436, "lon": -74.0552293 },
+    { "lat": 40.7139439, "lon": -74.0551484 },
+    { "lat": 40.7140227, "lon": -74.0550384 },
+    { "lat": 40.7140905, "lon": -74.0549062 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 888316579,
+  "bounds": {
+    "minlat": 40.7141249,
+    "minlon": -74.0549311,
+    "maxlat": 40.7142667,
+    "maxlon": -74.0545226
+  },
+  "nodes": [
+    3924449765,
+    3924449719
+  ],
+  "geometry": [
+    { "lat": 40.7142667, "lon": -74.0545226 },
+    { "lat": 40.7141249, "lon": -74.0549311 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 888316580,
+  "bounds": {
+    "minlat": 40.7140905,
+    "minlon": -74.0549062,
+    "maxlat": 40.7142242,
+    "maxlon": -74.0544974
+  },
+  "nodes": [
+    103871945,
+    8258870485
+  ],
+  "geometry": [
+    { "lat": 40.7140905, "lon": -74.0549062 },
+    { "lat": 40.7142242, "lon": -74.0544974 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tunnel": "yes",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 1019599612,
+  "bounds": {
+    "minlat": 40.7093991,
+    "minlon": -74.0474217,
+    "maxlat": 40.7094891,
+    "maxlon": -74.0472515
+  },
+  "nodes": [
+    9403835086,
+    9403835084,
+    9403835085
+  ],
+  "geometry": [
+    { "lat": 40.7094891, "lon": -74.0474217 },
+    { "lat": 40.7094420, "lon": -74.0473355 },
+    { "lat": 40.7093991, "lon": -74.0472515 }
+  ],
+  "tags": {
+    "disused:railway": "rail",
+    "note": "Possibly a preserved connector between CNJ and LV yards",
+    "old_railway_operator": "Central Railroad of New Jersey / Lehigh Valley Railroad",
+    "railway": "disused"
+  }
+},
+{
+  "type": "way",
+  "id": 1036214094,
+  "bounds": {
+    "minlat": 40.7244975,
+    "minlon": -74.0368992,
+    "maxlat": 40.7252966,
+    "maxlon": -74.0363679
+  },
+  "nodes": [
+    4172352115,
+    103857941,
+    7316426629,
+    103857943,
+    4170696083,
+    103857945
+  ],
+  "geometry": [
+    { "lat": 40.7244975, "lon": -74.0368992 },
+    { "lat": 40.7246025, "lon": -74.0368467 },
+    { "lat": 40.7246481, "lon": -74.0368202 },
+    { "lat": 40.7246558, "lon": -74.0368157 },
+    { "lat": 40.7252263, "lon": -74.0364130 },
+    { "lat": 40.7252966, "lon": -74.0363679 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "frequency": "0",
+    "gauge": "1435",
+    "name": "Hudson-Bergen Light Rail",
+    "operator": "Herzog Transit Services, Inc.",
+    "operator:wikidata": "Q498553",
+    "owner": "New Jersey Transit Corporation",
+    "railway": "light_rail",
+    "railway:atc": "yes",
+    "railway:atp": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:radio": "tetra",
+    "railway:traffic_mode": "passenger",
+    "ref": "HBLR",
+    "tiger:cfcc": "B11",
+    "tiger:county": "Hudson, NJ",
+    "tiger:name_base": "Central Railroad of New Jersey;Norfolk Southern Railway",
+    "tiger:reviewed": "no",
+    "usage": "main",
+    "voltage": "750"
+  }
+},
+{
+  "type": "way",
+  "id": 1135522396,
+  "bounds": {
+    "minlat": 40.7165079,
+    "minlon": -74.0339032,
+    "maxlat": 40.7166982,
+    "maxlon": -74.0322385
+  },
+  "nodes": [
+    7496763931,
+    591990327,
+    7496763964
+  ],
+  "geometry": [
+    { "lat": 40.7166982, "lon": -74.0339032 },
+    { "lat": 40.7166835, "lon": -74.0338022 },
+    { "lat": 40.7165079, "lon": -74.0322385 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "20 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 1135522397,
+  "bounds": {
+    "minlat": 40.7170663,
+    "minlon": -74.0338133,
+    "maxlat": 40.7170707,
+    "maxlon": -74.0337737
+  },
+  "nodes": [
+    7505002414,
+    591990310
+  ],
+  "geometry": [
+    { "lat": 40.7170663, "lon": -74.0337737 },
+    { "lat": 40.7170707, "lon": -74.0338133 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "E",
+    "tunnel": "yes",
+    "tunnel:name": "Downtown Hudson Tubes",
+    "voltage": "650",
+    "wikipedia": "en:Downtown Hudson Tubes"
+  }
+},
+{
+  "type": "way",
+  "id": 1280646067,
+  "bounds": {
+    "minlat": 40.7085583,
+    "minlon": -74.0580424,
+    "maxlat": 40.7092389,
+    "maxlon": -74.0568009
+  },
+  "nodes": [
+    1106916419,
+    1106916641,
+    1106916761,
+    1106916989,
+    103885733
+  ],
+  "geometry": [
+    { "lat": 40.7085583, "lon": -74.0580424 },
+    { "lat": 40.7086471, "lon": -74.0578640 },
+    { "lat": 40.7087534, "lon": -74.0576517 },
+    { "lat": 40.7089478, "lon": -74.0573111 },
+    { "lat": 40.7092389, "lon": -74.0568009 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "National Docks Branch",
+    "old_railway_operator": "LV",
+    "operator": "Consolidated Rail Corporation",
+    "operator:wikidata": "Q5162679",
+    "owner": "Consolidated Rail Corporation",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "both",
+    "railway:ptc": "no",
+    "railway:radio": "US:AAR",
+    "railway:tcb": "yes",
+    "railway:track_class": "1",
+    "railway:track_ref": "Single Track",
+    "railway:traffic_mode": "freight",
+    "ref": "NATB",
+    "usage": "main",
+    "workrules": "US:NORAC"
+  }
+},
+{
+  "type": "way",
+  "id": 1547121848,
+  "bounds": {
+    "minlat": 40.7256060,
+    "minlon": -74.0355930,
+    "maxlat": 40.7303936,
+    "maxlon": -74.0344380
+  },
+  "nodes": [
+    7362096348,
+    7362096327,
+    7362096328,
+    7362096322,
+    7362096321,
+    7362096320,
+    7362096329,
+    7362096349,
+    7362096350,
+    7362096351,
+    591990471,
+    591990485,
+    591990356
+  ],
+  "geometry": [
+    { "lat": 40.7303936, "lon": -74.0344380 },
+    { "lat": 40.7301369, "lon": -74.0344932 },
+    { "lat": 40.7298805, "lon": -74.0345523 },
+    { "lat": 40.7296120, "lon": -74.0346025 },
+    { "lat": 40.7293325, "lon": -74.0346588 },
+    { "lat": 40.7290612, "lon": -74.0347031 },
+    { "lat": 40.7288600, "lon": -74.0346974 },
+    { "lat": 40.7286123, "lon": -74.0346674 },
+    { "lat": 40.7280595, "lon": -74.0345409 },
+    { "lat": 40.7277124, "lon": -74.0345267 },
+    { "lat": 40.7274114, "lon": -74.0345575 },
+    { "lat": 40.7270360, "lon": -74.0346929 },
+    { "lat": 40.7256060, "lon": -74.0355930 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "15 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 1547121849,
+  "bounds": {
+    "minlat": 40.7225178,
+    "minlon": -74.0362954,
+    "maxlat": 40.7256060,
+    "maxlon": -74.0355930
+  },
+  "nodes": [
+    591990356,
+    591990366,
+    103887094,
+    14072019115
+  ],
+  "geometry": [
+    { "lat": 40.7256060, "lon": -74.0355930 },
+    { "lat": 40.7250666, "lon": -74.0357938 },
+    { "lat": 40.7245645, "lon": -74.0359063 },
+    { "lat": 40.7225178, "lon": -74.0362954 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "30 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "F",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 1547922861,
+  "bounds": {
+    "minlat": 40.7255741,
+    "minlon": -74.0354989,
+    "maxlat": 40.7277114,
+    "maxlon": -74.0344724
+  },
+  "nodes": [
+    7507872326,
+    7519139253,
+    7507872327,
+    7507872328,
+    7507872329
+  ],
+  "geometry": [
+    { "lat": 40.7255741, "lon": -74.0354989 },
+    { "lat": 40.7268314, "lon": -74.0347081 },
+    { "lat": 40.7270045, "lon": -74.0345986 },
+    { "lat": 40.7273982, "lon": -74.0344838 },
+    { "lat": 40.7277114, "lon": -74.0344724 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "15 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "E",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+},
+{
+  "type": "way",
+  "id": 1547922862,
+  "bounds": {
+    "minlat": 40.7225142,
+    "minlon": -74.0362398,
+    "maxlat": 40.7255741,
+    "maxlon": -74.0354989
+  },
+  "nodes": [
+    14078728594,
+    7507872324,
+    7507872325,
+    7507872326
+  ],
+  "geometry": [
+    { "lat": 40.7225142, "lon": -74.0362398 },
+    { "lat": 40.7245593, "lon": -74.0358526 },
+    { "lat": 40.7250540, "lon": -74.0357178 },
+    { "lat": 40.7255741, "lon": -74.0354989 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "30 mph",
+    "name": "PATH",
+    "operator": "Port Authority Trans-Hudson",
+    "operator:wikidata": "Q1055811",
+    "railway": "subway",
+    "railway:cbtc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "yes",
+    "railway:track_ref": "E",
+    "tunnel": "yes",
+    "voltage": "650"
+  }
+}
+
+  ]
+}

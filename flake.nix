@@ -168,6 +168,11 @@
           view = "13.4/40.752/-74.035";
           groups = [ "assume-normal-costs" ];
         };
+        jersey-city-subway = {
+          output = "jersey_city_subway.geojson";
+          view = "14.6/40.716/-74.046";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

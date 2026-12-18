@@ -113,3 +113,7 @@ srcDir = "crayons/seven-hoboken"
 [[lean_lib]]
 name = "LSecaucus"
 srcDir = "crayons/l-secaucus"
+
+[[lean_lib]]
+name = "JerseyCitySubway"
+srcDir = "crayons/jersey-city-subway"
