@@ -16,7 +16,7 @@ On a local OpenRailwayMap with overlays (the `nix+overlay` deploy), through a te
 - [`a-better-billion-3`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fa-better-billion-3.geojson#view=11/40.7209/-73.9731): through its third decade (+ Second Avenue Phases 3 and 4, Southeast Queens, the Pelham extension)
 - [`a-better-billion-4`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fa-better-billion-4.geojson#view=11/40.7209/-73.9731): through its fourth decade, the whole plan (+ the IBX–Astoria extension, Hillside Avenue, the Cross Bronx Express)
 
-- [`assume-normal-costs`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fassume-normal-costs.geojson#view=10.5/40.75/-73.95): Alon Levy's "Assume Normal Costs: An Update" (so far, the lines it shares with the other plans)
+- [`assume-normal-costs`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fassume-normal-costs.geojson#view=10.5/40.75/-73.95): Alon Levy's ["Assume Normal Costs: An Update"](https://pedestrianobservations.com/2023/06/18/assume-normal-costs-an-update/) (Pedestrian Observations, 2023): the subway lines, regional rail tunnels and streetcars
 
 ### Crayons
 
