@@ -622,6 +622,14 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List Feature) := do
         chain := if i <= j then chain.extract i (j + 1) else (chain.extract j (i + 1)).reverse
       | none => pure ()
       out := out ++ [feature "railway_line_high" (proposedTrack ctx.c.kind ctx.c.level ++ [("track", .str s!"extra-{k + 1}"), ("name", .str name)]) (lineString (chain.toList.map coordLL))]
+    | .nonRevenue name ways service =>
+      -- each way on its own geometry; the style colours service tracks (black, thin) only for
+      -- `feature` rail with no `usage`, so that is what they are drawn as, whatever their kind
+      for w in ways do
+        out := out ++ [feature "railway_line_high" [("feature", .str "rail"), ("service", .str service),
+          ("state", .str "present"), ("highspeed", .bool false), ("crayon", .str "non-revenue"),
+          ("track", .str s!"extra-{k + 1}-{w}"), ("name", .str name), ("way_length", J.float (lineLength ((osm.wayNodes w).map toXY)) 1)]
+          (lineString ((osm.wayNodes w).toList.map coordLL))]
   return out
 
 /-- a platform beside an existing way: `length` metres of it about the node nearest `centre`,

@@ -159,6 +159,11 @@ inductive Extra
          (atNode : Bool) (toWay : Nat) (toNode : LonLat)
   /-- existing ways chained end to end, optionally only `between` two nodes -/
   | along (name : String) (ways : List Nat) (between : Option (LonLat × LonLat))
+  /-- existing ways redrawn as they are but out of revenue service (with the crayon's `replaced`
+  removing the originals, since the overlay cannot change an existing way's tags): drawn as
+  present track of no usage with this `service` (`crossover`, `siding`, `spur`, `yard`), which
+  the map styles as a thin service track -/
+  | nonRevenue (name : String) (ways : List Nat) (service : String)
 deriving Repr, Inhabited
 
 end Crayon

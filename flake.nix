@@ -290,7 +290,7 @@
         };
         six-path = {
           output = "six_path.geojson";
-          view = "16/40.7125/-74.0085";
+          view = "15.5/40.7135/-74.012";
           groups = [ "assume-normal-costs" ];
         };
       };
