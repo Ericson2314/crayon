@@ -237,3 +237,7 @@ srcDir = "crayons/streetcar-flushing-avenue"
 [[lean_lib]]
 name = "Streetcar86thStreet"
 srcDir = "crayons/streetcar-86th-street"
+
+[[lean_lib]]
+name = "StreetcarRedHook"
+srcDir = "crayons/streetcar-red-hook"

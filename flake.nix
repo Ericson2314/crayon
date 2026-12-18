@@ -323,6 +323,11 @@
           view = "12.8/40.605/-73.97";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-red-hook = {
+          output = "streetcar_red_hook.geojson";
+          view = "14.3/40.687/-73.997";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
