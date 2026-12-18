@@ -1,0 +1,84 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T02:22:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 597879025,
+  "lat": 40.7497096,
+  "lon": -73.9792962,
+  "tags": {
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3481688395,
+  "lat": 40.7370563,
+  "lon": -74.0470675,
+  "tags": {
+    "loc_ref": "1A",
+    "note": "Reference code is interlocking abbreviation plus local reference code.",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "EE-1A"
+  }
+},
+{
+  "type": "node",
+  "id": 7520739229,
+  "lat": 40.7497912,
+  "lon": -73.9794898,
+  "tags": {
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7520740618,
+  "lat": 40.7497096,
+  "lon": -73.9792961,
+  "tags": {
+    "note": "Offset location",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7520740621,
+  "lat": 40.7497912,
+  "lon": -73.9794898,
+  "tags": {
+    "note": "Offset location",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7630509782,
+  "lat": 40.7496369,
+  "lon": -73.9796080,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "switch"
+  }
+}
+
+  ]
+}

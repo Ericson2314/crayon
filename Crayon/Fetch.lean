@@ -72,7 +72,8 @@ where
 
 /-- `crayon <name> fetch-platforms`: the existing railway platforms within the crayon's
 `transferRadius` (or 200 m) of its stations, into its `osm_platforms.json`, for the transfer
-outlines -/
+outlines; and the buffer stops and switches within 30 m of its tie nodes, into its
+`osm_nodes.json` -/
 def fetchPlatforms (c : Crayon) : IO Unit := do
   let r := if c.transferRadius > 0.0 then c.transferRadius else 200.0
   let arounds := c.stations.map fun s => s!"(around:{fixed r 0},{fixed s.near.lat 7},{fixed s.near.lon 7})"
@@ -82,6 +83,16 @@ def fetchPlatforms (c : Crayon) : IO Unit := do
   IO.FS.writeFile (c.path "osm_platforms.json") body
   let count := ((Json.parse body).toOption.bind fun j => (j.getObjVal? "elements" >>= Json.getArr?).toOption).map (·.size)
   IO.println s!"{c.path "osm_platforms.json"}: {count.getD 0} platforms"
+  -- the buffer stops and switches by the ties, for the export's switches and the buffer stops
+  -- it takes away where a track is extended
+  let ties := c.alignments.flatMap fun (_, a) => (a.ties.start ++ a.ties.«end»).filterMap (·.2.node)
+  unless ties.isEmpty do
+    let q := "[out:json][timeout:300];(" ++ String.join (ties.map fun p =>
+        s!"node[\"railway\"~\"^(buffer_stop|switch)$\"](around:30,{fixed p.lat 7},{fixed p.lon 7});") ++ ");out;"
+    let body ← overpass q
+    IO.FS.writeFile (c.path "osm_nodes.json") body
+    let n := ((Json.parse body).toOption.bind fun j => (j.getObjVal? "elements" >>= Json.getArr?).toOption).map (·.size)
+    IO.println s!"{c.path "osm_nodes.json"}: {n.getD 0} buffer stops and switches"
 
 -- --- A Better Billion ---
 

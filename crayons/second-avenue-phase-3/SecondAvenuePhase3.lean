@@ -22,6 +22,7 @@ namespace SecondAvenuePhase3
 open Crayon
 
 def line : Alignment := {
+  bufferAtEnd := some false   -- Phase 4 carries on from here
   heading := some 208   -- south, down Second Avenue
   tracks := 2
   ties := {
@@ -35,6 +36,7 @@ def line : Alignment := {
 
 /-- the connection from the IND 63rd Street Line, west then south onto the trunk -/
 def connection : Alignment := {
+  bufferAtEnd := some false   -- it runs on into the trunk
   heading := some 299   -- west along the 63rd Street Line
   tracks := 2
   ties := {

@@ -1,0 +1,100 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T02:40:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 592002104,
+  "lat": 40.7140233,
+  "lon": -73.7781855,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7647526836,
+  "lat": 40.7139906,
+  "lon": -73.7781719,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7647531055,
+  "lat": 40.7139579,
+  "lon": -73.7781583,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7647536183,
+  "lat": 40.7140559,
+  "lon": -73.7781991,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7647540600,
+  "lat": 40.7139586,
+  "lon": -73.7781582,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7647540601,
+  "lat": 40.7139913,
+  "lon": -73.7781718,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7647540603,
+  "lat": 40.7140239,
+  "lon": -73.7781854,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7647540604,
+  "lat": 40.7140566,
+  "lon": -73.7781990,
+  "tags": {
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "buffer_stop"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T02:36:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 277133388,
+  "lat": 40.7756450,
+  "lon": -73.9112449,
+  "tags": {
+    "name": "Astoria–Ditmars Boulevard",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2292087073,
+  "lat": 40.7756906,
+  "lon": -73.9113153,
+  "tags": {
+    "name": "Astoria–Ditmars Boulevard",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+}
+
+  ]
+}

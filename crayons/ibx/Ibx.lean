@@ -30,6 +30,7 @@ namespace Ibx
 open Crayon
 
 def line : Alignment := {
+  bufferAtEnd := some false   -- the IBX–Astoria extension carries on from here
   start := some ⟨-74.02288, 40.64555⟩   -- north of Brooklyn Army Terminal's platforms
   bearing := 194                        -- south, to the yard throat
   tracks := 2

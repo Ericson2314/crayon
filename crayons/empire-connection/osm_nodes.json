@@ -1,0 +1,108 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T02:08:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5492236305,
+  "lat": 40.7527392,
+  "lon": -73.9970747,
+  "tags": {
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 5492236306,
+  "lat": 40.7527026,
+  "lon": -73.9970988,
+  "tags": {
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 5492236308,
+  "lat": 40.7526701,
+  "lon": -73.9971176,
+  "tags": {
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 5492236381,
+  "lat": 40.7527368,
+  "lon": -73.9987087,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 5492236477,
+  "lat": 40.7527748,
+  "lon": -73.9970405,
+  "tags": {
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 5492236506,
+  "lat": 40.7527023,
+  "lon": -73.9987352,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 5492236511,
+  "lat": 40.7528880,
+  "lon": -73.9987645,
+  "tags": {
+    "railway": "switch",
+    "ref": "27;29"
+  }
+},
+{
+  "type": "node",
+  "id": 5492236516,
+  "lat": 40.7529037,
+  "lon": -73.9986997,
+  "tags": {
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "railway": "switch",
+    "ref": "25"
+  }
+},
+{
+  "type": "node",
+  "id": 5492236523,
+  "lat": 40.7528275,
+  "lon": -73.9984315,
+  "tags": {
+    "operator": "Amtrak",
+    "operator:wikidata": "Q23239",
+    "railway": "switch",
+    "ref": "25"
+  }
+}
+
+  ]
+}

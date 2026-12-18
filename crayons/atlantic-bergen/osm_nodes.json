@@ -1,0 +1,97 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T02:11:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 597712247,
+  "lat": 40.6847272,
+  "lon": -73.9772727,
+  "tags": {
+    "name": "Atlantic Terminal",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "railway:position": "mi:0",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2987751322,
+  "lat": 40.6846275,
+  "lon": -73.9774234,
+  "tags": {
+    "name": "Atlantic Terminal",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "railway:position": "mi:0",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2987751332,
+  "lat": 40.6847825,
+  "lon": -73.9771890,
+  "tags": {
+    "name": "Atlantic Terminal",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "railway:position": "mi:0",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2987758034,
+  "lat": 40.6847050,
+  "lon": -73.9773062,
+  "tags": {
+    "name": "Atlantic Terminal",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "railway:position": "mi:0",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2987758039,
+  "lat": 40.6846497,
+  "lon": -73.9773899,
+  "tags": {
+    "name": "Atlantic Terminal",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "railway:position": "mi:0",
+    "train": "yes"
+  }
+}
+
+  ]
+}

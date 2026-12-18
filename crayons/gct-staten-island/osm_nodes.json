@@ -1,0 +1,393 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T02:20:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 42969566,
+  "lat": 40.6437994,
+  "lon": -74.0731364,
+  "tags": {
+    "name": "St. George",
+    "network": "Staten Island Railway",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 100515086,
+  "lat": 40.7530803,
+  "lon": -73.9769948,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1912138145,
+  "lat": 40.7530657,
+  "lon": -73.9769592,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1912138148,
+  "lat": 40.7530830,
+  "lon": -73.9769984,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4471838718,
+  "lat": 40.6438291,
+  "lon": -74.0731930,
+  "tags": {
+    "name": "St. George",
+    "network": "Staten Island Railway",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4471838723,
+  "lat": 40.6438863,
+  "lon": -74.0732002,
+  "tags": {
+    "name": "St. George",
+    "network": "Staten Island Railway",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4471838746,
+  "lat": 40.6439299,
+  "lon": -74.0732829,
+  "tags": {
+    "name": "St. George",
+    "network": "Staten Island Railway",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4471838751,
+  "lat": 40.6439920,
+  "lon": -74.0732871,
+  "tags": {
+    "name": "St. George",
+    "network": "Staten Island Railway",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4471838755,
+  "lat": 40.6440301,
+  "lon": -74.0733639,
+  "tags": {
+    "name": "St. George",
+    "network": "Staten Island Railway",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7097455188,
+  "lat": 40.7531177,
+  "lon": -73.9770829,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7097455189,
+  "lat": 40.7531344,
+  "lon": -73.9771228,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7097455194,
+  "lat": 40.7530328,
+  "lon": -73.9768772,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7098828780,
+  "lat": 40.7530158,
+  "lon": -73.9768373,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7098931601,
+  "lat": 40.7532599,
+  "lon": -73.9774252,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7098931619,
+  "lat": 40.7532237,
+  "lon": -73.9773359,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7098931622,
+  "lat": 40.7531707,
+  "lon": -73.9772094,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "operator": "Metro-North Commuter Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7098974468,
+  "lat": 40.7530638,
+  "lon": -73.9769552,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7099088056,
+  "lat": 40.7532565,
+  "lon": -73.9774176,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7099088066,
+  "lat": 40.7532202,
+  "lon": -73.9773305,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7099088079,
+  "lat": 40.7531837,
+  "lon": -73.9772436,
+  "tags": {
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 7099088080,
+  "lat": 40.7531673,
+  "lon": -73.9772039,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7099092298,
+  "lat": 40.7530128,
+  "lon": -73.9768325,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7099092299,
+  "lat": 40.7530297,
+  "lon": -73.9768727,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7099092300,
+  "lat": 40.7531308,
+  "lon": -73.9771170,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7099092301,
+  "lat": 40.7531144,
+  "lon": -73.9770773,
+  "tags": {
+    "name": "Grand Central Terminal",
+    "network": "Metro-North Railroad",
+    "operator": "Metro-North Railroad",
+    "operator:wikidata": "Q125908",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "train": "yes"
+  }
+}
+
+  ]
+}

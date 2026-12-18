@@ -23,6 +23,7 @@ namespace SecondAvenuePhase4
 open Crayon
 
 def line : Alignment := {
+  bufferAtStart := some false   -- carries on from Phase 3
   start := some ⟨-73.9914475, 40.7227050⟩   -- the end of Phase 3's tracks, south of Houston Street
   bearing := 208.4745                       -- down Second Avenue's line, as Phase 3 leaves it
   tracks := 2

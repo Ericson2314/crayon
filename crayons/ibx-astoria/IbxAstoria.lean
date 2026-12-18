@@ -23,6 +23,7 @@ namespace IbxAstoria
 open Crayon
 
 def line : Alignment := {
+  bufferAtStart := some false   -- carries on from the IBX
   start := some ⟨-73.89486676, 40.7470772⟩   -- where `ibx` ends, north of Roosevelt Avenue
   bearing := 335.3                              -- `ibx`'s end bearing
   tracks := 2

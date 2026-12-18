@@ -19,6 +19,7 @@ namespace SecondAvenuePhase2
 open Crayon
 
 def line : Alignment := {
+  bufferAtEnd := some false   -- the 125th Street crosstown carries on from here
   heading := some 29   -- north, up Second Avenue
   tracks := 2
   ties := {

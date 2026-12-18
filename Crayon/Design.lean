@@ -94,6 +94,11 @@ structure Alignment where
   /-- the alignment ends in a turnout onto the existing track (its last curve is the turnout's
   lead curve): the export draws a switch where that curve meets the track -/
   switchAtEnd : Bool := false
+  /-- whether its tracks end in buffer stops at its start, and at its end; `none`: they do where
+  the alignment ties onto nothing there and no other alignment of the crayon carries on from it
+  (say `some false` where another crayon carries on) -/
+  bufferAtStart : Option Bool := none
+  bufferAtEnd : Option Bool := none
 deriving Repr, Inhabited
 
 /-- a platform: a side platform `outside` a track, or an island `between` two -/

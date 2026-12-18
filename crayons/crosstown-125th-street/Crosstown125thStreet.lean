@@ -17,6 +17,7 @@ namespace Crosstown125thStreet
 open Crayon
 
 def line : Alignment := {
+  bufferAtStart := some false   -- carries on from Second Avenue Phase 2
   start := some ⟨-73.9405729, 40.8056987⟩   -- the end of Phase 2's tail tracks, under Park Avenue
   bearing := 299.2704                        -- along 125th Street, as Phase 2 leaves it
   tracks := 2

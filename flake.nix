@@ -230,6 +230,7 @@
             let
               dir = ./crayons + "/${name}";
               platforms = dir + "/osm_platforms.json";
+              nodes = dir + "/osm_nodes.json";
               geojson = pkgs.runCommand "${name}-${c.output}" { } (
                 ''
                   mkdir -p crayons/${name}
@@ -238,6 +239,10 @@
                 # the existing platforms its stations are grouped with, if it has them
                 + lib.optionalString (builtins.pathExists platforms) ''
                   cp ${dir}/osm_platforms.json crayons/${name}/
+                ''
+                # the buffer stops and switches by its ties, if it has them
+                + lib.optionalString (builtins.pathExists nodes) ''
+                  cp ${dir}/osm_nodes.json crayons/${name}/
                 ''
                 + ''
                   ${crayon}/bin/crayon ${name} export

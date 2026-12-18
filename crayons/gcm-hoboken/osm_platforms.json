@@ -1,0 +1,1154 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T02:20:57Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 325123523,
+  "bounds": {
+    "minlat": 40.7338444,
+    "minlon": -74.0305177,
+    "maxlat": 40.7340192,
+    "maxlon": -74.0291259
+  },
+  "nodes": [
+    3317903192,
+    3317903193
+  ],
+  "geometry": [
+    { "lat": 40.7338444, "lon": -74.0305177 },
+    { "lat": 40.7340192, "lon": -74.0291259 }
+  ],
+  "tags": {
+    "light_rail": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 325123524,
+  "bounds": {
+    "minlat": 40.7337412,
+    "minlon": -74.0304953,
+    "maxlat": 40.7339037,
+    "maxlon": -74.0291506
+  },
+  "nodes": [
+    519550768,
+    3317903195
+  ],
+  "geometry": [
+    { "lat": 40.7339037, "lon": -74.0291506 },
+    { "lat": 40.7337412, "lon": -74.0304953 }
+  ],
+  "tags": {
+    "light_rail": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 330880020,
+  "bounds": {
+    "minlat": 40.7343052,
+    "minlon": -74.0316920,
+    "maxlat": 40.7344003,
+    "maxlon": -74.0282255
+  },
+  "nodes": [
+    3379156838,
+    3379156843,
+    3379156845,
+    3379156846,
+    3379156847,
+    3379156848,
+    3379156849,
+    3379156842,
+    3379156835,
+    3379156836,
+    3379156834,
+    3379156833,
+    3379156837,
+    3379156838
+  ],
+  "geometry": [
+    { "lat": 40.7343305, "lon": -74.0316920 },
+    { "lat": 40.7343422, "lon": -74.0316136 },
+    { "lat": 40.7343508, "lon": -74.0315118 },
+    { "lat": 40.7343586, "lon": -74.0314075 },
+    { "lat": 40.7343612, "lon": -74.0313247 },
+    { "lat": 40.7343665, "lon": -74.0311644 },
+    { "lat": 40.7344003, "lon": -74.0282280 },
+    { "lat": 40.7343419, "lon": -74.0282255 },
+    { "lat": 40.7343072, "lon": -74.0311639 },
+    { "lat": 40.7343080, "lon": -74.0313246 },
+    { "lat": 40.7343061, "lon": -74.0313978 },
+    { "lat": 40.7343052, "lon": -74.0315173 },
+    { "lat": 40.7343080, "lon": -74.0316892 },
+    { "lat": 40.7343305, "lon": -74.0316920 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 330880021,
+  "bounds": {
+    "minlat": 40.7348773,
+    "minlon": -74.0304582,
+    "maxlat": 40.7349659,
+    "maxlon": -74.0279412
+  },
+  "nodes": [
+    3379156855,
+    3379156857,
+    3379156858,
+    3379156856,
+    3379156855
+  ],
+  "geometry": [
+    { "lat": 40.7348773, "lon": -74.0304569 },
+    { "lat": 40.7349352, "lon": -74.0304582 },
+    { "lat": 40.7349659, "lon": -74.0279425 },
+    { "lat": 40.7349080, "lon": -74.0279412 },
+    { "lat": 40.7348773, "lon": -74.0304569 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "concrete",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 330880022,
+  "bounds": {
+    "minlat": 40.7352258,
+    "minlon": -74.0303238,
+    "maxlat": 40.7353244,
+    "maxlon": -74.0279486
+  },
+  "nodes": [
+    3379156861,
+    3379156864,
+    3379156866,
+    3379156865,
+    3379156862,
+    3379156863,
+    3379156860,
+    3379156859,
+    3379156861
+  ],
+  "geometry": [
+    { "lat": 40.7352389, "lon": -74.0303238 },
+    { "lat": 40.7352592, "lon": -74.0302160 },
+    { "lat": 40.7352957, "lon": -74.0299444 },
+    { "lat": 40.7353244, "lon": -74.0279497 },
+    { "lat": 40.7352594, "lon": -74.0279486 },
+    { "lat": 40.7352499, "lon": -74.0299497 },
+    { "lat": 40.7352362, "lon": -74.0302040 },
+    { "lat": 40.7352258, "lon": -74.0303196 },
+    { "lat": 40.7352389, "lon": -74.0303238 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "surface": "concrete",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 330880885,
+  "bounds": {
+    "minlat": 40.7344368,
+    "minlon": -74.0304327,
+    "maxlat": 40.7345310,
+    "maxlon": -74.0279327
+  },
+  "nodes": [
+    3379176515,
+    3379176516,
+    3379176518,
+    3379176519,
+    3379176515
+  ],
+  "geometry": [
+    { "lat": 40.7344934, "lon": -74.0304327 },
+    { "lat": 40.7344368, "lon": -74.0304312 },
+    { "lat": 40.7344743, "lon": -74.0279327 },
+    { "lat": 40.7345310, "lon": -74.0279341 },
+    { "lat": 40.7344934, "lon": -74.0304327 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform",
+    "surface": "concrete",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 509025007,
+  "bounds": {
+    "minlat": 40.7343278,
+    "minlon": -73.9901184,
+    "maxlat": 40.7358455,
+    "maxlon": -73.9896051
+  },
+  "nodes": [
+    4983147760,
+    4983147759,
+    4983147758,
+    4983147757,
+    4983147756,
+    4983147755,
+    4983147754,
+    4983147753,
+    4983147752,
+    4983147751,
+    4983147750,
+    4983147749,
+    4983147747,
+    4983147746,
+    4983147745,
+    4983147744,
+    4983147743,
+    4983147742,
+    4983147741,
+    4983147740,
+    4983147739,
+    4983147738,
+    4983147737,
+    4983147736,
+    4983147735,
+    4983147734,
+    4983147733,
+    4983147732,
+    4983147731,
+    4983147730,
+    4983147729,
+    4983147728,
+    4983147727,
+    4983147760
+  ],
+  "geometry": [
+    { "lat": 40.7343278, "lon": -73.9899644 },
+    { "lat": 40.7343315, "lon": -73.9899482 },
+    { "lat": 40.7344598, "lon": -73.9899688 },
+    { "lat": 40.7345563, "lon": -73.9899850 },
+    { "lat": 40.7346883, "lon": -73.9900064 },
+    { "lat": 40.7348278, "lon": -73.9900248 },
+    { "lat": 40.7349475, "lon": -73.9900314 },
+    { "lat": 40.7350769, "lon": -73.9900235 },
+    { "lat": 40.7352037, "lon": -73.9899976 },
+    { "lat": 40.7353000, "lon": -73.9899710 },
+    { "lat": 40.7353971, "lon": -73.9899209 },
+    { "lat": 40.7354794, "lon": -73.9898621 },
+    { "lat": 40.7356778, "lon": -73.9897179 },
+    { "lat": 40.7357747, "lon": -73.9896481 },
+    { "lat": 40.7358272, "lon": -73.9896088 },
+    { "lat": 40.7358304, "lon": -73.9896051 },
+    { "lat": 40.7358455, "lon": -73.9896476 },
+    { "lat": 40.7357212, "lon": -73.9897409 },
+    { "lat": 40.7357152, "lon": -73.9897594 },
+    { "lat": 40.7355480, "lon": -73.9898788 },
+    { "lat": 40.7354259, "lon": -73.9899748 },
+    { "lat": 40.7353335, "lon": -73.9900406 },
+    { "lat": 40.7352436, "lon": -73.9900799 },
+    { "lat": 40.7351601, "lon": -73.9901031 },
+    { "lat": 40.7350812, "lon": -73.9901180 },
+    { "lat": 40.7349959, "lon": -73.9901184 },
+    { "lat": 40.7349157, "lon": -73.9901149 },
+    { "lat": 40.7348259, "lon": -73.9901044 },
+    { "lat": 40.7346597, "lon": -73.9900769 },
+    { "lat": 40.7345579, "lon": -73.9900550 },
+    { "lat": 40.7345039, "lon": -73.9900375 },
+    { "lat": 40.7343985, "lon": -73.9899924 },
+    { "lat": 40.7343467, "lon": -73.9899710 },
+    { "lat": 40.7343278, "lon": -73.9899644 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "destination": "Downtown & Brooklyn",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "14th Street–Union Square",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 509025013,
+  "bounds": {
+    "minlat": 40.7333069,
+    "minlon": -73.9899525,
+    "maxlat": 40.7351952,
+    "maxlon": -73.9897610
+  },
+  "nodes": [
+    4983147813,
+    4983147812,
+    4983147811,
+    4983147810,
+    4983147809,
+    4983147808,
+    4983147807,
+    4983147806,
+    4983147805,
+    4983147804,
+    4983147803,
+    4983147802,
+    4983147801,
+    4983147800,
+    4983147799,
+    4983147798,
+    4983147797,
+    4983147796,
+    4983147795,
+    4983147794,
+    4983147793,
+    4983147792,
+    4983147791,
+    4983147790,
+    4983147789,
+    4983147788,
+    4983147787,
+    4983147786,
+    4983147785,
+    4983147784,
+    4983147783,
+    4983147782,
+    4983147781,
+    4983147780,
+    4983147779,
+    4983147778,
+    4983147777,
+    4983147776,
+    4983147775,
+    4983147774,
+    8423379684,
+    4983147772,
+    4983147771,
+    4983147813
+  ],
+  "geometry": [
+    { "lat": 40.7351952, "lon": -73.9899141 },
+    { "lat": 40.7351945, "lon": -73.9899007 },
+    { "lat": 40.7351355, "lon": -73.9899036 },
+    { "lat": 40.7350593, "lon": -73.9899032 },
+    { "lat": 40.7349880, "lon": -73.9898940 },
+    { "lat": 40.7349227, "lon": -73.9898822 },
+    { "lat": 40.7348368, "lon": -73.9898712 },
+    { "lat": 40.7347645, "lon": -73.9898625 },
+    { "lat": 40.7346690, "lon": -73.9898489 },
+    { "lat": 40.7346146, "lon": -73.9898410 },
+    { "lat": 40.7345208, "lon": -73.9898296 },
+    { "lat": 40.7343663, "lon": -73.9898086 },
+    { "lat": 40.7342652, "lon": -73.9897960 },
+    { "lat": 40.7341647, "lon": -73.9897833 },
+    { "lat": 40.7340739, "lon": -73.9897715 },
+    { "lat": 40.7339989, "lon": -73.9897662 },
+    { "lat": 40.7339041, "lon": -73.9897610 },
+    { "lat": 40.7338083, "lon": -73.9897631 },
+    { "lat": 40.7337124, "lon": -73.9897662 },
+    { "lat": 40.7336239, "lon": -73.9897741 },
+    { "lat": 40.7335364, "lon": -73.9897855 },
+    { "lat": 40.7334634, "lon": -73.9897977 },
+    { "lat": 40.7333941, "lon": -73.9898209 },
+    { "lat": 40.7333069, "lon": -73.9898577 },
+    { "lat": 40.7333076, "lon": -73.9898712 },
+    { "lat": 40.7333908, "lon": -73.9898590 },
+    { "lat": 40.7335019, "lon": -73.9898445 },
+    { "lat": 40.7336063, "lon": -73.9898305 },
+    { "lat": 40.7337131, "lon": -73.9898213 },
+    { "lat": 40.7338600, "lon": -73.9898171 },
+    { "lat": 40.7339578, "lon": -73.9898191 },
+    { "lat": 40.7340384, "lon": -73.9898222 },
+    { "lat": 40.7341093, "lon": -73.9898327 },
+    { "lat": 40.7342529, "lon": -73.9898542 },
+    { "lat": 40.7343716, "lon": -73.9898730 },
+    { "lat": 40.7345082, "lon": -73.9898931 },
+    { "lat": 40.7346369, "lon": -73.9899150 },
+    { "lat": 40.7347211, "lon": -73.9899264 },
+    { "lat": 40.7348524, "lon": -73.9899447 },
+    { "lat": 40.7349268, "lon": -73.9899525 },
+    { "lat": 40.7350054, "lon": -73.9899520 },
+    { "lat": 40.7350911, "lon": -73.9899347 },
+    { "lat": 40.7351578, "lon": -73.9899229 },
+    { "lat": 40.7351952, "lon": -73.9899141 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "destination": "Uptown & The Bronx",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "14th Street–Union Square",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 509025035,
+  "bounds": {
+    "minlat": 40.7349022,
+    "minlon": -73.9907133,
+    "maxlat": 40.7365654,
+    "maxlon": -73.9902760
+  },
+  "nodes": [
+    4983147878,
+    4983147877,
+    4983147876,
+    4983147875,
+    4983147870,
+    4983147869,
+    4983147867,
+    4983147865,
+    4983147874,
+    4983147873,
+    4983147863,
+    4983147871,
+    4983147864,
+    4983147866,
+    4983147868,
+    4983147878
+  ],
+  "geometry": [
+    { "lat": 40.7365369, "lon": -73.9903364 },
+    { "lat": 40.7365363, "lon": -73.9903269 },
+    { "lat": 40.7365654, "lon": -73.9903184 },
+    { "lat": 40.7365603, "lon": -73.9902760 },
+    { "lat": 40.7365288, "lon": -73.9902824 },
+    { "lat": 40.7364690, "lon": -73.9902947 },
+    { "lat": 40.7364074, "lon": -73.9903070 },
+    { "lat": 40.7362716, "lon": -73.9903357 },
+    { "lat": 40.7349357, "lon": -73.9906385 },
+    { "lat": 40.7349360, "lon": -73.9906441 },
+    { "lat": 40.7349022, "lon": -73.9906493 },
+    { "lat": 40.7349065, "lon": -73.9907133 },
+    { "lat": 40.7361303, "lon": -73.9904343 },
+    { "lat": 40.7363215, "lon": -73.9903894 },
+    { "lat": 40.7364116, "lon": -73.9903670 },
+    { "lat": 40.7365369, "lon": -73.9903364 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "destination": "Uptown & Queens",
+    "gtfs:stop_id": "R20N",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "14th Street–Union Square",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 509025036,
+  "bounds": {
+    "minlat": 40.7349197,
+    "minlon": -73.9908631,
+    "maxlat": 40.7365820,
+    "maxlon": -73.9904286
+  },
+  "nodes": [
+    4983147894,
+    4983147893,
+    4983147885,
+    4983147884,
+    4983147883,
+    4983147882,
+    4983147881,
+    10174832387,
+    4983147880,
+    4983147879,
+    4983147892,
+    4983147891,
+    4983147890,
+    4983147889,
+    4983147888,
+    4983147887,
+    4983147886,
+    4983147894
+  ],
+  "geometry": [
+    { "lat": 40.7349522, "lon": -73.9908560 },
+    { "lat": 40.7349531, "lon": -73.9908631 },
+    { "lat": 40.7352618, "lon": -73.9907912 },
+    { "lat": 40.7354231, "lon": -73.9907549 },
+    { "lat": 40.7355262, "lon": -73.9907316 },
+    { "lat": 40.7356756, "lon": -73.9906970 },
+    { "lat": 40.7357994, "lon": -73.9906697 },
+    { "lat": 40.7358265, "lon": -73.9906634 },
+    { "lat": 40.7360119, "lon": -73.9906201 },
+    { "lat": 40.7362850, "lon": -73.9905573 },
+    { "lat": 40.7365820, "lon": -73.9904751 },
+    { "lat": 40.7365752, "lon": -73.9904291 },
+    { "lat": 40.7365471, "lon": -73.9904354 },
+    { "lat": 40.7365454, "lon": -73.9904286 },
+    { "lat": 40.7349201, "lon": -73.9908001 },
+    { "lat": 40.7349197, "lon": -73.9908038 },
+    { "lat": 40.7349268, "lon": -73.9908628 },
+    { "lat": 40.7349522, "lon": -73.9908560 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "destination": "Downtown & Brooklyn",
+    "gtfs:stop_id": "R20S",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "14th Street–Union Square",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 509025060,
+  "bounds": {
+    "minlat": 40.7344136,
+    "minlon": -73.9916390,
+    "maxlat": 40.7351910,
+    "maxlon": -73.9899008
+  },
+  "nodes": [
+    4983147939,
+    4983147938,
+    4983147937,
+    4983147936,
+    4983147939
+  ],
+  "geometry": [
+    { "lat": 40.7344754, "lon": -73.9899008 },
+    { "lat": 40.7351910, "lon": -73.9915947 },
+    { "lat": 40.7351298, "lon": -73.9916390 },
+    { "lat": 40.7344136, "lon": -73.9899424 },
+    { "lat": 40.7344754, "lon": -73.9899008 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-3",
+    "level": "-3",
+    "location": "underground",
+    "name": "Union Square",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 543425528,
+  "bounds": {
+    "minlat": 40.7349982,
+    "minlon": -74.0304649,
+    "maxlat": 40.7350800,
+    "maxlon": -74.0279440
+  },
+  "nodes": [
+    5253350764,
+    5253350765,
+    5253350766,
+    5253350767,
+    5253350764
+  ],
+  "geometry": [
+    { "lat": 40.7350535, "lon": -74.0304649 },
+    { "lat": 40.7349982, "lon": -74.0304639 },
+    { "lat": 40.7350248, "lon": -74.0279440 },
+    { "lat": 40.7350800, "lon": -74.0279450 },
+    { "lat": 40.7350535, "lon": -74.0304649 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "surface": "concrete",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 543425529,
+  "bounds": {
+    "minlat": 40.7351091,
+    "minlon": -74.0304719,
+    "maxlat": 40.7351983,
+    "maxlon": -74.0279461
+  },
+  "nodes": [
+    5253350768,
+    5253350769,
+    5253350770,
+    5253350771,
+    5253350772,
+    5253350768
+  ],
+  "geometry": [
+    { "lat": 40.7351983, "lon": -74.0279474 },
+    { "lat": 40.7351354, "lon": -74.0279461 },
+    { "lat": 40.7351091, "lon": -74.0304692 },
+    { "lat": 40.7351546, "lon": -74.0304719 },
+    { "lat": 40.7351769, "lon": -74.0301938 },
+    { "lat": 40.7351983, "lon": -74.0279474 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "surface": "concrete",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 543425530,
+  "bounds": {
+    "minlat": 40.7347515,
+    "minlon": -74.0304507,
+    "maxlat": 40.7348504,
+    "maxlon": -74.0279407
+  },
+  "nodes": [
+    5253350773,
+    5253350774,
+    5253350775,
+    5253350776,
+    5253350773
+  ],
+  "geometry": [
+    { "lat": 40.7348195, "lon": -74.0304507 },
+    { "lat": 40.7347515, "lon": -74.0304492 },
+    { "lat": 40.7347823, "lon": -74.0279407 },
+    { "lat": 40.7348504, "lon": -74.0279421 },
+    { "lat": 40.7348195, "lon": -74.0304507 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "surface": "concrete",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 543425531,
+  "bounds": {
+    "minlat": 40.7346401,
+    "minlon": -74.0304443,
+    "maxlat": 40.7347268,
+    "maxlon": -74.0279365
+  },
+  "nodes": [
+    5253350777,
+    5253350778,
+    5253350779,
+    5253350780,
+    5253350777
+  ],
+  "geometry": [
+    { "lat": 40.7346995, "lon": -74.0304443 },
+    { "lat": 40.7346401, "lon": -74.0304432 },
+    { "lat": 40.7346674, "lon": -74.0279365 },
+    { "lat": 40.7347268, "lon": -74.0279376 },
+    { "lat": 40.7346995, "lon": -74.0304443 }
+  ],
+  "tags": {
+    "area": "yes",
+    "departures_board": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "surface": "concrete",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 543425532,
+  "bounds": {
+    "minlat": 40.7345190,
+    "minlon": -74.0304375,
+    "maxlat": 40.7346101,
+    "maxlon": -74.0279341
+  },
+  "nodes": [
+    5253350781,
+    5253350782,
+    5253350783,
+    5253350784,
+    5253350781
+  ],
+  "geometry": [
+    { "lat": 40.7345805, "lon": -74.0304375 },
+    { "lat": 40.7345190, "lon": -74.0304362 },
+    { "lat": 40.7345486, "lon": -74.0279341 },
+    { "lat": 40.7346101, "lon": -74.0279353 },
+    { "lat": 40.7345805, "lon": -74.0304375 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "surface": "concrete",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 552495904,
+  "bounds": {
+    "minlat": 40.7314819,
+    "minlon": -74.0011577,
+    "maxlat": 40.7330171,
+    "maxlon": -74.0000231
+  },
+  "nodes": [
+    5334271486,
+    5334271487,
+    5334271488,
+    5334271489,
+    5334271486
+  ],
+  "geometry": [
+    { "lat": 40.7329972, "lon": -74.0000231 },
+    { "lat": 40.7330171, "lon": -74.0000709 },
+    { "lat": 40.7315016, "lon": -74.0011577 },
+    { "lat": 40.7314819, "lon": -74.0011098 },
+    { "lat": 40.7329972, "lon": -74.0000231 }
+  ],
+  "tags": {
+    "alt_name": "IND Sixth Avenue Line (downtown)",
+    "area": "yes",
+    "destination": "Downtown & Brooklyn",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "name": "West 4th Street-Washingston Square",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 552495905,
+  "bounds": {
+    "minlat": 40.7314308,
+    "minlon": -74.0010337,
+    "maxlat": 40.7329657,
+    "maxlon": -73.9998994
+  },
+  "nodes": [
+    5334271491,
+    5334271492,
+    5334271493,
+    5334271494,
+    5334271491
+  ],
+  "geometry": [
+    { "lat": 40.7329458, "lon": -73.9998994 },
+    { "lat": 40.7329657, "lon": -73.9999472 },
+    { "lat": 40.7314506, "lon": -74.0010337 },
+    { "lat": 40.7314308, "lon": -74.0009859 },
+    { "lat": 40.7329458, "lon": -73.9998994 }
+  ],
+  "tags": {
+    "alt_name": "IND Sixth Avenue Line (uptown)",
+    "area": "yes",
+    "destination": "Uptown & Queens",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "name": "West 4th Street-Washington Square",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 552742165,
+  "bounds": {
+    "minlat": 40.7314819,
+    "minlon": -74.0011577,
+    "maxlat": 40.7330171,
+    "maxlon": -74.0000231
+  },
+  "nodes": [
+    5334271488,
+    5334271489,
+    5334271486,
+    5334271487,
+    5334271488
+  ],
+  "geometry": [
+    { "lat": 40.7315016, "lon": -74.0011577 },
+    { "lat": 40.7314819, "lon": -74.0011098 },
+    { "lat": 40.7329972, "lon": -74.0000231 },
+    { "lat": 40.7330171, "lon": -74.0000709 },
+    { "lat": 40.7315016, "lon": -74.0011577 }
+  ],
+  "tags": {
+    "area": "yes",
+    "destination": "Downtown & Brooklyn",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "IND Eighth Avenue Line (downtown)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 552742166,
+  "bounds": {
+    "minlat": 40.7314308,
+    "minlon": -74.0010337,
+    "maxlat": 40.7329657,
+    "maxlon": -73.9998994
+  },
+  "nodes": [
+    5334271493,
+    5334271492,
+    5334271491,
+    5334271494,
+    5334271493
+  ],
+  "geometry": [
+    { "lat": 40.7314506, "lon": -74.0010337 },
+    { "lat": 40.7329657, "lon": -73.9999472 },
+    { "lat": 40.7329458, "lon": -73.9998994 },
+    { "lat": 40.7314308, "lon": -74.0009859 },
+    { "lat": 40.7314506, "lon": -74.0010337 }
+  ],
+  "tags": {
+    "area": "yes",
+    "destination": "Uptown & Queens",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "IND Eighth Avenue Line (uptown)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 560396382,
+  "bounds": {
+    "minlat": 40.7338502,
+    "minlon": -74.0010127,
+    "maxlat": 40.7341100,
+    "maxlon": -73.9995304
+  },
+  "nodes": [
+    5646503061,
+    5404326237,
+    5404326236,
+    6943336507,
+    6943336508,
+    5404326240,
+    5646503061
+  ],
+  "geometry": [
+    { "lat": 40.7338897, "lon": -74.0010127 },
+    { "lat": 40.7338502, "lon": -74.0010023 },
+    { "lat": 40.7340704, "lon": -73.9995304 },
+    { "lat": 40.7340750, "lon": -73.9995315 },
+    { "lat": 40.7341024, "lon": -73.9995385 },
+    { "lat": 40.7341100, "lon": -73.9995404 },
+    { "lat": 40.7338897, "lon": -74.0010127 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "9th Street (PATH)",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 757069236,
+  "bounds": {
+    "minlat": 40.7352992,
+    "minlon": -74.0301336,
+    "maxlat": 40.7353788,
+    "maxlon": -74.0287406
+  },
+  "nodes": [
+    7070408291,
+    7070408290,
+    7070408287,
+    7070408289,
+    7070408288,
+    7070408291
+  ],
+  "geometry": [
+    { "lat": 40.7353645, "lon": -74.0301336 },
+    { "lat": 40.7352992, "lon": -74.0301321 },
+    { "lat": 40.7353195, "lon": -74.0299391 },
+    { "lat": 40.7353318, "lon": -74.0287406 },
+    { "lat": 40.7353788, "lon": -74.0287414 },
+    { "lat": 40.7353645, "lon": -74.0301336 }
+  ],
+  "tags": {
+    "area": "yes",
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 787399942,
+  "bounds": {
+    "minlat": 40.7355517,
+    "minlon": -74.0294192,
+    "maxlat": 40.7356087,
+    "maxlon": -74.0281173
+  },
+  "nodes": [
+    7362088821,
+    7362088851,
+    9841782727,
+    7362088813,
+    7528945381,
+    7362088814,
+    9841782726,
+    7362088822,
+    7362088823,
+    7362088821
+  ],
+  "geometry": [
+    { "lat": 40.7355899, "lon": -74.0294192 },
+    { "lat": 40.7355517, "lon": -74.0294188 },
+    { "lat": 40.7355530, "lon": -74.0291815 },
+    { "lat": 40.7355589, "lon": -74.0281173 },
+    { "lat": 40.7355754, "lon": -74.0281174 },
+    { "lat": 40.7356087, "lon": -74.0281177 },
+    { "lat": 40.7356028, "lon": -74.0291823 },
+    { "lat": 40.7356022, "lon": -74.0292874 },
+    { "lat": 40.7355994, "lon": -74.0293619 },
+    { "lat": 40.7355899, "lon": -74.0294192 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Hoboken (PATH)",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 787399944,
+  "bounds": {
+    "minlat": 40.7353941,
+    "minlon": -74.0295416,
+    "maxlat": 40.7354227,
+    "maxlon": -74.0281701
+  },
+  "nodes": [
+    7362088855,
+    7362088854,
+    7362088812,
+    7362088811,
+    7362088855
+  ],
+  "geometry": [
+    { "lat": 40.7354151, "lon": -74.0295416 },
+    { "lat": 40.7353941, "lon": -74.0295414 },
+    { "lat": 40.7354016, "lon": -74.0281701 },
+    { "lat": 40.7354227, "lon": -74.0281703 },
+    { "lat": 40.7354151, "lon": -74.0295416 }
+  ],
+  "tags": {
+    "area": "yes",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Hoboken (PATH)",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 787399951,
+  "bounds": {
+    "minlat": 40.7354455,
+    "minlon": -74.0294769,
+    "maxlat": 40.7355290,
+    "maxlon": -74.0281373
+  },
+  "nodes": [
+    7362088809,
+    7362088808,
+    7362088856,
+    9841782729,
+    7362088857,
+    7528945382,
+    7362088810,
+    9841782728,
+    7362088809
+  ],
+  "geometry": [
+    { "lat": 40.7355219, "lon": -74.0294177 },
+    { "lat": 40.7355178, "lon": -74.0294769 },
+    { "lat": 40.7354455, "lon": -74.0294764 },
+    { "lat": 40.7354472, "lon": -74.0291772 },
+    { "lat": 40.7354529, "lon": -74.0281382 },
+    { "lat": 40.7354895, "lon": -74.0281378 },
+    { "lat": 40.7355290, "lon": -74.0281373 },
+    { "lat": 40.7355232, "lon": -74.0291794 },
+    { "lat": 40.7355219, "lon": -74.0294177 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Hoboken (PATH)",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+}
+
+  ]
+}

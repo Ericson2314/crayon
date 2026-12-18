@@ -458,19 +458,101 @@ def levelPieces (ctx : Ctx) (as : Alignments) (t : Traced) (name : String) (line
 def lineLength (l : Line) : Float :=
   (List.range (l.size - 1)).foldl (fun acc i => acc + dist l[i]! l[i + 1]!) f0
 
-/-- a switch where an alignment's turnout meets the existing track (`switchAtEnd`): at the end
-of its last curve, where the final tangent along the existing track begins. Drawn by the map's
-switch layer, as an OSM `railway=switch` node is. -/
-def switchFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
-  as.filterMap fun (name, a) => do
+-- --- the trackside nodes: switches at the ties, buffer stops at the ends ---
+
+/-- the existing nodes near the ties (`osm_nodes.json`, `crayon <name> fetch-platforms`): buffer
+stops and switches -/
+def existingNodes (ctx : Ctx) : IO (List Node) := do
+  let path := ctx.c.path "osm_nodes.json"
+  unless ← path.pathExists do return []
+  let osm ← loadOsm path
+  return osm.nodes.toList.map (·.2)
+
+/-- each tie of the crayon's own (non-branch) alignments: the alignment, the tie, and where our
+track ends there -/
+def tieEnds (as : Alignments) (t : Traced) : List (String × RAlignment × Tie × XY) :=
+  as.flatMap fun (name, a) =>
+    if a.divergesFrom.isSome then [] else
+    let lines := t.tracksOf name
+    let at_ (atStart : Bool) (ties : List (Nat × Tie)) := ties.filterMap fun (n, tie) => do
+      let (_, line) ← lines.find? (·.1 == n)
+      guard (line.size > 0)
+      return (name, a, tie, if atStart then line[0]! else line.back!)
+    at_ true a.ties.start ++ (if a.switchAtEnd then [] else at_ false a.ties.«end»)
+
+/-- does the existing track carry on past where ours meets it (a junction, so a switch), or
+does ours extend its end (so its buffer stop goes)? It ends there if the point is at an end node
+of the way and no other way of the extract, but those the overlay removes, goes on from that
+node -/
+def carriesOn (ctx : Ctx) (replaced : List Nat) (way : Nat) (p : XY) : Bool :=
+  let toXY := ctx.fr.toXY
+  let pts := ctx.osm.wayNodes way
+  if pts.isEmpty then true else
+  let atEnd (q : LonLat) := dist (toXY q) p < 3.0
+  let endNode := if atEnd pts[0]! then some pts[0]! else if atEnd pts.back! then some pts.back! else none
+  match endNode with
+  | none => true
+  | some q => ctx.osm.order.any fun id => id != way && !replaced.contains id &&
+      ((ctx.osm.way id).geometry.any fun r => dist (toXY r) (toXY q) < 1.0)
+
+/-- a buffer stop within 2.5 m of a point (less than the spacing of the tracks beside) -/
+def bufferStopAt (ctx : Ctx) (nodes : List Node) (p : XY) : Bool :=
+  nodes.any fun nd => nd.tags.contains ("railway", "buffer_stop") && dist (ctx.fr.toXY nd.pos) p < 2.5
+
+/-- our track extends the existing one's end there: the way ends there with nothing going on,
+or a buffer stop marks its end -/
+def extendsTrack (ctx : Ctx) (replaced : List Nat) (nodes : List Node) (way : Nat) (p : XY) : Bool :=
+  !carriesOn ctx replaced way p || bufferStopAt ctx nodes p
+
+/-- a switch where our track joins or leaves an existing one that carries on (not where we
+extend a track's end, nor on a track the overlay removes); and, for `switchAtEnd`, where the
+alignment's turnout meets the track: at the end of its last curve. Drawn by the map's switch
+layer, as an OSM `railway=switch` node is. -/
+def switchFeatures (ctx : Ctx) (as : Alignments) (t : Traced) (replaced : List Nat) (nodes : List Node) : List Feature :=
+  let sw (name : String) (p : XY) :=
+    feature "standard_railway_switch_ref"
+      [("railway", .str "switch"), ("type", .str "default"), ("crayon", .str "switch"), ("alignment", .str name)]
+      (J.obj [("type", .str "Point"), ("coordinates", coord ctx.fr p)])
+  let atTies := (tieEnds as t).filterMap fun (name, _, tie, p) =>
+    if replaced.contains tie.way || extendsTrack ctx replaced nodes tie.way p then none else some (sw name p)
+  let turnouts := as.filterMap fun (name, a) => do
     guard a.switchAtEnd
     let pts ← (t.traced.find? (·.1 == name)).map (·.2)
     let last := match a.elements.getLast? with | some (.tangent l) => l | _ => 0.0
-    let s := (pts.size - 1).toFloat * STEP - last
-    let p := pointAt pts s
-    return feature "standard_railway_switch_ref"
-      [("railway", .str "switch"), ("type", .str "default"), ("crayon", .str "switch"), ("alignment", .str name)]
-      (J.obj [("type", .str "Point"), ("coordinates", coord ctx.fr p.xy)])
+    return sw name (pointAt pts ((pts.size - 1).toFloat * STEP - last)).xy
+  atTies ++ turnouts
+
+/-- buffer stops at the ends of our tracks that end there (see `bufferAtStart`), drawn as the
+map's buffer stop symbol -/
+def bufferFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
+  let near (p : XY) (name : String) (start : Bool) := as.any fun (n, b) => n != name &&
+    (t.tracksOf n).any fun (_, l) => l.size > 0 && dist (if start then l.back! else l[0]!) p < 5.0
+  as.flatMap fun (name, a) =>
+    if a.divergesFrom.isSome then [] else
+    (t.tracksOf name).flatMap fun (_, line) =>
+      if line.isEmpty then [] else
+      let ends := [(true, line[0]!, a.bufferAtStart, a.ties.start.isEmpty),
+                   (false, line.back!, a.bufferAtEnd, a.ties.«end».isEmpty)]
+      ends.filterMap fun (start, p, flag, untied) =>
+        if flag.getD (untied && !near p name start) then
+          some (feature "points_of_interest"
+            [("feature", .str "general/buffer_stop"), ("type", .str "train_protection"), ("minzoom", J.nat 16),
+             ("railway", .str "buffer_stop"), ("crayon", .str "buffer_stop")]
+            (J.obj [("type", .str "Point"), ("coordinates", coord ctx.fr p)]))
+        else none
+
+/-- the existing buffer stops where our track extends a track's end, or at the end of a track
+the overlay removes: removed, from both layers the map draws them in -/
+def endedBufferStops (ctx : Ctx) (as : Alignments) (t : Traced) (replaced : List Nat) (nodes : List Node) : List (String × TileId) :=
+  let ends := (tieEnds as t).filter fun (_, _, tie, p) => extendsTrack ctx replaced nodes tie.way p
+  -- and the buffer stops at the ends of the tracks the overlay removes
+  let removedEnds := replaced.filterMap fun w => (ctx.osm.ways[w]?).bind fun way =>
+    if way.geometry.isEmpty then none else some [way.geometry[0]!, way.geometry.back!]
+  let gone (nd : Node) : Bool :=
+    ends.any (fun (_, _, _, p) => dist (ctx.fr.toXY nd.pos) p < 2.5) ||
+    removedEnds.any (·.any fun q => dist (ctx.fr.toXY q) (ctx.fr.toXY nd.pos) < 1.0)
+  ((nodes.filter fun nd => nd.tags.contains ("railway", "buffer_stop") && gone nd).map (·.id)).eraseDups.flatMap fun id =>
+    [("points_of_interest", .str s!"node-{id}"), ("railway_signals", .num id)]
 
 def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
@@ -713,9 +795,11 @@ def run (c : Crayon) : IO Unit := do
   -- tracks by OSM way id in the `railway_line_high` tile layer; then the crayon's other removed
   -- features, by tile layer
   let replaced := c.replaced ctx.osm ctx.fr as
-  let features := trackFeatures ctx as t ++ switchFeatures ctx as t ++ keptFeatures ctx as t replaced ++ (← extraFeatures ctx as) ++ stations
+  let nodes ← existingNodes ctx
+  let features := trackFeatures ctx as t ++ switchFeatures ctx as t replaced nodes ++ bufferFeatures ctx as t ++ keptFeatures ctx as t replaced ++ (← extraFeatures ctx as) ++ stations
   let removed : List Feature := replaced.map (removedFeature ctx.osm "railway_line_high" <| .num ·) ++
-    c.removesAlso.flatMap fun (layer, ids) => ids.map (removedFeature ctx.osm layer)
+    (c.removesAlso ++ (endedBufferStops ctx as t replaced nodes).map (fun ((l, id) : String × TileId) => (l, [id]))).flatMap
+      fun ((layer, ids) : String × List TileId) => ids.map (removedFeature ctx.osm layer)
   -- the overlay format: per tile layer, a collection of the features drawn as that layer
   -- (`added`) and one of the layer's existing features it removes (`removed`), each left out
   -- when empty
