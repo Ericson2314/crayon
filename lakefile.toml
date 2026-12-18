@@ -217,3 +217,7 @@ srcDir = "crayons/hblr-staten-island"
 [[lean_lib]]
 name = "SixPath"
 srcDir = "crayons/six-path"
+
+[[lean_lib]]
+name = "StreetcarUnionTurnpike"
+srcDir = "crayons/streetcar-union-turnpike"

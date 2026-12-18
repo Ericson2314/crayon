@@ -197,6 +197,10 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
 - `red-hook` – the 1 on from South Ferry under the harbour to Red Hook.
 - `r-staten-island` – the R on from Bay Ridge–95th Street under the Narrows to Grasmere on
   the Staten Island Railway.
+- Streetcars (`kind := .tram`, double track on the surface in their own lanes, stops about
+  every 500 m), in Queens:
+  - `streetcar-union-turnpike` – Union Turnpike from Kew Gardens to Lakeville Road at the
+    city line.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

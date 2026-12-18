@@ -298,6 +298,11 @@
           view = "13.6/40.704/-73.848";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-union-turnpike = {
+          output = "streetcar_union_turnpike.geojson";
+          view = "13.3/40.7337/-73.7650";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
