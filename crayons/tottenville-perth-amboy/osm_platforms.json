@@ -1,0 +1,60 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:09:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 206049627,
+  "bounds": {
+    "minlat": 40.5088194,
+    "minlon": -74.2741174,
+    "maxlat": 40.5100246,
+    "maxlon": -74.2735193
+  },
+  "nodes": [
+    2160506731,
+    2160506732
+  ],
+  "geometry": [
+    { "lat": 40.5100246, "lon": -74.2735193 },
+    { "lat": 40.5088194, "lon": -74.2741174 }
+  ],
+  "tags": {
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 206049629,
+  "bounds": {
+    "minlat": 40.5087664,
+    "minlon": -74.2739886,
+    "maxlat": 40.5099936,
+    "maxlon": -74.2733906
+  },
+  "nodes": [
+    2160506740,
+    2160506749
+  ],
+  "geometry": [
+    { "lat": 40.5087664, "lon": -74.2739886 },
+    { "lat": 40.5099936, "lon": -74.2733906 }
+  ],
+  "tags": {
+    "network": "NJ Transit",
+    "public_transport": "platform",
+    "railway": "platform",
+    "train": "yes"
+  }
+}
+
+  ]
+}

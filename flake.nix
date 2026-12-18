@@ -158,6 +158,10 @@
           groups = [ "a-better-billion" ];
           phase = 3;
         };
+        tottenville-perth-amboy = {
+          output = "tottenville_perth_amboy.geojson";
+          view = "14.6/40.509/-74.262";
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

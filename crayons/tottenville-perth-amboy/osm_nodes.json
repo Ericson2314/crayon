@@ -1,0 +1,67 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:09:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1562134780,
+  "lat": 40.5122183,
+  "lon": -74.2525085,
+  "tags": {
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 1562134781,
+  "lat": 40.5122753,
+  "lon": -74.2525722,
+  "tags": {
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 1562134782,
+  "lat": 40.5122471,
+  "lon": -74.2525446,
+  "tags": {
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "buffer_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 1562134783,
+  "lat": 40.5124215,
+  "lon": -74.2525387,
+  "tags": {
+    "name": "Tottenville",
+    "network": "Staten Island Railway",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "public_transport": "stop_position",
+    "railway": "buffer_stop",
+    "subway": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4341465480,
+  "lat": 40.5122244,
+  "lon": -74.2527104,
+  "tags": {
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "buffer_stop"
+  }
+}
+
+  ]
+}
