@@ -173,6 +173,11 @@
           view = "15.4/40.875/-73.871";
           groups = [ "assume-normal-costs" ];
         };
+        six-dyre = {
+          output = "six_dyre.geojson";
+          view = "14/40.870/-73.827";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

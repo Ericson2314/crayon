@@ -166,3 +166,5 @@ In `assume-normal-costs` only:
   the Yonkers city line.
 - `d-gun-hill` – the D on from Norwood–205th Street, in tunnel to Webster Avenue and the 2
   and 5 at Gun Hill Road.
+- `six-dyre` – the 6 on from Pelham Bay Park, elevated beside the Hutchinson River Parkway
+  and up Co-op City Boulevard, then in tunnel to Eastchester–Dyre Avenue on the 5.
