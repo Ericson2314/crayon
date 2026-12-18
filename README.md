@@ -206,6 +206,9 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
     Boulevard, Jamaica.
   - `streetcar-junction-boulevard` – from LaGuardia Airport down 94th Street and Junction
     Boulevard to Queens Boulevard, and down Woodhaven Boulevard to Forest Park.
+  - `streetcar-college-point` – from College Point down College Point Boulevard to
+    Flushing–Main Street, and across Flushing Meadows along the Horace Harding Expressway to
+    Junction Boulevard.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
