@@ -164,6 +164,10 @@ inductive Extra
   present track of no usage with this `service` (`crossover`, `siding`, `spur`, `yard`), which
   the map styles as a thin service track -/
   | nonRevenue (name : String) (ways : List Nat) (service : String)
+  /-- existing ways converted to the crayon's kind (light rail made subway, say), each redrawn
+  on its own geometry as present track of that kind, keeping its OSM `service` (yard, siding,
+  crossover); the crayon's `replaced` removes the originals -/
+  | converted (name : String) (ways : List Nat)
 deriving Repr, Inhabited
 
 end Crayon

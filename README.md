@@ -181,8 +181,11 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
   light rail's tracks at Tonnelle Avenue (its tunnel from Port Imperial taken over), elevated
   through Secaucus to the Meadowlands and up the old Erie Main Line through Passaic and Clifton
   to Paterson.
-- `hblr-newark` – the Hudson-Bergen Light Rail's West Side Avenue branch on west in one
-  straight, elevated across the Hackensack and Passaic, to Newark Penn Station.
+- `hblr-newark` – a subway: the Hudson-Bergen Light Rail's West Side Avenue branch on west in
+  one straight, elevated across the Hackensack and Passaic, into Newark Penn Station and
+  through onto the Newark City Subway (its Penn Station loop removed). The City Subway and the
+  West Side Avenue branch are redrawn as subway; their stations, and the Broad Street
+  extension (left as light rail, sharing the Penn Station tracks), are not converted.
 - `hblr-staten-island` – the Hudson-Bergen Light Rail's Bayonne branch on from 8th Street
   over the Bayonne Bridge to Port Richmond.
 - `six-path` – the 6 from Brooklyn Bridge–City Hall west under Park Place to a new,
