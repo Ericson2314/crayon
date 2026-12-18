@@ -14,6 +14,7 @@ import QueensFlyover
 import GctStatenIsland
 import GcmHoboken
 import QueensLink
+import QueensLinkAlon
 import UticaAvenue
 import UticaThirdAvenue
 import RStatenIsland
@@ -72,6 +73,7 @@ def crayons : List (String × Crayon.Crayon) := [
   ("gct-staten-island", GctStatenIsland.crayon),
   ("gcm-hoboken", GcmHoboken.crayon),
   ("queenslink", QueensLink.crayon),
+  ("queenslink-alon", QueensLinkAlon.crayon),
   ("utica-avenue", UticaAvenue.crayon),
   ("utica-third-avenue", UticaThirdAvenue.crayon),
   ("r-staten-island", RStatenIsland.crayon),

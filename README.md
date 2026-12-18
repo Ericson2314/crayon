@@ -127,8 +127,9 @@ Alon Levy's "Assume Normal Costs: An Update" (Pedestrian Observations, 2023: fou
 lines, the IBX, about two dozen subway extensions in the city and New Jersey, regional
 through-running tunnels and 278 km of streetcars) is the `assume-normal-costs` overlay. A crayon
 can be in several groups (`groups` in `flake.nix`), so the lines their plan shares with the others
-(Second Avenue Phase 2 and the 125th Street crosstown, QueensLink, Hillside Avenue, the N to
-LaGuardia, the IBX, the regional through-running crayons) are drawn once.
+(Second Avenue Phase 2 and the 125th Street crosstown, Hillside Avenue, the N to
+LaGuardia, the IBX, the regional through-running crayons) are drawn once. Their QueensLink
+leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alon`).
 
 - `northern-boulevard-50th` – (in `assume-normal-costs`) the Northern Boulevard–50th Street
   trunk's New York part: from Port Imperial under the Hudson, under 50th Street, the East
@@ -180,6 +181,10 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
   over the Bayonne Bridge to Port Richmond.
 - `six-path` – the 6 from Brooklyn Bridge–City Hall west under Barclay Street into PATH's
   World Trade Center station, taking over PATH's Newark service.
+- `queenslink-alon` – their QueensLink: the M off the Queens Boulevard locals east of Forest
+  Hills–71st Avenue, in a new tunnel south-west to Metropolitan Avenue and Union Turnpike, onto
+  the Rockaway Beach Branch in Forest Park (Myrtle Avenue) and from there as `queenslink` onto
+  the Rockaway Line, taking all the Rockaway service.
 - `utica-third-avenue` – Utica–3rd Avenue: off the Eighth Avenue locals south of 125th
   Street, under Central Park, Third Avenue and Houston Street, across the East River to
   Williamsburg and Bushwick, and down Utica Avenue to Kings Plaza.
