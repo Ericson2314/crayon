@@ -4,6 +4,7 @@ import Crayon.Test
 import Crayon.Plan
 import Crayon.Fetch
 import JacksonHeights
+import BallparkBayonne
 import EmpireConnection
 import PennGrandCentral
 import AtlanticBergen
@@ -35,6 +36,7 @@ repository root (the crayon's files are under its `dir`). And the tools for draw
 /-- every crayon, by name -/
 def crayons : List (String × Crayon.Crayon) := [
   ("jackson-heights", JacksonHeights.crayon),
+  ("ballpark-bayonne", BallparkBayonne.crayon),
   ("empire-connection", EmpireConnection.crayon),
   ("penn-grand-central", PennGrandCentral.crayon),
   ("atlantic-bergen", AtlanticBergen.crayon),

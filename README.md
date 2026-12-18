@@ -69,6 +69,11 @@ and its GeoJSON when exported (not committed: the outputs are on the `overlays` 
   overlay) reroute the LIRR Main Line from Harold interlocking along the CSX
   Fremont Secondary to a new Jackson Heights station at Roosevelt Avenue, with a
   connection to the Port Washington Branch.
+- `ballpark-bayonne` – (a separate idea, in no group) the Staten Island Railway's
+  Richmond County Bank Ballpark station double-tracked, and the line on west along the
+  North Shore Branch's right of way through Snug Harbor and West Brighton, north over a new
+  lift bridge across the Kill Van Kull, and onto the Hudson-Bergen Light Rail's Bayonne branch
+  south of 22nd Street, in place of its 8th Street stub.
 - `empire-connection` – a double-track Empire Connection: off the West Side Line at 11th
   Avenue, under Bella Abzug Park, the east track onto Penn Station's 10C and the west one
   onto West Side Yard lead L3.
