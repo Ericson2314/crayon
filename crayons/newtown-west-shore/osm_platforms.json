@@ -1,0 +1,1912 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T05:58:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 473560254,
+  "bounds": {
+    "minlat": 40.7534299,
+    "minlon": -73.9775981,
+    "maxlat": 40.7560349,
+    "maxlon": -73.9756526
+  },
+  "nodes": [
+    7097455195,
+    4676426977,
+    4676426976,
+    7097455196,
+    4676427792,
+    7097455195
+  ],
+  "geometry": [
+    { "lat": 40.7534522, "lon": -73.9775981 },
+    { "lat": 40.7560349, "lon": -73.9757055 },
+    { "lat": 40.7560126, "lon": -73.9756526 },
+    { "lat": 40.7534299, "lon": -73.9775452 },
+    { "lat": 40.7534396, "lon": -73.9775682 },
+    { "lat": 40.7534522, "lon": -73.9775981 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "36;37",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560256,
+  "bounds": {
+    "minlat": 40.7533754,
+    "minlon": -73.9774721,
+    "maxlat": 40.7559824,
+    "maxlon": -73.9755233
+  },
+  "nodes": [
+    4676426975,
+    4676426981,
+    4676426980,
+    4676426979,
+    4676426974,
+    4676426975
+  ],
+  "geometry": [
+    { "lat": 40.7534003, "lon": -73.9774721 },
+    { "lat": 40.7559824, "lon": -73.9755826 },
+    { "lat": 40.7559575, "lon": -73.9755233 },
+    { "lat": 40.7533754, "lon": -73.9774128 },
+    { "lat": 40.7533877, "lon": -73.9774420 },
+    { "lat": 40.7534003, "lon": -73.9774721 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "34;35",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560258,
+  "bounds": {
+    "minlat": 40.7532118,
+    "minlon": -73.9774246,
+    "maxlat": 40.7550820,
+    "maxlon": -73.9760156
+  },
+  "nodes": [
+    4676426986,
+    4676426985,
+    4676426984,
+    4676426983,
+    4676426982,
+    4676426986
+  ],
+  "geometry": [
+    { "lat": 40.7532370, "lon": -73.9774246 },
+    { "lat": 40.7550820, "lon": -73.9760755 },
+    { "lat": 40.7550568, "lon": -73.9760156 },
+    { "lat": 40.7532118, "lon": -73.9773647 },
+    { "lat": 40.7532249, "lon": -73.9773958 },
+    { "lat": 40.7532370, "lon": -73.9774246 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "32;33",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560266,
+  "bounds": {
+    "minlat": 40.7526616,
+    "minlon": -73.9761235,
+    "maxlat": 40.7547506,
+    "maxlon": -73.9745650
+  },
+  "nodes": [
+    4676427116,
+    4676427121,
+    4676427123,
+    4676427157,
+    4676427116
+  ],
+  "geometry": [
+    { "lat": 40.7526818, "lon": -73.9761235 },
+    { "lat": 40.7547506, "lon": -73.9746132 },
+    { "lat": 40.7547304, "lon": -73.9745650 },
+    { "lat": 40.7526616, "lon": -73.9760752 },
+    { "lat": 40.7526818, "lon": -73.9761235 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "11;13",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560268,
+  "bounds": {
+    "minlat": 40.7527152,
+    "minlon": -73.9762542,
+    "maxlat": 40.7551981,
+    "maxlon": -73.9743841
+  },
+  "nodes": [
+    4676427120,
+    4676427125,
+    4676427127,
+    4676427119,
+    4676427154,
+    4676427120
+  ],
+  "geometry": [
+    { "lat": 40.7527379, "lon": -73.9762542 },
+    { "lat": 40.7551981, "lon": -73.9744375 },
+    { "lat": 40.7551754, "lon": -73.9743841 },
+    { "lat": 40.7527152, "lon": -73.9762008 },
+    { "lat": 40.7527300, "lon": -73.9762357 },
+    { "lat": 40.7527379, "lon": -73.9762542 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "14;15",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560271,
+  "bounds": {
+    "minlat": 40.7527649,
+    "minlon": -73.9763692,
+    "maxlat": 40.7554859,
+    "maxlon": -73.9743501
+  },
+  "nodes": [
+    7097455198,
+    2715512172,
+    4676427129,
+    4676427131,
+    4676427122,
+    4676427153,
+    7097455198
+  ],
+  "geometry": [
+    { "lat": 40.7527865, "lon": -73.9763692 },
+    { "lat": 40.7527967, "lon": -73.9763618 },
+    { "lat": 40.7554859, "lon": -73.9744019 },
+    { "lat": 40.7554642, "lon": -73.9743501 },
+    { "lat": 40.7527649, "lon": -73.9763174 },
+    { "lat": 40.7527756, "lon": -73.9763431 },
+    { "lat": 40.7527865, "lon": -73.9763692 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "16;17",
+    "tactile_paving": "yes",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560273,
+  "bounds": {
+    "minlat": 40.7528176,
+    "minlon": -73.9764916,
+    "maxlat": 40.7558189,
+    "maxlon": -73.9742717
+  },
+  "nodes": [
+    4676427128,
+    11022874624,
+    4676427134,
+    4676427132,
+    4676427133,
+    4676427128
+  ],
+  "geometry": [
+    { "lat": 40.7528393, "lon": -73.9764916 },
+    { "lat": 40.7537948, "lon": -73.9757964 },
+    { "lat": 40.7558189, "lon": -73.9743237 },
+    { "lat": 40.7557972, "lon": -73.9742717 },
+    { "lat": 40.7528176, "lon": -73.9764396 },
+    { "lat": 40.7528393, "lon": -73.9764916 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "18;19",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560276,
+  "bounds": {
+    "minlat": 40.7529667,
+    "minlon": -73.9768413,
+    "maxlat": 40.7548736,
+    "maxlon": -73.9754099
+  },
+  "nodes": [
+    4676427137,
+    4676427138,
+    4676427136,
+    4676427204,
+    4676427103,
+    4676427137
+  ],
+  "geometry": [
+    { "lat": 40.7529882, "lon": -73.9768413 },
+    { "lat": 40.7548736, "lon": -73.9754609 },
+    { "lat": 40.7548522, "lon": -73.9754099 },
+    { "lat": 40.7529667, "lon": -73.9767903 },
+    { "lat": 40.7529771, "lon": -73.9768150 },
+    { "lat": 40.7529882, "lon": -73.9768413 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "23;24",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560278,
+  "bounds": {
+    "minlat": 40.7528738,
+    "minlon": -73.9766231,
+    "maxlat": 40.7561750,
+    "maxlon": -73.9741834
+  },
+  "nodes": [
+    7097455197,
+    4676427140,
+    4676427200,
+    4676427139,
+    7097455197
+  ],
+  "geometry": [
+    { "lat": 40.7561750, "lon": -73.9742329 },
+    { "lat": 40.7561543, "lon": -73.9741834 },
+    { "lat": 40.7528738, "lon": -73.9765737 },
+    { "lat": 40.7528944, "lon": -73.9766231 },
+    { "lat": 40.7561750, "lon": -73.9742329 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "20;21",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560281,
+  "bounds": {
+    "minlat": 40.7530166,
+    "minlon": -73.9769608,
+    "maxlat": 40.7557348,
+    "maxlon": -73.9749418
+  },
+  "nodes": [
+    4676427149,
+    4676427142,
+    4676427141,
+    4676427208,
+    4676427105,
+    4676427149
+  ],
+  "geometry": [
+    { "lat": 40.7530393, "lon": -73.9769608 },
+    { "lat": 40.7557348, "lon": -73.9749959 },
+    { "lat": 40.7557121, "lon": -73.9749418 },
+    { "lat": 40.7530166, "lon": -73.9769067 },
+    { "lat": 40.7530285, "lon": -73.9769351 },
+    { "lat": 40.7530393, "lon": -73.9769608 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "25;26",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560283,
+  "bounds": {
+    "minlat": 40.7530684,
+    "minlon": -73.9770824,
+    "maxlat": 40.7557867,
+    "maxlon": -73.9750627
+  },
+  "nodes": [
+    4676427232,
+    4676427144,
+    4676427143,
+    4676427148,
+    4676427108,
+    4676427232
+  ],
+  "geometry": [
+    { "lat": 40.7530913, "lon": -73.9770824 },
+    { "lat": 40.7557867, "lon": -73.9751175 },
+    { "lat": 40.7557638, "lon": -73.9750627 },
+    { "lat": 40.7530684, "lon": -73.9770276 },
+    { "lat": 40.7530807, "lon": -73.9770570 },
+    { "lat": 40.7530913, "lon": -73.9770824 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "27;28",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 473560286,
+  "bounds": {
+    "minlat": 40.7531206,
+    "minlon": -73.9772043,
+    "maxlat": 40.7556935,
+    "maxlon": -73.9752901
+  },
+  "nodes": [
+    4676427239,
+    4676427147,
+    4676427145,
+    4676427146,
+    4676427112,
+    4676427239
+  ],
+  "geometry": [
+    { "lat": 40.7531435, "lon": -73.9772043 },
+    { "lat": 40.7556935, "lon": -73.9753447 },
+    { "lat": 40.7556706, "lon": -73.9752901 },
+    { "lat": 40.7531206, "lon": -73.9771497 },
+    { "lat": 40.7531322, "lon": -73.9771774 },
+    { "lat": 40.7531435, "lon": -73.9772043 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "29;30",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 513706084,
+  "bounds": {
+    "minlat": 40.7551038,
+    "minlon": -73.9886229,
+    "maxlat": 40.7558994,
+    "maxlon": -73.9868061
+  },
+  "nodes": [
+    5020832390,
+    5020832389,
+    5020832388,
+    5020832383,
+    5020832382,
+    5020832381,
+    5020832380,
+    10301631181,
+    5020832377,
+    5020832376,
+    5020832390
+  ],
+  "geometry": [
+    { "lat": 40.7558562, "lon": -73.9886229 },
+    { "lat": 40.7558994, "lon": -73.9885913 },
+    { "lat": 40.7557580, "lon": -73.9882324 },
+    { "lat": 40.7552358, "lon": -73.9870027 },
+    { "lat": 40.7551523, "lon": -73.9868061 },
+    { "lat": 40.7551038, "lon": -73.9868407 },
+    { "lat": 40.7551828, "lon": -73.9870477 },
+    { "lat": 40.7556025, "lon": -73.9880846 },
+    { "lat": 40.7556899, "lon": -73.9882836 },
+    { "lat": 40.7557680, "lon": -73.9884503 },
+    { "lat": 40.7558562, "lon": -73.9886229 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-4",
+    "level": "-4",
+    "location": "underground",
+    "name": "Times Square–42nd Street (7)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 513706097,
+  "bounds": {
+    "minlat": 40.7545455,
+    "minlon": -73.9879816,
+    "maxlat": 40.7558750,
+    "maxlon": -73.9869680
+  },
+  "nodes": [
+    5020832536,
+    5020832535,
+    5020832534,
+    5020832533,
+    5020832532,
+    5020832531,
+    5020832530,
+    5020832529,
+    5020832528,
+    5020832527,
+    5020832526,
+    5020832525,
+    5020832524,
+    5020832523,
+    5020832522,
+    5020832521,
+    5020832520,
+    5020832519,
+    5020832518,
+    5020832517,
+    5020832516,
+    5020832515,
+    5020832514,
+    5020832513,
+    5020832536
+  ],
+  "geometry": [
+    { "lat": 40.7545761, "lon": -73.9879816 },
+    { "lat": 40.7545455, "lon": -73.9879074 },
+    { "lat": 40.7546642, "lon": -73.9878215 },
+    { "lat": 40.7548038, "lon": -73.9877208 },
+    { "lat": 40.7549894, "lon": -73.9875879 },
+    { "lat": 40.7550881, "lon": -73.9875159 },
+    { "lat": 40.7552247, "lon": -73.9874171 },
+    { "lat": 40.7553515, "lon": -73.9873266 },
+    { "lat": 40.7554875, "lon": -73.9872275 },
+    { "lat": 40.7556474, "lon": -73.9871124 },
+    { "lat": 40.7557801, "lon": -73.9870169 },
+    { "lat": 40.7557978, "lon": -73.9870055 },
+    { "lat": 40.7558007, "lon": -73.9870130 },
+    { "lat": 40.7558636, "lon": -73.9869680 },
+    { "lat": 40.7558750, "lon": -73.9870301 },
+    { "lat": 40.7558240, "lon": -73.9870663 },
+    { "lat": 40.7558281, "lon": -73.9870808 },
+    { "lat": 40.7556741, "lon": -73.9871913 },
+    { "lat": 40.7554914, "lon": -73.9873219 },
+    { "lat": 40.7553239, "lon": -73.9874430 },
+    { "lat": 40.7552061, "lon": -73.9875273 },
+    { "lat": 40.7550333, "lon": -73.9876523 },
+    { "lat": 40.7548792, "lon": -73.9877627 },
+    { "lat": 40.7547370, "lon": -73.9878652 },
+    { "lat": 40.7545761, "lon": -73.9879816 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "destination": "Uptown & The Bronx",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Times Square–42nd Street (1,2,3)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 513706098,
+  "bounds": {
+    "minlat": 40.7546066,
+    "minlon": -73.9881167,
+    "maxlat": 40.7559334,
+    "maxlon": -73.9871130
+  },
+  "nodes": [
+    5020832563,
+    5020832562,
+    5020832561,
+    5020832560,
+    5020832559,
+    5020832558,
+    5020832557,
+    5020832556,
+    5020832555,
+    5020832554,
+    5020832553,
+    5020832552,
+    5020832551,
+    5020832549,
+    5020832548,
+    5020832547,
+    5020832546,
+    5020832545,
+    5020832544,
+    5020832543,
+    5020832542,
+    5020832541,
+    5020832540,
+    5020832539,
+    5020832538,
+    5020832537,
+    5020832563
+  ],
+  "geometry": [
+    { "lat": 40.7559334, "lon": -73.9871778 },
+    { "lat": 40.7559249, "lon": -73.9871130 },
+    { "lat": 40.7558611, "lon": -73.9871587 },
+    { "lat": 40.7558589, "lon": -73.9871532 },
+    { "lat": 40.7558195, "lon": -73.9871788 },
+    { "lat": 40.7556026, "lon": -73.9873359 },
+    { "lat": 40.7554054, "lon": -73.9874776 },
+    { "lat": 40.7552835, "lon": -73.9875651 },
+    { "lat": 40.7551561, "lon": -73.9876582 },
+    { "lat": 40.7549853, "lon": -73.9877798 },
+    { "lat": 40.7547477, "lon": -73.9879516 },
+    { "lat": 40.7546066, "lon": -73.9880515 },
+    { "lat": 40.7546127, "lon": -73.9880647 },
+    { "lat": 40.7546317, "lon": -73.9881167 },
+    { "lat": 40.7546521, "lon": -73.9880996 },
+    { "lat": 40.7547321, "lon": -73.9880520 },
+    { "lat": 40.7547840, "lon": -73.9880176 },
+    { "lat": 40.7548863, "lon": -73.9879456 },
+    { "lat": 40.7550252, "lon": -73.9878445 },
+    { "lat": 40.7551967, "lon": -73.9877214 },
+    { "lat": 40.7553400, "lon": -73.9876173 },
+    { "lat": 40.7554997, "lon": -73.9875025 },
+    { "lat": 40.7556561, "lon": -73.9873899 },
+    { "lat": 40.7558003, "lon": -73.9872865 },
+    { "lat": 40.7558869, "lon": -73.9872220 },
+    { "lat": 40.7558840, "lon": -73.9872145 },
+    { "lat": 40.7559334, "lon": -73.9871778 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "destination": "Downtown & Brooklyn",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Times Square–42nd Street (1,2,3)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 513706117,
+  "bounds": {
+    "minlat": 40.7551797,
+    "minlon": -73.9859833,
+    "maxlat": 40.7556873,
+    "maxlon": -73.9849474
+  },
+  "nodes": [
+    5020832726,
+    9089967786,
+    9089967787,
+    9089967788,
+    9089967791,
+    9089967790,
+    9089967789,
+    9089967792,
+    5020832726
+  ],
+  "geometry": [
+    { "lat": 40.7556873, "lon": -73.9859204 },
+    { "lat": 40.7556122, "lon": -73.9857957 },
+    { "lat": 40.7555488, "lon": -73.9856625 },
+    { "lat": 40.7552466, "lon": -73.9849474 },
+    { "lat": 40.7551797, "lon": -73.9849967 },
+    { "lat": 40.7554828, "lon": -73.9857141 },
+    { "lat": 40.7555496, "lon": -73.9858543 },
+    { "lat": 40.7556273, "lon": -73.9859833 },
+    { "lat": 40.7556873, "lon": -73.9859204 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "destination": "Grand Central",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Times Square–42nd Street (S)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "source": "estimated",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 513706124,
+  "bounds": {
+    "minlat": 40.7538233,
+    "minlon": -73.9869685,
+    "maxlat": 40.7556368,
+    "maxlon": -73.9863479
+  },
+  "nodes": [
+    5020832823,
+    5020832853,
+    5020832822,
+    5020832821,
+    5020832820,
+    5020832819,
+    5020832818,
+    5020832817,
+    5020832816,
+    5020832815,
+    5020832814,
+    5020832813,
+    5020832812,
+    5020832811,
+    5020832810,
+    5020832809,
+    5020832808,
+    5020832807,
+    5020832806,
+    5020832805,
+    5020832804,
+    5020832803,
+    5020832801,
+    5020832802,
+    5020832800,
+    5020832823
+  ],
+  "geometry": [
+    { "lat": 40.7556368, "lon": -73.9863827 },
+    { "lat": 40.7556304, "lon": -73.9863479 },
+    { "lat": 40.7555666, "lon": -73.9863664 },
+    { "lat": 40.7555533, "lon": -73.9863580 },
+    { "lat": 40.7554828, "lon": -73.9863791 },
+    { "lat": 40.7554814, "lon": -73.9863735 },
+    { "lat": 40.7553866, "lon": -73.9864010 },
+    { "lat": 40.7551562, "lon": -73.9864725 },
+    { "lat": 40.7547247, "lon": -73.9866086 },
+    { "lat": 40.7544916, "lon": -73.9866819 },
+    { "lat": 40.7542254, "lon": -73.9867655 },
+    { "lat": 40.7539907, "lon": -73.9868465 },
+    { "lat": 40.7538780, "lon": -73.9868867 },
+    { "lat": 40.7538785, "lon": -73.9868980 },
+    { "lat": 40.7538233, "lon": -73.9869139 },
+    { "lat": 40.7538297, "lon": -73.9869685 },
+    { "lat": 40.7540804, "lon": -73.9868881 },
+    { "lat": 40.7543968, "lon": -73.9867884 },
+    { "lat": 40.7547864, "lon": -73.9866671 },
+    { "lat": 40.7551121, "lon": -73.9865635 },
+    { "lat": 40.7554945, "lon": -73.9864433 },
+    { "lat": 40.7554934, "lon": -73.9864327 },
+    { "lat": 40.7554878, "lon": -73.9864020 },
+    { "lat": 40.7555340, "lon": -73.9863908 },
+    { "lat": 40.7555586, "lon": -73.9864073 },
+    { "lat": 40.7556368, "lon": -73.9863827 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "destination": "Uptown & Queens",
+    "direction": "N",
+    "gtfs:stop_id": "R16N",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Times Square–42nd Street (N,Q,R,W)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 513706125,
+  "bounds": {
+    "minlat": 40.7538462,
+    "minlon": -73.9871084,
+    "maxlat": 40.7556657,
+    "maxlon": -73.9865099
+  },
+  "nodes": [
+    5020832860,
+    5020832852,
+    5020832851,
+    5020832850,
+    5020832849,
+    5020832848,
+    5020832847,
+    5020832845,
+    5020832844,
+    5020832843,
+    5020832842,
+    5020832841,
+    5020832840,
+    5020832839,
+    5020832838,
+    5020832837,
+    5020832836,
+    5020832835,
+    5020832834,
+    5020832833,
+    5020832832,
+    5020832831,
+    5020832830,
+    5020832829,
+    5020832828,
+    5020832827,
+    5020832826,
+    5020832825,
+    5020832824,
+    5020832860
+  ],
+  "geometry": [
+    { "lat": 40.7556657, "lon": -73.9865459 },
+    { "lat": 40.7556587, "lon": -73.9865099 },
+    { "lat": 40.7556390, "lon": -73.9865170 },
+    { "lat": 40.7555936, "lon": -73.9865304 },
+    { "lat": 40.7555914, "lon": -73.9865252 },
+    { "lat": 40.7555881, "lon": -73.9865221 },
+    { "lat": 40.7555840, "lon": -73.9865219 },
+    { "lat": 40.7555845, "lon": -73.9865304 },
+    { "lat": 40.7555578, "lon": -73.9865536 },
+    { "lat": 40.7555455, "lon": -73.9865614 },
+    { "lat": 40.7554985, "lon": -73.9865734 },
+    { "lat": 40.7554921, "lon": -73.9865416 },
+    { "lat": 40.7554707, "lon": -73.9865480 },
+    { "lat": 40.7554691, "lon": -73.9865434 },
+    { "lat": 40.7553485, "lon": -73.9865811 },
+    { "lat": 40.7552101, "lon": -73.9866255 },
+    { "lat": 40.7548315, "lon": -73.9867447 },
+    { "lat": 40.7544684, "lon": -73.9868589 },
+    { "lat": 40.7541517, "lon": -73.9869590 },
+    { "lat": 40.7538462, "lon": -73.9870549 },
+    { "lat": 40.7538542, "lon": -73.9871084 },
+    { "lat": 40.7538991, "lon": -73.9870943 },
+    { "lat": 40.7539002, "lon": -73.9871042 },
+    { "lat": 40.7541116, "lon": -73.9870429 },
+    { "lat": 40.7546697, "lon": -73.9868694 },
+    { "lat": 40.7550382, "lon": -73.9867538 },
+    { "lat": 40.7554553, "lon": -73.9866220 },
+    { "lat": 40.7554820, "lon": -73.9866142 },
+    { "lat": 40.7554788, "lon": -73.9866058 },
+    { "lat": 40.7556657, "lon": -73.9865459 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "destination": "Downtown & Brooklyn",
+    "direction": "S",
+    "gtfs:stop_id": "R16S",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Times Square–42nd Street (N,Q,R,W)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759927882,
+  "bounds": {
+    "minlat": 40.7537586,
+    "minlon": -73.9777989,
+    "maxlat": 40.7560284,
+    "maxlon": -73.9761026
+  },
+  "nodes": [
+    7098953786,
+    7098953785,
+    7098871784,
+    7098871783,
+    7098953786
+  ],
+  "geometry": [
+    { "lat": 40.7560284, "lon": -73.9761555 },
+    { "lat": 40.7560062, "lon": -73.9761026 },
+    { "lat": 40.7537586, "lon": -73.9777459 },
+    { "lat": 40.7537808, "lon": -73.9777989 },
+    { "lat": 40.7560284, "lon": -73.9761555 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "41;42",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759927883,
+  "bounds": {
+    "minlat": 40.7537036,
+    "minlon": -73.9776700,
+    "maxlat": 40.7559747,
+    "maxlon": -73.9759725
+  },
+  "nodes": [
+    7098953790,
+    7098953789,
+    7098953788,
+    7098953787,
+    7098953790
+  ],
+  "geometry": [
+    { "lat": 40.7559747, "lon": -73.9760255 },
+    { "lat": 40.7559524, "lon": -73.9759725 },
+    { "lat": 40.7537036, "lon": -73.9776171 },
+    { "lat": 40.7537258, "lon": -73.9776700 },
+    { "lat": 40.7559747, "lon": -73.9760255 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "39;40",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759927884,
+  "bounds": {
+    "minlat": 40.7536517,
+    "minlon": -73.9775450,
+    "maxlat": 40.7560710,
+    "maxlon": -73.9757401
+  },
+  "nodes": [
+    7098953794,
+    7098953793,
+    7098953792,
+    7098953791,
+    7098953794
+  ],
+  "geometry": [
+    { "lat": 40.7560710, "lon": -73.9757931 },
+    { "lat": 40.7560488, "lon": -73.9757401 },
+    { "lat": 40.7536517, "lon": -73.9774921 },
+    { "lat": 40.7536739, "lon": -73.9775450 },
+    { "lat": 40.7560710, "lon": -73.9757931 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-0.5",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "38",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759944973,
+  "bounds": {
+    "minlat": 40.7532063,
+    "minlon": -73.9774198,
+    "maxlat": 40.7543911,
+    "maxlon": -73.9765165
+  },
+  "nodes": [
+    7099088055,
+    7099088054,
+    7099088053,
+    7099088052,
+    7099088051,
+    7099088055
+  ],
+  "geometry": [
+    { "lat": 40.7532290, "lon": -73.9774198 },
+    { "lat": 40.7543911, "lon": -73.9765705 },
+    { "lat": 40.7543684, "lon": -73.9765165 },
+    { "lat": 40.7532063, "lon": -73.9773657 },
+    { "lat": 40.7532182, "lon": -73.9773941 },
+    { "lat": 40.7532290, "lon": -73.9774198 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "115",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759944976,
+  "bounds": {
+    "minlat": 40.7531694,
+    "minlon": -73.9773307,
+    "maxlat": 40.7543541,
+    "maxlon": -73.9764274
+  },
+  "nodes": [
+    7099088065,
+    7099088064,
+    7099088063,
+    7099088062,
+    7099088061,
+    7099088065
+  ],
+  "geometry": [
+    { "lat": 40.7531920, "lon": -73.9773307 },
+    { "lat": 40.7543541, "lon": -73.9764814 },
+    { "lat": 40.7543315, "lon": -73.9764274 },
+    { "lat": 40.7531694, "lon": -73.9772767 },
+    { "lat": 40.7531813, "lon": -73.9773050 },
+    { "lat": 40.7531920, "lon": -73.9773307 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "114",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759944977,
+  "bounds": {
+    "minlat": 40.7531168,
+    "minlon": -73.9772051,
+    "maxlat": 40.7546597,
+    "maxlon": -73.9760392
+  },
+  "nodes": [
+    7099088073,
+    7099088072,
+    7099088071,
+    7099088070,
+    7099088069,
+    7099088073
+  ],
+  "geometry": [
+    { "lat": 40.7531394, "lon": -73.9772051 },
+    { "lat": 40.7546597, "lon": -73.9760932 },
+    { "lat": 40.7546370, "lon": -73.9760392 },
+    { "lat": 40.7531168, "lon": -73.9771511 },
+    { "lat": 40.7531287, "lon": -73.9771795 },
+    { "lat": 40.7531394, "lon": -73.9772051 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "111;112",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759944978,
+  "bounds": {
+    "minlat": 40.7529612,
+    "minlon": -73.9768341,
+    "maxlat": 40.7545041,
+    "maxlon": -73.9756682
+  },
+  "nodes": [
+    7099088078,
+    7099088077,
+    7099088076,
+    7099088075,
+    7099088074,
+    7099088078
+  ],
+  "geometry": [
+    { "lat": 40.7529839, "lon": -73.9768341 },
+    { "lat": 40.7545041, "lon": -73.9757222 },
+    { "lat": 40.7544814, "lon": -73.9756682 },
+    { "lat": 40.7529612, "lon": -73.9767801 },
+    { "lat": 40.7529731, "lon": -73.9768084 },
+    { "lat": 40.7529839, "lon": -73.9768341 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "105;106",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759944982,
+  "bounds": {
+    "minlat": 40.7530647,
+    "minlon": -73.9770799,
+    "maxlat": 40.7548719,
+    "maxlon": -73.9757238
+  },
+  "nodes": [
+    7099092286,
+    7099092285,
+    7099088084,
+    7099088083,
+    7099088082,
+    7099092286
+  ],
+  "geometry": [
+    { "lat": 40.7530874, "lon": -73.9770799 },
+    { "lat": 40.7548719, "lon": -73.9757779 },
+    { "lat": 40.7548492, "lon": -73.9757238 },
+    { "lat": 40.7530647, "lon": -73.9770258 },
+    { "lat": 40.7530766, "lon": -73.9770542 },
+    { "lat": 40.7530874, "lon": -73.9770799 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "109;110",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759944983,
+  "bounds": {
+    "minlat": 40.7530147,
+    "minlon": -73.9769561,
+    "maxlat": 40.7548206,
+    "maxlon": -73.9756040
+  },
+  "nodes": [
+    7099092297,
+    7099092294,
+    7099092293,
+    7099092296,
+    7099092295,
+    7099092297
+  ],
+  "geometry": [
+    { "lat": 40.7530373, "lon": -73.9769561 },
+    { "lat": 40.7548206, "lon": -73.9756581 },
+    { "lat": 40.7547980, "lon": -73.9756040 },
+    { "lat": 40.7530147, "lon": -73.9769020 },
+    { "lat": 40.7530265, "lon": -73.9769303 },
+    { "lat": 40.7530373, "lon": -73.9769561 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "107;108",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759955620,
+  "bounds": {
+    "minlat": 40.7529081,
+    "minlon": -73.9767472,
+    "maxlat": 40.7541093,
+    "maxlon": -73.9758037
+  },
+  "nodes": [
+    7099209029,
+    7099209028,
+    7099209027,
+    7099209026,
+    7099209029
+  ],
+  "geometry": [
+    { "lat": 40.7529474, "lon": -73.9767472 },
+    { "lat": 40.7541093, "lon": -73.9758974 },
+    { "lat": 40.7540700, "lon": -73.9758037 },
+    { "lat": 40.7529081, "lon": -73.9766536 },
+    { "lat": 40.7529474, "lon": -73.9767472 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "104",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759955621,
+  "bounds": {
+    "minlat": 40.7528711,
+    "minlon": -73.9766232,
+    "maxlat": 40.7540559,
+    "maxlon": -73.9757199
+  },
+  "nodes": [
+    7099209034,
+    7099209033,
+    7099209032,
+    7099209031,
+    7099209030,
+    7099209034
+  ],
+  "geometry": [
+    { "lat": 40.7528938, "lon": -73.9766232 },
+    { "lat": 40.7540559, "lon": -73.9757740 },
+    { "lat": 40.7540332, "lon": -73.9757199 },
+    { "lat": 40.7528711, "lon": -73.9765692 },
+    { "lat": 40.7528830, "lon": -73.9765976 },
+    { "lat": 40.7528938, "lon": -73.9766232 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "103",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 759955622,
+  "bounds": {
+    "minlat": 40.7528355,
+    "minlon": -73.9765358,
+    "maxlat": 40.7540203,
+    "maxlon": -73.9756325
+  },
+  "nodes": [
+    7099209039,
+    1690448975,
+    7099209038,
+    7099209037,
+    1690448992,
+    7099209036,
+    7099209035,
+    7099209039
+  ],
+  "geometry": [
+    { "lat": 40.7528582, "lon": -73.9765358 },
+    { "lat": 40.7538682, "lon": -73.9757996 },
+    { "lat": 40.7540203, "lon": -73.9756865 },
+    { "lat": 40.7539977, "lon": -73.9756325 },
+    { "lat": 40.7537714, "lon": -73.9757979 },
+    { "lat": 40.7528355, "lon": -73.9764817 },
+    { "lat": 40.7528474, "lon": -73.9765101 },
+    { "lat": 40.7528582, "lon": -73.9765358 }
+  ],
+  "tags": {
+    "area": "yes",
+    "height": "4'",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "network": "Metro-North Railroad",
+    "network:wikidata": "Q125908",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "102",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 804070047,
+  "bounds": {
+    "minlat": 40.7537580,
+    "minlon": -73.9767096,
+    "maxlat": 40.7563233,
+    "maxlon": -73.9747934
+  },
+  "nodes": [
+    7520740620,
+    7520740619,
+    11351474179,
+    11351474180,
+    7520740620
+  ],
+  "geometry": [
+    { "lat": 40.7537963, "lon": -73.9767096 },
+    { "lat": 40.7563233, "lon": -73.9748652 },
+    { "lat": 40.7562950, "lon": -73.9747934 },
+    { "lat": 40.7537580, "lon": -73.9766197 },
+    { "lat": 40.7537963, "lon": -73.9767096 }
+  ],
+  "tags": {
+    "area": "yes",
+    "fixme": "location approximate",
+    "layer": "-6",
+    "level": "-5",
+    "location": "underground",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "MTA Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "303;304",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 804070050,
+  "bounds": {
+    "minlat": 40.7536347,
+    "minlon": -73.9763873,
+    "maxlat": 40.7562043,
+    "maxlon": -73.9744558
+  },
+  "nodes": [
+    7520740626,
+    10558519974,
+    11351474183,
+    11351474184,
+    7520740626
+  ],
+  "geometry": [
+    { "lat": 40.7536741, "lon": -73.9763873 },
+    { "lat": 40.7562043, "lon": -73.9745417 },
+    { "lat": 40.7561679, "lon": -73.9744558 },
+    { "lat": 40.7536347, "lon": -73.9762934 },
+    { "lat": 40.7536741, "lon": -73.9763873 }
+  ],
+  "tags": {
+    "area": "yes",
+    "fixme": "location approximate",
+    "layer": "-6",
+    "level": "-5",
+    "location": "underground",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "MTA Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "301;302",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 804070083,
+  "bounds": {
+    "minlat": 40.7537601,
+    "minlon": -73.9767093,
+    "maxlat": 40.7563228,
+    "maxlon": -73.9747932
+  },
+  "nodes": [
+    7520739225,
+    7520739224,
+    11351474177,
+    11351474178,
+    7520739225
+  ],
+  "geometry": [
+    { "lat": 40.7537980, "lon": -73.9767093 },
+    { "lat": 40.7563228, "lon": -73.9748665 },
+    { "lat": 40.7562939, "lon": -73.9747932 },
+    { "lat": 40.7537601, "lon": -73.9766204 },
+    { "lat": 40.7537980, "lon": -73.9767093 }
+  ],
+  "tags": {
+    "area": "yes",
+    "fixme": "location approximate",
+    "layer": "-4",
+    "level": "-3",
+    "location": "underground",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "MTA Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "203;204",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 804070085,
+  "bounds": {
+    "minlat": 40.7536359,
+    "minlon": -73.9763881,
+    "maxlat": 40.7562042,
+    "maxlon": -73.9744561
+  },
+  "nodes": [
+    7520739231,
+    10558519973,
+    11351474181,
+    11351474182,
+    7520739231
+  ],
+  "geometry": [
+    { "lat": 40.7536759, "lon": -73.9763881 },
+    { "lat": 40.7562042, "lon": -73.9745432 },
+    { "lat": 40.7561668, "lon": -73.9744561 },
+    { "lat": 40.7536359, "lon": -73.9762939 },
+    { "lat": 40.7536759, "lon": -73.9763881 }
+  ],
+  "tags": {
+    "area": "yes",
+    "fixme": "location approximate",
+    "layer": "-4",
+    "level": "-3",
+    "location": "underground",
+    "network": "LIRR",
+    "network:wikidata": "Q125943",
+    "operator": "MTA Long Island Rail Road",
+    "operator:wikidata": "Q125943",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "201;202",
+    "train": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 903249947,
+  "bounds": {
+    "minlat": 40.7510080,
+    "minlon": -73.9770875,
+    "maxlat": 40.7518944,
+    "maxlon": -73.9750424
+  },
+  "nodes": [
+    8389238661,
+    10312331525,
+    10312331523,
+    10312331524,
+    10312331526,
+    8389238662,
+    8389238663,
+    10312331528,
+    10312331527,
+    10312331529,
+    10312331530,
+    8389238664,
+    10312331522,
+    8389238666,
+    8389238661
+  ],
+  "geometry": [
+    { "lat": 40.7510600, "lon": -73.9752107 },
+    { "lat": 40.7510641, "lon": -73.9752077 },
+    { "lat": 40.7510080, "lon": -73.9750751 },
+    { "lat": 40.7510518, "lon": -73.9750424 },
+    { "lat": 40.7511077, "lon": -73.9751752 },
+    { "lat": 40.7511115, "lon": -73.9751726 },
+    { "lat": 40.7518646, "lon": -73.9769549 },
+    { "lat": 40.7518614, "lon": -73.9769573 },
+    { "lat": 40.7518944, "lon": -73.9770349 },
+    { "lat": 40.7518234, "lon": -73.9770875 },
+    { "lat": 40.7517962, "lon": -73.9770043 },
+    { "lat": 40.7517912, "lon": -73.9770074 },
+    { "lat": 40.7516910, "lon": -73.9767228 },
+    { "lat": 40.7515816, "lon": -73.9764436 },
+    { "lat": 40.7510600, "lon": -73.9752107 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "layer": "-4",
+    "level": "-4",
+    "lit": "yes",
+    "location": "underground",
+    "name": "Grand Central–42nd Street (7)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "passenger_information_display": "yes",
+    "passenger_information_display:speech_output": "no",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes",
+    "tunnel": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 903614466,
+  "bounds": {
+    "minlat": 40.7423567,
+    "minlon": -73.9543815,
+    "maxlat": 40.7427550,
+    "maxlon": -73.9524086
+  },
+  "nodes": [
+    8392387007,
+    8392387008,
+    8392387009,
+    8392387010,
+    8392387007
+  ],
+  "geometry": [
+    { "lat": 40.7427550, "lon": -73.9543731 },
+    { "lat": 40.7423832, "lon": -73.9524086 },
+    { "lat": 40.7423567, "lon": -73.9524168 },
+    { "lat": 40.7427300, "lon": -73.9543815 },
+    { "lat": 40.7427550, "lon": -73.9543731 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Vernon Boulevard–Jackson Avenue (7)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 903614467,
+  "bounds": {
+    "minlat": 40.7424524,
+    "minlon": -73.9543498,
+    "maxlat": 40.7428410,
+    "maxlon": -73.9523840
+  },
+  "nodes": [
+    8392387011,
+    8392387012,
+    8392387013,
+    8392387014,
+    8392387011
+  ],
+  "geometry": [
+    { "lat": 40.7424524, "lon": -73.9523925 },
+    { "lat": 40.7424821, "lon": -73.9523840 },
+    { "lat": 40.7428410, "lon": -73.9543405 },
+    { "lat": 40.7428159, "lon": -73.9543498 },
+    { "lat": 40.7424524, "lon": -73.9523925 }
+  ],
+  "tags": {
+    "area": "yes",
+    "covered": "yes",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Vernon Boulevard–Jackson Avenue (7)",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tunnel": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 907544335,
+  "bounds": {
+    "minlat": 40.7516317,
+    "minlon": -73.9777574,
+    "maxlat": 40.7520425,
+    "maxlon": -73.9759470
+  },
+  "nodes": [
+    8427066920,
+    8427066921,
+    8427059015,
+    8427059014,
+    10312395873,
+    8427066920
+  ],
+  "geometry": [
+    { "lat": 40.7520425, "lon": -73.9759678 },
+    { "lat": 40.7519785, "lon": -73.9759470 },
+    { "lat": 40.7516317, "lon": -73.9777346 },
+    { "lat": 40.7516919, "lon": -73.9777574 },
+    { "lat": 40.7517481, "lon": -73.9774979 },
+    { "lat": 40.7520425, "lon": -73.9759678 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "no",
+    "bin": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Grand Central–42nd Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 907544336,
+  "bounds": {
+    "minlat": 40.7514925,
+    "minlon": -73.9777086,
+    "maxlat": 40.7519123,
+    "maxlon": -73.9759074
+  },
+  "nodes": [
+    8427059016,
+    8427066917,
+    10312395872,
+    10312395868,
+    8427066919,
+    8427066918,
+    10312395871,
+    8427059016
+  ],
+  "geometry": [
+    { "lat": 40.7515590, "lon": -73.9777086 },
+    { "lat": 40.7514925, "lon": -73.9776839 },
+    { "lat": 40.7517710, "lon": -73.9762906 },
+    { "lat": 40.7518009, "lon": -73.9761679 },
+    { "lat": 40.7518684, "lon": -73.9759074 },
+    { "lat": 40.7519123, "lon": -73.9759219 },
+    { "lat": 40.7516013, "lon": -73.9775160 },
+    { "lat": 40.7515590, "lon": -73.9777086 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "no",
+    "bin": "yes",
+    "indoor": "area",
+    "layer": "-2",
+    "level": "-2",
+    "lit": "yes",
+    "location": "underground",
+    "name": "Grand Central–42nd Street",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "passenger_information_display": "yes",
+    "passenger_information_display:speech_output": "no",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "subway": "yes",
+    "surface": "paved",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 911683972,
+  "bounds": {
+    "minlat": 40.7523470,
+    "minlon": -73.9795993,
+    "maxlat": 40.7529884,
+    "maxlon": -73.9782984
+  },
+  "nodes": [
+    8465053908,
+    8465053911,
+    8465056118,
+    8465053915,
+    8465053908
+  ],
+  "geometry": [
+    { "lat": 40.7524785, "lon": -73.9782984 },
+    { "lat": 40.7523470, "lon": -73.9783979 },
+    { "lat": 40.7528573, "lon": -73.9795993 },
+    { "lat": 40.7529884, "lon": -73.9794997 },
+    { "lat": 40.7524785, "lon": -73.9782984 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "indoor": "area",
+    "layer": "-1",
+    "level": "-1",
+    "location": "underground",
+    "name": "Grand Central",
+    "network": "NYC Subway",
+    "network:wikidata": "Q7733",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

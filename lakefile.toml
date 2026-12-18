@@ -105,3 +105,7 @@ srcDir = "crayons/cross-bronx-express"
 [[lean_lib]]
 name = "SoutheastQueens"
 srcDir = "crayons/southeast-queens"
+
+[[lean_lib]]
+name = "NewtownWestShore"
+srcDir = "crayons/newtown-west-shore"

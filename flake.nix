@@ -158,6 +158,11 @@
           groups = [ "a-better-billion" ];
           phase = 3;
         };
+        newtown-west-shore = {
+          output = "newtown_west_shore.geojson";
+          view = "12.6/40.757/-73.985";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

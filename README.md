@@ -133,6 +133,10 @@ regional through-running crayons) are drawn once.
   Second Avenue to Houston Street, with a connection from the IND 63rd Street Line.
 - `second-avenue-phase-4` – (in `a-better-billion`) on from Houston Street under Chrystie
   Street and the Bowery onto the Nassau Street Line south of Chambers Street.
+- `newtown-west-shore` – the Newtown–West Shore tunnel: off the Northern Branch at North
+  Bergen under the Palisades and the Hudson to Weehawken, 10th Avenue–44th Street, Times
+  Square and Grand Central, under the East River to Hunters Point, and up onto the LIRR
+  Montauk Branch at Blissville.
 - `ibx` – (in `a-better-billion`) the Interborough Express, which the plan builds on: two
   light-rail tracks beside the freight tracks of the LIRR Bay Ridge Branch and the CSX
   Fremont Secondary, from Brooklyn Army Terminal to Roosevelt Avenue, nineteen stations.
