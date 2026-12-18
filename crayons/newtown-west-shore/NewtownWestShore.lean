@@ -1,6 +1,6 @@
 import Crayon.Spec
 /-! The proposal: Alon Levy's Newtown–West Shore tunnel ("Assume Normal Costs: An Update",
-2023; 9.7 km, $4 billion), the main new regional rail tunnel of his plan. The West Shore
+2023; 9.7 km, $4 billion), the main new regional rail tunnel of their plan. The West Shore
 side (the River Line and Northern Branch at North Bergen, which in the plan carry the
 Pascack Valley and Bergen County lines) dives under the Palisades, crosses the Hudson to a
 station at 10th Avenue and 44th Street, then Times Square between 7th and 8th Avenues and
