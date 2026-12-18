@@ -209,6 +209,8 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
   - `streetcar-college-point` – from College Point down College Point Boulevard to
     Flushing–Main Street, and across Flushing Meadows along the Horace Harding Expressway to
     Junction Boulevard.
+  - `streetcar-main-street` – the Bronx–Whitestone Bridge streetcar on from the bridge's
+    Queens end into Flushing, and down Main Street to Queens Boulevard at Briarwood.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
