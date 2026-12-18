@@ -298,6 +298,11 @@
           view = "14.2/40.783/-73.963";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-queensboro-bridge = {
+          output = "streetcar_queensboro_bridge.geojson";
+          view = "14.4/40.757/-73.954";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

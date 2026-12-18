@@ -195,6 +195,8 @@ LaGuardia, the IBX, the regional through-running crayons) are drawn once.
 - Streetcars, in dedicated lanes along the streets:
   - `streetcar-86th-street` – Manhattan's 86th Street crosstown, from Riverside Drive through
     the Central Park transverse to East End Avenue.
+  - `streetcar-queensboro-bridge` – from Lexington Avenue along East 60th Street and over the
+    Queensboro Bridge's north outer roadway to Queens Plaza, where the Queens lines carry on.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
