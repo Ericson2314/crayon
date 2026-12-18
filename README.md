@@ -204,6 +204,8 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
   - `streetcar-queens-boulevard` – the Queensboro Bridge streetcar on from Queens Plaza, under
     the 7 and down Queens Boulevard to Briarwood and along Hillside Avenue to Sutphin
     Boulevard, Jamaica.
+  - `streetcar-junction-boulevard` – from LaGuardia Airport down 94th Street and Junction
+    Boulevard to Queens Boulevard, and down Woodhaven Boulevard to Forest Park.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

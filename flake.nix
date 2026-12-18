@@ -308,6 +308,11 @@
           view = "13.2/40.7278/-73.8756";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-junction-boulevard = {
+          output = "streetcar_junction_boulevard.geojson";
+          view = "13.8/40.7392/-73.8665";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
