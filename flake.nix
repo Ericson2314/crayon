@@ -158,6 +158,11 @@
           groups = [ "a-better-billion" ];
           phase = 3;
         };
+        university-avenue = {
+          output = "university_avenue.geojson";
+          view = "13.6/40.852/-73.915";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

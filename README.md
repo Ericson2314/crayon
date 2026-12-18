@@ -156,3 +156,9 @@ regional through-running crayons) are drawn once.
   Street, under Hillside Avenue to Springfield Boulevard–Queens Village.
 - `cross-bronx-express` – (in `a-better-billion`) a new line across the north Bronx, in
   tunnel from Broadway at Marble Hill along Fordham Road and Pelham Parkway to Co-op City South.
+
+In `assume-normal-costs` only:
+
+- `university-avenue` – a branch of the 4 off the Jerome Avenue el north of 161st Street, in
+  tunnel under Ogden and University Avenues to Fordham Road, north to Kingsbridge Road and west
+  to Marble Hill–225th Street.
