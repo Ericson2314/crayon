@@ -2,12 +2,41 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-18T06:06:58Z",
+    "timestamp_osm_base": "2026-12-18T09:14:35Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
 
-
+{
+  "type": "way",
+  "id": 279410756,
+  "bounds": {
+    "minlat": 40.7614165,
+    "minlon": -74.0240259,
+    "maxlat": 40.7619204,
+    "maxlon": -74.0236433
+  },
+  "nodes": [
+    2836186118,
+    2836186124,
+    2836186119
+  ],
+  "geometry": [
+    { "lat": 40.7614165, "lon": -74.0240259 },
+    { "lat": 40.7619025, "lon": -74.0236569 },
+    { "lat": 40.7619204, "lon": -74.0236433 }
+  ],
+  "tags": {
+    "light_rail": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform"
+  }
+}
 
   ]
 }
