@@ -328,6 +328,11 @@
           view = "14.1/40.7310/-73.8150";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-lefferts-boulevard = {
+          output = "streetcar_lefferts_boulevard.geojson";
+          view = "14.2/40.6879/-73.8260";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

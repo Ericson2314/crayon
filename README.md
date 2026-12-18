@@ -213,6 +213,8 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
     Queens end into Flushing, and down Main Street to Queens Boulevard at Briarwood.
   - `streetcar-kissena-boulevard` – from Flushing–Main Street down Kissena and Parsons
     Boulevards to Jamaica Center.
+  - `streetcar-lefferts-boulevard` – from Kew Gardens–Union Turnpike down Lefferts Boulevard to
+    the AirTrain's Lefferts Boulevard station at JFK.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
