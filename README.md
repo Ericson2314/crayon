@@ -217,6 +217,10 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
     the AirTrain's Lefferts Boulevard station at JFK.
   - `streetcar-sutphin-boulevard` – from Hillside Avenue down Sutphin Boulevard past Jamaica
     station, through South Jamaica and along the JFK Expressway to JFK's Terminals 5 and 7.
+  - `streetcar-merrick-boulevard` – from Jamaica Center down Merrick Boulevard through St.
+    Albans and Springfield Gardens to Laurelton at the city line.
+  - `streetcar-rosedale` – from Jamaica Center down Guy R. Brewer Boulevard and along 147th
+    Avenue through Rosedale to the Green Acres Mall.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the

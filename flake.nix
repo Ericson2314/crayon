@@ -338,6 +338,16 @@
           view = "14.0/40.6759/-73.7944";
           groups = [ "assume-normal-costs" ];
         };
+        streetcar-merrick-boulevard = {
+          output = "streetcar_merrick_boulevard.geojson";
+          view = "14.1/40.6897/-73.7656";
+          groups = [ "assume-normal-costs" ];
+        };
+        streetcar-rosedale = {
+          output = "streetcar_rosedale.geojson";
+          view = "14.0/40.6809/-73.7618";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's
