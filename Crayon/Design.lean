@@ -91,6 +91,9 @@ structure Alignment where
   levels : List (LonLat × Level) := []
   /-- the kind of railway, if not the crayon's -/
   kind : Option Kind := none
+  /-- the alignment ends in a turnout onto the existing track (its last curve is the turnout's
+  lead curve): the export draws a switch where that curve meets the track -/
+  switchAtEnd : Bool := false
 deriving Repr, Inhabited
 
 /-- a platform: a side platform `outside` a track, or an island `between` two -/

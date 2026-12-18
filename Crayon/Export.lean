@@ -458,6 +458,20 @@ def levelPieces (ctx : Ctx) (as : Alignments) (t : Traced) (name : String) (line
 def lineLength (l : Line) : Float :=
   (List.range (l.size - 1)).foldl (fun acc i => acc + dist l[i]! l[i + 1]!) f0
 
+/-- a switch where an alignment's turnout meets the existing track (`switchAtEnd`): at the end
+of its last curve, where the final tangent along the existing track begins. Drawn by the map's
+switch layer, as an OSM `railway=switch` node is. -/
+def switchFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
+  as.filterMap fun (name, a) => do
+    guard a.switchAtEnd
+    let pts ← (t.traced.find? (·.1 == name)).map (·.2)
+    let last := match a.elements.getLast? with | some (.tangent l) => l | _ => 0.0
+    let s := (pts.size - 1).toFloat * STEP - last
+    let p := pointAt pts s
+    return feature "standard_railway_switch_ref"
+      [("railway", .str "switch"), ("type", .str "default"), ("crayon", .str "switch"), ("alignment", .str name)]
+      (J.obj [("type", .str "Point"), ("coordinates", coord ctx.fr p.xy)])
+
 def trackFeatures (ctx : Ctx) (as : Alignments) (t : Traced) : List Feature :=
   t.tracks.foldl (fun acc (name, lines) => acc ++ lines.foldl (fun acc (n, line) =>
     acc ++ (levelPieces ctx as t name line).map fun (piece, level) =>
@@ -699,7 +713,7 @@ def run (c : Crayon) : IO Unit := do
   -- tracks by OSM way id in the `railway_line_high` tile layer; then the crayon's other removed
   -- features, by tile layer
   let replaced := c.replaced ctx.osm ctx.fr as
-  let features := trackFeatures ctx as t ++ keptFeatures ctx as t replaced ++ (← extraFeatures ctx as) ++ stations
+  let features := trackFeatures ctx as t ++ switchFeatures ctx as t ++ keptFeatures ctx as t replaced ++ (← extraFeatures ctx as) ++ stations
   let removed : List Feature := replaced.map (removedFeature ctx.osm "railway_line_high" <| .num ·) ++
     c.removesAlso.flatMap fun (layer, ids) => ids.map (removedFeature ctx.osm layer)
   -- the overlay format: per tile layer, a collection of the features drawn as that layer

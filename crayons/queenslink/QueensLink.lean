@@ -28,7 +28,9 @@ its own side's local: under 66th Avenue the tracks part; the southbound one (`so
 onto the south local at the south bellmouth, about halfway between the stations; the
 northbound one (`north`) carries on under all four Queens Boulevard tracks, turns west on the
 north side and joins the north local from its own side just east of 63rd Drive's platforms,
-where Lynch marks the north bellmouth's other end.
+where Lynch marks the north bellmouth's other end. Each joins its local as a switch does: in
+at a #8 turnout's angle (7.2°), on its lead curve (about 230 m, no spiral), with the switch
+drawn where that curve meets the local.
 
 Choices made without asking: side platforms, 600 ft (183 m), as the old branch had.
 
@@ -68,6 +70,7 @@ def line : Alignment := {
 off the local onto 66th Avenue. Drawn from where the tracks part under 66th Avenue (track 2's
 place in `line`'s band) onto the local. -/
 def south : Alignment := {
+  switchAtEnd := true
   start := some ⟨-73.85701237, 40.72613262⟩   -- `line`'s track 2 at its end
   bearing := 25.468              -- `line`'s end bearing
   tracks := 1
@@ -75,8 +78,9 @@ def south : Alignment := {
     «end» := [(1, { way := 818901045, node := some ⟨-73.8605909, 40.7294256⟩ })]   -- onto local track 2, east of 63rd Drive's platforms
   }
   elements := [
-    .tangent .fit,              -- on up 66th Avenue (fit: length so the curve lands on the local)
-    .curve 160 40 .fit,         -- left under Queens Boulevard onto the local: the south bellmouth
+    .curve 160 40 190.6,       -- left, round towards Queens Boulevard, approaching the local at a #8 turnout's angle (7.2°)
+    .tangent .fit,              -- in towards the local (fit: length so the turnout lands on it)
+    .curve 230 0 .fit,          -- the turnout onto the local: a #8's lead curve (about 230 m, no spiral), the south bellmouth
     .tangent .fit]              -- along the local to the tie (fit)
   levels := [(⟨-73.85699198, 40.72616506⟩, .tunnel)]
 }
@@ -86,6 +90,7 @@ straight under 66th Avenue beneath all four Queens Boulevard tracks, then round 
 the north side, and onto the local from its own side (the north bellmouth, which bends north
 off the local, drops, and crosses under). -/
 def north : Alignment := {
+  switchAtEnd := true
   start := some ⟨-73.85696871, 40.72611686⟩   -- `line`'s track 1 at its end
   bearing := 25.468
   tracks := 1
@@ -94,9 +99,9 @@ def north : Alignment := {
   }
   elements := [
     .tangent 70,                -- on under 66th Avenue, under the Queens Boulevard tracks, and up
-    .curve 150 40 221.8,        -- left, round to the west on the north side of the line
-    .tangent .fit,              -- west beside the line (fit: length so the curve lands on the local)
-    .curve (-800) 60 .fit,      -- right, onto the local from the north
+    .curve 150 40 213.9,        -- left, round to the west on the north side of the line, approaching the local at a #8 turnout's angle (7.2°)
+    .tangent .fit,              -- in towards the local (fit: length so the turnout lands on it)
+    .curve (-230) 0 .fit,       -- the turnout onto the local from the north: a #8's lead curve (about 230 m, no spiral)
     .tangent .fit]              -- along the local to the tie (fit)
   levels := [(⟨-73.85694832, 40.72614930⟩, .tunnel)]
 }
