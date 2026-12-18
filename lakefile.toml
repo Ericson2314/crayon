@@ -261,3 +261,51 @@ srcDir = "crayons/streetcar-bay-ridge-86th-street"
 [[lean_lib]]
 name = "StreetcarRedHook"
 srcDir = "crayons/streetcar-red-hook"
+
+[[lean_lib]]
+name = "StreetcarTremontAvenue"
+srcDir = "crayons/streetcar-tremont-avenue"
+
+[[lean_lib]]
+name = "StreetcarFordhamPelham"
+srcDir = "crayons/streetcar-fordham-pelham"
+
+[[lean_lib]]
+name = "StreetcarGunHillRoad"
+srcDir = "crayons/streetcar-gun-hill-road"
+
+[[lean_lib]]
+name = "StreetcarWebsterAvenue"
+srcDir = "crayons/streetcar-webster-avenue"
+
+[[lean_lib]]
+name = "StreetcarGrandConcourse"
+srcDir = "crayons/streetcar-grand-concourse"
+
+[[lean_lib]]
+name = "StreetcarThirdAvenueBronx"
+srcDir = "crayons/streetcar-third-avenue-bronx"
+
+[[lean_lib]]
+name = "StreetcarSouthernBoulevard"
+srcDir = "crayons/streetcar-southern-boulevard"
+
+[[lean_lib]]
+name = "StreetcarWhitestone"
+srcDir = "crayons/streetcar-whitestone"
+
+[[lean_lib]]
+name = "Streetcar161stStreet"
+srcDir = "crayons/streetcar-161st-street"
+
+[[lean_lib]]
+name = "Streetcar170thStreet"
+srcDir = "crayons/streetcar-170th-street"
+
+[[lean_lib]]
+name = "Streetcar149thStreet"
+srcDir = "crayons/streetcar-149th-street"
+
+[[lean_lib]]
+name = "StreetcarKingsbridgeRoad"
+srcDir = "crayons/streetcar-kingsbridge-road"

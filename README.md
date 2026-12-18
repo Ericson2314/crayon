@@ -233,6 +233,27 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
     Boulevard, and North Conduit Avenue into Queens to Howard Beach–JFK Airport.
   - `streetcar-kings-highway` – from Shore Road along Bay Ridge Parkway, Kings Highway and
     Flatlands Avenue, up Fountain Avenue to Linden Boulevard.
+  - `streetcar-tremont-avenue` – Tremont Avenue, from West 181st Street over the Washington
+    Bridge and the length of Tremont Avenue to Throgs Neck.
+  - `streetcar-fordham-pelham` – from West 207th Street over the University Heights Bridge,
+    along Fordham Road and Pelham Parkway to Pelham Bay.
+  - `streetcar-gun-hill-road` – from 238th Street by Mosholu Parkway and Gun Hill Road to
+    Co-op City and Pelham Parkway.
+  - `streetcar-webster-avenue` – down Webster Avenue from Gun Hill Road and by Brook Avenue
+    to 149th Street.
+  - `streetcar-grand-concourse` – the Grand Concourse, Mosholu Parkway to 138th Street.
+  - `streetcar-third-avenue-bronx` – down Third Avenue from Fordham Plaza over the Third
+    Avenue Bridge to 125th Street.
+  - `streetcar-southern-boulevard` – Southern Boulevard from Fordham Road and Hunts Point
+    Avenue to the Hunts Point markets.
+  - `streetcar-whitestone` – East 177th Street from West Farms through Parkchester to the
+    Bronx–Whitestone Bridge.
+  - `streetcar-161st-street` – from 155th Street over the Macombs Dam Bridge along 161st and
+    163rd Streets to Hunts Point Avenue.
+  - `streetcar-170th-street` – from the Washington Bridge along 170th and 169th Streets to
+    Whitlock Avenue.
+  - `streetcar-149th-street` – from 145th Street over its bridge along 149th Street.
+  - `streetcar-kingsbridge-road` – Kingsbridge Road from Marble Hill to Fordham Road.
 
 - `queenslink` – (in `a-better-billion`) QueensLink: the M train
   from the Queens Boulevard locals east of 63rd Drive, in tunnel under 67th Avenue, down the
