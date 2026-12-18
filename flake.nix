@@ -163,6 +163,10 @@
           view = "12.6/40.757/-73.985";
           groups = [ "assume-normal-costs" ];
         };
+        tottenville-perth-amboy = {
+          output = "tottenville_perth_amboy.geojson";
+          view = "14.6/40.509/-74.262";
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

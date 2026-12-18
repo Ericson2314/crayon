@@ -160,3 +160,6 @@ regional through-running crayons) are drawn once.
   Street, under Hillside Avenue to Springfield Boulevard–Queens Village.
 - `cross-bronx-express` – (in `a-better-billion`) a new line across the north Bronx, in
   tunnel from Broadway at Marble Hill along Fordham Road and Pelham Parkway to Co-op City South.
+- `tottenville-perth-amboy` – (a separate idea, in no group) the Staten Island Railway on from
+  Tottenville over the Arthur Kill on a lift bridge, and under Smith Street to a terminal at NJ
+  Transit's Perth Amboy station on the North Jersey Coast Line.
