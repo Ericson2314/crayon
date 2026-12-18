@@ -13,7 +13,8 @@
       "tunnel": true,
       "alignment": "line",
       "track": 1,
-      "way_length": 6194.2
+      "maxspeed": 75,
+      "way_length": 5454.5
      },
      "geometry": {
       "type": "LineString",
@@ -5477,6 +5478,29 @@
        [
         -73.93859258,
         40.58368585
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 90,
+      "way_length": 739.7
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.93859258,
+        40.58368585
        ],
        [
         -73.93857378,
@@ -6231,7 +6255,8 @@
       "tunnel": true,
       "alignment": "line",
       "track": 2,
-      "way_length": 6192.8
+      "maxspeed": 90,
+      "way_length": 5385.9
      },
      "geometry": {
       "type": "LineString",
@@ -11627,6 +11652,29 @@
        [
         -73.93877953,
         40.58427774
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 75,
+      "way_length": 71.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.93877953,
+        40.58427774
        ],
        [
         -73.93877082,
@@ -11696,6 +11744,29 @@
         -73.93855226,
         40.58369882
        ],
+       [
+        -73.93853364,
+        40.58366597
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 90,
+      "way_length": 735.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.93853364,
         40.58366597

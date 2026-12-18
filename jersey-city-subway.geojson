@@ -13,7 +13,8 @@
       "tunnel": true,
       "alignment": "line",
       "track": 1,
-      "way_length": 2591.7
+      "maxspeed": 85,
+      "way_length": 654.2
      },
      "geometry": {
       "type": "LineString",
@@ -681,6 +682,29 @@
        [
         -74.03737195,
         40.71669822
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 55,
+      "way_length": 244.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -74.03737195,
+        40.71669822
        ],
        [
         -74.03737961,
@@ -926,6 +950,29 @@
         -74.0394104,
         40.71552879
        ],
+       [
+        -74.03945717,
+        40.71553343
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 85,
+      "way_length": 1242.1
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -74.03945717,
         40.71553343
@@ -2173,6 +2220,29 @@
        [
         -74.05401153,
         40.71721691
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 55,
+      "way_length": 311
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -74.05401153,
+        40.71721691
        ],
        [
         -74.05405885,
@@ -2481,6 +2551,29 @@
        [
         -74.0560576,
         40.71546799
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 90,
+      "way_length": 139.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -74.0560576,
+        40.71546799
        ],
        [
         -74.05604597,
@@ -2634,6 +2727,7 @@
       "crayon": "track",
       "alignment": "line",
       "track": 1,
+      "maxspeed": 90,
       "way_length": 268.9
      },
      "geometry": {
@@ -2928,7 +3022,8 @@
       "tunnel": true,
       "alignment": "line",
       "track": 2,
-      "way_length": 2590.2
+      "maxspeed": 85,
+      "way_length": 654.2
      },
      "geometry": {
       "type": "LineString",
@@ -3596,6 +3691,29 @@
        [
         -74.03732629,
         40.71669272
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 55,
+      "way_length": 251
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -74.03732629,
+        40.71669272
        ],
        [
         -74.03733405,
@@ -3841,6 +3959,29 @@
         -74.03941615,
         40.71549403
        ],
+       [
+        -74.03946341,
+        40.71549872
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 85,
+      "way_length": 1242.1
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -74.03946341,
         40.71549872
@@ -5088,6 +5229,29 @@
        [
         -74.05401753,
         40.71718217
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 55,
+      "way_length": 303.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -74.05401753,
+        40.71718217
        ],
        [
         -74.0540643,
@@ -5396,6 +5560,29 @@
        [
         -74.05601272,
         40.7154764
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 90,
+      "way_length": 139.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -74.05601272,
+        40.7154764
        ],
        [
         -74.05600119,
@@ -5549,6 +5736,7 @@
       "crayon": "track",
       "alignment": "line",
       "track": 2,
+      "maxspeed": 90,
       "way_length": 268.9
      },
      "geometry": {

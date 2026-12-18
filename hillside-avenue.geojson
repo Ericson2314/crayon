@@ -13,6 +13,7 @@
       "tunnel": true,
       "alignment": "line",
       "track": 1,
+      "maxspeed": 90,
       "way_length": 3594.6
      },
      "geometry": {
@@ -3639,6 +3640,7 @@
       "tunnel": true,
       "alignment": "line",
       "track": 2,
+      "maxspeed": 90,
       "way_length": 3593.4
      },
      "geometry": {

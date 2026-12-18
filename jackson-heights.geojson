@@ -13,7 +13,8 @@
       "crayon": "track",
       "alignment": "lirr-main",
       "track": 1,
-      "way_length": 4192.8
+      "maxspeed": 155,
+      "way_length": 2350.8
      },
      "geometry": {
       "type": "LineString",
@@ -2381,6 +2382,29 @@
        [
         -73.89584053,
         40.74802037
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 1,
+      "maxspeed": 100,
+      "way_length": 44.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.89584053,
+        40.74802037
        ],
        [
         -73.89586474,
@@ -2422,6 +2446,29 @@
         -73.89609282,
         40.74832816
        ],
+       [
+        -73.89611963,
+        40.74835833
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 1,
+      "maxspeed": 85,
+      "way_length": 188.8
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89611963,
         40.74835833
@@ -2610,6 +2657,29 @@
         -73.8977367,
         40.74945474
        ],
+       [
+        -73.89777795,
+        40.74947283
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 1,
+      "maxspeed": 160,
+      "way_length": 412.1
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89777795,
         40.74947283
@@ -3025,6 +3095,29 @@
        [
         -73.90203828,
         40.75128359
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 1,
+      "maxspeed": 120,
+      "way_length": 40.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.90203828,
+        40.75128359
        ],
        [
         -73.90208031,
@@ -3062,6 +3155,29 @@
         -73.90242036,
         40.75143228
        ],
+       [
+        -73.90246342,
+        40.75144805
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 1,
+      "maxspeed": 110,
+      "way_length": 402
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90246342,
         40.75144805
@@ -3462,6 +3578,29 @@
         -73.90706488,
         40.75187031
        ],
+       [
+        -73.90711166,
+        40.75186339
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 1,
+      "maxspeed": 160,
+      "way_length": 754.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90711166,
         40.75186339
@@ -4235,7 +4374,8 @@
       "crayon": "track",
       "alignment": "lirr-main",
       "track": 2,
-      "way_length": 4190.3
+      "maxspeed": 155,
+      "way_length": 2353.1
      },
      "geometry": {
       "type": "LineString",
@@ -6603,6 +6743,29 @@
        [
         -73.89588091,
         40.7480024
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 2,
+      "maxspeed": 95,
+      "way_length": 52.2
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.89588091,
+        40.7480024
        ],
        [
         -73.89590503,
@@ -6652,6 +6815,29 @@
         -73.89618529,
         40.74836816
        ],
+       [
+        -73.89621258,
+        40.74839774
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 2,
+      "maxspeed": 85,
+      "way_length": 179
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89621258,
         40.74839774
@@ -6832,6 +7018,29 @@
         -73.89776023,
         40.74942406
        ],
+       [
+        -73.89780134,
+        40.74944209
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 2,
+      "maxspeed": 160,
+      "way_length": 411.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89780134,
         40.74944209
@@ -7247,6 +7456,29 @@
        [
         -73.90206042,
         40.75125232
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 2,
+      "maxspeed": 120,
+      "way_length": 40.1
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.90206042,
+        40.75125232
        ],
        [
         -73.90210231,
@@ -7284,6 +7516,29 @@
         -73.90244085,
         40.75140038
        ],
+       [
+        -73.90248367,
+        40.75141605
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 2,
+      "maxspeed": 110,
+      "way_length": 399.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90248367,
         40.75141605
@@ -7684,6 +7939,29 @@
         -73.90705599,
         40.75183548
        ],
+       [
+        -73.90710261,
+        40.75182858
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 2,
+      "maxspeed": 160,
+      "way_length": 754.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90710261,
         40.75182858
@@ -8457,7 +8735,8 @@
       "crayon": "track",
       "alignment": "lirr-main",
       "track": 3,
-      "way_length": 4127.8
+      "maxspeed": 155,
+      "way_length": 2355.4
      },
      "geometry": {
       "type": "LineString",
@@ -10825,6 +11104,29 @@
        [
         -73.89592129,
         40.74798444
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 3,
+      "maxspeed": 90,
+      "way_length": 59.8
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.89592129,
+        40.74798444
        ],
        [
         -73.89594533,
@@ -10882,6 +11184,29 @@
         -73.89627824,
         40.7484064
        ],
+       [
+        -73.89630601,
+        40.7484353
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 3,
+      "maxspeed": 85,
+      "way_length": 169.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89630601,
         40.7484353
@@ -11054,6 +11379,29 @@
         -73.89778375,
         40.74939338
        ],
+       [
+        -73.89782472,
+        40.74941135
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 3,
+      "maxspeed": 160,
+      "way_length": 411.8
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89782472,
         40.74941135
@@ -11466,6 +11814,29 @@
         -73.90204087,
         40.75120405
        ],
+       [
+        -73.90208256,
+        40.75122106
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 3,
+      "maxspeed": 110,
+      "way_length": 436.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90208256,
         40.75122106
@@ -11906,6 +12277,29 @@
         -73.90704709,
         40.75180064
        ],
+       [
+        -73.90709355,
+        40.75179376
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 3,
+      "maxspeed": 160,
+      "way_length": 694.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90709355,
         40.75179376
@@ -12619,7 +13013,8 @@
       "crayon": "track",
       "alignment": "lirr-main",
       "track": 4,
-      "way_length": 4128.7
+      "maxspeed": 155,
+      "way_length": 2357.8
      },
      "geometry": {
       "type": "LineString",
@@ -14987,6 +15382,29 @@
        [
         -73.89596167,
         40.74796647
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 4,
+      "maxspeed": 90,
+      "way_length": 59.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.89596167,
+        40.74796647
        ],
        [
         -73.89598562,
@@ -15044,6 +15462,29 @@
         -73.89631623,
         40.74838566
        ],
+       [
+        -73.89634372,
+        40.74841427
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 4,
+      "maxspeed": 85,
+      "way_length": 167.7
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89634372,
         40.74841427
@@ -15216,6 +15657,29 @@
         -73.89780728,
         40.7493627
        ],
+       [
+        -73.89784811,
+        40.74938061
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 4,
+      "maxspeed": 160,
+      "way_length": 411.7
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89784811,
         40.74938061
@@ -15631,6 +16095,29 @@
        [
         -73.9021047,
         40.75118979
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 4,
+      "maxspeed": 115,
+      "way_length": 47.7
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.9021047,
+        40.75118979
        ],
        [
         -73.90214631,
@@ -15676,6 +16163,29 @@
         -73.9025666,
         40.75136736
        ],
+       [
+        -73.90260914,
+        40.75138246
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 4,
+      "maxspeed": 110,
+      "way_length": 386.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90260914,
         40.75138246
@@ -16068,6 +16578,29 @@
         -73.9070382,
         40.7517658
        ],
+       [
+        -73.9070845,
+        40.75175895
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-main",
+      "track": 4,
+      "maxspeed": 160,
+      "way_length": 698
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.9070845,
         40.75175895
@@ -16785,7 +17318,8 @@
       "crayon": "track",
       "alignment": "lirr-pw",
       "track": 5,
-      "way_length": 3328.3
+      "maxspeed": 155,
+      "way_length": 147
      },
      "geometry": {
       "type": "LineString",
@@ -16942,6 +17476,29 @@
         -73.91350016,
         40.75089964
        ],
+       [
+        -73.91345414,
+        40.75090826
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 160,
+      "way_length": 545.6
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.91345414,
         40.75090826
@@ -17489,6 +18046,29 @@
        [
         -73.90712072,
         40.75189821
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 120,
+      "way_length": 40.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.90712072,
+        40.75189821
        ],
        [
         -73.90707378,
@@ -17526,6 +18106,29 @@
         -73.90669586,
         40.75195544
        ],
+       [
+        -73.9066483,
+        40.75196092
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 110,
+      "way_length": 400.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.9066483,
         40.75196092
@@ -17922,6 +18525,29 @@
         -73.90210058,
         40.75134891
        ],
+       [
+        -73.90205831,
+        40.75133193
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 160,
+      "way_length": 416.2
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90205831,
         40.75133193
@@ -18341,6 +18967,29 @@
        [
         -73.89775457,
         40.74950357
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 105,
+      "way_length": 40.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.89775457,
+        40.74950357
        ],
        [
         -73.89771318,
@@ -18378,6 +19027,29 @@
         -73.8973846,
         40.74933411
        ],
+       [
+        -73.89734404,
+        40.74931422
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 85,
+      "way_length": 61
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89734404,
         40.74931422
@@ -18438,6 +19110,29 @@
         -73.89680559,
         40.74900648
        ],
+       [
+        -73.89676994,
+        40.74898238
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 90,
+      "way_length": 138
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89676994,
         40.74898238
@@ -18574,6 +19269,29 @@
         -73.8957757,
         40.74804921
        ],
+       [
+        -73.89575044,
+        40.74801836
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 160,
+      "way_length": 762.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89575044,
         40.74801836
@@ -19341,6 +20059,29 @@
        [
         -73.89145232,
         40.74199285
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 105,
+      "way_length": 47.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.89145232,
+        40.74199285
        ],
        [
         -73.89143157,
@@ -19386,6 +20127,29 @@
         -73.89121443,
         40.74164683
        ],
+       [
+        -73.89119146,
+        40.74161614
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 95,
+      "way_length": 660.7
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89119146,
         40.74161614
@@ -20065,6 +20829,29 @@
        [
         -73.88440447,
         40.73987557
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 5,
+      "maxspeed": 160,
+      "way_length": 67.8
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.88440447,
+        40.73987557
        ],
        [
         -73.88436046,
@@ -20147,7 +20934,8 @@
       "crayon": "track",
       "alignment": "lirr-pw",
       "track": 6,
-      "way_length": 3319.7
+      "maxspeed": 80,
+      "way_length": 148.8
      },
      "geometry": {
       "type": "LineString",
@@ -20307,6 +21095,29 @@
        [
         -73.9133938,
         40.75113833
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 115,
+      "way_length": 60.7
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.9133938,
+        40.75113833
        ],
        [
         -73.91334645,
@@ -20364,6 +21175,29 @@
         -73.91273281,
         40.75122956
        ],
+       [
+        -73.91268583,
+        40.75123495
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 155,
+      "way_length": 477.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.91268583,
         40.75123495
@@ -20847,6 +21681,29 @@
        [
         -73.90710623,
         40.75193652
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 115,
+      "way_length": 52.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.90710623,
+        40.75193652
        ],
        [
         -73.9070591,
@@ -20896,6 +21753,29 @@
         -73.90653525,
         40.75200884
        ],
+       [
+        -73.90648739,
+        40.75201354
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 110,
+      "way_length": 390.8
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90648739,
         40.75201354
@@ -21280,6 +22160,29 @@
         -73.9020575,
         40.75137179
        ],
+       [
+        -73.90201514,
+        40.7513547
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 155,
+      "way_length": 416.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.90201514,
         40.7513547
@@ -21699,6 +22602,29 @@
        [
         -73.89771041,
         40.74952522
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 100,
+      "way_length": 44.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.89771041,
+        40.74952522
        ],
        [
         -73.89766889,
@@ -21740,6 +22666,29 @@
         -73.89729808,
         40.74933382
        ],
+       [
+        -73.89725745,
+        40.74931337
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 85,
+      "way_length": 53.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89725745,
         40.74931337
@@ -21792,6 +22741,29 @@
         -73.89679276,
         40.74904515
        ],
+       [
+        -73.89675654,
+        40.74902093
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 90,
+      "way_length": 139.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89675654,
         40.74902093
@@ -21928,6 +22900,29 @@
         -73.89574805,
         40.74808264
        ],
+       [
+        -73.89572263,
+        40.7480517
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 160,
+      "way_length": 763.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89572263,
         40.7480517
@@ -22695,6 +23690,29 @@
        [
         -73.89142056,
         40.74202441
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 100,
+      "way_length": 58.8
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.89142056,
+        40.74202441
        ],
        [
         -73.89139994,
@@ -22752,6 +23770,29 @@
         -73.89111609,
         40.74158836
        ],
+       [
+        -73.89109259,
+        40.74155831
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 95,
+      "way_length": 647.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.89109259,
         40.74155831
@@ -23420,6 +24461,29 @@
         -73.88444292,
         40.73990252
        ],
+       [
+        -73.88439906,
+        40.73991506
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "rail",
+      "usage": "main",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "lirr-pw",
+      "track": 6,
+      "maxspeed": 160,
+      "way_length": 65.8
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.88439906,
         40.73991506

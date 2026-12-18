@@ -12,6 +12,7 @@
       "crayon": "track",
       "alignment": "line",
       "track": 1,
+      "maxspeed": 70,
       "way_length": 637.4
      },
      "geometry": {
@@ -678,7 +679,8 @@
       "bridge": true,
       "alignment": "line",
       "track": 1,
-      "way_length": 1885.6
+      "maxspeed": 55,
+      "way_length": 72.1
      },
      "geometry": {
       "type": "LineString",
@@ -759,6 +761,29 @@
         -73.96050017,
         40.75958784
        ],
+       [
+        -73.96045881,
+        40.75956938
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "bridge": true,
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 70,
+      "way_length": 1813.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96045881,
         40.75956938
@@ -2595,6 +2620,7 @@
       "crayon": "track",
       "alignment": "line",
       "track": 1,
+      "maxspeed": 70,
       "way_length": 91.9
      },
      "geometry": {
@@ -2708,6 +2734,7 @@
       "crayon": "track",
       "alignment": "line",
       "track": 2,
+      "maxspeed": 70,
       "way_length": 637.6
      },
      "geometry": {
@@ -3374,7 +3401,8 @@
       "bridge": true,
       "alignment": "line",
       "track": 2,
-      "way_length": 1885.5
+      "maxspeed": 55,
+      "way_length": 72
      },
      "geometry": {
       "type": "LineString",
@@ -3455,6 +3483,29 @@
         -73.96048037,
         40.75961237
        ],
+       [
+        -73.96043999,
+        40.75959435
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "bridge": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 70,
+      "way_length": 1813.5
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96043999,
         40.75959435
@@ -5291,6 +5342,7 @@
       "crayon": "track",
       "alignment": "line",
       "track": 2,
+      "maxspeed": 70,
       "way_length": 91.9
      },
      "geometry": {

@@ -13,7 +13,8 @@
       "tunnel": true,
       "alignment": "line",
       "track": 1,
-      "way_length": 2026.6
+      "maxspeed": 85,
+      "way_length": 1315.3
      },
      "geometry": {
       "type": "LineString",
@@ -1337,6 +1338,29 @@
        [
         -73.95417687,
         40.81149358
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 70,
+      "way_length": 101.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.95417687,
+        40.81149358
        ],
        [
         -73.95421696,
@@ -1438,6 +1462,29 @@
         -73.95502581,
         40.81207945
        ],
+       [
+        -73.9550538,
+        40.81210823
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 90,
+      "way_length": 609.8
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.9550538,
         40.81210823
@@ -2067,7 +2114,8 @@
       "tunnel": true,
       "alignment": "line",
       "track": 2,
-      "way_length": 2028.3
+      "maxspeed": 85,
+      "way_length": 1315.5
      },
      "geometry": {
       "type": "LineString",
@@ -3391,6 +3439,29 @@
        [
         -73.95420044,
         40.81146448
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 70,
+      "way_length": 102.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.95420044,
+        40.81146448
        ],
        [
         -73.95424099,
@@ -3492,6 +3563,29 @@
         -73.95506197,
         40.81205906
        ],
+       [
+        -73.95509027,
+        40.81208815
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "subway",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "tunnel": true,
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 90,
+      "way_length": 610
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.95509027,
         40.81208815

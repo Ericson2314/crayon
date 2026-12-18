@@ -13,6 +13,7 @@
       "crayon": "track",
       "alignment": "line",
       "track": 1,
+      "maxspeed": 90,
       "way_length": 820
      },
      "geometry": {
@@ -856,6 +857,7 @@
       "bridge": true,
       "alignment": "line",
       "track": 1,
+      "maxspeed": 90,
       "way_length": 4450
      },
      "geometry": {
@@ -5331,6 +5333,7 @@
       "tunnel": true,
       "alignment": "line",
       "track": 1,
+      "maxspeed": 90,
       "way_length": 2380
      },
      "geometry": {
@@ -7733,6 +7736,7 @@
       "crayon": "track",
       "alignment": "line",
       "track": 2,
+      "maxspeed": 90,
       "way_length": 820
      },
      "geometry": {
@@ -8576,6 +8580,7 @@
       "bridge": true,
       "alignment": "line",
       "track": 2,
+      "maxspeed": 90,
       "way_length": 4450
      },
      "geometry": {
@@ -13051,6 +13056,7 @@
       "tunnel": true,
       "alignment": "line",
       "track": 2,
+      "maxspeed": 90,
       "way_length": 2380
      },
      "geometry": {

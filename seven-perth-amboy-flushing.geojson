@@ -12,7 +12,8 @@
             "crayon": "track",
             "alignment": "line",
             "track": 1,
-            "way_length": 786.4
+            "maxspeed": 85,
+            "way_length": 146.6
           },
           "geometry": {
             "type": "LineString",
@@ -168,6 +169,28 @@
               [
                 -74.07751207,
                 40.64576133
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 60,
+            "way_length": 120.3
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.07751207,
+                40.64576133
               ],
               [
                 -74.07753702,
@@ -285,6 +308,28 @@
                 -74.07851806,
                 40.64644885
               ],
+              [
+                -74.07856132,
+                40.64646394
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 90,
+            "way_length": 519.6
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.07856132,
                 40.64646394
@@ -822,6 +867,7 @@
             "bridge": true,
             "alignment": "line",
             "track": 1,
+            "maxspeed": 85,
             "way_length": 1947.3
           },
           "geometry": {
@@ -2795,7 +2841,8 @@
             "crayon": "track",
             "alignment": "line",
             "track": 1,
-            "way_length": 996
+            "maxspeed": 85,
+            "way_length": 152.3
           },
           "geometry": {
             "type": "LineString",
@@ -2952,6 +2999,28 @@
                 -74.10521628,
                 40.65620947
               ],
+              [
+                -74.1052617,
+                40.65619907
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 90,
+            "way_length": 843.8
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.1052617,
                 40.65619907
@@ -3817,7 +3886,8 @@
             "bridge": true,
             "alignment": "line",
             "track": 1,
-            "way_length": 321
+            "maxspeed": 85,
+            "way_length": 95.9
           },
           "geometry": {
             "type": "LineString",
@@ -3918,6 +3988,29 @@
                 -74.11577798,
                 40.65755021
               ],
+              [
+                -74.11581828,
+                40.65756871
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "bridge": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 75,
+            "way_length": 102.2
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.11581828,
                 40.65756871
@@ -4025,6 +4118,29 @@
               [
                 -74.11672341,
                 40.6581717
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "bridge": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 85,
+            "way_length": 47.9
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.11672341,
+                40.6581717
               ],
               [
                 -74.11675291,
@@ -4070,6 +4186,29 @@
                 -74.11703703,
                 40.65848605
               ],
+              [
+                -74.11706451,
+                40.65851511
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "bridge": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 55,
+            "way_length": 75
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.11706451,
                 40.65851511
@@ -4162,7 +4301,8 @@
             "crayon": "track",
             "alignment": "line",
             "track": 1,
-            "way_length": 207.7
+            "maxspeed": 55,
+            "way_length": 51.4
           },
           "geometry": {
             "type": "LineString",
@@ -4222,6 +4362,28 @@
               [
                 -74.11741045,
                 40.65958712
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 90,
+            "way_length": 42.7
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.11741045,
+                40.65958712
               ],
               [
                 -74.11740413,
@@ -4263,6 +4425,28 @@
                 -74.11734412,
                 40.65993091
               ],
+              [
+                -74.11733666,
+                40.65996626
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 55,
+            "way_length": 73.3
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.11733666,
                 40.65996626
@@ -4342,6 +4526,28 @@
               [
                 -74.11703738,
                 40.66057897
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 90,
+            "way_length": 40.3
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.11703738,
+                40.66057897
               ],
               [
                 -74.11701245,
@@ -4399,7 +4605,8 @@
             "crayon": "track",
             "alignment": "line",
             "track": 2,
-            "way_length": 783.9
+            "maxspeed": 80,
+            "way_length": 130.5
           },
           "geometry": {
             "type": "LineString",
@@ -4539,6 +4746,28 @@
               [
                 -74.07749255,
                 40.64560377
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 45,
+            "way_length": 59.2
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.07749255,
+                40.64560377
               ],
               [
                 -74.07751317,
@@ -4596,6 +4825,28 @@
                 -74.07782677,
                 40.64602806
               ],
+              [
+                -74.0778583,
+                40.64605378
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 60,
+            "way_length": 74.6
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.0778583,
                 40.64605378
@@ -4672,6 +4923,28 @@
                 -74.07853758,
                 40.6464171
               ],
+              [
+                -74.07858038,
+                40.64643202
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 90,
+            "way_length": 519.5
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.07858038,
                 40.64643202
@@ -5209,6 +5482,7 @@
             "bridge": true,
             "alignment": "line",
             "track": 2,
+            "maxspeed": 85,
             "way_length": 1946.3
           },
           "geometry": {
@@ -7182,7 +7456,8 @@
             "crayon": "track",
             "alignment": "line",
             "track": 2,
-            "way_length": 997.4
+            "maxspeed": 85,
+            "way_length": 150.6
           },
           "geometry": {
             "type": "LineString",
@@ -7339,6 +7614,28 @@
                 -74.10520319,
                 40.65617587
               ],
+              [
+                -74.10524811,
+                40.65616559
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 90,
+            "way_length": 846.9
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.10524811,
                 40.65616559
@@ -8204,7 +8501,8 @@
             "bridge": true,
             "alignment": "line",
             "track": 2,
-            "way_length": 324.6
+            "maxspeed": 90,
+            "way_length": 92.1
           },
           "geometry": {
             "type": "LineString",
@@ -8301,6 +8599,29 @@
                 -74.11576068,
                 40.65750178
               ],
+              [
+                -74.11580166,
+                40.65752013
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "bridge": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 75,
+            "way_length": 107.6
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.11580166,
                 40.65752013
@@ -8412,6 +8733,29 @@
               [
                 -74.11675927,
                 40.65814963
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "bridge": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 85,
+            "way_length": 48.1
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.11675927,
+                40.65814963
               ],
               [
                 -74.11678906,
@@ -8457,6 +8801,29 @@
                 -74.11707443,
                 40.6584655
               ],
+              [
+                -74.11710215,
+                40.65849483
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "bridge": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 55,
+            "way_length": 76.8
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.11710215,
                 40.65849483
@@ -8549,7 +8916,8 @@
             "crayon": "track",
             "alignment": "line",
             "track": 2,
-            "way_length": 210.5
+            "maxspeed": 55,
+            "way_length": 52.5
           },
           "geometry": {
             "type": "LineString",
@@ -8609,6 +8977,28 @@
               [
                 -74.11745623,
                 40.65959167
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 90,
+            "way_length": 42.8
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.11745623,
+                40.65959167
               ],
               [
                 -74.11744986,
@@ -8650,6 +9040,28 @@
                 -74.11738974,
                 40.65993632
               ],
+              [
+                -74.11738222,
+                40.65997194
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 55,
+            "way_length": 74.8
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.11738222,
                 40.65997194
@@ -8729,6 +9141,28 @@
               [
                 -74.11707669,
                 40.66059735
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 90,
+            "way_length": 40.4
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.11707669,
+                40.66059735
               ],
               [
                 -74.11705153,
@@ -8786,6 +9220,7 @@
             "crayon": "track",
             "alignment": "pinch",
             "track": 1,
+            "maxspeed": 45,
             "way_length": 87.9
           },
           "geometry": {
@@ -8904,7 +9339,8 @@
             "tunnel": true,
             "alignment": "line",
             "track": 1,
-            "way_length": 2591.7
+            "maxspeed": 85,
+            "way_length": 654.2
           },
           "geometry": {
             "type": "LineString",
@@ -9572,6 +10008,29 @@
               [
                 -74.03737195,
                 40.71669822
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 55,
+            "way_length": 244.9
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.03737195,
+                40.71669822
               ],
               [
                 -74.03737961,
@@ -9817,6 +10276,29 @@
                 -74.0394104,
                 40.71552879
               ],
+              [
+                -74.03945717,
+                40.71553343
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 85,
+            "way_length": 1242.1
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.03945717,
                 40.71553343
@@ -11064,6 +11546,29 @@
               [
                 -74.05401153,
                 40.71721691
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 55,
+            "way_length": 311
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.05401153,
+                40.71721691
               ],
               [
                 -74.05405885,
@@ -11372,6 +11877,29 @@
               [
                 -74.0560576,
                 40.71546799
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 90,
+            "way_length": 139.5
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.0560576,
+                40.71546799
               ],
               [
                 -74.05604597,
@@ -11525,6 +12053,7 @@
             "crayon": "track",
             "alignment": "line",
             "track": 1,
+            "maxspeed": 90,
             "way_length": 268.9
           },
           "geometry": {
@@ -11819,7 +12348,8 @@
             "tunnel": true,
             "alignment": "line",
             "track": 2,
-            "way_length": 2590.2
+            "maxspeed": 85,
+            "way_length": 654.2
           },
           "geometry": {
             "type": "LineString",
@@ -12487,6 +13017,29 @@
               [
                 -74.03732629,
                 40.71669272
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 55,
+            "way_length": 251
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.03732629,
+                40.71669272
               ],
               [
                 -74.03733405,
@@ -12732,6 +13285,29 @@
                 -74.03941615,
                 40.71549403
               ],
+              [
+                -74.03946341,
+                40.71549872
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 85,
+            "way_length": 1242.1
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.03946341,
                 40.71549872
@@ -13979,6 +14555,29 @@
               [
                 -74.05401753,
                 40.71718217
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 55,
+            "way_length": 303.4
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.05401753,
+                40.71718217
               ],
               [
                 -74.0540643,
@@ -14287,6 +14886,29 @@
               [
                 -74.05601272,
                 40.7154764
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 90,
+            "way_length": 139.5
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.05601272,
+                40.7154764
               ],
               [
                 -74.05600119,
@@ -14440,6 +15062,7 @@
             "crayon": "track",
             "alignment": "line",
             "track": 2,
+            "maxspeed": 90,
             "way_length": 268.9
           },
           "geometry": {
@@ -14734,7 +15357,8 @@
             "tunnel": true,
             "alignment": "line",
             "track": 1,
-            "way_length": 5196.3
+            "maxspeed": 85,
+            "way_length": 811
           },
           "geometry": {
             "type": "LineString",
@@ -15558,6 +16182,29 @@
               [
                 -74.00748503,
                 40.74819425
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 60,
+            "way_length": 370.7
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.00748503,
+                40.74819425
               ],
               [
                 -74.0075087,
@@ -15931,6 +16578,29 @@
                 -74.01120079,
                 40.74778236
               ],
+              [
+                -74.01123451,
+                40.74780734
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 90,
+            "way_length": 1291.3
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.01123451,
                 40.74780734
@@ -17226,6 +17896,29 @@
               [
                 -74.02179201,
                 40.75620904
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 55,
+            "way_length": 363.2
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.02179201,
+                40.75620904
               ],
               [
                 -74.02182561,
@@ -17583,6 +18276,29 @@
                 -74.02495104,
                 40.75538172
               ],
+              [
+                -74.024955,
+                40.7553457
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 90,
+            "way_length": 2016
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.024955,
                 40.7553457
@@ -19602,6 +20318,29 @@
               [
                 -74.02629317,
                 40.73726397
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 45,
+            "way_length": 104.9
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.02629317,
+                40.73726397
               ],
               [
                 -74.02629659,
@@ -19710,6 +20449,29 @@
               [
                 -74.02681587,
                 40.73644147
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 85,
+            "way_length": 87.5
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.02681587,
+                40.73644147
               ],
               [
                 -74.02685087,
@@ -19795,6 +20557,29 @@
                 -74.02755372,
                 40.73594163
               ],
+              [
+                -74.02758929,
+                40.7359181
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 45,
+            "way_length": 94.1
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.02758929,
                 40.7359181
@@ -19894,6 +20679,29 @@
               [
                 -74.02860387,
                 40.73562144
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 1,
+            "maxspeed": 90,
+            "way_length": 57.7
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.02860387,
+                40.73562144
               ],
               [
                 -74.02865109,
@@ -19968,7 +20776,8 @@
             "tunnel": true,
             "alignment": "line",
             "track": 2,
-            "way_length": 5200.5
+            "maxspeed": 85,
+            "way_length": 811.1
           },
           "geometry": {
             "type": "LineString",
@@ -20792,6 +21601,29 @@
               [
                 -74.00744489,
                 40.74817685
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 65,
+            "way_length": 377.8
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.00744489,
+                40.74817685
               ],
               [
                 -74.00746884,
@@ -21165,6 +21997,29 @@
                 -74.01123292,
                 40.74775717
               ],
+              [
+                -74.01126704,
+                40.74778243
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 90,
+            "way_length": 1291.3
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.01126704,
                 40.74778243
@@ -22460,6 +23315,29 @@
               [
                 -74.02182499,
                 40.75618448
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 55,
+            "way_length": 354.3
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.02182499,
+                40.75618448
               ],
               [
                 -74.02185824,
@@ -22817,6 +23695,29 @@
                 -74.02490497,
                 40.75537859
               ],
+              [
+                -74.02490889,
+                40.755343
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 90,
+            "way_length": 2016
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.02490889,
                 40.755343
@@ -24836,6 +25737,29 @@
               [
                 -74.02624703,
                 40.73726162
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 45,
+            "way_length": 107.9
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.02624703,
+                40.73726162
               ],
               [
                 -74.02625048,
@@ -24944,6 +25868,29 @@
               [
                 -74.02678466,
                 40.73641561
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 85,
+            "way_length": 87.6
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.02678466,
+                40.73641561
               ],
               [
                 -74.02681991,
@@ -25029,6 +25976,29 @@
                 -74.02752315,
                 40.73591534
               ],
+              [
+                -74.02755904,
+                40.7358916
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 45,
+            "way_length": 96.8
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.02755904,
                 40.7358916
@@ -25128,6 +26098,29 @@
               [
                 -74.02860278,
                 40.73558642
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 90,
+            "way_length": 57.8
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.02860278,
+                40.73558642
               ],
               [
                 -74.02865041,
@@ -25201,6 +26194,7 @@
             "crayon": "track",
             "alignment": "line",
             "track": 1,
+            "maxspeed": 90,
             "way_length": 49.9
           },
           "geometry": {
@@ -25275,6 +26269,7 @@
             "bridge": true,
             "alignment": "line",
             "track": 1,
+            "maxspeed": 90,
             "way_length": 959.8
           },
           "geometry": {
@@ -26260,6 +27255,7 @@
             "crayon": "track",
             "alignment": "line",
             "track": 1,
+            "maxspeed": 90,
             "way_length": 79.4
           },
           "geometry": {
@@ -26362,6 +27358,7 @@
             "tunnel": true,
             "alignment": "line",
             "track": 1,
+            "maxspeed": 90,
             "way_length": 855.7
           },
           "geometry": {
@@ -27243,6 +28240,7 @@
             "crayon": "track",
             "alignment": "line",
             "track": 2,
+            "maxspeed": 90,
             "way_length": 49.9
           },
           "geometry": {
@@ -27317,6 +28315,7 @@
             "bridge": true,
             "alignment": "line",
             "track": 2,
+            "maxspeed": 90,
             "way_length": 964.5
           },
           "geometry": {
@@ -28302,6 +29301,7 @@
             "crayon": "track",
             "alignment": "line",
             "track": 2,
+            "maxspeed": 90,
             "way_length": 80.2
           },
           "geometry": {
@@ -28404,7 +29404,8 @@
             "tunnel": true,
             "alignment": "line",
             "track": 2,
-            "way_length": 858.5
+            "maxspeed": 90,
+            "way_length": 691.9
           },
           "geometry": {
             "type": "LineString",
@@ -29104,6 +30105,29 @@
               [
                 -74.27103948,
                 40.50949816
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 75,
+            "way_length": 40.4
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -74.27103948,
+                40.50949816
               ],
               [
                 -74.27108371,
@@ -29141,6 +30165,29 @@
                 -74.27144338,
                 40.50959875
               ],
+              [
+                -74.27148761,
+                40.50961126
+              ]
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "properties": {
+            "feature": "subway",
+            "state": "present",
+            "highspeed": false,
+            "crayon": "track",
+            "tunnel": true,
+            "alignment": "line",
+            "track": 2,
+            "maxspeed": 55,
+            "way_length": 126.3
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
               [
                 -74.27148761,
                 40.50961126
@@ -33083,1408 +34130,6 @@
                 [
                   -74.04703254,
                   40.716319
-                ]
-              ]
-            ]
-          }
-        },
-        {
-          "type": "Feature",
-          "properties": {
-            "feature": "platform",
-            "state": "present",
-            "crayon": "platform",
-            "ref": "A",
-            "name": "Platform A"
-          },
-          "geometry": {
-            "type": "Polygon",
-            "coordinates": [
-              [
-                [
-                  -74.00611647,
-                  40.75016542
-                ],
-                [
-                  -74.00612762,
-                  40.75014957
-                ],
-                [
-                  -74.00613878,
-                  40.75013371
-                ],
-                [
-                  -74.00614993,
-                  40.75011786
-                ],
-                [
-                  -74.00616109,
-                  40.75010201
-                ],
-                [
-                  -74.00617224,
-                  40.75008615
-                ],
-                [
-                  -74.0061834,
-                  40.7500703
-                ],
-                [
-                  -74.00619456,
-                  40.75005445
-                ],
-                [
-                  -74.00620571,
-                  40.75003859
-                ],
-                [
-                  -74.00621687,
-                  40.75002274
-                ],
-                [
-                  -74.00622802,
-                  40.75000689
-                ],
-                [
-                  -74.00623918,
-                  40.74999103
-                ],
-                [
-                  -74.00625033,
-                  40.74997518
-                ],
-                [
-                  -74.00626149,
-                  40.74995933
-                ],
-                [
-                  -74.00627265,
-                  40.74994347
-                ],
-                [
-                  -74.0062838,
-                  40.74992762
-                ],
-                [
-                  -74.00629496,
-                  40.74991177
-                ],
-                [
-                  -74.00630611,
-                  40.74989591
-                ],
-                [
-                  -74.00631727,
-                  40.74988006
-                ],
-                [
-                  -74.00632843,
-                  40.74986421
-                ],
-                [
-                  -74.00633958,
-                  40.74984835
-                ],
-                [
-                  -74.00635074,
-                  40.7498325
-                ],
-                [
-                  -74.00636189,
-                  40.74981665
-                ],
-                [
-                  -74.00637305,
-                  40.74980079
-                ],
-                [
-                  -74.0063842,
-                  40.74978494
-                ],
-                [
-                  -74.00639536,
-                  40.74976909
-                ],
-                [
-                  -74.00640652,
-                  40.74975323
-                ],
-                [
-                  -74.00641767,
-                  40.74973738
-                ],
-                [
-                  -74.00642883,
-                  40.74972153
-                ],
-                [
-                  -74.00643998,
-                  40.74970567
-                ],
-                [
-                  -74.00645114,
-                  40.74968982
-                ],
-                [
-                  -74.00646229,
-                  40.74967397
-                ],
-                [
-                  -74.00647345,
-                  40.74965811
-                ],
-                [
-                  -74.00648461,
-                  40.74964226
-                ],
-                [
-                  -74.00649576,
-                  40.74962641
-                ],
-                [
-                  -74.00650692,
-                  40.74961055
-                ],
-                [
-                  -74.00651807,
-                  40.7495947
-                ],
-                [
-                  -74.00652923,
-                  40.74957885
-                ],
-                [
-                  -74.00654039,
-                  40.74956299
-                ],
-                [
-                  -74.00655154,
-                  40.74954714
-                ],
-                [
-                  -74.0065627,
-                  40.74953129
-                ],
-                [
-                  -74.00657385,
-                  40.74951543
-                ],
-                [
-                  -74.00658501,
-                  40.74949958
-                ],
-                [
-                  -74.00659616,
-                  40.74948373
-                ],
-                [
-                  -74.00660732,
-                  40.74946787
-                ],
-                [
-                  -74.00661848,
-                  40.74945202
-                ],
-                [
-                  -74.00662963,
-                  40.74943617
-                ],
-                [
-                  -74.00664079,
-                  40.74942031
-                ],
-                [
-                  -74.00665194,
-                  40.74940446
-                ],
-                [
-                  -74.0066631,
-                  40.74938861
-                ],
-                [
-                  -74.00667425,
-                  40.74937275
-                ],
-                [
-                  -74.00668541,
-                  40.7493569
-                ],
-                [
-                  -74.00669657,
-                  40.74934105
-                ],
-                [
-                  -74.00670772,
-                  40.74932519
-                ],
-                [
-                  -74.00671888,
-                  40.74930934
-                ],
-                [
-                  -74.00673003,
-                  40.74929349
-                ],
-                [
-                  -74.00674119,
-                  40.74927763
-                ],
-                [
-                  -74.00675235,
-                  40.74926178
-                ],
-                [
-                  -74.0067635,
-                  40.74924593
-                ],
-                [
-                  -74.00677466,
-                  40.74923007
-                ],
-                [
-                  -74.00678581,
-                  40.74921422
-                ],
-                [
-                  -74.00679697,
-                  40.74919837
-                ],
-                [
-                  -74.00680812,
-                  40.74918251
-                ],
-                [
-                  -74.00681928,
-                  40.74916666
-                ],
-                [
-                  -74.00683044,
-                  40.74915081
-                ],
-                [
-                  -74.00684159,
-                  40.74913495
-                ],
-                [
-                  -74.00685275,
-                  40.7491191
-                ],
-                [
-                  -74.0068639,
-                  40.74910325
-                ],
-                [
-                  -74.00687506,
-                  40.74908739
-                ],
-                [
-                  -74.00688621,
-                  40.74907154
-                ],
-                [
-                  -74.00689737,
-                  40.74905569
-                ],
-                [
-                  -74.00690853,
-                  40.74903983
-                ],
-                [
-                  -74.00691968,
-                  40.74902398
-                ],
-                [
-                  -74.00693084,
-                  40.74900813
-                ],
-                [
-                  -74.00694199,
-                  40.74899227
-                ],
-                [
-                  -74.00695315,
-                  40.74897642
-                ],
-                [
-                  -74.00696431,
-                  40.74896057
-                ],
-                [
-                  -74.00697546,
-                  40.74894471
-                ],
-                [
-                  -74.00698662,
-                  40.74892886
-                ],
-                [
-                  -74.00699777,
-                  40.74891301
-                ],
-                [
-                  -74.00700893,
-                  40.74889715
-                ],
-                [
-                  -74.00702008,
-                  40.7488813
-                ],
-                [
-                  -74.00703124,
-                  40.74886545
-                ],
-                [
-                  -74.0070424,
-                  40.74884959
-                ],
-                [
-                  -74.00705355,
-                  40.74883374
-                ],
-                [
-                  -74.00710064,
-                  40.74885275
-                ],
-                [
-                  -74.00708949,
-                  40.74886861
-                ],
-                [
-                  -74.00707833,
-                  40.74888446
-                ],
-                [
-                  -74.00706718,
-                  40.74890031
-                ],
-                [
-                  -74.00705602,
-                  40.74891617
-                ],
-                [
-                  -74.00704486,
-                  40.74893202
-                ],
-                [
-                  -74.00703371,
-                  40.74894787
-                ],
-                [
-                  -74.00702255,
-                  40.74896373
-                ],
-                [
-                  -74.0070114,
-                  40.74897958
-                ],
-                [
-                  -74.00700024,
-                  40.74899543
-                ],
-                [
-                  -74.00698909,
-                  40.74901129
-                ],
-                [
-                  -74.00697793,
-                  40.74902714
-                ],
-                [
-                  -74.00696677,
-                  40.74904299
-                ],
-                [
-                  -74.00695562,
-                  40.74905885
-                ],
-                [
-                  -74.00694446,
-                  40.7490747
-                ],
-                [
-                  -74.00693331,
-                  40.74909055
-                ],
-                [
-                  -74.00692215,
-                  40.74910641
-                ],
-                [
-                  -74.00691099,
-                  40.74912226
-                ],
-                [
-                  -74.00689984,
-                  40.74913811
-                ],
-                [
-                  -74.00688868,
-                  40.74915397
-                ],
-                [
-                  -74.00687753,
-                  40.74916982
-                ],
-                [
-                  -74.00686637,
-                  40.74918567
-                ],
-                [
-                  -74.00685522,
-                  40.74920153
-                ],
-                [
-                  -74.00684406,
-                  40.74921738
-                ],
-                [
-                  -74.0068329,
-                  40.74923323
-                ],
-                [
-                  -74.00682175,
-                  40.74924909
-                ],
-                [
-                  -74.00681059,
-                  40.74926494
-                ],
-                [
-                  -74.00679944,
-                  40.74928079
-                ],
-                [
-                  -74.00678828,
-                  40.74929665
-                ],
-                [
-                  -74.00677713,
-                  40.7493125
-                ],
-                [
-                  -74.00676597,
-                  40.74932835
-                ],
-                [
-                  -74.00675481,
-                  40.74934421
-                ],
-                [
-                  -74.00674366,
-                  40.74936006
-                ],
-                [
-                  -74.0067325,
-                  40.74937591
-                ],
-                [
-                  -74.00672135,
-                  40.74939177
-                ],
-                [
-                  -74.00671019,
-                  40.74940762
-                ],
-                [
-                  -74.00669903,
-                  40.74942347
-                ],
-                [
-                  -74.00668788,
-                  40.74943933
-                ],
-                [
-                  -74.00667672,
-                  40.74945518
-                ],
-                [
-                  -74.00666557,
-                  40.74947103
-                ],
-                [
-                  -74.00665441,
-                  40.74948689
-                ],
-                [
-                  -74.00664326,
-                  40.74950274
-                ],
-                [
-                  -74.0066321,
-                  40.74951859
-                ],
-                [
-                  -74.00662094,
-                  40.74953445
-                ],
-                [
-                  -74.00660979,
-                  40.7495503
-                ],
-                [
-                  -74.00659863,
-                  40.74956615
-                ],
-                [
-                  -74.00658748,
-                  40.74958201
-                ],
-                [
-                  -74.00657632,
-                  40.74959786
-                ],
-                [
-                  -74.00656517,
-                  40.74961371
-                ],
-                [
-                  -74.00655401,
-                  40.74962957
-                ],
-                [
-                  -74.00654285,
-                  40.74964542
-                ],
-                [
-                  -74.0065317,
-                  40.74966127
-                ],
-                [
-                  -74.00652054,
-                  40.74967713
-                ],
-                [
-                  -74.00650939,
-                  40.74969298
-                ],
-                [
-                  -74.00649823,
-                  40.74970883
-                ],
-                [
-                  -74.00648707,
-                  40.74972469
-                ],
-                [
-                  -74.00647592,
-                  40.74974054
-                ],
-                [
-                  -74.00646476,
-                  40.74975639
-                ],
-                [
-                  -74.00645361,
-                  40.74977225
-                ],
-                [
-                  -74.00644245,
-                  40.7497881
-                ],
-                [
-                  -74.0064313,
-                  40.74980395
-                ],
-                [
-                  -74.00642014,
-                  40.74981981
-                ],
-                [
-                  -74.00640898,
-                  40.74983566
-                ],
-                [
-                  -74.00639783,
-                  40.74985151
-                ],
-                [
-                  -74.00638667,
-                  40.74986737
-                ],
-                [
-                  -74.00637552,
-                  40.74988322
-                ],
-                [
-                  -74.00636436,
-                  40.74989907
-                ],
-                [
-                  -74.0063532,
-                  40.74991493
-                ],
-                [
-                  -74.00634205,
-                  40.74993078
-                ],
-                [
-                  -74.00633089,
-                  40.74994663
-                ],
-                [
-                  -74.00631974,
-                  40.74996249
-                ],
-                [
-                  -74.00630858,
-                  40.74997834
-                ],
-                [
-                  -74.00629743,
-                  40.74999419
-                ],
-                [
-                  -74.00628627,
-                  40.75001005
-                ],
-                [
-                  -74.00627511,
-                  40.7500259
-                ],
-                [
-                  -74.00626396,
-                  40.75004175
-                ],
-                [
-                  -74.0062528,
-                  40.75005761
-                ],
-                [
-                  -74.00624165,
-                  40.75007346
-                ],
-                [
-                  -74.00623049,
-                  40.75008931
-                ],
-                [
-                  -74.00621934,
-                  40.75010517
-                ],
-                [
-                  -74.00620818,
-                  40.75012102
-                ],
-                [
-                  -74.00619702,
-                  40.75013687
-                ],
-                [
-                  -74.00618587,
-                  40.75015273
-                ],
-                [
-                  -74.00617471,
-                  40.75016858
-                ],
-                [
-                  -74.00616356,
-                  40.75018443
-                ],
-                [
-                  -74.00611647,
-                  40.75016542
-                ]
-              ]
-            ]
-          }
-        },
-        {
-          "type": "Feature",
-          "properties": {
-            "feature": "platform",
-            "state": "present",
-            "crayon": "platform",
-            "ref": "B",
-            "name": "Platform B"
-          },
-          "geometry": {
-            "type": "Polygon",
-            "coordinates": [
-              [
-                [
-                  -74.00599507,
-                  40.7501164
-                ],
-                [
-                  -74.00600623,
-                  40.75010055
-                ],
-                [
-                  -74.00601739,
-                  40.7500847
-                ],
-                [
-                  -74.00602854,
-                  40.75006884
-                ],
-                [
-                  -74.0060397,
-                  40.75005299
-                ],
-                [
-                  -74.00605085,
-                  40.75003714
-                ],
-                [
-                  -74.00606201,
-                  40.75002128
-                ],
-                [
-                  -74.00607316,
-                  40.75000543
-                ],
-                [
-                  -74.00608432,
-                  40.74998958
-                ],
-                [
-                  -74.00609548,
-                  40.74997372
-                ],
-                [
-                  -74.00610663,
-                  40.74995787
-                ],
-                [
-                  -74.00611779,
-                  40.74994202
-                ],
-                [
-                  -74.00612894,
-                  40.74992616
-                ],
-                [
-                  -74.0061401,
-                  40.74991031
-                ],
-                [
-                  -74.00615125,
-                  40.74989446
-                ],
-                [
-                  -74.00616241,
-                  40.7498786
-                ],
-                [
-                  -74.00617357,
-                  40.74986275
-                ],
-                [
-                  -74.00618472,
-                  40.7498469
-                ],
-                [
-                  -74.00619588,
-                  40.74983104
-                ],
-                [
-                  -74.00620703,
-                  40.74981519
-                ],
-                [
-                  -74.00621819,
-                  40.74979934
-                ],
-                [
-                  -74.00622935,
-                  40.74978348
-                ],
-                [
-                  -74.0062405,
-                  40.74976763
-                ],
-                [
-                  -74.00625166,
-                  40.74975178
-                ],
-                [
-                  -74.00626281,
-                  40.74973592
-                ],
-                [
-                  -74.00627397,
-                  40.74972007
-                ],
-                [
-                  -74.00628512,
-                  40.74970422
-                ],
-                [
-                  -74.00629628,
-                  40.74968836
-                ],
-                [
-                  -74.00630744,
-                  40.74967251
-                ],
-                [
-                  -74.00631859,
-                  40.74965666
-                ],
-                [
-                  -74.00632975,
-                  40.7496408
-                ],
-                [
-                  -74.0063409,
-                  40.74962495
-                ],
-                [
-                  -74.00635206,
-                  40.7496091
-                ],
-                [
-                  -74.00636321,
-                  40.74959324
-                ],
-                [
-                  -74.00637437,
-                  40.74957739
-                ],
-                [
-                  -74.00638553,
-                  40.74956154
-                ],
-                [
-                  -74.00639668,
-                  40.74954568
-                ],
-                [
-                  -74.00640784,
-                  40.74952983
-                ],
-                [
-                  -74.00641899,
-                  40.74951398
-                ],
-                [
-                  -74.00643015,
-                  40.74949812
-                ],
-                [
-                  -74.00644131,
-                  40.74948227
-                ],
-                [
-                  -74.00645246,
-                  40.74946642
-                ],
-                [
-                  -74.00646362,
-                  40.74945056
-                ],
-                [
-                  -74.00647477,
-                  40.74943471
-                ],
-                [
-                  -74.00648593,
-                  40.74941886
-                ],
-                [
-                  -74.00649708,
-                  40.749403
-                ],
-                [
-                  -74.00650824,
-                  40.74938715
-                ],
-                [
-                  -74.0065194,
-                  40.7493713
-                ],
-                [
-                  -74.00653055,
-                  40.74935544
-                ],
-                [
-                  -74.00654171,
-                  40.74933959
-                ],
-                [
-                  -74.00655286,
-                  40.74932374
-                ],
-                [
-                  -74.00656402,
-                  40.74930788
-                ],
-                [
-                  -74.00657517,
-                  40.74929203
-                ],
-                [
-                  -74.00658633,
-                  40.74927618
-                ],
-                [
-                  -74.00659749,
-                  40.74926032
-                ],
-                [
-                  -74.00660864,
-                  40.74924447
-                ],
-                [
-                  -74.0066198,
-                  40.74922862
-                ],
-                [
-                  -74.00663095,
-                  40.74921276
-                ],
-                [
-                  -74.00664211,
-                  40.74919691
-                ],
-                [
-                  -74.00665327,
-                  40.74918106
-                ],
-                [
-                  -74.00666442,
-                  40.7491652
-                ],
-                [
-                  -74.00667558,
-                  40.74914935
-                ],
-                [
-                  -74.00668673,
-                  40.74913349
-                ],
-                [
-                  -74.00669789,
-                  40.74911764
-                ],
-                [
-                  -74.00670904,
-                  40.74910179
-                ],
-                [
-                  -74.0067202,
-                  40.74908593
-                ],
-                [
-                  -74.00673136,
-                  40.74907008
-                ],
-                [
-                  -74.00674251,
-                  40.74905423
-                ],
-                [
-                  -74.00675367,
-                  40.74903837
-                ],
-                [
-                  -74.00676482,
-                  40.74902252
-                ],
-                [
-                  -74.00677598,
-                  40.74900667
-                ],
-                [
-                  -74.00678713,
-                  40.74899081
-                ],
-                [
-                  -74.00679829,
-                  40.74897496
-                ],
-                [
-                  -74.00680945,
-                  40.74895911
-                ],
-                [
-                  -74.0068206,
-                  40.74894325
-                ],
-                [
-                  -74.00683176,
-                  40.7489274
-                ],
-                [
-                  -74.00684291,
-                  40.74891155
-                ],
-                [
-                  -74.00685407,
-                  40.74889569
-                ],
-                [
-                  -74.00686523,
-                  40.74887984
-                ],
-                [
-                  -74.00687638,
-                  40.74886399
-                ],
-                [
-                  -74.00688754,
-                  40.74884813
-                ],
-                [
-                  -74.00689869,
-                  40.74883228
-                ],
-                [
-                  -74.00690985,
-                  40.74881643
-                ],
-                [
-                  -74.006921,
-                  40.74880057
-                ],
-                [
-                  -74.00693216,
-                  40.74878472
-                ],
-                [
-                  -74.00697925,
-                  40.74880374
-                ],
-                [
-                  -74.0069681,
-                  40.74881959
-                ],
-                [
-                  -74.00695694,
-                  40.74883544
-                ],
-                [
-                  -74.00694578,
-                  40.7488513
-                ],
-                [
-                  -74.00693463,
-                  40.74886715
-                ],
-                [
-                  -74.00692347,
-                  40.748883
-                ],
-                [
-                  -74.00691232,
-                  40.74889886
-                ],
-                [
-                  -74.00690116,
-                  40.74891471
-                ],
-                [
-                  -74.00689001,
-                  40.74893056
-                ],
-                [
-                  -74.00687885,
-                  40.74894642
-                ],
-                [
-                  -74.00686769,
-                  40.74896227
-                ],
-                [
-                  -74.00685654,
-                  40.74897812
-                ],
-                [
-                  -74.00684538,
-                  40.74899398
-                ],
-                [
-                  -74.00683423,
-                  40.74900983
-                ],
-                [
-                  -74.00682307,
-                  40.74902568
-                ],
-                [
-                  -74.00681191,
-                  40.74904154
-                ],
-                [
-                  -74.00680076,
-                  40.74905739
-                ],
-                [
-                  -74.0067896,
-                  40.74907324
-                ],
-                [
-                  -74.00677845,
-                  40.7490891
-                ],
-                [
-                  -74.00676729,
-                  40.74910495
-                ],
-                [
-                  -74.00675614,
-                  40.7491208
-                ],
-                [
-                  -74.00674498,
-                  40.74913666
-                ],
-                [
-                  -74.00673382,
-                  40.74915251
-                ],
-                [
-                  -74.00672267,
-                  40.74916836
-                ],
-                [
-                  -74.00671151,
-                  40.74918422
-                ],
-                [
-                  -74.00670036,
-                  40.74920007
-                ],
-                [
-                  -74.0066892,
-                  40.74921592
-                ],
-                [
-                  -74.00667805,
-                  40.74923178
-                ],
-                [
-                  -74.00666689,
-                  40.74924763
-                ],
-                [
-                  -74.00665573,
-                  40.74926348
-                ],
-                [
-                  -74.00664458,
-                  40.74927934
-                ],
-                [
-                  -74.00663342,
-                  40.74929519
-                ],
-                [
-                  -74.00662227,
-                  40.74931104
-                ],
-                [
-                  -74.00661111,
-                  40.7493269
-                ],
-                [
-                  -74.00659995,
-                  40.74934275
-                ],
-                [
-                  -74.0065888,
-                  40.7493586
-                ],
-                [
-                  -74.00657764,
-                  40.74937446
-                ],
-                [
-                  -74.00656649,
-                  40.74939031
-                ],
-                [
-                  -74.00655533,
-                  40.74940616
-                ],
-                [
-                  -74.00654418,
-                  40.74942202
-                ],
-                [
-                  -74.00653302,
-                  40.74943787
-                ],
-                [
-                  -74.00652186,
-                  40.74945372
-                ],
-                [
-                  -74.00651071,
-                  40.74946958
-                ],
-                [
-                  -74.00649955,
-                  40.74948543
-                ],
-                [
-                  -74.0064884,
-                  40.74950128
-                ],
-                [
-                  -74.00647724,
-                  40.74951714
-                ],
-                [
-                  -74.00646609,
-                  40.74953299
-                ],
-                [
-                  -74.00645493,
-                  40.74954884
-                ],
-                [
-                  -74.00644377,
-                  40.7495647
-                ],
-                [
-                  -74.00643262,
-                  40.74958055
-                ],
-                [
-                  -74.00642146,
-                  40.7495964
-                ],
-                [
-                  -74.00641031,
-                  40.74961226
-                ],
-                [
-                  -74.00639915,
-                  40.74962811
-                ],
-                [
-                  -74.00638799,
-                  40.74964396
-                ],
-                [
-                  -74.00637684,
-                  40.74965982
-                ],
-                [
-                  -74.00636568,
-                  40.74967567
-                ],
-                [
-                  -74.00635453,
-                  40.74969152
-                ],
-                [
-                  -74.00634337,
-                  40.74970738
-                ],
-                [
-                  -74.00633222,
-                  40.74972323
-                ],
-                [
-                  -74.00632106,
-                  40.74973908
-                ],
-                [
-                  -74.0063099,
-                  40.74975494
-                ],
-                [
-                  -74.00629875,
-                  40.74977079
-                ],
-                [
-                  -74.00628759,
-                  40.74978664
-                ],
-                [
-                  -74.00627644,
-                  40.7498025
-                ],
-                [
-                  -74.00626528,
-                  40.74981835
-                ],
-                [
-                  -74.00625413,
-                  40.7498342
-                ],
-                [
-                  -74.00624297,
-                  40.74985006
-                ],
-                [
-                  -74.00623181,
-                  40.74986591
-                ],
-                [
-                  -74.00622066,
-                  40.74988176
-                ],
-                [
-                  -74.0062095,
-                  40.74989762
-                ],
-                [
-                  -74.00619835,
-                  40.74991347
-                ],
-                [
-                  -74.00618719,
-                  40.74992932
-                ],
-                [
-                  -74.00617603,
-                  40.74994518
-                ],
-                [
-                  -74.00616488,
-                  40.74996103
-                ],
-                [
-                  -74.00615372,
-                  40.74997688
-                ],
-                [
-                  -74.00614257,
-                  40.74999274
-                ],
-                [
-                  -74.00613141,
-                  40.75000859
-                ],
-                [
-                  -74.00612026,
-                  40.75002444
-                ],
-                [
-                  -74.0061091,
-                  40.7500403
-                ],
-                [
-                  -74.00609794,
-                  40.75005615
-                ],
-                [
-                  -74.00608679,
-                  40.750072
-                ],
-                [
-                  -74.00607563,
-                  40.75008786
-                ],
-                [
-                  -74.00606448,
-                  40.75010371
-                ],
-                [
-                  -74.00605332,
-                  40.75011956
-                ],
-                [
-                  -74.00604217,
-                  40.75013542
-                ],
-                [
-                  -74.00599507,
-                  40.7501164
                 ]
               ]
             ]
@@ -38452,226 +38097,6 @@
             "feature": "station",
             "station": "subway",
             "state": "present",
-            "name": "11th Avenue–24th Street",
-            "label": "11th Avenue–24th Street",
-            "localized_name": "11th Avenue–24th Street",
-            "station_size": "normal",
-            "crayon": "station"
-          },
-          "geometry": {
-            "type": "Polygon",
-            "coordinates": [
-              [
-                [
-                  -74.00762388,
-                  40.74906403
-                ],
-                [
-                  -74.00766437,
-                  40.748992
-                ],
-                [
-                  -74.00768772,
-                  40.74891573
-                ],
-                [
-                  -74.00769324,
-                  40.74883755
-                ],
-                [
-                  -74.00768075,
-                  40.74875983
-                ],
-                [
-                  -74.00765063,
-                  40.74868493
-                ],
-                [
-                  -74.00760381,
-                  40.74861514
-                ],
-                [
-                  -74.00754169,
-                  40.74855256
-                ],
-                [
-                  -74.00746618,
-                  40.7484991
-                ],
-                [
-                  -74.00737956,
-                  40.74845639
-                ],
-                [
-                  -74.00733246,
-                  40.74843738
-                ],
-                [
-                  -74.00733246,
-                  40.74843738
-                ],
-                [
-                  -74.00721107,
-                  40.74838836
-                ],
-                [
-                  -74.00712579,
-                  40.74836019
-                ],
-                [
-                  -74.00703573,
-                  40.74834247
-                ],
-                [
-                  -74.00694313,
-                  40.74833564
-                ],
-                [
-                  -74.00685025,
-                  40.74833987
-                ],
-                [
-                  -74.0067594,
-                  40.74835505
-                ],
-                [
-                  -74.00667279,
-                  40.74838082
-                ],
-                [
-                  -74.00659257,
-                  40.74841653
-                ],
-                [
-                  -74.00652072,
-                  40.7484613
-                ],
-                [
-                  -74.00645899,
-                  40.74851404
-                ],
-                [
-                  -74.00640892,
-                  40.74857344
-                ],
-                [
-                  -74.00547183,
-                  40.74990512
-                ],
-                [
-                  -74.00543135,
-                  40.74997716
-                ],
-                [
-                  -74.005408,
-                  40.75005343
-                ],
-                [
-                  -74.00540248,
-                  40.75013161
-                ],
-                [
-                  -74.00541497,
-                  40.75020933
-                ],
-                [
-                  -74.00544508,
-                  40.75028422
-                ],
-                [
-                  -74.00549191,
-                  40.75035402
-                ],
-                [
-                  -74.00555402,
-                  40.7504166
-                ],
-                [
-                  -74.00562954,
-                  40.75047005
-                ],
-                [
-                  -74.00571616,
-                  40.75051276
-                ],
-                [
-                  -74.00583755,
-                  40.75056178
-                ],
-                [
-                  -74.00583755,
-                  40.75056178
-                ],
-                [
-                  -74.00588464,
-                  40.75058079
-                ],
-                [
-                  -74.00597974,
-                  40.75061146
-                ],
-                [
-                  -74.00608042,
-                  40.75062915
-                ],
-                [
-                  -74.00618363,
-                  40.75063333
-                ],
-                [
-                  -74.00628623,
-                  40.75062387
-                ],
-                [
-                  -74.0063851,
-                  40.75060106
-                ],
-                [
-                  -74.00647724,
-                  40.75056559
-                ],
-                [
-                  -74.00655985,
-                  40.75051854
-                ],
-                [
-                  -74.00663041,
-                  40.75046133
-                ],
-                [
-                  -74.0066868,
-                  40.75039571
-                ],
-                [
-                  -74.0067872,
-                  40.75025303
-                ],
-                [
-                  -74.0067872,
-                  40.75025303
-                ],
-                [
-                  -74.00680951,
-                  40.75022133
-                ],
-                [
-                  -74.00680951,
-                  40.75022133
-                ],
-                [
-                  -74.00762388,
-                  40.74906403
-                ]
-              ]
-            ]
-          }
-        },
-        {
-          "type": "Feature",
-          "properties": {
-            "feature": "station",
-            "station": "subway",
-            "state": "present",
             "name": "14th Street",
             "label": "14th Street",
             "localized_name": "14th Street",
@@ -39338,26 +38763,6 @@
             "coordinates": [
               -74.04800083,
               40.71650427
-            ]
-          }
-        },
-        {
-          "type": "Feature",
-          "properties": {
-            "feature": "station",
-            "station": "subway",
-            "state": "present",
-            "name": "11th Avenue–24th Street",
-            "label": "11th Avenue–24th Street",
-            "localized_name": "11th Avenue–24th Street",
-            "station_size": "normal",
-            "crayon": "station"
-          },
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              -74.00654786,
-              40.74948458
             ]
           }
         },
@@ -40267,416 +39672,6 @@
                 [
                   -74.04982702,
                   40.71655723
-                ]
-              ]
-            ]
-          }
-        },
-        {
-          "type": "Feature",
-          "properties": {
-            "feature": "station_area_group",
-            "crayon": "station"
-          },
-          "geometry": {
-            "type": "Polygon",
-            "coordinates": [
-              [
-                [
-                  -74.00842921,
-                  40.74971566
-                ],
-                [
-                  -74.00843011,
-                  40.7497
-                ],
-                [
-                  -74.00842921,
-                  40.74968434
-                ],
-                [
-                  -74.0084202,
-                  40.74960635
-                ],
-                [
-                  -74.00841302,
-                  40.7495755
-                ],
-                [
-                  -74.00838627,
-                  40.74949988
-                ],
-                [
-                  -74.00837383,
-                  40.74947328
-                ],
-                [
-                  -74.00786729,
-                  40.74861183
-                ],
-                [
-                  -74.00786207,
-                  40.74860354
-                ],
-                [
-                  -74.00781524,
-                  40.74853374
-                ],
-                [
-                  -74.00780507,
-                  40.74852009
-                ],
-                [
-                  -74.00779337,
-                  40.74850716
-                ],
-                [
-                  -74.00773126,
-                  40.74844459
-                ],
-                [
-                  -74.00770363,
-                  40.74842129
-                ],
-                [
-                  -74.00762811,
-                  40.74836784
-                ],
-                [
-                  -74.00761239,
-                  40.74835764
-                ],
-                [
-                  -74.00759556,
-                  40.74834853
-                ],
-                [
-                  -74.00750894,
-                  40.74830582
-                ],
-                [
-                  -74.00749112,
-                  40.74829785
-                ],
-                [
-                  -74.00732264,
-                  40.74822982
-                ],
-                [
-                  -74.00730587,
-                  40.74822368
-                ],
-                [
-                  -74.00722059,
-                  40.7481955
-                ],
-                [
-                  -74.00718541,
-                  40.7481863
-                ],
-                [
-                  -74.00709536,
-                  40.74816858
-                ],
-                [
-                  -74.00705871,
-                  40.74816365
-                ],
-                [
-                  -74.00696611,
-                  40.74815683
-                ],
-                [
-                  -74.0069289,
-                  40.7481563
-                ],
-                [
-                  -74.00683602,
-                  40.74816053
-                ],
-                [
-                  -74.00679916,
-                  40.74816443
-                ],
-                [
-                  -74.0067083,
-                  40.74817961
-                ],
-                [
-                  -74.0066727,
-                  40.74818783
-                ],
-                [
-                  -74.0065861,
-                  40.74821359
-                ],
-                [
-                  -74.00655263,
-                  40.74822592
-                ],
-                [
-                  -74.00647241,
-                  40.74826163
-                ],
-                [
-                  -74.0064419,
-                  40.74827777
-                ],
-                [
-                  -74.00637005,
-                  40.74832255
-                ],
-                [
-                  -74.00634325,
-                  40.74834211
-                ],
-                [
-                  -74.00628153,
-                  40.74839485
-                ],
-                [
-                  -74.0062591,
-                  40.74841735
-                ],
-                [
-                  -74.00620902,
-                  40.74847675
-                ],
-                [
-                  -74.00619963,
-                  40.74848893
-                ],
-                [
-                  -74.00526254,
-                  40.74982061
-                ],
-                [
-                  -74.00525361,
-                  40.74983475
-                ],
-                [
-                  -74.00521313,
-                  40.74990679
-                ],
-                [
-                  -74.00520586,
-                  40.74992146
-                ],
-                [
-                  -74.00520031,
-                  40.74993656
-                ],
-                [
-                  -74.00517696,
-                  40.75001283
-                ],
-                [
-                  -74.00517116,
-                  40.75004384
-                ],
-                [
-                  -74.00516564,
-                  40.75012202
-                ],
-                [
-                  -74.00516704,
-                  40.75015332
-                ],
-                [
-                  -74.00517953,
-                  40.75023104
-                ],
-                [
-                  -74.00518292,
-                  40.7502465
-                ],
-                [
-                  -74.00518808,
-                  40.75026168
-                ],
-                [
-                  -74.0052182,
-                  40.75033657
-                ],
-                [
-                  -74.00523365,
-                  40.75036562
-                ],
-                [
-                  -74.00528047,
-                  40.75043542
-                ],
-                [
-                  -74.00529064,
-                  40.75044907
-                ],
-                [
-                  -74.00530234,
-                  40.75046199
-                ],
-                [
-                  -74.00536446,
-                  40.75052457
-                ],
-                [
-                  -74.00539209,
-                  40.75054787
-                ],
-                [
-                  -74.0054676,
-                  40.75060132
-                ],
-                [
-                  -74.00550016,
-                  40.75062063
-                ],
-                [
-                  -74.00558678,
-                  40.75066334
-                ],
-                [
-                  -74.00560459,
-                  40.75067131
-                ],
-                [
-                  -74.00572599,
-                  40.75072032
-                ],
-                [
-                  -74.00572599,
-                  40.75072032
-                ],
-                [
-                  -74.00577308,
-                  40.75073934
-                ],
-                [
-                  -74.00579174,
-                  40.7507461
-                ],
-                [
-                  -74.00588684,
-                  40.75077677
-                ],
-                [
-                  -74.00590621,
-                  40.75078227
-                ],
-                [
-                  -74.00592615,
-                  40.75078648
-                ],
-                [
-                  -74.00602683,
-                  40.75080417
-                ],
-                [
-                  -74.00606776,
-                  40.75080856
-                ],
-                [
-                  -74.00617097,
-                  40.75081274
-                ],
-                [
-                  -74.00619166,
-                  40.75081289
-                ],
-                [
-                  -74.00621229,
-                  40.75081168
-                ],
-                [
-                  -74.00631489,
-                  40.75080222
-                ],
-                [
-                  -74.00635533,
-                  40.75079574
-                ],
-                [
-                  -74.0064542,
-                  40.75077293
-                ],
-                [
-                  -74.00648171,
-                  40.75076514
-                ],
-                [
-                  -74.00789941,
-                  40.75028615
-                ],
-                [
-                  -74.00790303,
-                  40.7502849
-                ],
-                [
-                  -74.0079967,
-                  40.75025181
-                ],
-                [
-                  -74.00801505,
-                  40.75024457
-                ],
-                [
-                  -74.0080325,
-                  40.75023615
-                ],
-                [
-                  -74.00811717,
-                  40.75019124
-                ],
-                [
-                  -74.00813358,
-                  40.7501817
-                ],
-                [
-                  -74.00814884,
-                  40.75017111
-                ],
-                [
-                  -74.00822192,
-                  40.75011575
-                ],
-                [
-                  -74.0082485,
-                  40.75009176
-                ],
-                [
-                  -74.00830778,
-                  40.75002763
-                ],
-                [
-                  -74.0083189,
-                  40.75001441
-                ],
-                [
-                  -74.00832845,
-                  40.75000051
-                ],
-                [
-                  -74.00837213,
-                  40.74992955
-                ],
-                [
-                  -74.00838005,
-                  40.74991507
-                ],
-                [
-                  -74.00838627,
-                  40.74990012
-                ],
-                [
-                  -74.00841302,
-                  40.7498245
-                ],
-                [
-                  -74.0084202,
-                  40.74979365
-                ],
-                [
-                  -74.00842921,
-                  40.74971566
                 ]
               ]
             ]

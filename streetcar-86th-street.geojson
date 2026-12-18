@@ -12,7 +12,8 @@
       "crayon": "track",
       "alignment": "line",
       "track": 1,
-      "way_length": 3487
+      "maxspeed": 50,
+      "way_length": 1537.9
      },
      "geometry": {
       "type": "LineString",
@@ -1568,6 +1569,28 @@
        [
         -73.9640319,
         40.7833346
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 35,
+      "way_length": 52.2
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.9640319,
+        40.7833346
        ],
        [
         -73.96399976,
@@ -1625,6 +1648,28 @@
         -73.9637073,
         40.78298667
        ],
+       [
+        -73.96369611,
+        40.78295433
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 70,
+      "way_length": 67.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96369611,
         40.78295433
@@ -1693,6 +1738,28 @@
         -73.96350633,
         40.78240394
        ],
+       [
+        -73.96349437,
+        40.78236933
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 40,
+      "way_length": 68.2
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96349437,
         40.78236933
@@ -1765,6 +1832,28 @@
         -73.9631329,
         40.7818693
        ],
+       [
+        -73.96309797,
+        40.78184445
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 65,
+      "way_length": 94.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96309797,
         40.78184445
@@ -1864,6 +1953,28 @@
        [
         -73.96221762,
         40.78132677
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 60,
+      "way_length": 86.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.96221762,
+        40.78132677
        ],
        [
         -73.96217583,
@@ -1949,6 +2060,28 @@
         -73.96131588,
         40.78102806
        ],
+       [
+        -73.96127291,
+        40.78101399
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 20,
+      "way_length": 136.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96127291,
         40.78101399
@@ -2089,6 +2222,28 @@
         -73.9600792,
         40.78143337
        ],
+       [
+        -73.96003766,
+        40.78141599
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 1,
+      "maxspeed": 70,
+      "way_length": 1443.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96003766,
         40.78141599
@@ -3549,7 +3704,8 @@
       "crayon": "track",
       "alignment": "line",
       "track": 2,
-      "way_length": 3487
+      "maxspeed": 50,
+      "way_length": 1541.9
      },
      "geometry": {
       "type": "LineString",
@@ -5109,6 +5265,28 @@
        [
         -73.96397598,
         40.78333746
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 35,
+      "way_length": 50.7
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.96397598,
+        40.78333746
        ],
        [
         -73.96394384,
@@ -5162,6 +5340,28 @@
         -73.96367061,
         40.78299405
        ],
+       [
+        -73.96365937,
+        40.78296159
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 70,
+      "way_length": 67.3
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96365937,
         40.78296159
@@ -5230,6 +5430,28 @@
         -73.96346959,
         40.7824112
        ],
+       [
+        -73.96345765,
+        40.78237666
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 40,
+      "way_length": 66.4
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96345765,
         40.78237666
@@ -5305,6 +5527,28 @@
        [
         -73.96307227,
         40.78186562
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 70,
+      "way_length": 47.1
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.96307227,
+        40.78186562
        ],
        [
         -73.96303768,
@@ -5350,6 +5594,28 @@
         -73.96269323,
         40.78160413
        ],
+       [
+        -73.96265848,
+        40.7815815
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 60,
+      "way_length": 50.2
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96265848,
         40.7815815
@@ -5402,6 +5668,28 @@
         -73.96220053,
         40.78135244
        ],
+       [
+        -73.9621594,
+        40.78133711
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 60,
+      "way_length": 82.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.9621594,
         40.78133711
@@ -5486,6 +5774,28 @@
         -73.96130081,
         40.78105445
        ],
+       [
+        -73.96125784,
+        40.78104038
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 20,
+      "way_length": 136.6
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.96125784,
         40.78104038
@@ -5626,6 +5936,28 @@
         -73.96006083,
         40.78145853
        ],
+       [
+        -73.9600193,
+        40.78144115
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "feature": "tram",
+      "state": "present",
+      "highspeed": false,
+      "crayon": "track",
+      "alignment": "line",
+      "track": 2,
+      "maxspeed": 70,
+      "way_length": 1443.9
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
        [
         -73.9600193,
         40.78144115

@@ -13,6 +13,7 @@
       "bridge": true,
       "alignment": "line",
       "track": 1,
+      "maxspeed": 90,
       "way_length": 2325.9
      },
      "geometry": {
@@ -2363,6 +2364,7 @@
       "bridge": true,
       "alignment": "line",
       "track": 2,
+      "maxspeed": 90,
       "way_length": 2323.4
      },
      "geometry": {

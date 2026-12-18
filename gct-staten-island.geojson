@@ -14,6 +14,7 @@
       "tunnel": true,
       "alignment": "link",
       "track": 1,
+      "maxspeed": 160,
       "way_length": 14627.6
      },
      "geometry": {
@@ -14669,6 +14670,7 @@
       "tunnel": true,
       "alignment": "link",
       "track": 2,
+      "maxspeed": 160,
       "way_length": 14628.2
      },
      "geometry": {
