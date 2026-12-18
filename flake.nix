@@ -198,6 +198,11 @@
           view = "14.2/40.646/-74.135";
           groups = [ "assume-normal-costs" ];
         };
+        six-path = {
+          output = "six_path.geojson";
+          view = "16/40.7125/-74.0085";
+          groups = [ "assume-normal-costs" ];
+        };
       };
 
       # the crayons' groups, each also one combined overlay: the Effective Transit Alliance's

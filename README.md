@@ -182,3 +182,5 @@ In `assume-normal-costs` only:
   straight, elevated across the Hackensack and Passaic, to Newark Penn Station.
 - `hblr-staten-island` – the Hudson-Bergen Light Rail's Bayonne branch on from 8th Street
   over the Bayonne Bridge to Port Richmond.
+- `six-path` – the 6 from Brooklyn Bridge–City Hall west under Barclay Street into PATH's
+  World Trade Center station, taking over PATH's Newark service.
