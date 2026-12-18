@@ -1,13 +1,357 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API 0.7.62.4 2390de5a",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-18T06:01:46Z",
+    "timestamp_osm_base": "2026-12-18T09:15:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
 
-
+{
+  "type": "way",
+  "id": 542747823,
+  "bounds": {
+    "minlat": 40.7149833,
+    "minlon": -74.0488175,
+    "maxlat": 40.7151053,
+    "maxlon": -74.0481517
+  },
+  "nodes": [
+    5247115371,
+    6996754373,
+    5247115372,
+    5247115373,
+    5247115374,
+    5247115371
+  ],
+  "geometry": [
+    { "lat": 40.7151053, "lon": -74.0488101 },
+    { "lat": 40.7150846, "lon": -74.0488131 },
+    { "lat": 40.7150540, "lon": -74.0488175 },
+    { "lat": 40.7149833, "lon": -74.0481624 },
+    { "lat": 40.7150342, "lon": -74.0481517 },
+    { "lat": 40.7151053, "lon": -74.0488101 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "light_rail": "yes",
+    "lit": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 542922768,
+  "bounds": {
+    "minlat": 40.7193831,
+    "minlon": -74.0340569,
+    "maxlat": 40.7198946,
+    "maxlon": -74.0338875
+  },
+  "nodes": [
+    5248729202,
+    5248729203,
+    5248729204,
+    5248729205,
+    5248729202
+  ],
+  "geometry": [
+    { "lat": 40.7198946, "lon": -74.0339574 },
+    { "lat": 40.7198867, "lon": -74.0338875 },
+    { "lat": 40.7193831, "lon": -74.0339872 },
+    { "lat": 40.7193910, "lon": -74.0340569 },
+    { "lat": 40.7198946, "lon": -74.0339574 }
+  ],
+  "tags": {
+    "area": "yes",
+    "light_rail": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 801519247,
+  "bounds": {
+    "minlat": 40.7168445,
+    "minlon": -74.0340110,
+    "maxlat": 40.7170707,
+    "maxlon": -74.0321538
+  },
+  "nodes": [
+    7496763896,
+    7496763895,
+    7496763892,
+    7496763893,
+    11294435513,
+    11294435528,
+    7496763891,
+    7496763894,
+    11294435527,
+    11294435515,
+    7496763896
+  ],
+  "geometry": [
+    { "lat": 40.7170560, "lon": -74.0338157 },
+    { "lat": 40.7170707, "lon": -74.0340074 },
+    { "lat": 40.7170439, "lon": -74.0340110 },
+    { "lat": 40.7170292, "lon": -74.0338201 },
+    { "lat": 40.7169677, "lon": -74.0332670 },
+    { "lat": 40.7169109, "lon": -74.0327558 },
+    { "lat": 40.7168445, "lon": -74.0321590 },
+    { "lat": 40.7168711, "lon": -74.0321538 },
+    { "lat": 40.7169377, "lon": -74.0327520 },
+    { "lat": 40.7169944, "lon": -74.0332620 },
+    { "lat": 40.7170560, "lon": -74.0338157 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "destination": "Newark Penn Station; Hoboken",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Exchange Place (PATH)",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 801519249,
+  "bounds": {
+    "minlat": 40.7165227,
+    "minlon": -74.0340877,
+    "maxlat": 40.7167793,
+    "maxlon": -74.0322304
+  },
+  "nodes": [
+    7496763889,
+    7496763890,
+    7496763899,
+    7496763900,
+    7496763898,
+    11294435516,
+    11294435530,
+    7496763897,
+    7496763888,
+    11294435529,
+    11294435514,
+    7496763887,
+    7496763889
+  ],
+  "geometry": [
+    { "lat": 40.7167389, "lon": -74.0338905 },
+    { "lat": 40.7167793, "lon": -74.0340780 },
+    { "lat": 40.7167534, "lon": -74.0340877 },
+    { "lat": 40.7167127, "lon": -74.0338987 },
+    { "lat": 40.7166981, "lon": -74.0337989 },
+    { "lat": 40.7166445, "lon": -74.0333208 },
+    { "lat": 40.7165868, "lon": -74.0328074 },
+    { "lat": 40.7165227, "lon": -74.0322357 },
+    { "lat": 40.7165493, "lon": -74.0322304 },
+    { "lat": 40.7166136, "lon": -74.0328029 },
+    { "lat": 40.7166712, "lon": -74.0333161 },
+    { "lat": 40.7167247, "lon": -74.0337930 },
+    { "lat": 40.7167389, "lon": -74.0338905 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "destination": "World Trade Center",
+    "layer": "-2",
+    "level": "-2",
+    "location": "underground",
+    "name": "Exchange Place (PATH)",
+    "network": "PATH",
+    "network:wikidata": "Q1055811",
+    "operator": "Port Authority of New York and New Jersey",
+    "operator:wikidata": "Q908666",
+    "public_transport": "platform",
+    "railway": "platform",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1079810987,
+  "bounds": {
+    "minlat": 40.7143847,
+    "minlon": -74.0438169,
+    "maxlat": 40.7144909,
+    "maxlon": -74.0431520
+  },
+  "nodes": [
+    9897854581,
+    9897854582,
+    9897854583,
+    9897854584,
+    9897854581
+  ],
+  "geometry": [
+    { "lat": 40.7144909, "lon": -74.0438099 },
+    { "lat": 40.7144591, "lon": -74.0438169 },
+    { "lat": 40.7143847, "lon": -74.0431579 },
+    { "lat": 40.7144179, "lon": -74.0431520 },
+    { "lat": 40.7144909, "lon": -74.0438099 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "light_rail": "yes",
+    "lit": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1079810988,
+  "bounds": {
+    "minlat": 40.7144816,
+    "minlon": -74.0437989,
+    "maxlat": 40.7145878,
+    "maxlon": -74.0431340
+  },
+  "nodes": [
+    9897854585,
+    9897854586,
+    9897854587,
+    9897854588,
+    9897854585
+  ],
+  "geometry": [
+    { "lat": 40.7145878, "lon": -74.0437919 },
+    { "lat": 40.7145559, "lon": -74.0437989 },
+    { "lat": 40.7144816, "lon": -74.0431398 },
+    { "lat": 40.7145148, "lon": -74.0431340 },
+    { "lat": 40.7145878, "lon": -74.0437919 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "light_rail": "yes",
+    "lit": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1080608568,
+  "bounds": {
+    "minlat": 40.7157661,
+    "minlon": -74.0342020,
+    "maxlat": 40.7162853,
+    "maxlon": -74.0340261
+  },
+  "nodes": [
+    9904647264,
+    9904647265,
+    9904647266,
+    9904647267,
+    9904647264
+  ],
+  "geometry": [
+    { "lat": 40.7162853, "lon": -74.0340955 },
+    { "lat": 40.7162770, "lon": -74.0340261 },
+    { "lat": 40.7157661, "lon": -74.0341325 },
+    { "lat": 40.7157744, "lon": -74.0342020 },
+    { "lat": 40.7162853, "lon": -74.0340955 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "light_rail": "yes",
+    "lit": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1080978016,
+  "bounds": {
+    "minlat": 40.7157654,
+    "minlon": -74.0340915,
+    "maxlat": 40.7162730,
+    "maxlon": -74.0339754
+  },
+  "nodes": [
+    9907927359,
+    9907927360,
+    9907927361,
+    9907927362,
+    9907927359
+  ],
+  "geometry": [
+    { "lat": 40.7162730, "lon": -74.0339958 },
+    { "lat": 40.7162702, "lon": -74.0339754 },
+    { "lat": 40.7157654, "lon": -74.0340707 },
+    { "lat": 40.7157677, "lon": -74.0340915 },
+    { "lat": 40.7162730, "lon": -74.0339958 }
+  ],
+  "tags": {
+    "area": "yes",
+    "bench": "yes",
+    "bin": "yes",
+    "light_rail": "yes",
+    "lit": "yes",
+    "network": "Hudson-Bergen Light Rail",
+    "network:short": "HBLR",
+    "network:wikidata": "Q1357874",
+    "operator": "New Jersey Transit",
+    "operator:wikidata": "Q498553",
+    "public_transport": "platform",
+    "railway": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+}
 
   ]
 }

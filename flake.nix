@@ -261,7 +261,7 @@
         jersey-city-subway = {
           output = "jersey_city_subway.geojson";
           view = "14.6/40.716/-74.046";
-          groups = [ "assume-normal-costs" "seven-perth-amboy-flushing" ];
+          groups = [ "assume-normal-costs" ];
         };
         gwb-route-4 = {
           output = "gwb_route_4.geojson";

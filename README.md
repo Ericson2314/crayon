@@ -117,8 +117,9 @@ Cloudflare tunnel, so these links will stop working (replace the host for anothe
 - [`a-better-billion-4`](https://pretty-statutory-mud-stability.trycloudflare.com/?overlay-url=https%3A%2F%2Fraw.githubusercontent.com%2FEricson2314%2Fcrayon%2Foverlays%2Fa-better-billion-4.geojson#view=11/40.7209/-73.9731): the whole plan (+ the IBX–Astoria extension, Hillside Avenue, the Cross Bronx Express)
 
 With two bridges of our own, Alon Levy's 7 runs from Perth Amboy to Flushing: the
-`seven-perth-amboy-flushing` overlay is the 7 to Hoboken and the Jersey City subway onto the
-light rail's Bayonne branch (from their plan), `ballpark-bayonne` over the Kill Van Kull onto
+`seven-perth-amboy-flushing` overlay is the 7 through Hoboken and down the light rail's route
+through Jersey City onto its Bayonne branch (`seven-hoboken`, from their plan as revised),
+`ballpark-bayonne` over the Kill Van Kull onto
 the Staten Island Railway, and `tottenville-perth-amboy` over the Arthur Kill (existing track
 between them). The 7's cars are IRT width and the Staten Island Railway's B Division width, so
 through service needs gap fillers or one gauge.
@@ -156,16 +157,21 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
 - `ibx-bronx` – the IBX on from Roosevelt Avenue up the freight corridor to Astoria, over the
   Hell Gate Bridge on the freight track's side, and up the abandoned Port Morris Connection to
   Melrose and 161st Street–Grand Concourse.
-- `seven-hoboken` – the 7 on from its tail tracks down 11th Avenue (no stop at 24th Street:
-  see the module), under the Hudson to Hoboken (14th Street, 4th Street) and onto PATH at Hoboken
-  Terminal.
-- `l-secaucus` – the L on from its tail tracks under 14th Street, north under 11th Avenue
-  (no stop), under the Hudson to Hoboken's 14th Street, through the Palisades under
-  Union City (Palisade Avenue, Summit Avenue) and elevated from Tonnelle Avenue across the
-  Meadowlands to Secaucus Junction.
-- `jersey-city-subway` – the 7 (on PATH from Hoboken) on from PATH south of Newport, under
-  Grand Street (Marin Boulevard, Jersey Avenue) onto the Hudson-Bergen Light Rail north of
-  Liberty State Park.
+- `seven-hoboken` – (in `seven-perth-amboy-flushing`) the 7 on from its tail tracks down 11th
+  Avenue, under the Hudson and Weehawken, south under Park Avenue through the middle of Hoboken
+  (14th Street, 8th Street, Hoboken Terminal beside the L), then in tunnel down the
+  Hudson-Bergen Light Rail's route (Newport, Harborside, Exchange Place, Essex Street, Marin
+  Boulevard, Jersey Avenue) onto its tracks north of Liberty State Park. The light rail it
+  replaces, Hoboken Terminal to there, goes; the West Side Avenue branch stays (`hblr-newark`).
+- `l-secaucus` – the L on from its tail tracks under 14th Street, under the Hudson to Hoboken
+  Terminal (beside the 7), north under Park Avenue beside the 7 (8th Street, 14th Street) and
+  along the light rail's route to Lincoln Harbor and Port Imperial, in place of the light rail
+  there. The light rail's tunnel on from Port Imperial is the Northern Boulevard–50th Street
+  trunk's; Alon's L through Union City to Secaucus is not drawn.
+- `jersey-city-subway` – Alon's own version of the 7 in Jersey City: on from PATH south of
+  Newport, under Grand Street (Marin Boulevard, Jersey Avenue) onto the Hudson-Bergen Light
+  Rail north of Liberty State Park. Superseded by `seven-hoboken`'s route down the light rail's
+  (its 7 no longer runs on PATH), so not in `seven-perth-amboy-flushing`.
 - `gwb-route-4` – the C on from 168th Street up the 174th Street yard tracks, across the
   George Washington Bridge and elevated up Route 4 (Fort Lee, Englewood, Teaneck, Paramus,
   Saddle Brook, Elmwood Park) and Broadway to Paterson station.
@@ -175,8 +181,11 @@ leaves Queens Boulevard elsewhere, so it is a crayon of its own (`queenslink-alo
   light rail's tracks at Tonnelle Avenue (its tunnel from Port Imperial taken over), elevated
   through Secaucus to the Meadowlands and up the old Erie Main Line through Passaic and Clifton
   to Paterson.
-- `hblr-newark` – the Hudson-Bergen Light Rail's West Side Avenue branch on west in one
-  straight, elevated across the Hackensack and Passaic, to Newark Penn Station.
+- `hblr-newark` – a subway: the Hudson-Bergen Light Rail's West Side Avenue branch on west in
+  one straight, elevated across the Hackensack and Passaic, into Newark Penn Station and
+  through onto the Newark City Subway (its Penn Station loop removed). The City Subway and the
+  West Side Avenue branch are redrawn as subway; their stations, and the Broad Street
+  extension (left as light rail, sharing the Penn Station tracks), are not converted.
 - `hblr-staten-island` – the Hudson-Bergen Light Rail's Bayonne branch on from 8th Street
   over the Bayonne Bridge to Port Richmond.
 - `six-path` – the 6 from Brooklyn Bridge–City Hall west under Park Place to a new,

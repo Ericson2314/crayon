@@ -693,6 +693,15 @@ def extraFeatures (ctx : Ctx) (as : Alignments) : IO (List Feature) := do
           ("state", .str "present"), ("highspeed", .bool false), ("crayon", .str "non-revenue"),
           ("track", .str s!"extra-{k + 1}-{w}"), ("name", .str name), ("way_length", J.float (lineLength ((osm.wayNodes w).map toXY)) 1)]
           (lineString ((osm.wayNodes w).toList.map coordLL))]
+    | .converted name ways =>
+      for w in ways do
+        let service := match (osm.way w).tag "service" with
+          | some s => [("service", J.str s)]
+          | none => []
+        out := out ++ [feature "railway_line_high" (ctx.c.kind.track ++ service ++ [("state", .str "present"),
+          ("highspeed", .bool false), ("crayon", .str "converted"), ("track", .str s!"extra-{k + 1}-{w}"),
+          ("name", .str name), ("way_length", J.float (lineLength ((osm.wayNodes w).map toXY)) 1)])
+          (lineString ((osm.wayNodes w).toList.map coordLL))]
   return out
 
 /-- a platform beside an existing way: `length` metres of it about the node nearest `centre`,
