@@ -197,3 +197,18 @@ In `assume-normal-costs` only:
 - `ibx-bronx` – the IBX on from Roosevelt Avenue up the freight corridor to Astoria, over the
   Hell Gate Bridge on the freight track's side, and up the abandoned Port Morris Connection to
   Melrose and 161st Street–Grand Concourse.
+
+Drawn for `assume-normal-costs` alone:
+
+- `utica-third-avenue` – Utica–3rd Avenue: off the Eighth Avenue locals south of 125th
+  Street, under Central Park, Third Avenue and Houston Street, across the East River to
+  Williamsburg and Bushwick, and down Utica Avenue to Kings Plaza.
+- `nostrand-sheepshead` – the 2 on from Flatbush Avenue–Brooklyn College under Nostrand
+  Avenue to Sheepshead Bay and Kingsborough Community College.
+- `canarsie-pier` – the L on from Canarsie–Rockaway Parkway under Rockaway Parkway to
+  Canarsie Pier.
+- `gateway-center` – the 3 on from New Lots Avenue, elevated over Livonia Yard, to the
+  Gateway Center mall.
+- `red-hook` – the 1 on from South Ferry under the harbour to Red Hook.
+- `r-staten-island` – the R on from Bay Ridge–95th Street under the Narrows to Grasmere on
+  the Staten Island Railway.

@@ -1,0 +1,1579 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:20:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 46340163,
+  "bounds": {
+    "minlat": 40.6159307,
+    "minlon": -74.0311107,
+    "maxlat": 40.6360116,
+    "maxlon": -74.0229358
+  },
+  "nodes": [
+    591987832,
+    8424011836,
+    8424011840,
+    8424011838,
+    8424011846,
+    8424011844,
+    8423985816,
+    7653979327,
+    8423985812,
+    8423980324,
+    7653979326,
+    8423987546,
+    7653979324,
+    14067090601
+  ],
+  "geometry": [
+    { "lat": 40.6159307, "lon": -74.0311107 },
+    { "lat": 40.6175197, "lon": -74.0304648 },
+    { "lat": 40.6176208, "lon": -74.0304242 },
+    { "lat": 40.6177172, "lon": -74.0303854 },
+    { "lat": 40.6178112, "lon": -74.0303475 },
+    { "lat": 40.6198246, "lon": -74.0295196 },
+    { "lat": 40.6220407, "lon": -74.0286189 },
+    { "lat": 40.6236355, "lon": -74.0279679 },
+    { "lat": 40.6240381, "lon": -74.0278277 },
+    { "lat": 40.6290081, "lon": -74.0257978 },
+    { "lat": 40.6305935, "lon": -74.0251501 },
+    { "lat": 40.6344027, "lon": -74.0235935 },
+    { "lat": 40.6359987, "lon": -74.0229411 },
+    { "lat": 40.6360116, "lon": -74.0229358 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "BMT Fourth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "F2",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 95290212,
+  "bounds": {
+    "minlat": 40.6066009,
+    "minlon": -74.0812974,
+    "maxlat": 40.6170172,
+    "maxlon": -74.0744621
+  },
+  "nodes": [
+    7857951305,
+    448055471,
+    4475507925,
+    4475507927,
+    4475507929,
+    4475507931,
+    446468543,
+    4475507934,
+    446468541,
+    42969651,
+    42969648,
+    446468539,
+    446468538,
+    4474960547,
+    446465934,
+    4474960551
+  ],
+  "geometry": [
+    { "lat": 40.6066009, "lon": -74.0812974 },
+    { "lat": 40.6073644, "lon": -74.0806936 },
+    { "lat": 40.6075872, "lon": -74.0805195 },
+    { "lat": 40.6078224, "lon": -74.0803358 },
+    { "lat": 40.6082562, "lon": -74.0799891 },
+    { "lat": 40.6084786, "lon": -74.0798175 },
+    { "lat": 40.6087040, "lon": -74.0796478 },
+    { "lat": 40.6089475, "lon": -74.0794715 },
+    { "lat": 40.6092341, "lon": -74.0792717 },
+    { "lat": 40.6097629, "lon": -74.0789416 },
+    { "lat": 40.6119066, "lon": -74.0776542 },
+    { "lat": 40.6160244, "lon": -74.0752337 },
+    { "lat": 40.6164414, "lon": -74.0749671 },
+    { "lat": 40.6166242, "lon": -74.0748188 },
+    { "lat": 40.6168038, "lon": -74.0746622 },
+    { "lat": 40.6170172, "lon": -74.0744621 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 95290220,
+  "bounds": {
+    "minlat": 40.6204320,
+    "minlon": -74.0712171,
+    "maxlat": 40.6209731,
+    "maxlon": -74.0711150
+  },
+  "nodes": [
+    446462268,
+    4474960587,
+    42969631,
+    4474961596,
+    4474961602,
+    359889315
+  ],
+  "geometry": [
+    { "lat": 40.6204320, "lon": -74.0711150 },
+    { "lat": 40.6206137, "lon": -74.0711321 },
+    { "lat": 40.6207228, "lon": -74.0711471 },
+    { "lat": 40.6208015, "lon": -74.0711662 },
+    { "lat": 40.6208488, "lon": -74.0711777 },
+    { "lat": 40.6209731, "lon": -74.0712171 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "25 mph",
+    "maxspeed:freight": "20 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 450578058,
+  "bounds": {
+    "minlat": 40.6066009,
+    "minlon": -74.0813483,
+    "maxlat": 40.6170499,
+    "maxlon": -74.0744833
+  },
+  "nodes": [
+    4526248788,
+    4474960549,
+    4474960546,
+    4474960545,
+    4474960543,
+    4474960540,
+    4474960539,
+    4474960538,
+    4474960537,
+    4474960536,
+    4474960535,
+    4474960534,
+    4474960533,
+    4474960532,
+    4474960531,
+    4474960530,
+    4474960529,
+    4475507935,
+    4475507933,
+    4475507932,
+    4475507930,
+    4475507928,
+    4475507926,
+    4475507924,
+    4475507923,
+    4475507922,
+    4475507921
+  ],
+  "geometry": [
+    { "lat": 40.6170499, "lon": -74.0744833 },
+    { "lat": 40.6168744, "lon": -74.0746606 },
+    { "lat": 40.6166158, "lon": -74.0748940 },
+    { "lat": 40.6163664, "lon": -74.0750737 },
+    { "lat": 40.6161414, "lon": -74.0752118 },
+    { "lat": 40.6157210, "lon": -74.0754680 },
+    { "lat": 40.6150460, "lon": -74.0758622 },
+    { "lat": 40.6145350, "lon": -74.0761559 },
+    { "lat": 40.6138865, "lon": -74.0765462 },
+    { "lat": 40.6134202, "lon": -74.0768265 },
+    { "lat": 40.6128267, "lon": -74.0771725 },
+    { "lat": 40.6122932, "lon": -74.0774836 },
+    { "lat": 40.6117445, "lon": -74.0778176 },
+    { "lat": 40.6111153, "lon": -74.0781877 },
+    { "lat": 40.6104474, "lon": -74.0785820 },
+    { "lat": 40.6098539, "lon": -74.0789293 },
+    { "lat": 40.6094151, "lon": -74.0792056 },
+    { "lat": 40.6092460, "lon": -74.0793159 },
+    { "lat": 40.6089376, "lon": -74.0795285 },
+    { "lat": 40.6085924, "lon": -74.0797759 },
+    { "lat": 40.6082803, "lon": -74.0800146 },
+    { "lat": 40.6079887, "lon": -74.0802453 },
+    { "lat": 40.6076796, "lon": -74.0804967 },
+    { "lat": 40.6073294, "lon": -74.0807696 },
+    { "lat": 40.6070245, "lon": -74.0810131 },
+    { "lat": 40.6067399, "lon": -74.0812330 },
+    { "lat": 40.6066009, "lon": -74.0813483 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 450578059,
+  "bounds": {
+    "minlat": 40.6200731,
+    "minlon": -74.0711904,
+    "maxlat": 40.6204956,
+    "maxlon": -74.0711623
+  },
+  "nodes": [
+    4474960583,
+    4474960580,
+    4474960578
+  ],
+  "geometry": [
+    { "lat": 40.6204956, "lon": -74.0711662 },
+    { "lat": 40.6203505, "lon": -74.0711623 },
+    { "lat": 40.6200731, "lon": -74.0711904 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "25 mph",
+    "maxspeed:freight": "20 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 450578060,
+  "bounds": {
+    "minlat": 40.6200616,
+    "minlon": -74.0711490,
+    "maxlat": 40.6204320,
+    "maxlon": -74.0711150
+  },
+  "nodes": [
+    359889316,
+    4474960579,
+    446462268
+  ],
+  "geometry": [
+    { "lat": 40.6200616, "lon": -74.0711490 },
+    { "lat": 40.6202713, "lon": -74.0711222 },
+    { "lat": 40.6204320, "lon": -74.0711150 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "embankment": "yes",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "25 mph",
+    "maxspeed:freight": "20 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 450578062,
+  "bounds": {
+    "minlat": 40.6204956,
+    "minlon": -74.0713046,
+    "maxlat": 40.6210782,
+    "maxlon": -74.0711662
+  },
+  "nodes": [
+    4474961615,
+    4474961614,
+    4474961609,
+    4474961600,
+    4474960586,
+    4474960583
+  ],
+  "geometry": [
+    { "lat": 40.6210782, "lon": -74.0713046 },
+    { "lat": 40.6210131, "lon": -74.0712760 },
+    { "lat": 40.6209384, "lon": -74.0712514 },
+    { "lat": 40.6208122, "lon": -74.0712193 },
+    { "lat": 40.6205999, "lon": -74.0711737 },
+    { "lat": 40.6204956, "lon": -74.0711662 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "25 mph",
+    "maxspeed:freight": "20 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 450631739,
+  "bounds": {
+    "minlat": 40.5993997,
+    "minlon": -74.0862191,
+    "maxlat": 40.5999442,
+    "maxlon": -74.0859728
+  },
+  "nodes": [
+    42969730,
+    4475507858
+  ],
+  "geometry": [
+    { "lat": 40.5999442, "lon": -74.0859728 },
+    { "lat": 40.5993997, "lon": -74.0862191 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "no",
+    "service": "crossover",
+    "source": "bing",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 450631740,
+  "bounds": {
+    "minlat": 40.5984133,
+    "minlon": -74.0865381,
+    "maxlat": 40.5989254,
+    "maxlon": -74.0863869
+  },
+  "nodes": [
+    4475507852,
+    4475507851
+  ],
+  "geometry": [
+    { "lat": 40.5989254, "lon": -74.0863869 },
+    { "lat": 40.5984133, "lon": -74.0865381 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:ptc": "no",
+    "service": "crossover",
+    "source": "bing",
+    "voltage": "600"
+  }
+},
+{
+  "type": "way",
+  "id": 450631741,
+  "bounds": {
+    "minlat": 40.5990519,
+    "minlon": -74.0863419,
+    "maxlat": 40.6005796,
+    "maxlon": -74.0858273
+  },
+  "nodes": [
+    4475507854,
+    4475507856,
+    4475507857,
+    4475507860,
+    4475507863,
+    4475507865,
+    4475507868,
+    4475507869
+  ],
+  "geometry": [
+    { "lat": 40.5990519, "lon": -74.0863419 },
+    { "lat": 40.5993117, "lon": -74.0862829 },
+    { "lat": 40.5994166, "lon": -74.0862534 },
+    { "lat": 40.5995943, "lon": -74.0861984 },
+    { "lat": 40.5998010, "lon": -74.0861233 },
+    { "lat": 40.6000800, "lon": -74.0860154 },
+    { "lat": 40.6003382, "lon": -74.0859202 },
+    { "lat": 40.6005796, "lon": -74.0858273 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Brady Siding",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "service": "siding",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 796577939,
+  "bounds": {
+    "minlat": 40.5989254,
+    "minlon": -74.0863869,
+    "maxlat": 40.5993997,
+    "maxlon": -74.0862191
+  },
+  "nodes": [
+    4475507858,
+    4475507854,
+    4475507853,
+    4475507852
+  ],
+  "geometry": [
+    { "lat": 40.5993997, "lon": -74.0862191 },
+    { "lat": 40.5990519, "lon": -74.0863419 },
+    { "lat": 40.5989533, "lon": -74.0863768 },
+    { "lat": 40.5989254, "lon": -74.0863869 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 796577940,
+  "bounds": {
+    "minlat": 40.5984133,
+    "minlon": -74.0865381,
+    "maxlat": 40.5999442,
+    "maxlon": -74.0859728
+  },
+  "nodes": [
+    4475507851,
+    42969734,
+    4475507859,
+    42969730
+  ],
+  "geometry": [
+    { "lat": 40.5984133, "lon": -74.0865381 },
+    { "lat": 40.5991318, "lon": -74.0862645 },
+    { "lat": 40.5995363, "lon": -74.0861233 },
+    { "lat": 40.5999442, "lon": -74.0859728 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 796577973,
+  "bounds": {
+    "minlat": 40.5961033,
+    "minlon": -74.0877083,
+    "maxlat": 40.5989254,
+    "maxlon": -74.0863869
+  },
+  "nodes": [
+    4475507852,
+    4475507850,
+    12500026682,
+    4475507849,
+    4475507848,
+    4475507847,
+    4476485583,
+    4476485582,
+    4476485578,
+    4476485573,
+    4476485566,
+    8430647185,
+    8430647186,
+    8430647187,
+    4476485547,
+    4476485543
+  ],
+  "geometry": [
+    { "lat": 40.5989254, "lon": -74.0863869 },
+    { "lat": 40.5985017, "lon": -74.0865558 },
+    { "lat": 40.5983329, "lon": -74.0866164 },
+    { "lat": 40.5982344, "lon": -74.0866517 },
+    { "lat": 40.5979422, "lon": -74.0867657 },
+    { "lat": 40.5977436, "lon": -74.0868469 },
+    { "lat": 40.5976134, "lon": -74.0869023 },
+    { "lat": 40.5972982, "lon": -74.0870458 },
+    { "lat": 40.5971144, "lon": -74.0871380 },
+    { "lat": 40.5970294, "lon": -74.0871806 },
+    { "lat": 40.5967295, "lon": -74.0873402 },
+    { "lat": 40.5966169, "lon": -74.0874050 },
+    { "lat": 40.5964567, "lon": -74.0874970 },
+    { "lat": 40.5962397, "lon": -74.0876250 },
+    { "lat": 40.5961496, "lon": -74.0876781 },
+    { "lat": 40.5961033, "lon": -74.0877083 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 796577974,
+  "bounds": {
+    "minlat": 40.5960998,
+    "minlon": -74.0876575,
+    "maxlat": 40.5984133,
+    "maxlon": -74.0865381
+  },
+  "nodes": [
+    42969743,
+    4476485548,
+    8430647184,
+    42969739,
+    446468556,
+    4476485577,
+    4476485581,
+    359889096,
+    4476485584,
+    446468555,
+    12500026683,
+    4475507851
+  ],
+  "geometry": [
+    { "lat": 40.5960998, "lon": -74.0876575 },
+    { "lat": 40.5961503, "lon": -74.0876269 },
+    { "lat": 40.5965867, "lon": -74.0873626 },
+    { "lat": 40.5969819, "lon": -74.0871559 },
+    { "lat": 40.5970290, "lon": -74.0871326 },
+    { "lat": 40.5971144, "lon": -74.0870896 },
+    { "lat": 40.5972333, "lon": -74.0870297 },
+    { "lat": 40.5975159, "lon": -74.0868996 },
+    { "lat": 40.5977730, "lon": -74.0867870 },
+    { "lat": 40.5980281, "lon": -74.0866841 },
+    { "lat": 40.5983207, "lon": -74.0865732 },
+    { "lat": 40.5984133, "lon": -74.0865381 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 817936181,
+  "bounds": {
+    "minlat": 40.6159509,
+    "minlon": -74.0311969,
+    "maxlat": 40.6391836,
+    "maxlon": -74.0202531
+  },
+  "nodes": [
+    7638784089,
+    7638781765,
+    7638784116,
+    7638784114,
+    7638781770,
+    7638781769,
+    7638781768,
+    7638781767,
+    8423987545,
+    7653979323,
+    8423980320,
+    7653979325,
+    8423985813,
+    8423985811,
+    7653979328,
+    8424011845,
+    8424011847,
+    8424011839,
+    8424011837,
+    8424011835,
+    7638784191
+  ],
+  "geometry": [
+    { "lat": 40.6391836, "lon": -74.0202531 },
+    { "lat": 40.6387818, "lon": -74.0206711 },
+    { "lat": 40.6384448, "lon": -74.0210210 },
+    { "lat": 40.6380165, "lon": -74.0214083 },
+    { "lat": 40.6369608, "lon": -74.0225045 },
+    { "lat": 40.6368270, "lon": -74.0226165 },
+    { "lat": 40.6367063, "lon": -74.0226928 },
+    { "lat": 40.6365622, "lon": -74.0227580 },
+    { "lat": 40.6360085, "lon": -74.0229841 },
+    { "lat": 40.6344120, "lon": -74.0236362 },
+    { "lat": 40.6306026, "lon": -74.0251929 },
+    { "lat": 40.6290175, "lon": -74.0258404 },
+    { "lat": 40.6240465, "lon": -74.0278707 },
+    { "lat": 40.6236559, "lon": -74.0280541 },
+    { "lat": 40.6220605, "lon": -74.0287054 },
+    { "lat": 40.6198498, "lon": -74.0296155 },
+    { "lat": 40.6178295, "lon": -74.0304339 },
+    { "lat": 40.6177337, "lon": -74.0304730 },
+    { "lat": 40.6176368, "lon": -74.0305125 },
+    { "lat": 40.6175388, "lon": -74.0305524 },
+    { "lat": 40.6159509, "lon": -74.0311969 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "name": "BMT Fourth Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "1",
+    "railway:track_ref:signals": "F1",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 842295633,
+  "bounds": {
+    "minlat": 40.6059686,
+    "minlon": -74.0818439,
+    "maxlat": 40.6066009,
+    "maxlon": -74.0813483
+  },
+  "nodes": [
+    4475507920,
+    4475507921
+  ],
+  "geometry": [
+    { "lat": 40.6059686, "lon": -74.0818439 },
+    { "lat": 40.6066009, "lon": -74.0813483 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "tunnel": "yes",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 880149219,
+  "bounds": {
+    "minlat": 40.5999442,
+    "minlon": -74.0859728,
+    "maxlat": 40.6059783,
+    "maxlon": -74.0817898
+  },
+  "nodes": [
+    42969730,
+    12500026681,
+    4475507866,
+    4475507870,
+    42969727,
+    4475507874,
+    42969724,
+    4475507877,
+    42969718,
+    42969712,
+    4475507899,
+    4475507904,
+    4475507908,
+    4475507912,
+    4475507914,
+    4475507916,
+    446468546,
+    7857951304
+  ],
+  "geometry": [
+    { "lat": 40.5999442, "lon": -74.0859728 },
+    { "lat": 40.6000447, "lon": -74.0859342 },
+    { "lat": 40.6002715, "lon": -74.0858471 },
+    { "lat": 40.6005871, "lon": -74.0857089 },
+    { "lat": 40.6011229, "lon": -74.0854441 },
+    { "lat": 40.6013213, "lon": -74.0853374 },
+    { "lat": 40.6015232, "lon": -74.0852123 },
+    { "lat": 40.6018049, "lon": -74.0850424 },
+    { "lat": 40.6021474, "lon": -74.0847993 },
+    { "lat": 40.6026588, "lon": -74.0844160 },
+    { "lat": 40.6035540, "lon": -74.0837076 },
+    { "lat": 40.6036509, "lon": -74.0836280 },
+    { "lat": 40.6036856, "lon": -74.0836007 },
+    { "lat": 40.6041418, "lon": -74.0832373 },
+    { "lat": 40.6045908, "lon": -74.0828899 },
+    { "lat": 40.6048545, "lon": -74.0826834 },
+    { "lat": 40.6051037, "lon": -74.0824815 },
+    { "lat": 40.6059783, "lon": -74.0817898 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 880149220,
+  "bounds": {
+    "minlat": 40.6059783,
+    "minlon": -74.0817898,
+    "maxlat": 40.6066009,
+    "maxlon": -74.0812974
+  },
+  "nodes": [
+    7857951304,
+    7857951305
+  ],
+  "geometry": [
+    { "lat": 40.6059783, "lon": -74.0817898 },
+    { "lat": 40.6066009, "lon": -74.0812974 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "tunnel": "yes",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 880149221,
+  "bounds": {
+    "minlat": 40.5993997,
+    "minlon": -74.0862191,
+    "maxlat": 40.6059686,
+    "maxlon": -74.0818439
+  },
+  "nodes": [
+    4475507920,
+    4475507919,
+    4475507918,
+    4475507917,
+    4475507915,
+    4475507913,
+    4475507911,
+    4475507907,
+    4475507906,
+    4475507896,
+    4475507890,
+    4475507884,
+    4475507881,
+    4475507879,
+    4475507878,
+    4475507876,
+    4475507875,
+    4475507873,
+    12500026680,
+    4475507872,
+    4475507871,
+    4475507867,
+    4475507864,
+    4475507861,
+    4475507858
+  ],
+  "geometry": [
+    { "lat": 40.6059686, "lon": -74.0818439 },
+    { "lat": 40.6056790, "lon": -74.0820846 },
+    { "lat": 40.6053598, "lon": -74.0823401 },
+    { "lat": 40.6050563, "lon": -74.0825835 },
+    { "lat": 40.6046847, "lon": -74.0828859 },
+    { "lat": 40.6042856, "lon": -74.0832151 },
+    { "lat": 40.6039995, "lon": -74.0834317 },
+    { "lat": 40.6036803, "lon": -74.0836919 },
+    { "lat": 40.6036696, "lon": -74.0837006 },
+    { "lat": 40.6033366, "lon": -74.0839601 },
+    { "lat": 40.6028448, "lon": -74.0843530 },
+    { "lat": 40.6026900, "lon": -74.0844792 },
+    { "lat": 40.6026519, "lon": -74.0845100 },
+    { "lat": 40.6023423, "lon": -74.0847440 },
+    { "lat": 40.6021234, "lon": -74.0849103 },
+    { "lat": 40.6018042, "lon": -74.0851256 },
+    { "lat": 40.6015287, "lon": -74.0852945 },
+    { "lat": 40.6012396, "lon": -74.0854568 },
+    { "lat": 40.6010766, "lon": -74.0855418 },
+    { "lat": 40.6009529, "lon": -74.0856063 },
+    { "lat": 40.6006678, "lon": -74.0857364 },
+    { "lat": 40.6003206, "lon": -74.0858699 },
+    { "lat": 40.5999948, "lon": -74.0859966 },
+    { "lat": 40.5997488, "lon": -74.0860905 },
+    { "lat": 40.5993997, "lon": -74.0862191 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "45 mph",
+    "maxspeed:freight": "30 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 907186866,
+  "bounds": {
+    "minlat": 40.6176368,
+    "minlon": -74.0305125,
+    "maxlat": 40.6177172,
+    "maxlon": -74.0303854
+  },
+  "nodes": [
+    8424011837,
+    8424011841,
+    8424011838
+  ],
+  "geometry": [
+    { "lat": 40.6176368, "lon": -74.0305125 },
+    { "lat": 40.6176772, "lon": -74.0304486 },
+    { "lat": 40.6177172, "lon": -74.0303854 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 907186867,
+  "bounds": {
+    "minlat": 40.6176208,
+    "minlon": -74.0304730,
+    "maxlat": 40.6177337,
+    "maxlon": -74.0304242
+  },
+  "nodes": [
+    8424011839,
+    8424011841,
+    8424011840
+  ],
+  "geometry": [
+    { "lat": 40.6177337, "lon": -74.0304730 },
+    { "lat": 40.6176772, "lon": -74.0304486 },
+    { "lat": 40.6176208, "lon": -74.0304242 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 907186868,
+  "bounds": {
+    "minlat": 40.6178730,
+    "minlon": -74.0303688,
+    "maxlat": 40.6198350,
+    "maxlon": -74.0295681
+  },
+  "nodes": [
+    8424011842,
+    8743429716,
+    8424011843
+  ],
+  "geometry": [
+    { "lat": 40.6178730, "lon": -74.0303688 },
+    { "lat": 40.6192283, "lon": -74.0298157 },
+    { "lat": 40.6198350, "lon": -74.0295681 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 907186869,
+  "bounds": {
+    "minlat": 40.6178112,
+    "minlon": -74.0303688,
+    "maxlat": 40.6178730,
+    "maxlon": -74.0303475
+  },
+  "nodes": [
+    8424011842,
+    8424011846
+  ],
+  "geometry": [
+    { "lat": 40.6178730, "lon": -74.0303688 },
+    { "lat": 40.6178112, "lon": -74.0303475 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 907186870,
+  "bounds": {
+    "minlat": 40.6178295,
+    "minlon": -74.0304339,
+    "maxlat": 40.6178730,
+    "maxlon": -74.0303688
+  },
+  "nodes": [
+    8424011842,
+    8424011847
+  ],
+  "geometry": [
+    { "lat": 40.6178730, "lon": -74.0303688 },
+    { "lat": 40.6178295, "lon": -74.0304339 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-2",
+    "level": "-2",
+    "maxspeed": "10 mph",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "service": "yard",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1011441267,
+  "bounds": {
+    "minlat": 40.6187071,
+    "minlon": -74.0660871,
+    "maxlat": 40.6192298,
+    "maxlon": -74.0654926
+  },
+  "nodes": [
+    7985362252,
+    9331956246
+  ],
+  "geometry": [
+    { "lat": 40.6187071, "lon": -74.0660871 },
+    { "lat": 40.6192298, "lon": -74.0654926 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "layer": "1",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1132431490,
+  "bounds": {
+    "minlat": 40.6053733,
+    "minlon": -74.0548920,
+    "maxlat": 40.6054495,
+    "maxlon": -74.0544488
+  },
+  "nodes": [
+    10559239953,
+    10559239954,
+    10559239955,
+    10559239956,
+    10559239957,
+    4147700231,
+    10559239958,
+    10559239959,
+    10559239960,
+    10559239961,
+    10559239962,
+    10559239952
+  ],
+  "geometry": [
+    { "lat": 40.6053978, "lon": -74.0548920 },
+    { "lat": 40.6053794, "lon": -74.0548490 },
+    { "lat": 40.6053733, "lon": -74.0548150 },
+    { "lat": 40.6053740, "lon": -74.0547890 },
+    { "lat": 40.6053774, "lon": -74.0547711 },
+    { "lat": 40.6053857, "lon": -74.0547401 },
+    { "lat": 40.6054114, "lon": -74.0546438 },
+    { "lat": 40.6054162, "lon": -74.0546214 },
+    { "lat": 40.6054209, "lon": -74.0545964 },
+    { "lat": 40.6054243, "lon": -74.0545802 },
+    { "lat": 40.6054305, "lon": -74.0545498 },
+    { "lat": 40.6054495, "lon": -74.0544488 }
+  ],
+  "tags": {
+    "railway": "disused",
+    "service": "yard",
+    "usage": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 1132431491,
+  "bounds": {
+    "minlat": 40.6053461,
+    "minlon": -74.0549183,
+    "maxlat": 40.6054162,
+    "maxlon": -74.0546214
+  },
+  "nodes": [
+    10559239963,
+    10559239964,
+    10559239965,
+    10559239966,
+    10559239967,
+    10559239968,
+    10559239969,
+    10559239970,
+    10559239982,
+    10559239971,
+    10559239972,
+    10559239959
+  ],
+  "geometry": [
+    { "lat": 40.6053640, "lon": -74.0549183 },
+    { "lat": 40.6053556, "lon": -74.0548920 },
+    { "lat": 40.6053488, "lon": -74.0548643 },
+    { "lat": 40.6053461, "lon": -74.0548410 },
+    { "lat": 40.6053475, "lon": -74.0548213 },
+    { "lat": 40.6053488, "lon": -74.0547980 },
+    { "lat": 40.6053536, "lon": -74.0547782 },
+    { "lat": 40.6053590, "lon": -74.0547603 },
+    { "lat": 40.6053687, "lon": -74.0547367 },
+    { "lat": 40.6053767, "lon": -74.0547173 },
+    { "lat": 40.6053849, "lon": -74.0546922 },
+    { "lat": 40.6054162, "lon": -74.0546214 }
+  ],
+  "tags": {
+    "railway": "disused",
+    "service": "yard",
+    "usage": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 1132431492,
+  "bounds": {
+    "minlat": 40.6053944,
+    "minlon": -74.0548682,
+    "maxlat": 40.6054282,
+    "maxlon": -74.0546214
+  },
+  "nodes": [
+    10559239973,
+    10559239974,
+    10559239975,
+    10559239976,
+    10559239977,
+    10559239983,
+    10559239978,
+    10559239959
+  ],
+  "geometry": [
+    { "lat": 40.6054282, "lon": -74.0548682 },
+    { "lat": 40.6054121, "lon": -74.0548311 },
+    { "lat": 40.6054005, "lon": -74.0548042 },
+    { "lat": 40.6053958, "lon": -74.0547800 },
+    { "lat": 40.6053944, "lon": -74.0547657 },
+    { "lat": 40.6053975, "lon": -74.0547438 },
+    { "lat": 40.6054019, "lon": -74.0547119 },
+    { "lat": 40.6054162, "lon": -74.0546214 }
+  ],
+  "tags": {
+    "railway": "disused",
+    "service": "yard",
+    "usage": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 1132431493,
+  "bounds": {
+    "minlat": 40.6054305,
+    "minlon": -74.0546268,
+    "maxlat": 40.6054386,
+    "maxlon": -74.0545498
+  },
+  "nodes": [
+    10559239962,
+    10559239979,
+    10559239980,
+    10559239981
+  ],
+  "geometry": [
+    { "lat": 40.6054305, "lon": -74.0545498 },
+    { "lat": 40.6054311, "lon": -74.0545802 },
+    { "lat": 40.6054345, "lon": -74.0546116 },
+    { "lat": 40.6054386, "lon": -74.0546268 }
+  ],
+  "tags": {
+    "railway": "disused",
+    "service": "yard",
+    "usage": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 1351122325,
+  "bounds": {
+    "minlat": 40.6170499,
+    "minlon": -74.0744833,
+    "maxlat": 40.6200731,
+    "maxlon": -74.0711904
+  },
+  "nodes": [
+    4474960578,
+    4474960576,
+    4474960574,
+    4474960573,
+    4474960572,
+    4474960570,
+    4474960569,
+    4526248775,
+    4474960567,
+    4474960562,
+    4474960560,
+    4474960557,
+    4474960556,
+    4474960552,
+    4526248788
+  ],
+  "geometry": [
+    { "lat": 40.6200731, "lon": -74.0711904 },
+    { "lat": 40.6197270, "lon": -74.0712944 },
+    { "lat": 40.6194094, "lon": -74.0714593 },
+    { "lat": 40.6191524, "lon": -74.0716497 },
+    { "lat": 40.6188709, "lon": -74.0718871 },
+    { "lat": 40.6186296, "lon": -74.0721353 },
+    { "lat": 40.6184714, "lon": -74.0723478 },
+    { "lat": 40.6183377, "lon": -74.0725641 },
+    { "lat": 40.6181925, "lon": -74.0728346 },
+    { "lat": 40.6179006, "lon": -74.0733805 },
+    { "lat": 40.6177595, "lon": -74.0736199 },
+    { "lat": 40.6175987, "lon": -74.0738506 },
+    { "lat": 40.6174368, "lon": -74.0740571 },
+    { "lat": 40.6172195, "lon": -74.0743032 },
+    { "lat": 40.6170499, "lon": -74.0744833 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "25 mph",
+    "maxspeed:freight": "20 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "2",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 1351122326,
+  "bounds": {
+    "minlat": 40.6170172,
+    "minlon": -74.0744621,
+    "maxlat": 40.6200616,
+    "maxlon": -74.0711490
+  },
+  "nodes": [
+    4474960551,
+    42969636,
+    4474960555,
+    359889321,
+    4474960558,
+    359889320,
+    4474960561,
+    4474960565,
+    359889319,
+    4474960568,
+    359889318,
+    4474960571,
+    359889317,
+    446465787,
+    4474960575,
+    42969634,
+    4474960577,
+    359889316
+  ],
+  "geometry": [
+    { "lat": 40.6170172, "lon": -74.0744621 },
+    { "lat": 40.6171961, "lon": -74.0742718 },
+    { "lat": 40.6174132, "lon": -74.0740221 },
+    { "lat": 40.6175714, "lon": -74.0738219 },
+    { "lat": 40.6177303, "lon": -74.0735924 },
+    { "lat": 40.6178745, "lon": -74.0733576 },
+    { "lat": 40.6181647, "lon": -74.0728106 },
+    { "lat": 40.6183113, "lon": -74.0725383 },
+    { "lat": 40.6184443, "lon": -74.0723200 },
+    { "lat": 40.6186057, "lon": -74.0721017 },
+    { "lat": 40.6186696, "lon": -74.0720237 },
+    { "lat": 40.6188424, "lon": -74.0718509 },
+    { "lat": 40.6190214, "lon": -74.0716889 },
+    { "lat": 40.6193394, "lon": -74.0714588 },
+    { "lat": 40.6195886, "lon": -74.0713158 },
+    { "lat": 40.6197891, "lon": -74.0712278 },
+    { "lat": 40.6200121, "lon": -74.0711629 },
+    { "lat": 40.6200616, "lon": -74.0711490 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "maxspeed": "25 mph",
+    "maxspeed:freight": "20 mph",
+    "name": "Staten Island Railway",
+    "network": "Staten Island Railway",
+    "network:wikidata": "Q1273068",
+    "old_railway_operator": "B&O",
+    "operator": "Staten Island Rapid Transit Operating Authority",
+    "railway": "subway",
+    "railway:atc": "yes",
+    "railway:ctc": "yes",
+    "railway:preferred_direction": "forward",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "ref": "SIR",
+    "reporting_marks": "SIRC",
+    "source": "bing",
+    "voltage": "600",
+    "wikidata": "Q1273068"
+  }
+},
+{
+  "type": "way",
+  "id": 1463386198,
+  "bounds": {
+    "minlat": 40.6057624,
+    "minlon": -74.0662501,
+    "maxlat": 40.6060614,
+    "maxlon": -74.0661880
+  },
+  "nodes": [
+    13423163051,
+    13423163052
+  ],
+  "geometry": [
+    { "lat": 40.6060614, "lon": -74.0662501 },
+    { "lat": 40.6057624, "lon": -74.0661880 }
+  ],
+  "tags": {
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 1463386199,
+  "bounds": {
+    "minlat": 40.6056565,
+    "minlon": -74.0661845,
+    "maxlat": 40.6059936,
+    "maxlon": -74.0661151
+  },
+  "nodes": [
+    13423163053,
+    13423163054
+  ],
+  "geometry": [
+    { "lat": 40.6059936, "lon": -74.0661845 },
+    { "lat": 40.6056565, "lon": -74.0661151 }
+  ],
+  "tags": {
+    "railway": "abandoned"
+  }
+}
+
+  ]
+}

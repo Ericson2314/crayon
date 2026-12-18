@@ -1,0 +1,1203 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:10:59Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 46340199,
+  "bounds": {
+    "minlat": 40.6350335,
+    "minlon": -73.9505853,
+    "maxlat": 40.6600384,
+    "maxlon": -73.9479176
+  },
+  "nodes": [
+    591992939,
+    8424037747,
+    5106263426,
+    591992962,
+    8424014901,
+    598730728,
+    591991766,
+    8424037146,
+    598730729,
+    5488613343,
+    5488613347,
+    42481725,
+    591991776,
+    8423980334,
+    598730730,
+    591991786,
+    5106257813
+  ],
+  "geometry": [
+    { "lat": 40.6600384, "lon": -73.9505853 },
+    { "lat": 40.6574014, "lon": -73.9503042 },
+    { "lat": 40.6559937, "lon": -73.9501542 },
+    { "lat": 40.6529899, "lon": -73.9498342 },
+    { "lat": 40.6516058, "lon": -73.9496850 },
+    { "lat": 40.6502045, "lon": -73.9495390 },
+    { "lat": 40.6483176, "lon": -73.9493515 },
+    { "lat": 40.6458000, "lon": -73.9490629 },
+    { "lat": 40.6443860, "lon": -73.9489094 },
+    { "lat": 40.6439945, "lon": -73.9488690 },
+    { "lat": 40.6437859, "lon": -73.9488480 },
+    { "lat": 40.6432497, "lon": -73.9487937 },
+    { "lat": 40.6423261, "lon": -73.9486970 },
+    { "lat": 40.6406707, "lon": -73.9485206 },
+    { "lat": 40.6392641, "lon": -73.9483698 },
+    { "lat": 40.6374251, "lon": -73.9481713 },
+    { "lat": 40.6350335, "lon": -73.9479176 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Nostrand Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 219693689,
+  "bounds": {
+    "minlat": 40.6305932,
+    "minlon": -73.9472560,
+    "maxlat": 40.6309616,
+    "maxlon": -73.9439213
+  },
+  "nodes": [
+    2288328888,
+    2288328892
+  ],
+  "geometry": [
+    { "lat": 40.6305932, "lon": -73.9472560 },
+    { "lat": 40.6309616, "lon": -73.9439213 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Bay Ridge Branch",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "BR",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B13;B11",
+    "tiger:county": "Kings, NY;Queens, NY;Kings, NY;Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "tiger:name_base_1": "Conrail Railroad",
+    "tunnel": "yes",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 219693692,
+  "bounds": {
+    "minlat": 40.6309616,
+    "minlon": -73.9439213,
+    "maxlat": 40.6321743,
+    "maxlon": -73.9378639
+  },
+  "nodes": [
+    2288328892,
+    42483166,
+    42483168,
+    42483169,
+    42483173,
+    4128947624,
+    2847313012,
+    42483175,
+    42464229,
+    42483177,
+    42483179
+  ],
+  "geometry": [
+    { "lat": 40.6309616, "lon": -73.9439213 },
+    { "lat": 40.6311079, "lon": -73.9426114 },
+    { "lat": 40.6312027, "lon": -73.9417830 },
+    { "lat": 40.6312615, "lon": -73.9413443 },
+    { "lat": 40.6313718, "lon": -73.9406936 },
+    { "lat": 40.6314507, "lon": -73.9403052 },
+    { "lat": 40.6315177, "lon": -73.9399999 },
+    { "lat": 40.6316999, "lon": -73.9392840 },
+    { "lat": 40.6318142, "lon": -73.9388911 },
+    { "lat": 40.6319682, "lon": -73.9384033 },
+    { "lat": 40.6321743, "lon": -73.9378639 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Bay Ridge Branch",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "BR",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B13;B11",
+    "tiger:county": "Kings, NY;Queens, NY;Kings, NY;Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "tiger:name_base_1": "Conrail Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 251716644,
+  "bounds": {
+    "minlat": 40.6348541,
+    "minlon": -73.9324723,
+    "maxlat": 40.6350740,
+    "maxlon": -73.9320479
+  },
+  "nodes": [
+    2579003135,
+    5715995879
+  ],
+  "geometry": [
+    { "lat": 40.6348541, "lon": -73.9324723 },
+    { "lat": 40.6350740, "lon": -73.9320479 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "bridge": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Bay Ridge Branch",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "BR",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B13;B11",
+    "tiger:county": "Kings, NY;Queens, NY;Kings, NY;Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "tiger:name_base_1": "Conrail Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 251716645,
+  "bounds": {
+    "minlat": 40.6350740,
+    "minlon": -73.9320479,
+    "maxlat": 40.6366847,
+    "maxlon": -73.9289438
+  },
+  "nodes": [
+    5715995879,
+    42483218,
+    5715959875
+  ],
+  "geometry": [
+    { "lat": 40.6350740, "lon": -73.9320479 },
+    { "lat": 40.6353270, "lon": -73.9315552 },
+    { "lat": 40.6366847, "lon": -73.9289438 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Bay Ridge Branch",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "BR",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B13;B11",
+    "tiger:county": "Kings, NY;Queens, NY;Kings, NY;Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "tiger:name_base_1": "Conrail Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 280656564,
+  "bounds": {
+    "minlat": 40.6327816,
+    "minlon": -73.9364449,
+    "maxlat": 40.6339277,
+    "maxlon": -73.9347428
+  },
+  "nodes": [
+    2847312566,
+    2847312801,
+    2847312595,
+    2847313025,
+    2847313013,
+    2847312845,
+    2847312828,
+    2847312833,
+    2847312838,
+    2847312561,
+    42483198
+  ],
+  "geometry": [
+    { "lat": 40.6339277, "lon": -73.9347428 },
+    { "lat": 40.6338340, "lon": -73.9349279 },
+    { "lat": 40.6337346, "lon": -73.9350759 },
+    { "lat": 40.6336142, "lon": -73.9352095 },
+    { "lat": 40.6334778, "lon": -73.9353516 },
+    { "lat": 40.6333923, "lon": -73.9354455 },
+    { "lat": 40.6332682, "lon": -73.9356547 },
+    { "lat": 40.6331643, "lon": -73.9358291 },
+    { "lat": 40.6330646, "lon": -73.9359820 },
+    { "lat": 40.6329591, "lon": -73.9361461 },
+    { "lat": 40.6327816, "lon": -73.9364449 }
+  ],
+  "tags": {
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "service": "spur",
+    "usage": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 524752663,
+  "bounds": {
+    "minlat": 40.6350362,
+    "minlon": -73.9505414,
+    "maxlat": 40.6600411,
+    "maxlon": -73.9478737
+  },
+  "nodes": [
+    5106257814,
+    5106080551,
+    8423980335,
+    5106080552,
+    5106082287,
+    8424037151,
+    5106082289,
+    5106082290,
+    8424014906,
+    5106082291,
+    5106082292,
+    8424037746,
+    5106263427,
+    5106082293
+  ],
+  "geometry": [
+    { "lat": 40.6350362, "lon": -73.9478737 },
+    { "lat": 40.6374278, "lon": -73.9481274 },
+    { "lat": 40.6392666, "lon": -73.9483259 },
+    { "lat": 40.6406734, "lon": -73.9484767 },
+    { "lat": 40.6423288, "lon": -73.9486531 },
+    { "lat": 40.6443883, "lon": -73.9488654 },
+    { "lat": 40.6458029, "lon": -73.9490190 },
+    { "lat": 40.6483203, "lon": -73.9493076 },
+    { "lat": 40.6502067, "lon": -73.9494951 },
+    { "lat": 40.6516082, "lon": -73.9496411 },
+    { "lat": 40.6529926, "lon": -73.9497903 },
+    { "lat": 40.6559960, "lon": -73.9501103 },
+    { "lat": 40.6574038, "lon": -73.9502603 },
+    { "lat": 40.6600411, "lon": -73.9505414 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Nostrand Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 524771346,
+  "bounds": {
+    "minlat": 40.6346953,
+    "minlon": -73.9479176,
+    "maxlat": 40.6350335,
+    "maxlon": -73.9478375
+  },
+  "nodes": [
+    5106257813,
+    5106257811,
+    5106257812
+  ],
+  "geometry": [
+    { "lat": 40.6350335, "lon": -73.9479176 },
+    { "lat": 40.6348653, "lon": -73.9478778 },
+    { "lat": 40.6346953, "lon": -73.9478375 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 524771347,
+  "bounds": {
+    "minlat": 40.6346960,
+    "minlon": -73.9478818,
+    "maxlat": 40.6350362,
+    "maxlon": -73.9478737
+  },
+  "nodes": [
+    5106257815,
+    5106257811,
+    5106257814
+  ],
+  "geometry": [
+    { "lat": 40.6346960, "lon": -73.9478818 },
+    { "lat": 40.6348653, "lon": -73.9478778 },
+    { "lat": 40.6350362, "lon": -73.9478737 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "service": "crossover",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 557419246,
+  "bounds": {
+    "minlat": 40.6291238,
+    "minlon": -73.9614921,
+    "maxlat": 40.6305932,
+    "maxlon": -73.9472560
+  },
+  "nodes": [
+    7576116110,
+    42483105,
+    42483111,
+    42483113,
+    5716028704,
+    2632025232,
+    9677590534,
+    9677590535,
+    42483121,
+    42483124,
+    42483130,
+    42483136,
+    42483140,
+    2847312804,
+    42483144,
+    42483149,
+    2847312888,
+    42483152,
+    2288328888
+  ],
+  "geometry": [
+    { "lat": 40.6291238, "lon": -73.9614921 },
+    { "lat": 40.6291313, "lon": -73.9614210 },
+    { "lat": 40.6292117, "lon": -73.9606103 },
+    { "lat": 40.6293216, "lon": -73.9595589 },
+    { "lat": 40.6294846, "lon": -73.9581115 },
+    { "lat": 40.6295190, "lon": -73.9578036 },
+    { "lat": 40.6295725, "lon": -73.9572690 },
+    { "lat": 40.6295969, "lon": -73.9569880 },
+    { "lat": 40.6295991, "lon": -73.9569570 },
+    { "lat": 40.6296358, "lon": -73.9564570 },
+    { "lat": 40.6297125, "lon": -73.9556638 },
+    { "lat": 40.6298097, "lon": -73.9546897 },
+    { "lat": 40.6299028, "lon": -73.9537312 },
+    { "lat": 40.6300605, "lon": -73.9521681 },
+    { "lat": 40.6301451, "lon": -73.9513933 },
+    { "lat": 40.6302040, "lon": -73.9508552 },
+    { "lat": 40.6303769, "lon": -73.9492747 },
+    { "lat": 40.6305054, "lon": -73.9480786 },
+    { "lat": 40.6305932, "lon": -73.9472560 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "cutting": "yes",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Bay Ridge Branch",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "BR",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B13;B11",
+    "tiger:county": "Kings, NY;Queens, NY;Kings, NY;Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 601390610,
+  "bounds": {
+    "minlat": 40.6348470,
+    "minlon": -73.9325658,
+    "maxlat": 40.6350694,
+    "maxlon": -73.9321560
+  },
+  "nodes": [
+    5715999026,
+    5715995865
+  ],
+  "geometry": [
+    { "lat": 40.6348470, "lon": -73.9325658 },
+    { "lat": 40.6350694, "lon": -73.9321560 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 601390611,
+  "bounds": {
+    "minlat": 40.6348393,
+    "minlon": -73.9326721,
+    "maxlat": 40.6350659,
+    "maxlon": -73.9322305
+  },
+  "nodes": [
+    5715999022,
+    5715999025
+  ],
+  "geometry": [
+    { "lat": 40.6348393, "lon": -73.9326721 },
+    { "lat": 40.6350659, "lon": -73.9322305 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 601390614,
+  "bounds": {
+    "minlat": 40.6348630,
+    "minlon": -73.9323580,
+    "maxlat": 40.6350791,
+    "maxlon": -73.9319213
+  },
+  "nodes": [
+    5715995866,
+    5715995901
+  ],
+  "geometry": [
+    { "lat": 40.6348630, "lon": -73.9323580 },
+    { "lat": 40.6350791, "lon": -73.9319213 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 601390630,
+  "bounds": {
+    "minlat": 40.6348682,
+    "minlon": -73.9322949,
+    "maxlat": 40.6350816,
+    "maxlon": -73.9318519
+  },
+  "nodes": [
+    5715995899,
+    5715995916
+  ],
+  "geometry": [
+    { "lat": 40.6348682, "lon": -73.9322949 },
+    { "lat": 40.6350816, "lon": -73.9318519 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "disused:railway": "rail",
+    "layer": "1",
+    "railway": "abandoned"
+  }
+},
+{
+  "type": "way",
+  "id": 793324280,
+  "bounds": {
+    "minlat": 40.6327816,
+    "minlon": -73.9364449,
+    "maxlat": 40.6348541,
+    "maxlon": -73.9324723
+  },
+  "nodes": [
+    42483198,
+    13021782190,
+    42483204,
+    440396702,
+    2579003135
+  ],
+  "geometry": [
+    { "lat": 40.6327816, "lon": -73.9364449 },
+    { "lat": 40.6328309, "lon": -73.9363500 },
+    { "lat": 40.6331614, "lon": -73.9357129 },
+    { "lat": 40.6334930, "lon": -73.9350812 },
+    { "lat": 40.6348541, "lon": -73.9324723 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Bay Ridge Branch",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "BR",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B13;B11",
+    "tiger:county": "Kings, NY;Queens, NY;Kings, NY;Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "tiger:name_base_1": "Conrail Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 819265228,
+  "bounds": {
+    "minlat": 40.6321898,
+    "minlon": -73.9478375,
+    "maxlat": 40.6346953,
+    "maxlon": -73.9475746
+  },
+  "nodes": [
+    5106257812,
+    8424023730,
+    5106082302
+  ],
+  "geometry": [
+    { "lat": 40.6346953, "lon": -73.9478375 },
+    { "lat": 40.6335901, "lon": -73.9477203 },
+    { "lat": 40.6321898, "lon": -73.9475746 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Nostrand Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819265229,
+  "bounds": {
+    "minlat": 40.6346953,
+    "minlon": -73.9478737,
+    "maxlat": 40.6350362,
+    "maxlon": -73.9478375
+  },
+  "nodes": [
+    5106257812,
+    5106257814
+  ],
+  "geometry": [
+    { "lat": 40.6346953, "lon": -73.9478375 },
+    { "lat": 40.6350362, "lon": -73.9478737 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Nostrand Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "3",
+    "railway:track_ref:signals": "D3",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819265230,
+  "bounds": {
+    "minlat": 40.6321880,
+    "minlon": -73.9478818,
+    "maxlat": 40.6346960,
+    "maxlon": -73.9476186
+  },
+  "nodes": [
+    5106257815,
+    8424023729,
+    591991796
+  ],
+  "geometry": [
+    { "lat": 40.6346960, "lon": -73.9478818 },
+    { "lat": 40.6335879, "lon": -73.9477642 },
+    { "lat": 40.6321880, "lon": -73.9476186 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Nostrand Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:bidirectional": "regular",
+    "railway:preferred_direction": "both",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 819265231,
+  "bounds": {
+    "minlat": 40.6346960,
+    "minlon": -73.9479176,
+    "maxlat": 40.6350335,
+    "maxlon": -73.9478818
+  },
+  "nodes": [
+    5106257813,
+    5106257815
+  ],
+  "geometry": [
+    { "lat": 40.6350335, "lon": -73.9479176 },
+    { "lat": 40.6346960, "lon": -73.9478818 }
+  ],
+  "tags": {
+    "electrified": "rail",
+    "frequency": "0",
+    "gauge": "1435",
+    "layer": "-1",
+    "level": "-1",
+    "name": "IRT Nostrand Avenue Line",
+    "operator": "New York City Transit Authority",
+    "operator:wikidata": "Q1325591",
+    "railway": "subway",
+    "railway:preferred_direction": "forward",
+    "railway:track_ref": "2",
+    "railway:track_ref:signals": "D4",
+    "tunnel": "yes",
+    "voltage": "625"
+  }
+},
+{
+  "type": "way",
+  "id": 1003286757,
+  "bounds": {
+    "minlat": 40.6321743,
+    "minlon": -73.9378639,
+    "maxlat": 40.6325484,
+    "maxlon": -73.9369291
+  },
+  "nodes": [
+    42483179,
+    9258589466,
+    2847312899
+  ],
+  "geometry": [
+    { "lat": 40.6321743, "lon": -73.9378639 },
+    { "lat": 40.6324271, "lon": -73.9371992 },
+    { "lat": 40.6325484, "lon": -73.9369291 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "layer": "-1",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Bay Ridge Branch",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "BR",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B13;B11",
+    "tiger:county": "Kings, NY;Queens, NY;Kings, NY;Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "tiger:name_base_1": "Conrail Railroad",
+    "tunnel": "yes",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 1003286758,
+  "bounds": {
+    "minlat": 40.6325484,
+    "minlon": -73.9369291,
+    "maxlat": 40.6327816,
+    "maxlon": -73.9364449
+  },
+  "nodes": [
+    2847312899,
+    2847312881,
+    42483198
+  ],
+  "geometry": [
+    { "lat": 40.6325484, "lon": -73.9369291 },
+    { "lat": 40.6326662, "lon": -73.9366766 },
+    { "lat": 40.6327816, "lon": -73.9364449 }
+  ],
+  "tags": {
+    "abandoned:electrified": "contact_line",
+    "abandoned:frequency": "25",
+    "abandoned:voltage": "11000",
+    "electrified": "no",
+    "gauge": "1435",
+    "maxspeed": "10 mph",
+    "maxspeed:freight": "10 mph",
+    "name": "Bay Ridge Branch",
+    "operator": "New York & Atlantic Railway",
+    "operator:wikidata": "Q7014887",
+    "owner": "Metropolitan Transportation Authority",
+    "owner:wikidata": "Q1146109",
+    "railway": "rail",
+    "railway:atc": "no",
+    "railway:ctc": "no",
+    "railway:ptc": "no",
+    "railway:track_ref": "1",
+    "railway:traffic_mode": "freight",
+    "railway_milepost": "BR",
+    "reporting_marks": "NYA",
+    "tiger:cfcc": "B13;B11",
+    "tiger:county": "Kings, NY;Queens, NY;Kings, NY;Queens, NY",
+    "tiger:name_base": "Long Island Railroad",
+    "tiger:name_base_1": "Conrail Railroad",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 1466085108,
+  "bounds": {
+    "minlat": 40.6350816,
+    "minlon": -73.9318519,
+    "maxlat": 40.6361847,
+    "maxlon": -73.9295122
+  },
+  "nodes": [
+    5715995916,
+    13446864295,
+    13446864296,
+    13446864297
+  ],
+  "geometry": [
+    { "lat": 40.6350816, "lon": -73.9318519 },
+    { "lat": 40.6352366, "lon": -73.9315544 },
+    { "lat": 40.6356395, "lon": -73.9305740 },
+    { "lat": 40.6361847, "lon": -73.9295122 }
+  ],
+  "tags": {
+    "gauge": "1435",
+    "railway": "disused",
+    "service": "spur",
+    "usage": "branch"
+  }
+},
+{
+  "type": "way",
+  "id": 1500048595,
+  "bounds": {
+    "minlat": 40.6253462,
+    "minlon": -74.0264462,
+    "maxlat": 40.7481956,
+    "maxlon": -73.8848854
+  },
+  "nodes": [
+    13805078258,
+    13735755345,
+    13788501234,
+    13788501235,
+    13788563625,
+    13788501236,
+    13788501238,
+    13762264308,
+    13762264307,
+    13788690406,
+    13762264306,
+    13762264305,
+    13785505233,
+    13762264303,
+    13785505234,
+    13762264304,
+    13785505236,
+    13788690407,
+    13735755346,
+    13735755347,
+    13735755348,
+    13735755349,
+    13735755350,
+    13788648098,
+    13735755351,
+    13785505237,
+    13735755352,
+    13735755353,
+    13785505238,
+    13735755354,
+    13785505240,
+    13735755355,
+    13788648099,
+    13735755356,
+    13788648100,
+    13788690401,
+    13735755358,
+    13735755359,
+    13788471097,
+    13735755360,
+    13735755361,
+    13735755362,
+    13788690402,
+    13735755363,
+    13788471098,
+    13788690403,
+    13735755365,
+    13735755366,
+    13735755367,
+    13735755368,
+    13788690408,
+    13788690409,
+    13788471099,
+    13735755369,
+    13735755370,
+    13735755371,
+    13788690404,
+    13788471100,
+    13788690405,
+    13788690410,
+    13788690411,
+    13735755373,
+    13788491501,
+    13735755374,
+    13788690412,
+    13735755375,
+    13788690413,
+    13735755376,
+    13735755377,
+    13788690415,
+    13735755378,
+    13788491502,
+    13735755379,
+    13735755380,
+    13788690416,
+    13788690418,
+    13788690417,
+    13788690419,
+    13735755382,
+    13788690420,
+    13788690421,
+    13788690423,
+    13788491503,
+    13788690422,
+    13735755383,
+    13735755384,
+    13735755385,
+    13788690424,
+    13735755386,
+    13788690425,
+    13735755387,
+    13788491504,
+    13735755388,
+    13788690426,
+    13735755389,
+    13735755390,
+    13735755391,
+    13788690427,
+    13788466357,
+    13788690428,
+    13735755393,
+    13735755394,
+    13735755395,
+    13788466358,
+    13735755397,
+    13735755398,
+    13735755399,
+    13788690430,
+    13788690429,
+    13735755400,
+    13788466359,
+    13762264310
+  ],
+  "geometry": [
+    { "lat": 40.6441925, "lon": -74.0235315 },
+    { "lat": 40.6434456, "lon": -74.0243317 },
+    { "lat": 40.6424702, "lon": -74.0253768 },
+    { "lat": 40.6419752, "lon": -74.0260576 },
+    { "lat": 40.6416581, "lon": -74.0263339 },
+    { "lat": 40.6413898, "lon": -74.0264462 },
+    { "lat": 40.6411837, "lon": -74.0264432 },
+    { "lat": 40.6405990, "lon": -74.0262255 },
+    { "lat": 40.6401947, "lon": -74.0258209 },
+    { "lat": 40.6380676, "lon": -74.0223086 },
+    { "lat": 40.6378141, "lon": -74.0218221 },
+    { "lat": 40.6376221, "lon": -74.0213550 },
+    { "lat": 40.6371667, "lon": -74.0197056 },
+    { "lat": 40.6348755, "lon": -74.0110096 },
+    { "lat": 40.6344187, "lon": -74.0097418 },
+    { "lat": 40.6336626, "lon": -74.0083111 },
+    { "lat": 40.6272933, "lon": -73.9977725 },
+    { "lat": 40.6265336, "lon": -73.9966961 },
+    { "lat": 40.6261017, "lon": -73.9959924 },
+    { "lat": 40.6257373, "lon": -73.9950881 },
+    { "lat": 40.6254398, "lon": -73.9938007 },
+    { "lat": 40.6253462, "lon": -73.9925938 },
+    { "lat": 40.6254422, "lon": -73.9913501 },
+    { "lat": 40.6261779, "lon": -73.9836980 },
+    { "lat": 40.6262879, "lon": -73.9828276 },
+    { "lat": 40.6274356, "lon": -73.9759525 },
+    { "lat": 40.6279597, "lon": -73.9726223 },
+    { "lat": 40.6282422, "lon": -73.9702103 },
+    { "lat": 40.6292579, "lon": -73.9607474 },
+    { "lat": 40.6304502, "lon": -73.9490955 },
+    { "lat": 40.6305368, "lon": -73.9483483 },
+    { "lat": 40.6313268, "lon": -73.9412120 },
+    { "lat": 40.6315160, "lon": -73.9402471 },
+    { "lat": 40.6317040, "lon": -73.9394613 },
+    { "lat": 40.6319591, "lon": -73.9385936 },
+    { "lat": 40.6322788, "lon": -73.9377257 },
+    { "lat": 40.6326688, "lon": -73.9367647 },
+    { "lat": 40.6334285, "lon": -73.9352968 },
+    { "lat": 40.6370355, "lon": -73.9284518 },
+    { "lat": 40.6388451, "lon": -73.9250288 },
+    { "lat": 40.6393662, "lon": -73.9241983 },
+    { "lat": 40.6403399, "lon": -73.9229706 },
+    { "lat": 40.6435656, "lon": -73.9189043 },
+    { "lat": 40.6456475, "lon": -73.9162669 },
+    { "lat": 40.6474837, "lon": -73.9134141 },
+    { "lat": 40.6545970, "lon": -73.9024195 },
+    { "lat": 40.6550035, "lon": -73.9018654 },
+    { "lat": 40.6557494, "lon": -73.9009995 },
+    { "lat": 40.6564190, "lon": -73.9004298 },
+    { "lat": 40.6570266, "lon": -73.9000492 },
+    { "lat": 40.6573300, "lon": -73.8999313 },
+    { "lat": 40.6577392, "lon": -73.8997987 },
+    { "lat": 40.6578760, "lon": -73.8997686 },
+    { "lat": 40.6584176, "lon": -73.8996448 },
+    { "lat": 40.6590869, "lon": -73.8996566 },
+    { "lat": 40.6597620, "lon": -73.8997657 },
+    { "lat": 40.6605277, "lon": -73.8999209 },
+    { "lat": 40.6641654, "lon": -73.9008357 },
+    { "lat": 40.6678882, "lon": -73.9018161 },
+    { "lat": 40.6707383, "lon": -73.9025411 },
+    { "lat": 40.6723506, "lon": -73.9030609 },
+    { "lat": 40.6752543, "lon": -73.9038143 },
+    { "lat": 40.6766158, "lon": -73.9041713 },
+    { "lat": 40.6836603, "lon": -73.9059508 },
+    { "lat": 40.6838934, "lon": -73.9059852 },
+    { "lat": 40.6848936, "lon": -73.9059219 },
+    { "lat": 40.6857395, "lon": -73.9058611 },
+    { "lat": 40.6865230, "lon": -73.9056844 },
+    { "lat": 40.6876496, "lon": -73.9052444 },
+    { "lat": 40.6882877, "lon": -73.9048771 },
+    { "lat": 40.6886787, "lon": -73.9045936 },
+    { "lat": 40.6890315, "lon": -73.9043091 },
+    { "lat": 40.6921377, "lon": -73.9013401 },
+    { "lat": 40.6931849, "lon": -73.9006390 },
+    { "lat": 40.6955364, "lon": -73.8992673 },
+    { "lat": 40.6962754, "lon": -73.8987558 },
+    { "lat": 40.6970287, "lon": -73.8982046 },
+    { "lat": 40.6973836, "lon": -73.8979183 },
+    { "lat": 40.6984136, "lon": -73.8969068 },
+    { "lat": 40.7003097, "lon": -73.8949651 },
+    { "lat": 40.7011087, "lon": -73.8941258 },
+    { "lat": 40.7016412, "lon": -73.8935977 },
+    { "lat": 40.7016856, "lon": -73.8935537 },
+    { "lat": 40.7017596, "lon": -73.8934803 },
+    { "lat": 40.7028794, "lon": -73.8925480 },
+    { "lat": 40.7041569, "lon": -73.8915997 },
+    { "lat": 40.7051316, "lon": -73.8911039 },
+    { "lat": 40.7055639, "lon": -73.8909446 },
+    { "lat": 40.7095259, "lon": -73.8900218 },
+    { "lat": 40.7099132, "lon": -73.8899074 },
+    { "lat": 40.7112521, "lon": -73.8893962 },
+    { "lat": 40.7116550, "lon": -73.8892100 },
+    { "lat": 40.7139932, "lon": -73.8881290 },
+    { "lat": 40.7173908, "lon": -73.8864649 },
+    { "lat": 40.7191068, "lon": -73.8856947 },
+    { "lat": 40.7203651, "lon": -73.8853078 },
+    { "lat": 40.7217841, "lon": -73.8850061 },
+    { "lat": 40.7224148, "lon": -73.8849322 },
+    { "lat": 40.7229001, "lon": -73.8848907 },
+    { "lat": 40.7235939, "lon": -73.8848854 },
+    { "lat": 40.7245049, "lon": -73.8849180 },
+    { "lat": 40.7262978, "lon": -73.8852192 },
+    { "lat": 40.7285180, "lon": -73.8857347 },
+    { "lat": 40.7302679, "lon": -73.8862497 },
+    { "lat": 40.7330260, "lon": -73.8872578 },
+    { "lat": 40.7349289, "lon": -73.8880176 },
+    { "lat": 40.7391268, "lon": -73.8902088 },
+    { "lat": 40.7403527, "lon": -73.8908049 },
+    { "lat": 40.7417533, "lon": -73.8915965 },
+    { "lat": 40.7431684, "lon": -73.8924357 },
+    { "lat": 40.7461084, "lon": -73.8942285 },
+    { "lat": 40.7481956, "lon": -73.8955172 }
+  ],
+  "tags": {
+    "check_date": "2026-04-25",
+    "fixme": "routing approximate per proposal documents",
+    "gauge": "1435",
+    "opening_date": "2035",
+    "proposed": "light_rail",
+    "proposed:electrified": "contact_line",
+    "proposed:frequency": "0",
+    "proposed:railway": "light_rail",
+    "proposed:voltage": "1500",
+    "railway": "proposed",
+    "wikidata": "Q116881946",
+    "wikipedia": "en:Interborough Express"
+  }
+}
+
+  ]
+}
