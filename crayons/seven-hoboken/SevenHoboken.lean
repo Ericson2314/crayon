@@ -7,7 +7,7 @@ the waterfront (14th Street, 4th Street), then swings west onto the PATH tracks 
 end of their Hoboken Terminal station, and the 7 takes over PATH's Hoboken–Newport–Exchange
 Place service.
 
-Laid out by `crayon plan` along a line drawn from the plan's map (his line ignores which way
+Laid out by `crayon plan` along a line drawn from the plan's map (their line ignores which way
 PATH's Hoboken station faces: its tracks end at bumpers at the east end, so the line comes
 down the Hoboken waterfront and turns west into it, not down Bloomfield Street).
 
